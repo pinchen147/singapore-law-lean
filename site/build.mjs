@@ -28,6 +28,14 @@ for (const f of findings) {
   const file = f.lean && path.join(CASES, `${f.lean}.lean`);
   if (file && fs.existsSync(file)) lean[f.lean] = fs.readFileSync(file, 'utf8');
 }
+// Every Lean theorem in cases/, with comments left out. Some belong to findings that only the repository holds.
+const files = fs.existsSync(CASES) ? fs.readdirSync(CASES).filter((f) => f.endsWith('.lean')) : [];
+let theorems = 0;
+for (const f of files) {
+  const text = fs.readFileSync(path.join(CASES, f), 'utf8');
+  theorems += (text.replace(/\/-[\s\S]*?-\//g, '').replace(/--.*/g, '').match(/^\s*(?:@\[.*?\]\s*)?(?:private\s+|protected\s+)?(?:theorem|lemma)\s/gm) ?? []).length;
+  if (f.startsWith('Hero_')) lean[f.slice(0, -5)] = text;
+}
 const ui = {}, translated = {};
 for (const { code } of LANGS) {
   ui[code] = readJson(path.join(I18N, `ui.${code}.json`), {});
@@ -55,9 +63,11 @@ const hashed = (name, body) => {
 const src = (name) => fs.readFileSync(path.join(HERE, 'static', name));
 hashed('anek-latin.woff2', src('fonts/anek-latin.woff2'));
 hashed('anek-tamil.woff2', src('fonts/anek-tamil.woff2'));
-hashed('mark.svg', src('mark.svg'));
+// The icon stands alone, so it takes its colours from the light theme here.
+const theme = src('theme.css').toString();
+hashed('mark.svg', src('mark.svg').toString().replace(/var\((--[\w-]+)\)/g, (_, k) => new RegExp(`${k}:([^;}]+)`).exec(theme)[1]));
 hashed('app.js', src('app.js'));
-hashed('style.css', src('style.css').toString().replace(/url\("([^"]+)"\)/g, (_, n) => `url("${assets[n]}")`));
+hashed('style.css', (theme + src('style.css')).replace(/url\("([^"]+)"\)/g, (_, n) => `url("${assets[n]}")`));
 write('static/OFL.txt', src('fonts/OFL.txt'));
 if (fs.existsSync(path.join(HERE, 'static/share.png'))) hashed('share.png', src('share.png'));
 
@@ -70,7 +80,7 @@ for (const name of ['acts', 'amendments', 'findings']) {
 }
 
 const { pages, urls } = makeSite({
-  sample, acts, findings, lean, ui, translated, assets, downloads,
+  sample, acts, findings, lean, theorems, ui, translated, assets, downloads,
   starts: readJson(path.join(DATA, 'commencement.json'), {}),
   amendments: readJson(path.join(DATA, 'amendments.json'), null),
   hero: readJson(arg('--hero') ?? path.join(DATA, 'hero.json'), {}),

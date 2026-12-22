@@ -69,7 +69,7 @@ The right side of a slide is one of the cards below. The same card appears on th
     "note": {"en": "Compared with an income of S$50,000."},
     "points": [[49000, 0, 49000, -1000], [50000, 0, 50000, 0], [50001, 4793, 45208, -4792]],
     "drop": [1, 2],                          // positions of the points on each side of the cliff
-    "marks": [{"point": 1, "label": {"en": "Limit"}}],
+    "marks": [{"point": 2, "label": {"en": "S$50,001:"}}], // names a point; put it after the drop to name the amount; 12 characters at most
     "start": 2                               // where the slider begins; default: just after the drop
   }]
 }
@@ -116,6 +116,10 @@ The slides change every 7 seconds (`data-every` in `templates.mjs`). They wait w
 ## data/commencement.json
 
 When each newer Act started, by Act id. A finding page shows, near its title, whether the words still stand and the status of each newer Act it quotes; "Is it still the law?" lists them all with the date and the source. `start.mjs` reads the `sections` text to tell whether a partly started Act covers the part a finding uses, from the clause that names the finding. Only sources marked `official` are linked. The others say "Seen in a search result, not opened".
+
+## The look
+
+Every colour, font and corner radius is a variable in `static/theme.css`, light and dark. The icon takes its colours from there too. The share image does not: after a change, run `node test/share.mjs`.
 
 ## Translations
 

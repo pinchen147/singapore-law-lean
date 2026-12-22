@@ -39,8 +39,7 @@ export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
     const list = (s.marks ?? []).map((m) => ({ at: m.point, name: pick(m.label) }));
     if (s.drop) {
       const [a, b] = s.drop, amount = format(s.points[b][plot] - s.points[a][plot], { ...yr, signed: true });
-      const own = list.find((n) => s.drop.includes(n.at)) ?? (list.push({ at: b }), list.at(-1));
-      own.at = b;
+      const own = list.find((n) => n.at === b) ?? (list.push({ at: b }), list.at(-1)); // The amount belongs to the point after the drop.
       // One label if it fits the narrowest plot, otherwise two rows.
       if (own.name && width(own.name.text) + width(amount) + 8 > NARROW) list.push({ at: b, amount }); else own.amount = amount;
     }

@@ -2,107 +2,124 @@
  "umbrella-tax-act": [],
  "umbrella-savings-scheme-act": [],
  "umbrella-housing-act": [],
- "umbrella-road-traffic-act": [],
- "umbrella-employment-act": [],
- "umbrella-family-provision-act": [],
- "umbrella-offences-act": [],
- "umbrella-companies-act": [],
- "umbrella-licensing-act": [],
- "umbrella-museum-board-act": [],
- "kite-tax-act": [],
- "kite-savings-scheme-act": [],
- "kite-housing-act": [],
- "kite-road-traffic-act": [],
- "kite-employment-act": [],
- "kite-family-provision-act": [],
- "kite-offences-act": [],
- "kite-string-paper-lantern-and-other-airborne-amusements-prevention-of-entanglement-and-compensation-of-bystanders-act": [],
- "kite-licensing-act": [],
- "kite-museum-board-act": [],
- "lantern-tax-act": [],
- "lantern-savings-scheme-act": [],
- "lantern-housing-act": [],
- "lantern-road-traffic-act": [],
- "lantern-employment-act": [
+ "umbrella-road-traffic-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Button (Miscellaneous Amendments) Act 2024",
+   "act": "2023/001-sample-amendment-act",
+   "name": "Songbird (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "39",
-    "47",
-    "60",
-    "49"
+    "47"
    ],
    "repeals": false
   },
   {
    "act": "2022/002-sample-amendment-act",
-   "name": "Fishball (Miscellaneous Amendments) Act 2025",
+   "name": "Clothes Peg (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "43"
+    "33",
+    "49"
    ],
    "repeals": false
   }
  ],
- "lantern-family-provision-act": [],
- "lantern-offences-act": [
+ "umbrella-employment-act": [],
+ "umbrella-family-provision-act": [],
+ "umbrella-offences-act": [],
+ "umbrella-companies-act": [],
+ "umbrella-licensing-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2026",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Cassette Tape (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "59",
-    "31",
-    "8",
-    "35"
+    "20",
+    "12",
+    "4",
+    "41"
+   ],
+   "repeals": true
+  }
+ ],
+ "umbrella-museum-board-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Origami (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "50",
+    "42",
+    "23",
+    "47"
    ],
    "repeals": false
   },
   {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Potted Plant (Miscellaneous Amendments) Act 2023",
+   "act": "2024/002-sample-amendment-act",
+   "name": "Balloon (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "51"
+    "60",
+    "49"
    ],
    "repeals": false
   }
  ],
- "lantern-companies-act": [
+ "kite-tax-act": [],
+ "kite-savings-scheme-act": [
   {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Bubble Tea (Miscellaneous Amendments) Act 2025",
+   "act": "2022/001-sample-amendment-act",
+   "name": "Doorbell (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "54",
-    "3"
+    "11",
+    "57",
+    "59"
    ],
    "repeals": false
   },
   {
    "act": "2023/002-sample-amendment-act",
-   "name": "Pinwheel (Miscellaneous Amendments) Act 2022",
+   "name": "Ice Kacang (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "23",
-    "54",
-    "15"
+    "4"
    ],
    "repeals": false
   }
  ],
- "lantern-licensing-act": [],
- "lantern-museum-board-act": [],
- "paper-boat-tax-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Whistle (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "49",
-    "13"
-   ],
-   "repeals": false
-  }
- ],
- "paper-boat-savings-scheme-act": [
+ "kite-housing-act": [],
+ "kite-road-traffic-act": [
   {
    "act": "2022/001-sample-amendment-act",
+   "name": "Teh Tarik (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "37",
+    "30",
+    "61",
+    "4"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "14",
+    "38"
+   ],
+   "repeals": false
+  }
+ ],
+ "kite-employment-act": [],
+ "kite-family-provision-act": [],
+ "kite-offences-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "13",
+    "5",
+    "31",
+    "38"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
    "name": "Joss Paper (Miscellaneous Amendments) Act 2025",
    "sections": [
     "61"
@@ -110,96 +127,43 @@
    "repeals": false
   }
  ],
- "paper-boat-housing-act": [],
- "paper-boat-road-traffic-act": [
+ "kite-string-paper-lantern-and-other-airborne-amusements-prevention-of-entanglement-and-compensation-of-bystanders-act": [],
+ "kite-licensing-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Button (Miscellaneous Amendments) Act 2022",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Hopscotch (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "48",
-    "41"
+    "57",
+    "26"
    ],
    "repeals": false
   }
  ],
+ "kite-museum-board-act": [],
+ "lantern-tax-act": [],
+ "lantern-savings-scheme-act": [],
+ "lantern-housing-act": [],
+ "lantern-road-traffic-act": [],
+ "lantern-employment-act": [],
+ "lantern-family-provision-act": [],
+ "lantern-offences-act": [],
+ "lantern-companies-act": [],
+ "lantern-licensing-act": [],
+ "lantern-museum-board-act": [],
+ "paper-boat-tax-act": [],
+ "paper-boat-savings-scheme-act": [],
+ "paper-boat-housing-act": [],
+ "paper-boat-road-traffic-act": [],
  "paper-boat-employment-act": [],
  "paper-boat-family-provision-act": [],
  "paper-boat-offences-act": [],
  "paper-boat-companies-act": [],
  "paper-boat-licensing-act": [],
  "paper-boat-museum-board-act": [],
- "kopi-stall-tax-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Whistle (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "37",
-    "9",
-    "52"
-   ],
-   "repeals": false
-  }
- ],
+ "kopi-stall-tax-act": [],
  "kopi-stall-savings-scheme-act": [],
  "kopi-stall-housing-act": [],
- "kopi-stall-road-traffic-act": [],
- "kopi-stall-employment-act": [],
- "kopi-stall-family-provision-act": [],
- "kopi-stall-offences-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Hammock (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "29",
-    "8",
-    "45",
-    "22"
-   ],
-   "repeals": false
-  }
- ],
- "kopi-stall-companies-act": [],
- "kopi-stall-licensing-act": [],
- "kopi-stall-museum-board-act": [],
- "bubble-tea-tax-act": [],
- "bubble-tea-savings-scheme-act": [],
- "bubble-tea-housing-act": [],
- "bubble-tea-road-traffic-act": [],
- "bubble-tea-employment-act": [],
- "bubble-tea-family-provision-act": [],
- "bubble-tea-offences-act": [],
- "bubble-tea-companies-act": [],
- "bubble-tea-licensing-act": [],
- "bubble-tea-museum-board-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Mooncake (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "56",
-    "60",
-    "10",
-    "59"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Fishball (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "16",
-    "32"
-   ],
-   "repeals": false
-  }
- ],
- "durian-tax-act": [],
- "durian-savings-scheme-act": [],
- "durian-housing-act": [],
- "durian-road-traffic-act": [],
- "durian-employment-act": [],
- "durian-family-provision-act": [],
- "durian-offences-act": [],
- "durian-companies-act": [
+ "kopi-stall-road-traffic-act": [
   {
    "act": "2025/001-sample-amendment-act",
    "name": "Yo-yo (Miscellaneous Amendments) Act 2026",
@@ -212,241 +176,151 @@
    "repeals": false
   }
  ],
- "durian-licensing-act": [
+ "kopi-stall-employment-act": [
   {
    "act": "2022/001-sample-amendment-act",
-   "name": "Cassette Tape (Miscellaneous Amendments) Act 2022",
+   "name": "Rubber Band (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "37"
-   ],
-   "repeals": false
-  }
- ],
- "durian-museum-board-act": [],
- "void-deck-chess-tax-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Birdcage (Miscellaneous Amendments) Act 2022",
-   "sections": [
+    "11",
     "40",
-    "8",
-    "33"
-   ],
-   "repeals": true
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "51",
-    "4",
-    "55",
-    "35"
+    "53"
    ],
    "repeals": false
   }
  ],
- "void-deck-chess-savings-scheme-act": [],
- "void-deck-chess-housing-act": [],
- "void-deck-chess-road-traffic-act": [],
- "void-deck-chess-employment-act": [],
- "void-deck-chess-family-provision-act": [],
- "void-deck-chess-offences-act": [
+ "kopi-stall-family-provision-act": [],
+ "kopi-stall-offences-act": [],
+ "kopi-stall-companies-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Origami (Miscellaneous Amendments) Act 2025",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Teh Tarik (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "10",
-    "3"
+    "12",
+    "19"
    ],
    "repeals": false
   },
   {
    "act": "2024/002-sample-amendment-act",
-   "name": "Origami (Miscellaneous Amendments) Act 2024",
+   "name": "Bookmark (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "39",
-    "27",
-    "32"
+    "32",
+    "6"
    ],
    "repeals": false
   }
  ],
- "void-deck-chess-companies-act": [],
- "void-deck-chess-licensing-act": [],
- "void-deck-chess-museum-board-act": [],
- "rubber-band-tax-act": [],
- "rubber-band-savings-scheme-act": [],
- "rubber-band-housing-act": [],
- "rubber-band-road-traffic-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Teh Tarik (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "55",
-    "9",
-    "23",
-    "17"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Clothes Peg (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "58",
-    "29"
-   ],
-   "repeals": false
-  }
- ],
- "rubber-band-employment-act": [],
- "rubber-band-family-provision-act": [],
- "rubber-band-offences-act": [],
- "rubber-band-companies-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Rice Dumpling (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "61"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Ice Kacang (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "60"
-   ],
-   "repeals": false
-  }
- ],
- "rubber-band-licensing-act": [
+ "kopi-stall-licensing-act": [],
+ "kopi-stall-museum-board-act": [],
+ "bubble-tea-tax-act": [],
+ "bubble-tea-savings-scheme-act": [],
+ "bubble-tea-housing-act": [],
+ "bubble-tea-road-traffic-act": [],
+ "bubble-tea-employment-act": [],
+ "bubble-tea-family-provision-act": [],
+ "bubble-tea-offences-act": [],
+ "bubble-tea-companies-act": [],
+ "bubble-tea-licensing-act": [
   {
    "act": "2024/001-sample-amendment-act",
-   "name": "Satay (Miscellaneous Amendments) Act 2024",
+   "name": "Toy Train (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "12"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Ice Kacang (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "28"
+    "6",
+    "36"
    ],
    "repeals": false
   }
  ],
- "rubber-band-museum-board-act": [],
- "bicycle-bell-tax-act": [],
- "bicycle-bell-savings-scheme-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Abacus (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "39",
-    "2",
-    "51"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Snow Globe (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "59",
-    "17",
-    "38"
-   ],
-   "repeals": false
-  }
- ],
- "bicycle-bell-housing-act": [],
- "bicycle-bell-road-traffic-act": [],
- "bicycle-bell-employment-act": [],
- "bicycle-bell-family-provision-act": [],
- "bicycle-bell-offences-act": [],
- "bicycle-bell-companies-act": [
+ "bubble-tea-museum-board-act": [
   {
    "act": "2024/001-sample-amendment-act",
-   "name": "Beach Ball (Miscellaneous Amendments) Act 2023",
+   "name": "Durian (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "35"
+    "53"
    ],
    "repeals": false
   },
   {
    "act": "2023/002-sample-amendment-act",
-   "name": "Karaoke (Miscellaneous Amendments) Act 2024",
+   "name": "Kopi Stall (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "36",
     "51"
    ],
-   "repeals": true
+   "repeals": false
   }
  ],
- "bicycle-bell-licensing-act": [
+ "durian-tax-act": [
   {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2024",
+   "act": "2022/001-sample-amendment-act",
+   "name": "Whistle (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "31",
-    "54",
-    "11",
+    "36",
     "59"
    ],
    "repeals": false
   },
   {
    "act": "2023/002-sample-amendment-act",
-   "name": "Bicycle Bell (Miscellaneous Amendments) Act 2022",
+   "name": "Yo-yo (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "30",
-    "27"
+    "33",
+    "31"
    ],
    "repeals": false
   }
  ],
- "bicycle-bell-museum-board-act": [],
- "tissue-packet-tax-act": [
+ "durian-savings-scheme-act": [
   {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2022",
+   "act": "2026/001-sample-amendment-act",
+   "name": "Clog (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "19",
-    "36"
+    "37",
+    "33",
+    "22",
+    "53"
    ],
    "repeals": false
-  }
- ],
- "tissue-packet-savings-scheme-act": [],
- "tissue-packet-housing-act": [],
- "tissue-packet-road-traffic-act": [],
- "tissue-packet-employment-act": [],
- "tissue-packet-family-provision-act": [],
- "tissue-packet-offences-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "37"
-   ],
-   "repeals": true
   },
   {
    "act": "2025/002-sample-amendment-act",
-   "name": "Tissue Packet (Miscellaneous Amendments) Act 2025",
+   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "11",
-    "25",
-    "56"
+    "40",
+    "48"
    ],
    "repeals": false
   }
  ],
- "tissue-packet-companies-act": [
+ "durian-housing-act": [],
+ "durian-road-traffic-act": [],
+ "durian-employment-act": [],
+ "durian-family-provision-act": [],
+ "durian-offences-act": [],
+ "durian-companies-act": [],
+ "durian-licensing-act": [],
+ "durian-museum-board-act": [],
+ "void-deck-chess-tax-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Karaoke (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "61",
+    "61",
+    "16"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Rice Dumpling (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "49"
+   ],
+   "repeals": false
+  }
+ ],
+ "void-deck-chess-savings-scheme-act": [],
+ "void-deck-chess-housing-act": [
   {
    "act": "2026/001-sample-amendment-act",
    "name": "Chapteh (Miscellaneous Amendments) Act 2024",
@@ -469,371 +343,158 @@
    "repeals": false
   }
  ],
+ "void-deck-chess-road-traffic-act": [],
+ "void-deck-chess-employment-act": [],
+ "void-deck-chess-family-provision-act": [],
+ "void-deck-chess-offences-act": [],
+ "void-deck-chess-companies-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Roti Prata (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "13",
+    "34"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2024/002-sample-amendment-act",
+   "name": "Bubble Tea (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "9",
+    "2",
+    "28"
+   ],
+   "repeals": false
+  }
+ ],
+ "void-deck-chess-licensing-act": [],
+ "void-deck-chess-museum-board-act": [],
+ "rubber-band-tax-act": [],
+ "rubber-band-savings-scheme-act": [],
+ "rubber-band-housing-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Stamp Album (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "22",
+    "47"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
+   "name": "Pinwheel (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "10"
+   ],
+   "repeals": false
+  }
+ ],
+ "rubber-band-road-traffic-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "17",
+    "58"
+   ],
+   "repeals": false
+  }
+ ],
+ "rubber-band-employment-act": [],
+ "rubber-band-family-provision-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Stamp Album (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "12",
+    "20"
+   ],
+   "repeals": false
+  }
+ ],
+ "rubber-band-offences-act": [],
+ "rubber-band-companies-act": [],
+ "rubber-band-licensing-act": [],
+ "rubber-band-museum-board-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Ice Kacang (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "7",
+    "60",
+    "34",
+    "22"
+   ],
+   "repeals": true
+  }
+ ],
+ "bicycle-bell-tax-act": [],
+ "bicycle-bell-savings-scheme-act": [],
+ "bicycle-bell-housing-act": [],
+ "bicycle-bell-road-traffic-act": [],
+ "bicycle-bell-employment-act": [],
+ "bicycle-bell-family-provision-act": [],
+ "bicycle-bell-offences-act": [],
+ "bicycle-bell-companies-act": [],
+ "bicycle-bell-licensing-act": [],
+ "bicycle-bell-museum-board-act": [],
+ "tissue-packet-tax-act": [],
+ "tissue-packet-savings-scheme-act": [],
+ "tissue-packet-housing-act": [],
+ "tissue-packet-road-traffic-act": [],
+ "tissue-packet-employment-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Clothes Peg (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "24",
+    "8",
+    "46",
+    "34"
+   ],
+   "repeals": false
+  }
+ ],
+ "tissue-packet-family-provision-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Origami (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "39"
+   ],
+   "repeals": false
+  }
+ ],
+ "tissue-packet-offences-act": [],
+ "tissue-packet-companies-act": [],
  "tissue-packet-licensing-act": [],
  "tissue-packet-museum-board-act": [],
  "mooncake-tax-act": [],
  "mooncake-savings-scheme-act": [],
  "mooncake-housing-act": [],
  "mooncake-road-traffic-act": [],
- "mooncake-employment-act": [],
- "mooncake-family-provision-act": [
+ "mooncake-employment-act": [
   {
    "act": "2025/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2023",
+   "name": "Yo-yo (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "42",
-    "26",
-    "8",
-    "48"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Origami (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "43"
+    "48",
+    "47",
+    "54"
    ],
    "repeals": false
   }
  ],
+ "mooncake-family-provision-act": [],
  "mooncake-offences-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Beach Ball (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "10",
-    "33",
-    "34"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "28"
-   ],
-   "repeals": false
-  }
- ],
- "mooncake-companies-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Chapteh (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "14",
-    "6"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Tissue Packet (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "23",
-    "27"
-   ],
-   "repeals": false
-  }
- ],
- "mooncake-licensing-act": [],
- "mooncake-museum-board-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Bicycle Bell (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "38"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "36",
-    "2",
-    "8"
-   ],
-   "repeals": false
-  }
- ],
- "satay-tax-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Picnic Mat (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "6",
-    "6",
-    "24",
-    "59"
-   ],
-   "repeals": false
-  }
- ],
- "satay-savings-scheme-act": [],
- "satay-housing-act": [],
- "satay-road-traffic-act": [
-  {
    "act": "2026/001-sample-amendment-act",
-   "name": "Yo-yo (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "8",
-    "38",
-    "41",
-    "27"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "17"
-   ],
-   "repeals": false
-  }
- ],
- "satay-employment-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Clog (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "15",
-    "25"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Snow Globe (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "45",
-    "25"
-   ],
-   "repeals": false
-  }
- ],
- "satay-family-provision-act": [],
- "satay-offences-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "22",
-    "50"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Ice Kacang (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "6"
-   ],
-   "repeals": false
-  }
- ],
- "satay-companies-act": [],
- "satay-licensing-act": [],
- "satay-museum-board-act": [],
- "songbird-tax-act": [],
- "songbird-savings-scheme-act": [],
- "songbird-housing-act": [],
- "songbird-road-traffic-act": [],
- "songbird-employment-act": [],
- "songbird-family-provision-act": [],
- "songbird-offences-act": [],
- "songbird-companies-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Abacus (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "27",
-    "52",
-    "47",
-    "22"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Marble (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "20",
-    "5",
-    "29"
-   ],
-   "repeals": false
-  }
- ],
- "songbird-licensing-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Mahjong Table (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "35",
-    "16",
-    "6"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Lantern (Miscellaneous Amendments) Act 2023",
+   "name": "Umbrella (Miscellaneous Amendments) Act 2022",
    "sections": [
     "29",
-    "14",
-    "43",
-    "17"
-   ],
-   "repeals": false
-  }
- ],
- "songbird-museum-board-act": [],
- "pinwheel-tax-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "59",
-    "16",
-    "31",
-    "13"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Void Deck Chess (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "50",
-    "3",
-    "35"
-   ],
-   "repeals": false
-  }
- ],
- "pinwheel-savings-scheme-act": [],
- "pinwheel-housing-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Five Stones (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "42",
-    "21",
-    "25"
-   ],
-   "repeals": true
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Bookmark (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "2",
-    "38",
-    "23"
-   ],
-   "repeals": false
-  }
- ],
- "pinwheel-road-traffic-act": [],
- "pinwheel-employment-act": [],
- "pinwheel-family-provision-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Clothes Peg (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "26",
-    "23",
-    "47",
-    "15"
-   ],
-   "repeals": false
-  }
- ],
- "pinwheel-offences-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Whistle (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "25",
-    "49",
-    "22"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Origami (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "56"
-   ],
-   "repeals": false
-  }
- ],
- "pinwheel-companies-act": [],
- "pinwheel-licensing-act": [],
- "pinwheel-museum-board-act": [],
- "rain-poncho-tax-act": [],
- "rain-poncho-savings-scheme-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "14",
-    "57"
-   ],
-   "repeals": false
-  }
- ],
- "rain-poncho-housing-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "36"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Clothes Peg (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "34",
-    "33",
-    "20",
-    "23"
-   ],
-   "repeals": false
-  }
- ],
- "rain-poncho-road-traffic-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Abacus (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "13",
-    "49",
-    "39"
-   ],
-   "repeals": false
-  }
- ],
- "rain-poncho-employment-act": [],
- "rain-poncho-family-provision-act": [],
- "rain-poncho-offences-act": [],
- "rain-poncho-companies-act": [],
- "rain-poncho-licensing-act": [],
- "rain-poncho-museum-board-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Kite (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "58",
-    "11",
-    "8",
-    "11"
+    "7"
    ],
    "repeals": false
   },
@@ -842,111 +503,98 @@
    "name": "Whistle (Miscellaneous Amendments) Act 2023",
    "sections": [
     "25",
-    "61"
+    "56"
    ],
    "repeals": false
   }
  ],
- "tiffin-carrier-tax-act": [],
- "tiffin-carrier-savings-scheme-act": [],
- "tiffin-carrier-housing-act": [
+ "mooncake-companies-act": [],
+ "mooncake-licensing-act": [],
+ "mooncake-museum-board-act": [],
+ "satay-tax-act": [],
+ "satay-savings-scheme-act": [
   {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2023",
+   "act": "2026/001-sample-amendment-act",
+   "name": "Button (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "54",
-    "10"
+    "33",
+    "57"
+   ],
+   "repeals": false
+  }
+ ],
+ "satay-housing-act": [],
+ "satay-road-traffic-act": [],
+ "satay-employment-act": [],
+ "satay-family-provision-act": [],
+ "satay-offences-act": [],
+ "satay-companies-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Paper Fan (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "44"
    ],
    "repeals": false
   },
   {
    "act": "2026/002-sample-amendment-act",
-   "name": "Toy Train (Miscellaneous Amendments) Act 2025",
+   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "53",
-    "9",
-    "38"
+    "54"
    ],
    "repeals": false
   }
  ],
- "tiffin-carrier-road-traffic-act": [],
- "tiffin-carrier-employment-act": [],
- "tiffin-carrier-family-provision-act": [],
- "tiffin-carrier-offences-act": [],
- "tiffin-carrier-companies-act": [],
- "tiffin-carrier-licensing-act": [
+ "satay-licensing-act": [],
+ "satay-museum-board-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Snow Globe (Miscellaneous Amendments) Act 2025",
+   "act": "2023/001-sample-amendment-act",
+   "name": "Jigsaw (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "16",
-    "27"
+    "50",
+    "52"
    ],
    "repeals": false
   },
   {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Kopi Stall (Miscellaneous Amendments) Act 2024",
+   "act": "2026/002-sample-amendment-act",
+   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "13",
-    "47"
+    "26",
+    "13"
    ],
    "repeals": false
   }
  ],
- "tiffin-carrier-museum-board-act": [
+ "songbird-tax-act": [
   {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Void Deck Chess (Miscellaneous Amendments) Act 2025",
+   "act": "2024/001-sample-amendment-act",
+   "name": "Potted Plant (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "33"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Rubber Band (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "33",
-    "4"
+    "19"
    ],
    "repeals": false
   }
  ],
- "marble-tax-act": [],
- "marble-savings-scheme-act": [],
- "marble-housing-act": [
+ "songbird-savings-scheme-act": [],
+ "songbird-housing-act": [],
+ "songbird-road-traffic-act": [],
+ "songbird-employment-act": [],
+ "songbird-family-provision-act": [],
+ "songbird-offences-act": [],
+ "songbird-companies-act": [],
+ "songbird-licensing-act": [],
+ "songbird-museum-board-act": [],
+ "pinwheel-tax-act": [],
+ "pinwheel-savings-scheme-act": [],
+ "pinwheel-housing-act": [],
+ "pinwheel-road-traffic-act": [],
+ "pinwheel-employment-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Yo-yo (Miscellaneous Amendments) Act 2022",
+   "act": "2024/001-sample-amendment-act",
+   "name": "Clothes Peg (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "58",
-    "27"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Button (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "61",
-    "15",
-    "30",
-    "41"
-   ],
-   "repeals": false
-  }
- ],
- "marble-road-traffic-act": [],
- "marble-employment-act": [],
- "marble-family-provision-act": [],
- "marble-offences-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Bamboo Pole (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "4",
     "21",
     "10",
     "11"
@@ -954,25 +602,94 @@
    "repeals": false
   }
  ],
- "marble-companies-act": [],
- "marble-licensing-act": [
+ "pinwheel-family-provision-act": [],
+ "pinwheel-offences-act": [],
+ "pinwheel-companies-act": [],
+ "pinwheel-licensing-act": [
   {
    "act": "2023/001-sample-amendment-act",
-   "name": "Kopi Stall (Miscellaneous Amendments) Act 2023",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2025",
    "sections": [
+    "21",
+    "30",
     "42",
-    "46",
-    "11",
-    "57"
+    "26"
+   ],
+   "repeals": true
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Bamboo Pole (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "32"
    ],
    "repeals": false
+  }
+ ],
+ "pinwheel-museum-board-act": [],
+ "rain-poncho-tax-act": [],
+ "rain-poncho-savings-scheme-act": [],
+ "rain-poncho-housing-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "21",
+    "23"
+   ],
+   "repeals": false
+  }
+ ],
+ "rain-poncho-road-traffic-act": [],
+ "rain-poncho-employment-act": [],
+ "rain-poncho-family-provision-act": [],
+ "rain-poncho-offences-act": [],
+ "rain-poncho-companies-act": [],
+ "rain-poncho-licensing-act": [],
+ "rain-poncho-museum-board-act": [],
+ "tiffin-carrier-tax-act": [],
+ "tiffin-carrier-savings-scheme-act": [],
+ "tiffin-carrier-housing-act": [],
+ "tiffin-carrier-road-traffic-act": [],
+ "tiffin-carrier-employment-act": [],
+ "tiffin-carrier-family-provision-act": [],
+ "tiffin-carrier-offences-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Snow Globe (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "44",
+    "55"
+   ],
+   "repeals": true
   },
   {
    "act": "2026/002-sample-amendment-act",
-   "name": "Kite (Miscellaneous Amendments) Act 2022",
+   "name": "Fishball (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "27",
-    "36"
+    "28",
+    "45"
+   ],
+   "repeals": false
+  }
+ ],
+ "tiffin-carrier-companies-act": [],
+ "tiffin-carrier-licensing-act": [],
+ "tiffin-carrier-museum-board-act": [],
+ "marble-tax-act": [],
+ "marble-savings-scheme-act": [],
+ "marble-housing-act": [],
+ "marble-road-traffic-act": [],
+ "marble-employment-act": [],
+ "marble-family-provision-act": [],
+ "marble-offences-act": [],
+ "marble-companies-act": [],
+ "marble-licensing-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Whistle (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "40"
    ],
    "repeals": false
   }
@@ -980,267 +697,20 @@
  "marble-museum-board-act": [],
  "ice-kacang-tax-act": [],
  "ice-kacang-savings-scheme-act": [],
- "ice-kacang-housing-act": [],
- "ice-kacang-road-traffic-act": [],
- "ice-kacang-employment-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Snow Globe (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "61",
-    "41",
-    "59",
-    "21"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Ice Kacang (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "3"
-   ],
-   "repeals": false
-  }
- ],
- "ice-kacang-family-provision-act": [],
- "ice-kacang-offences-act": [],
- "ice-kacang-companies-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Rice Dumpling (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "3",
-    "10",
-    "2"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Mooncake (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "51"
-   ],
-   "repeals": false
-  }
- ],
- "ice-kacang-licensing-act": [],
- "ice-kacang-museum-board-act": [],
- "jigsaw-tax-act": [],
- "jigsaw-savings-scheme-act": [],
- "jigsaw-housing-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Hopscotch (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "28",
-    "6",
-    "35"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "45",
-    "27"
-   ],
-   "repeals": false
-  }
- ],
- "jigsaw-road-traffic-act": [],
- "jigsaw-employment-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Clothes Peg (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "26",
-    "2"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Snow Globe (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "44",
-    "55"
-   ],
-   "repeals": true
-  }
- ],
- "jigsaw-family-provision-act": [
+ "ice-kacang-housing-act": [
   {
    "act": "2023/001-sample-amendment-act",
-   "name": "Songbird (Miscellaneous Amendments) Act 2023",
+   "name": "Birdcage (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "39"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "15",
-    "4"
+    "29"
    ],
    "repeals": false
   }
  ],
- "jigsaw-offences-act": [],
- "jigsaw-companies-act": [],
- "jigsaw-licensing-act": [],
- "jigsaw-museum-board-act": [
+ "ice-kacang-road-traffic-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "51"
-   ],
-   "repeals": false
-  }
- ],
- "yo-yo-tax-act": [],
- "yo-yo-savings-scheme-act": [],
- "yo-yo-housing-act": [],
- "yo-yo-road-traffic-act": [],
- "yo-yo-employment-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Snow Globe (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "3",
-    "31",
-    "10",
-    "54"
-   ],
-   "repeals": false
-  }
- ],
- "yo-yo-family-provision-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "54",
-    "21",
-    "54",
-    "58"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Kite (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "36",
-    "16",
-    "22"
-   ],
-   "repeals": false
-  }
- ],
- "yo-yo-offences-act": [],
- "yo-yo-companies-act": [],
- "yo-yo-licensing-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Ice Kacang (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "7"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Kopi Stall (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "3"
-   ],
-   "repeals": false
-  }
- ],
- "yo-yo-museum-board-act": [],
- "clog-tax-act": [],
- "clog-savings-scheme-act": [],
- "clog-housing-act": [],
- "clog-road-traffic-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Balloon (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "31",
-    "9",
-    "8"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Kopi Stall (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "39"
-   ],
-   "repeals": false
-  }
- ],
- "clog-employment-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "39",
-    "53",
-    "52",
-    "24"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Origami (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "14",
-    "51",
-    "38",
-    "48"
-   ],
-   "repeals": false
-  }
- ],
- "clog-family-provision-act": [],
- "clog-offences-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Button (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "2"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Void Deck Chess (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "46",
-    "38",
-    "53",
-    "41"
-   ],
-   "repeals": false
-  }
- ],
- "clog-companies-act": [],
- "clog-licensing-act": [],
- "clog-museum-board-act": [],
- "wet-market-trolley-tax-act": [],
- "wet-market-trolley-savings-scheme-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Cassette Tape (Miscellaneous Amendments) Act 2023",
+   "act": "2024/001-sample-amendment-act",
+   "name": "Karaoke (Miscellaneous Amendments) Act 2023",
    "sections": [
     "54",
     "13"
@@ -1248,146 +718,163 @@
    "repeals": false
   }
  ],
- "wet-market-trolley-housing-act": [],
- "wet-market-trolley-road-traffic-act": [],
- "wet-market-trolley-employment-act": [],
- "wet-market-trolley-family-provision-act": [],
- "wet-market-trolley-offences-act": [
+ "ice-kacang-employment-act": [],
+ "ice-kacang-family-provision-act": [],
+ "ice-kacang-offences-act": [],
+ "ice-kacang-companies-act": [],
+ "ice-kacang-licensing-act": [],
+ "ice-kacang-museum-board-act": [],
+ "jigsaw-tax-act": [],
+ "jigsaw-savings-scheme-act": [],
+ "jigsaw-housing-act": [],
+ "jigsaw-road-traffic-act": [],
+ "jigsaw-employment-act": [
   {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2022",
+   "act": "2026/001-sample-amendment-act",
+   "name": "Mooncake (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "34",
-    "25"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Picnic Mat (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "6",
-    "12",
-    "26",
-    "7"
-   ],
-   "repeals": false
-  }
- ],
- "wet-market-trolley-companies-act": [],
- "wet-market-trolley-licensing-act": [],
- "wet-market-trolley-museum-board-act": [],
- "sandcastle-tax-act": [],
- "sandcastle-savings-scheme-act": [],
- "sandcastle-housing-act": [],
- "sandcastle-road-traffic-act": [],
- "sandcastle-employment-act": [],
- "sandcastle-family-provision-act": [],
- "sandcastle-offences-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "24"
+    "57"
    ],
    "repeals": false
   },
   {
    "act": "2024/002-sample-amendment-act",
-   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2024",
+   "name": "Bookmark (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "19"
+    "44",
+    "15",
+    "35",
+    "41"
    ],
    "repeals": false
   }
  ],
- "sandcastle-companies-act": [],
- "sandcastle-licensing-act": [
+ "jigsaw-family-provision-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Jigsaw (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "8",
+    "10",
+    "43",
+    "4"
+   ],
+   "repeals": false
+  }
+ ],
+ "jigsaw-offences-act": [],
+ "jigsaw-companies-act": [
   {
    "act": "2025/001-sample-amendment-act",
-   "name": "Karaoke (Miscellaneous Amendments) Act 2022",
+   "name": "Snow Globe (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "20",
-    "48"
+    "2"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2024/002-sample-amendment-act",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "16"
+   ],
+   "repeals": false
+  }
+ ],
+ "jigsaw-licensing-act": [],
+ "jigsaw-museum-board-act": [],
+ "yo-yo-tax-act": [],
+ "yo-yo-savings-scheme-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Marble (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "12",
+    "31",
+    "59"
+   ],
+   "repeals": false
+  }
+ ],
+ "yo-yo-housing-act": [],
+ "yo-yo-road-traffic-act": [],
+ "yo-yo-employment-act": [],
+ "yo-yo-family-provision-act": [],
+ "yo-yo-offences-act": [],
+ "yo-yo-companies-act": [],
+ "yo-yo-licensing-act": [],
+ "yo-yo-museum-board-act": [],
+ "clog-tax-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Umbrella (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "35",
+    "18"
+   ],
+   "repeals": false
+  }
+ ],
+ "clog-savings-scheme-act": [],
+ "clog-housing-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Origami (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "47",
+    "2",
+    "23"
    ],
    "repeals": false
   },
   {
    "act": "2025/002-sample-amendment-act",
-   "name": "Paper Boat (Miscellaneous Amendments) Act 2023",
+   "name": "Doorbell (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "46"
+    "30",
+    "28"
    ],
    "repeals": false
   }
  ],
- "sandcastle-museum-board-act": [],
- "karaoke-tax-act": [],
- "karaoke-savings-scheme-act": [],
- "karaoke-housing-act": [],
- "karaoke-road-traffic-act": [],
- "karaoke-employment-act": [],
- "karaoke-family-provision-act": [],
- "karaoke-offences-act": [],
- "karaoke-companies-act": [],
- "karaoke-licensing-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "10",
-    "37",
-    "36",
-    "20"
-   ],
-   "repeals": false
-  }
- ],
- "karaoke-museum-board-act": [],
- "balloon-tax-act": [],
- "balloon-savings-scheme-act": [
+ "clog-road-traffic-act": [],
+ "clog-employment-act": [
   {
    "act": "2025/001-sample-amendment-act",
-   "name": "Pinwheel (Miscellaneous Amendments) Act 2022",
+   "name": "Clog (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "58",
-    "32"
-   ],
-   "repeals": false
-  }
- ],
- "balloon-housing-act": [],
- "balloon-road-traffic-act": [],
- "balloon-employment-act": [],
- "balloon-family-provision-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Bicycle Bell (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "58"
+    "57",
+    "54",
+    "10",
+    "10"
    ],
    "repeals": false
   },
   {
    "act": "2022/002-sample-amendment-act",
-   "name": "Garden Gnome (Miscellaneous Amendments) Act 2022",
+   "name": "Abacus (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "9"
+    "27",
+    "8",
+    "25"
    ],
    "repeals": false
   }
  ],
- "balloon-offences-act": [
+ "clog-family-provision-act": [
   {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Bubble Tea (Miscellaneous Amendments) Act 2022",
+   "act": "2026/001-sample-amendment-act",
+   "name": "Balloon (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "35"
+    "51",
+    "6",
+    "49",
+    "60"
    ],
    "repeals": false
   }
  ],
- "balloon-companies-act": [
+ "clog-offences-act": [
   {
    "act": "2022/001-sample-amendment-act",
    "name": "Joss Paper (Miscellaneous Amendments) Act 2024",
@@ -1407,88 +894,64 @@
    "repeals": false
   }
  ],
- "balloon-licensing-act": [
+ "clog-companies-act": [],
+ "clog-licensing-act": [],
+ "clog-museum-board-act": [
   {
    "act": "2025/001-sample-amendment-act",
-   "name": "Kite (Miscellaneous Amendments) Act 2025",
+   "name": "Durian (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "20",
-    "43",
-    "8"
+    "13"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Birdcage (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "34",
+    "32",
+    "43"
+   ],
+   "repeals": false
+  }
+ ],
+ "wet-market-trolley-tax-act": [],
+ "wet-market-trolley-savings-scheme-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Pinwheel (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "16",
+    "16"
    ],
    "repeals": false
   },
   {
    "act": "2025/002-sample-amendment-act",
-   "name": "Mooncake (Miscellaneous Amendments) Act 2022",
+   "name": "Kopi Stall (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "14"
+    "48"
    ],
    "repeals": false
   }
  ],
- "balloon-museum-board-act": [],
- "chapteh-tax-act": [],
- "chapteh-savings-scheme-act": [],
- "chapteh-housing-act": [],
- "chapteh-road-traffic-act": [],
- "chapteh-employment-act": [],
- "chapteh-family-provision-act": [],
- "chapteh-offences-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Bubble Tea (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "8",
-    "33"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Rubber Band (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "50",
-    "55",
-    "25"
-   ],
-   "repeals": false
-  }
- ],
- "chapteh-companies-act": [],
- "chapteh-licensing-act": [],
- "chapteh-museum-board-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "18",
-    "37",
-    "19"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Satay (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "42",
-    "27",
-    "11"
-   ],
-   "repeals": false
-  }
- ],
- "five-stones-tax-act": [],
- "five-stones-savings-scheme-act": [],
- "five-stones-housing-act": [],
- "five-stones-road-traffic-act": [],
- "five-stones-employment-act": [],
- "five-stones-family-provision-act": [],
- "five-stones-offences-act": [],
- "five-stones-companies-act": [],
- "five-stones-licensing-act": [],
- "five-stones-museum-board-act": [
+ "wet-market-trolley-housing-act": [],
+ "wet-market-trolley-road-traffic-act": [],
+ "wet-market-trolley-employment-act": [],
+ "wet-market-trolley-family-provision-act": [],
+ "wet-market-trolley-offences-act": [],
+ "wet-market-trolley-companies-act": [],
+ "wet-market-trolley-licensing-act": [],
+ "wet-market-trolley-museum-board-act": [],
+ "sandcastle-tax-act": [],
+ "sandcastle-savings-scheme-act": [],
+ "sandcastle-housing-act": [],
+ "sandcastle-road-traffic-act": [],
+ "sandcastle-employment-act": [],
+ "sandcastle-family-provision-act": [],
+ "sandcastle-offences-act": [],
+ "sandcastle-companies-act": [
   {
    "act": "2024/001-sample-amendment-act",
    "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2023",
@@ -1509,27 +972,243 @@
    "repeals": false
   }
  ],
- "paper-fan-tax-act": [],
- "paper-fan-savings-scheme-act": [],
- "paper-fan-housing-act": [],
- "paper-fan-road-traffic-act": [
+ "sandcastle-licensing-act": [],
+ "sandcastle-museum-board-act": [],
+ "karaoke-tax-act": [
   {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Satay (Miscellaneous Amendments) Act 2024",
+   "act": "2023/001-sample-amendment-act",
+   "name": "Teh Tarik (Miscellaneous Amendments) Act 2023",
    "sections": [
     "14",
-    "40",
-    "13"
+    "48",
+    "55",
+    "10"
+   ],
+   "repeals": false
+  }
+ ],
+ "karaoke-savings-scheme-act": [],
+ "karaoke-housing-act": [],
+ "karaoke-road-traffic-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Pinwheel (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "49",
+    "7",
+    "4"
    ],
    "repeals": false
   },
   {
    "act": "2023/002-sample-amendment-act",
-   "name": "Fishball (Miscellaneous Amendments) Act 2024",
+   "name": "Chapteh (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "47"
+   ],
+   "repeals": false
+  }
+ ],
+ "karaoke-employment-act": [],
+ "karaoke-family-provision-act": [],
+ "karaoke-offences-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Potted Plant (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "49"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Ice Kacang (Miscellaneous Amendments) Act 2023",
    "sections": [
     "55",
-    "10",
+    "34",
+    "54",
+    "5"
+   ],
+   "repeals": false
+  }
+ ],
+ "karaoke-companies-act": [],
+ "karaoke-licensing-act": [],
+ "karaoke-museum-board-act": [],
+ "balloon-tax-act": [],
+ "balloon-savings-scheme-act": [],
+ "balloon-housing-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Snow Globe (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "31",
+    "14",
     "47"
+   ],
+   "repeals": false
+  }
+ ],
+ "balloon-road-traffic-act": [],
+ "balloon-employment-act": [],
+ "balloon-family-provision-act": [],
+ "balloon-offences-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Button (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "48",
+    "45",
+    "23"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Hopscotch (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "54"
+   ],
+   "repeals": false
+  }
+ ],
+ "balloon-companies-act": [],
+ "balloon-licensing-act": [],
+ "balloon-museum-board-act": [],
+ "chapteh-tax-act": [],
+ "chapteh-savings-scheme-act": [],
+ "chapteh-housing-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "23"
+   ],
+   "repeals": false
+  }
+ ],
+ "chapteh-road-traffic-act": [],
+ "chapteh-employment-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Rain Poncho (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "20",
+    "40",
+    "17",
+    "38"
+   ],
+   "repeals": false
+  }
+ ],
+ "chapteh-family-provision-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Marble (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "14",
+    "27",
+    "47"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Hammock (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "60"
+   ],
+   "repeals": false
+  }
+ ],
+ "chapteh-offences-act": [],
+ "chapteh-companies-act": [],
+ "chapteh-licensing-act": [],
+ "chapteh-museum-board-act": [],
+ "five-stones-tax-act": [],
+ "five-stones-savings-scheme-act": [],
+ "five-stones-housing-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Void Deck Chess (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "57"
+   ],
+   "repeals": false
+  }
+ ],
+ "five-stones-road-traffic-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Bubble Tea (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "25",
+    "29",
+    "48",
+    "52"
+   ],
+   "repeals": false
+  }
+ ],
+ "five-stones-employment-act": [],
+ "five-stones-family-provision-act": [],
+ "five-stones-offences-act": [],
+ "five-stones-companies-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Fishball (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "29"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2023/002-sample-amendment-act",
+   "name": "Bicycle Bell (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "24"
+   ],
+   "repeals": false
+  }
+ ],
+ "five-stones-licensing-act": [],
+ "five-stones-museum-board-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Marble (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "34"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2023/002-sample-amendment-act",
+   "name": "Hopscotch (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "47"
+   ],
+   "repeals": false
+  }
+ ],
+ "paper-fan-tax-act": [],
+ "paper-fan-savings-scheme-act": [],
+ "paper-fan-housing-act": [],
+ "paper-fan-road-traffic-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "45"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
+   "name": "Bookmark (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "16",
+    "30",
+    "34"
    ],
    "repeals": false
   }
@@ -1545,20 +1224,21 @@
  "cassette-tape-housing-act": [
   {
    "act": "2022/001-sample-amendment-act",
-   "name": "Garden Gnome (Miscellaneous Amendments) Act 2024",
+   "name": "Whistle (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "25"
+    "19",
+    "6"
    ],
    "repeals": false
   },
   {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Yo-yo (Miscellaneous Amendments) Act 2024",
+   "act": "2026/002-sample-amendment-act",
+   "name": "Abacus (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "53",
-    "32",
-    "17",
-    "55"
+    "13",
+    "48",
+    "49",
+    "23"
    ],
    "repeals": false
   }
@@ -1568,352 +1248,56 @@
  "cassette-tape-family-provision-act": [],
  "cassette-tape-offences-act": [
   {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Paper Fan (Miscellaneous Amendments) Act 2025",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Bubble Tea (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "34",
-    "54"
+    "61",
+    "32",
+    "58"
    ],
    "repeals": false
   },
   {
    "act": "2023/002-sample-amendment-act",
-   "name": "Stamp Album (Miscellaneous Amendments) Act 2024",
+   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "48"
+    "15",
+    "8",
+    "35"
    ],
    "repeals": false
   }
  ],
  "cassette-tape-companies-act": [],
- "cassette-tape-licensing-act": [
+ "cassette-tape-licensing-act": [],
+ "cassette-tape-museum-board-act": [],
+ "teh-tarik-tax-act": [
   {
    "act": "2025/001-sample-amendment-act",
-   "name": "Kite (Miscellaneous Amendments) Act 2026",
+   "name": "Balloon (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "11"
+    "40",
+    "19",
+    "34",
+    "30"
    ],
    "repeals": false
   },
   {
    "act": "2023/002-sample-amendment-act",
-   "name": "Kite (Miscellaneous Amendments) Act 2025",
+   "name": "Doorbell (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "54"
-   ],
-   "repeals": false
-  }
- ],
- "cassette-tape-museum-board-act": [],
- "teh-tarik-tax-act": [],
- "teh-tarik-savings-scheme-act": [],
- "teh-tarik-housing-act": [],
- "teh-tarik-road-traffic-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Toy Train (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "47"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Birdcage (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "37",
-    "14",
+    "32",
     "30"
    ],
    "repeals": false
   }
  ],
+ "teh-tarik-savings-scheme-act": [],
+ "teh-tarik-housing-act": [],
+ "teh-tarik-road-traffic-act": [],
  "teh-tarik-employment-act": [],
- "teh-tarik-family-provision-act": [],
- "teh-tarik-offences-act": [],
- "teh-tarik-companies-act": [],
- "teh-tarik-licensing-act": [],
- "teh-tarik-museum-board-act": [],
- "picnic-mat-tax-act": [],
- "picnic-mat-savings-scheme-act": [],
- "picnic-mat-housing-act": [],
- "picnic-mat-road-traffic-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Toy Train (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "24"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Chapteh (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "33"
-   ],
-   "repeals": false
-  }
- ],
- "picnic-mat-employment-act": [],
- "picnic-mat-family-provision-act": [],
- "picnic-mat-offences-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Paper Boat (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "43",
-    "9"
-   ],
-   "repeals": false
-  }
- ],
- "picnic-mat-companies-act": [],
- "picnic-mat-licensing-act": [],
- "picnic-mat-museum-board-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Garden Gnome (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "6"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Marble (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "14",
-    "27",
-    "47"
-   ],
-   "repeals": false
-  }
- ],
- "whistle-tax-act": [],
- "whistle-savings-scheme-act": [],
- "whistle-housing-act": [],
- "whistle-road-traffic-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "24"
-   ],
-   "repeals": false
-  }
- ],
- "whistle-employment-act": [],
- "whistle-family-provision-act": [],
- "whistle-offences-act": [],
- "whistle-companies-act": [],
- "whistle-licensing-act": [],
- "whistle-museum-board-act": [],
- "flip-flop-tax-act": [],
- "flip-flop-savings-scheme-act": [],
- "flip-flop-housing-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Jigsaw (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "35",
-    "35",
-    "15",
-    "45"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "26"
-   ],
-   "repeals": false
-  }
- ],
- "flip-flop-road-traffic-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Mahjong Table (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "35"
-   ],
-   "repeals": false
-  }
- ],
- "flip-flop-employment-act": [],
- "flip-flop-family-provision-act": [],
- "flip-flop-offences-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Clog (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "16",
-    "29",
-    "55"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Rice Dumpling (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "47",
-    "11",
-    "61"
-   ],
-   "repeals": false
-  }
- ],
- "flip-flop-companies-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "30",
-    "34"
-   ],
-   "repeals": false
-  }
- ],
- "flip-flop-licensing-act": [],
- "flip-flop-museum-board-act": [],
- "hammock-tax-act": [],
- "hammock-savings-scheme-act": [],
- "hammock-housing-act": [],
- "hammock-road-traffic-act": [],
- "hammock-employment-act": [],
- "hammock-family-provision-act": [],
- "hammock-offences-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "17",
-    "48"
-   ],
-   "repeals": false
-  }
- ],
- "hammock-companies-act": [],
- "hammock-licensing-act": [],
- "hammock-museum-board-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Lantern (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "45",
-    "7",
-    "11",
-    "17"
-   ],
-   "repeals": false
-  }
- ],
- "doorbell-tax-act": [],
- "doorbell-savings-scheme-act": [],
- "doorbell-housing-act": [],
- "doorbell-road-traffic-act": [],
- "doorbell-employment-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Abacus (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "13",
-    "48",
-    "49",
-    "23"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Picnic Mat (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "15",
-    "34",
-    "2"
-   ],
-   "repeals": false
-  }
- ],
- "doorbell-family-provision-act": [],
- "doorbell-offences-act": [],
- "doorbell-companies-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Garden Gnome (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "38",
-    "25",
-    "45"
-   ],
-   "repeals": false
-  }
- ],
- "doorbell-licensing-act": [],
- "doorbell-museum-board-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Button (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "8",
-    "35"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Songbird (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "14",
-    "49"
-   ],
-   "repeals": false
-  }
- ],
- "birdcage-tax-act": [],
- "birdcage-savings-scheme-act": [],
- "birdcage-housing-act": [],
- "birdcage-road-traffic-act": [],
- "birdcage-employment-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "61",
-    "24",
-    "27",
-    "12"
-   ],
-   "repeals": false
-  }
- ],
- "birdcage-family-provision-act": [],
- "birdcage-offences-act": [],
- "birdcage-companies-act": [],
- "birdcage-licensing-act": [],
- "birdcage-museum-board-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Marble (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "33"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "28",
-    "13"
-   ],
-   "repeals": false
-  }
- ],
- "button-tax-act": [
+ "teh-tarik-family-provision-act": [
   {
    "act": "2024/001-sample-amendment-act",
    "name": "Picnic Mat (Miscellaneous Amendments) Act 2025",
@@ -1934,36 +1318,31 @@
    "repeals": false
   }
  ],
- "button-savings-scheme-act": [],
- "button-housing-act": [
+ "teh-tarik-offences-act": [
   {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Toy Train (Miscellaneous Amendments) Act 2026",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Hammock (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "23",
-    "5"
+    "53",
+    "36"
    ],
    "repeals": false
   }
  ],
- "button-road-traffic-act": [
+ "teh-tarik-companies-act": [],
+ "teh-tarik-licensing-act": [],
+ "teh-tarik-museum-board-act": [
   {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Hopscotch (Miscellaneous Amendments) Act 2023",
+   "act": "2022/001-sample-amendment-act",
+   "name": "Lantern (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "30",
-    "33",
-    "44"
+    "33"
    ],
    "repeals": false
   }
  ],
- "button-employment-act": [],
- "button-family-provision-act": [],
- "button-offences-act": [],
- "button-companies-act": [],
- "button-licensing-act": [],
- "button-museum-board-act": [
+ "picnic-mat-tax-act": [],
+ "picnic-mat-savings-scheme-act": [
   {
    "act": "2024/001-sample-amendment-act",
    "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2025",
@@ -1985,302 +1364,197 @@
    "repeals": false
   }
  ],
- "potted-plant-tax-act": [],
- "potted-plant-savings-scheme-act": [],
- "potted-plant-housing-act": [],
- "potted-plant-road-traffic-act": [],
- "potted-plant-employment-act": [],
- "potted-plant-family-provision-act": [],
- "potted-plant-offences-act": [
+ "picnic-mat-housing-act": [],
+ "picnic-mat-road-traffic-act": [],
+ "picnic-mat-employment-act": [],
+ "picnic-mat-family-provision-act": [],
+ "picnic-mat-offences-act": [],
+ "picnic-mat-companies-act": [],
+ "picnic-mat-licensing-act": [],
+ "picnic-mat-museum-board-act": [],
+ "whistle-tax-act": [],
+ "whistle-savings-scheme-act": [],
+ "whistle-housing-act": [],
+ "whistle-road-traffic-act": [],
+ "whistle-employment-act": [],
+ "whistle-family-provision-act": [],
+ "whistle-offences-act": [],
+ "whistle-companies-act": [
   {
    "act": "2024/001-sample-amendment-act",
-   "name": "Roti Prata (Miscellaneous Amendments) Act 2023",
+   "name": "Snow Globe (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "51",
-    "58",
-    "37",
-    "55"
-   ],
-   "repeals": false
-  }
- ],
- "potted-plant-companies-act": [],
- "potted-plant-licensing-act": [],
- "potted-plant-museum-board-act": [],
- "snow-globe-tax-act": [],
- "snow-globe-savings-scheme-act": [],
- "snow-globe-housing-act": [],
- "snow-globe-road-traffic-act": [],
- "snow-globe-employment-act": [],
- "snow-globe-family-provision-act": [],
- "snow-globe-offences-act": [],
- "snow-globe-companies-act": [],
- "snow-globe-licensing-act": [],
- "snow-globe-museum-board-act": [],
- "origami-tax-act": [],
- "origami-savings-scheme-act": [],
- "origami-housing-act": [],
- "origami-road-traffic-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Satay (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "39",
-    "56",
-    "22",
-    "61"
+    "38",
+    "44",
+    "47",
+    "48"
    ],
    "repeals": false
   },
   {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2023",
+   "act": "2023/002-sample-amendment-act",
+   "name": "Rain Poncho (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "13"
+    "35",
+    "32",
+    "54"
    ],
    "repeals": false
   }
  ],
- "origami-employment-act": [],
- "origami-family-provision-act": [],
- "origami-offences-act": [],
- "origami-companies-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Bubble Tea (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "48",
-    "22"
-   ],
-   "repeals": false
-  }
- ],
- "origami-licensing-act": [],
- "origami-museum-board-act": [],
- "bamboo-pole-tax-act": [],
- "bamboo-pole-savings-scheme-act": [],
- "bamboo-pole-housing-act": [],
- "bamboo-pole-road-traffic-act": [],
- "bamboo-pole-employment-act": [],
- "bamboo-pole-family-provision-act": [],
- "bamboo-pole-offences-act": [
+ "whistle-licensing-act": [],
+ "whistle-museum-board-act": [],
+ "flip-flop-tax-act": [],
+ "flip-flop-savings-scheme-act": [
   {
    "act": "2022/001-sample-amendment-act",
-   "name": "Songbird (Miscellaneous Amendments) Act 2022",
+   "name": "Bicycle Bell (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "31",
-    "42"
-   ],
-   "repeals": true
-  }
- ],
- "bamboo-pole-companies-act": [],
- "bamboo-pole-licensing-act": [],
- "bamboo-pole-museum-board-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Marble (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "36",
-    "26",
-    "26",
-    "38"
-   ],
-   "repeals": true
-  },
-  {
-   "act": "2026/002-sample-amendment-act",
-   "name": "Balloon (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "23",
-    "42",
-    "15",
-    "7"
-   ],
-   "repeals": false
-  }
- ],
- "roti-prata-tax-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Paper Boat (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "25",
-    "42",
+    "53",
+    "9",
     "16"
    ],
    "repeals": false
   }
  ],
- "roti-prata-savings-scheme-act": [
+ "flip-flop-housing-act": [
   {
    "act": "2023/001-sample-amendment-act",
-   "name": "Bubble Tea (Miscellaneous Amendments) Act 2024",
+   "name": "Marble (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "2"
-   ],
-   "repeals": false
-  }
- ],
- "roti-prata-housing-act": [],
- "roti-prata-road-traffic-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Rain Poncho (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "9",
-    "41"
-   ],
-   "repeals": false
-  }
- ],
- "roti-prata-employment-act": [],
- "roti-prata-family-provision-act": [],
- "roti-prata-offences-act": [],
- "roti-prata-companies-act": [],
- "roti-prata-licensing-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Stamp Album (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "42",
-    "16",
-    "58",
-    "30"
+    "60",
+    "59"
    ],
    "repeals": false
   },
   {
    "act": "2022/002-sample-amendment-act",
-   "name": "Roti Prata (Miscellaneous Amendments) Act 2026",
+   "name": "Hopscotch (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "47",
-    "37"
+    "40"
    ],
    "repeals": false
   }
  ],
- "roti-prata-museum-board-act": [],
- "fishball-tax-act": [],
- "fishball-savings-scheme-act": [],
- "fishball-housing-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Umbrella (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "2"
-   ],
-   "repeals": false
-  }
- ],
- "fishball-road-traffic-act": [],
- "fishball-employment-act": [
+ "flip-flop-road-traffic-act": [],
+ "flip-flop-employment-act": [
   {
    "act": "2022/001-sample-amendment-act",
-   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2023",
+   "name": "Kopi Stall (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "22",
-    "58",
-    "8",
-    "51"
-   ],
-   "repeals": false
-  }
- ],
- "fishball-family-provision-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Clog (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "16",
     "44",
-    "52",
-    "50"
-   ],
-   "repeals": false
-  }
- ],
- "fishball-offences-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Durian (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "40",
-    "45",
-    "49"
+    "52"
    ],
    "repeals": false
   },
   {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Toy Train (Miscellaneous Amendments) Act 2022",
+   "act": "2026/002-sample-amendment-act",
+   "name": "Bookmark (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "27",
-    "10"
+    "38"
    ],
-   "repeals": false
+   "repeals": true
   }
  ],
- "fishball-companies-act": [],
- "fishball-licensing-act": [
+ "flip-flop-family-provision-act": [],
+ "flip-flop-offences-act": [
   {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Pinwheel (Miscellaneous Amendments) Act 2023",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Yo-yo (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "11",
-    "22",
-    "6"
+    "16"
    ],
    "repeals": false
-  }
- ],
- "fishball-museum-board-act": [],
- "abacus-tax-act": [],
- "abacus-savings-scheme-act": [],
- "abacus-housing-act": [],
- "abacus-road-traffic-act": [],
- "abacus-employment-act": [
+  },
   {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Five Stones (Miscellaneous Amendments) Act 2023",
+   "act": "2023/002-sample-amendment-act",
+   "name": "Hopscotch (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "50",
-    "34"
+    "38"
    ],
    "repeals": false
   }
  ],
- "abacus-family-provision-act": [],
- "abacus-offences-act": [],
- "abacus-companies-act": [],
- "abacus-licensing-act": [],
- "abacus-museum-board-act": [],
- "joss-paper-tax-act": [],
- "joss-paper-savings-scheme-act": [],
- "joss-paper-housing-act": [],
- "joss-paper-road-traffic-act": [],
- "joss-paper-employment-act": [
+ "flip-flop-companies-act": [],
+ "flip-flop-licensing-act": [],
+ "flip-flop-museum-board-act": [],
+ "hammock-tax-act": [],
+ "hammock-savings-scheme-act": [],
+ "hammock-housing-act": [],
+ "hammock-road-traffic-act": [],
+ "hammock-employment-act": [],
+ "hammock-family-provision-act": [],
+ "hammock-offences-act": [],
+ "hammock-companies-act": [],
+ "hammock-licensing-act": [],
+ "hammock-museum-board-act": [],
+ "doorbell-tax-act": [],
+ "doorbell-savings-scheme-act": [
   {
    "act": "2023/001-sample-amendment-act",
-   "name": "Cassette Tape (Miscellaneous Amendments) Act 2022",
+   "name": "Kite (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "4",
+    "12",
+    "49",
+    "42"
+   ],
+   "repeals": false
+  }
+ ],
+ "doorbell-housing-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Hammock (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "37",
+    "42"
+   ],
+   "repeals": false
+  }
+ ],
+ "doorbell-road-traffic-act": [],
+ "doorbell-employment-act": [],
+ "doorbell-family-provision-act": [],
+ "doorbell-offences-act": [],
+ "doorbell-companies-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Kopi Stall (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "44"
+   ],
+   "repeals": false
+  }
+ ],
+ "doorbell-licensing-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Snow Globe (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "19",
+    "55",
+    "24",
     "54"
    ],
    "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Five Stones (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "51",
-    "7",
-    "37"
-   ],
-   "repeals": false
   }
  ],
- "joss-paper-family-provision-act": [
+ "doorbell-museum-board-act": [],
+ "birdcage-tax-act": [],
+ "birdcage-savings-scheme-act": [],
+ "birdcage-housing-act": [],
+ "birdcage-road-traffic-act": [],
+ "birdcage-employment-act": [],
+ "birdcage-family-provision-act": [],
+ "birdcage-offences-act": [],
+ "birdcage-companies-act": [],
+ "birdcage-licensing-act": [],
+ "birdcage-museum-board-act": [],
+ "button-tax-act": [],
+ "button-savings-scheme-act": [],
+ "button-housing-act": [],
+ "button-road-traffic-act": [],
+ "button-employment-act": [
   {
    "act": "2024/001-sample-amendment-act",
    "name": "Picnic Mat (Miscellaneous Amendments) Act 2025",
@@ -2300,326 +1574,288 @@
    "repeals": false
   }
  ],
- "joss-paper-offences-act": [],
- "joss-paper-companies-act": [],
- "joss-paper-licensing-act": [
+ "button-family-provision-act": [
   {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Karaoke (Miscellaneous Amendments) Act 2026",
+   "act": "2022/001-sample-amendment-act",
+   "name": "Potted Plant (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "10",
-    "24"
+    "24",
+    "17",
+    "56",
+    "35"
+   ],
+   "repeals": false
+  }
+ ],
+ "button-offences-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Button (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "21",
+    "44",
+    "11",
+    "7"
    ],
    "repeals": false
   },
   {
    "act": "2024/002-sample-amendment-act",
+   "name": "Picnic Mat (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "21",
+    "34"
+   ],
+   "repeals": false
+  }
+ ],
+ "button-companies-act": [],
+ "button-licensing-act": [],
+ "button-museum-board-act": [],
+ "potted-plant-tax-act": [],
+ "potted-plant-savings-scheme-act": [],
+ "potted-plant-housing-act": [],
+ "potted-plant-road-traffic-act": [],
+ "potted-plant-employment-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Pinwheel (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "34"
+   ],
+   "repeals": false
+  }
+ ],
+ "potted-plant-family-provision-act": [],
+ "potted-plant-offences-act": [],
+ "potted-plant-companies-act": [],
+ "potted-plant-licensing-act": [],
+ "potted-plant-museum-board-act": [],
+ "snow-globe-tax-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Mahjong Table (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "28",
+    "15",
+    "46",
+    "58"
+   ],
+   "repeals": false
+  }
+ ],
+ "snow-globe-savings-scheme-act": [],
+ "snow-globe-housing-act": [],
+ "snow-globe-road-traffic-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Mooncake (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "6",
+    "25"
+   ],
+   "repeals": false
+  }
+ ],
+ "snow-globe-employment-act": [],
+ "snow-globe-family-provision-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
    "name": "Songbird (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "27",
-    "57"
+    "49",
+    "56",
+    "15"
    ],
    "repeals": false
   }
  ],
- "joss-paper-museum-board-act": [],
- "bookmark-tax-act": [
+ "snow-globe-offences-act": [],
+ "snow-globe-companies-act": [
   {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Birdcage (Miscellaneous Amendments) Act 2022",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Songbird (Miscellaneous Amendments) Act 2023",
    "sections": [
-    "33",
-    "31"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "45",
-    "20",
-    "21"
-   ],
-   "repeals": false
-  }
- ],
- "bookmark-savings-scheme-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "48",
+    "57",
     "28",
-    "34",
-    "21"
+    "25"
+   ],
+   "repeals": false
+  }
+ ],
+ "snow-globe-licensing-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Mahjong Table (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "40",
+    "7",
+    "13"
    ],
    "repeals": false
   },
   {
    "act": "2026/002-sample-amendment-act",
-   "name": "Birdcage (Miscellaneous Amendments) Act 2023",
+   "name": "Rice Dumpling (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "18",
-    "60",
-    "43",
-    "38"
+    "58"
    ],
    "repeals": false
   }
  ],
- "bookmark-housing-act": [],
- "bookmark-road-traffic-act": [
+ "snow-globe-museum-board-act": [],
+ "origami-tax-act": [],
+ "origami-savings-scheme-act": [
   {
    "act": "2023/001-sample-amendment-act",
-   "name": "Chapteh (Miscellaneous Amendments) Act 2025",
+   "name": "Roti Prata (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "18"
+    "8",
+    "29",
+    "28"
    ],
    "repeals": false
-  }
- ],
- "bookmark-employment-act": [],
- "bookmark-family-provision-act": [],
- "bookmark-offences-act": [],
- "bookmark-companies-act": [],
- "bookmark-licensing-act": [],
- "bookmark-museum-board-act": [],
- "toy-train-tax-act": [
+  },
   {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Origami (Miscellaneous Amendments) Act 2023",
+   "act": "2026/002-sample-amendment-act",
+   "name": "Origami (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "31",
-    "29"
+    "23",
+    "17",
+    "20",
+    "58"
    ],
    "repeals": false
   }
  ],
- "toy-train-savings-scheme-act": [
+ "origami-housing-act": [],
+ "origami-road-traffic-act": [],
+ "origami-employment-act": [],
+ "origami-family-provision-act": [],
+ "origami-offences-act": [],
+ "origami-companies-act": [],
+ "origami-licensing-act": [
   {
    "act": "2024/001-sample-amendment-act",
-   "name": "Cassette Tape (Miscellaneous Amendments) Act 2023",
+   "name": "Durian (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "31",
-    "55",
-    "27"
+    "26",
+    "18"
    ],
    "repeals": false
   },
   {
    "act": "2024/002-sample-amendment-act",
-   "name": "Whistle (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "17",
-    "7",
-    "49"
-   ],
-   "repeals": false
-  }
- ],
- "toy-train-housing-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Void Deck Chess (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "13",
-    "36",
-    "27",
-    "21"
-   ],
-   "repeals": false
-  }
- ],
- "toy-train-road-traffic-act": [],
- "toy-train-employment-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Tissue Packet (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "16",
-    "27",
-    "11",
-    "6"
-   ],
-   "repeals": false
-  }
- ],
- "toy-train-family-provision-act": [],
- "toy-train-offences-act": [],
- "toy-train-companies-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Abacus (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "38",
-    "12",
-    "11",
-    "25"
-   ],
-   "repeals": false
-  }
- ],
- "toy-train-licensing-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "58",
-    "46",
-    "51",
-    "25"
-   ],
-   "repeals": false
-  }
- ],
- "toy-train-museum-board-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
    "name": "Lantern (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "49",
-    "11",
-    "21"
+    "4"
    ],
    "repeals": false
   }
  ],
- "garden-gnome-tax-act": [
+ "origami-museum-board-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Pandan Cake (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "5"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
+   "name": "Mooncake (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "37",
+    "40"
+   ],
+   "repeals": false
+  }
+ ],
+ "bamboo-pole-tax-act": [],
+ "bamboo-pole-savings-scheme-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Whistle (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "29",
+    "9"
+   ],
+   "repeals": false
+  }
+ ],
+ "bamboo-pole-housing-act": [],
+ "bamboo-pole-road-traffic-act": [
   {
    "act": "2022/001-sample-amendment-act",
-   "name": "Ice Kacang (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "38",
-    "19",
-    "28",
-    "41"
-   ],
-   "repeals": false
-  }
- ],
- "garden-gnome-savings-scheme-act": [],
- "garden-gnome-housing-act": [],
- "garden-gnome-road-traffic-act": [],
- "garden-gnome-employment-act": [],
- "garden-gnome-family-provision-act": [],
- "garden-gnome-offences-act": [],
- "garden-gnome-companies-act": [],
- "garden-gnome-licensing-act": [],
- "garden-gnome-museum-board-act": [],
- "clothes-peg-tax-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Stamp Album (Miscellaneous Amendments) Act 2024",
+   "name": "Bamboo Pole (Miscellaneous Amendments) Act 2023",
    "sections": [
     "16"
    ],
    "repeals": false
   },
   {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Flip-flop (Miscellaneous Amendments) Act 2024",
+   "act": "2024/002-sample-amendment-act",
+   "name": "Stamp Album (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "20",
+    "52",
+    "18",
+    "43"
+   ],
+   "repeals": false
+  }
+ ],
+ "bamboo-pole-employment-act": [],
+ "bamboo-pole-family-provision-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Doorbell (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "18",
+    "28"
+   ],
+   "repeals": false
+  }
+ ],
+ "bamboo-pole-offences-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Potted Plant (Miscellaneous Amendments) Act 2025",
+   "sections": [
     "26",
-    "37",
-    "23"
-   ],
-   "repeals": false
-  }
- ],
- "clothes-peg-savings-scheme-act": [],
- "clothes-peg-housing-act": [],
- "clothes-peg-road-traffic-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Cassette Tape (Miscellaneous Amendments) Act 2026",
-   "sections": [
-    "37",
-    "37",
-    "14"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "7",
-    "43",
-    "38",
-    "5"
-   ],
-   "repeals": false
-  }
- ],
- "clothes-peg-employment-act": [],
- "clothes-peg-family-provision-act": [],
- "clothes-peg-offences-act": [],
- "clothes-peg-companies-act": [],
- "clothes-peg-licensing-act": [],
- "clothes-peg-museum-board-act": [],
- "lost-umbrella-tax-act": [],
- "lost-umbrella-savings-scheme-act": [],
- "lost-umbrella-housing-act": [],
- "lost-umbrella-road-traffic-act": [],
- "lost-umbrella-employment-act": [],
- "lost-umbrella-family-provision-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Toy Train (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "25"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
-   "name": "Cassette Tape (Miscellaneous Amendments) Act 2025",
-   "sections": [
     "49"
    ],
    "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Cassette Tape (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "6",
+    "43",
+    "56"
+   ],
+   "repeals": false
   }
  ],
- "lost-umbrella-offences-act": [],
- "lost-umbrella-companies-act": [],
- "lost-umbrella-licensing-act": [
+ "bamboo-pole-companies-act": [],
+ "bamboo-pole-licensing-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Lantern (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "60",
+    "46",
+    "58",
+    "32"
+   ],
+   "repeals": false
+  }
+ ],
+ "bamboo-pole-museum-board-act": [],
+ "roti-prata-tax-act": [
   {
    "act": "2024/001-sample-amendment-act",
-   "name": "Satay (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "29"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Pandan Cake (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "28",
-    "42",
-    "37",
-    "60"
-   ],
-   "repeals": false
-  }
- ],
- "lost-umbrella-museum-board-act": [],
- "beach-ball-tax-act": [],
- "beach-ball-savings-scheme-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Beach Ball (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "21",
-    "22",
-    "58"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2024/002-sample-amendment-act",
    "name": "Cassette Tape (Miscellaneous Amendments) Act 2026",
    "sections": [
     "3"
@@ -2627,81 +1863,50 @@
    "repeals": false
   }
  ],
- "beach-ball-housing-act": [],
- "beach-ball-road-traffic-act": [
-  {
-   "act": "2026/001-sample-amendment-act",
-   "name": "Pinwheel (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "24",
-    "30",
-    "42",
-    "11"
-   ],
-   "repeals": false
-  }
- ],
- "beach-ball-employment-act": [],
- "beach-ball-family-provision-act": [
+ "roti-prata-savings-scheme-act": [],
+ "roti-prata-housing-act": [],
+ "roti-prata-road-traffic-act": [],
+ "roti-prata-employment-act": [],
+ "roti-prata-family-provision-act": [],
+ "roti-prata-offences-act": [],
+ "roti-prata-companies-act": [],
+ "roti-prata-licensing-act": [
   {
    "act": "2023/001-sample-amendment-act",
-   "name": "Yo-yo (Miscellaneous Amendments) Act 2024",
-   "sections": [
-    "18",
-    "6",
-    "51",
-    "2"
-   ],
-   "repeals": false
-  }
- ],
- "beach-ball-offences-act": [],
- "beach-ball-companies-act": [],
- "beach-ball-licensing-act": [],
- "beach-ball-museum-board-act": [],
- "stamp-album-tax-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Kopi Stall (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "56"
-   ],
-   "repeals": false
-  }
- ],
- "stamp-album-savings-scheme-act": [],
- "stamp-album-housing-act": [],
- "stamp-album-road-traffic-act": [],
- "stamp-album-employment-act": [],
- "stamp-album-family-provision-act": [],
- "stamp-album-offences-act": [],
- "stamp-album-companies-act": [],
- "stamp-album-licensing-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Joss Paper (Miscellaneous Amendments) Act 2026",
+   "name": "Birdcage (Miscellaneous Amendments) Act 2026",
    "sections": [
     "3",
-    "49",
-    "7",
-    "14"
+    "34",
+    "52"
    ],
    "repeals": false
   }
  ],
- "stamp-album-museum-board-act": [
+ "roti-prata-museum-board-act": [],
+ "fishball-tax-act": [],
+ "fishball-savings-scheme-act": [],
+ "fishball-housing-act": [
   {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Clog (Miscellaneous Amendments) Act 2022",
+   "act": "2023/001-sample-amendment-act",
+   "name": "Whistle (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "13",
+    "48"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2023/002-sample-amendment-act",
+   "name": "Joss Paper (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "26",
+    "47",
     "56",
-    "50"
+    "13"
    ],
    "repeals": false
   }
  ],
- "hopscotch-tax-act": [
+ "fishball-road-traffic-act": [
   {
    "act": "2025/001-sample-amendment-act",
    "name": "Umbrella (Miscellaneous Amendments) Act 2026",
@@ -2721,33 +1926,472 @@
    "repeals": false
   }
  ],
+ "fishball-employment-act": [],
+ "fishball-family-provision-act": [],
+ "fishball-offences-act": [],
+ "fishball-companies-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Garden Gnome (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "11"
+   ],
+   "repeals": false
+  }
+ ],
+ "fishball-licensing-act": [],
+ "fishball-museum-board-act": [],
+ "abacus-tax-act": [],
+ "abacus-savings-scheme-act": [],
+ "abacus-housing-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Flip-flop (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "60",
+    "9"
+   ],
+   "repeals": false
+  }
+ ],
+ "abacus-road-traffic-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Joss Paper (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "6",
+    "19",
+    "39"
+   ],
+   "repeals": false
+  }
+ ],
+ "abacus-employment-act": [],
+ "abacus-family-provision-act": [],
+ "abacus-offences-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Chapteh (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "2",
+    "61",
+    "28"
+   ],
+   "repeals": false
+  }
+ ],
+ "abacus-companies-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Origami (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "38",
+    "36",
+    "42"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
+   "name": "Picnic Mat (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "28",
+    "14",
+    "33"
+   ],
+   "repeals": false
+  }
+ ],
+ "abacus-licensing-act": [],
+ "abacus-museum-board-act": [],
+ "joss-paper-tax-act": [],
+ "joss-paper-savings-scheme-act": [],
+ "joss-paper-housing-act": [],
+ "joss-paper-road-traffic-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Balloon (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "50",
+    "55",
+    "14"
+   ],
+   "repeals": false
+  }
+ ],
+ "joss-paper-employment-act": [],
+ "joss-paper-family-provision-act": [],
+ "joss-paper-offences-act": [],
+ "joss-paper-companies-act": [],
+ "joss-paper-licensing-act": [],
+ "joss-paper-museum-board-act": [],
+ "bookmark-tax-act": [],
+ "bookmark-savings-scheme-act": [],
+ "bookmark-housing-act": [],
+ "bookmark-road-traffic-act": [],
+ "bookmark-employment-act": [],
+ "bookmark-family-provision-act": [],
+ "bookmark-offences-act": [],
+ "bookmark-companies-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Mooncake (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "47",
+    "21",
+    "5",
+    "35"
+   ],
+   "repeals": true
+  }
+ ],
+ "bookmark-licensing-act": [],
+ "bookmark-museum-board-act": [],
+ "toy-train-tax-act": [],
+ "toy-train-savings-scheme-act": [],
+ "toy-train-housing-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Songbird (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "7",
+    "34",
+    "55"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2024/002-sample-amendment-act",
+   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "14",
+    "44",
+    "26"
+   ],
+   "repeals": false
+  }
+ ],
+ "toy-train-road-traffic-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Sandcastle (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "38",
+    "9"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Rubber Band (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "34",
+    "17"
+   ],
+   "repeals": false
+  }
+ ],
+ "toy-train-employment-act": [],
+ "toy-train-family-provision-act": [
+  {
+   "act": "2025/001-sample-amendment-act",
+   "name": "Clog (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "59",
+    "40"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2024/002-sample-amendment-act",
+   "name": "Lost Umbrella (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "7"
+   ],
+   "repeals": false
+  }
+ ],
+ "toy-train-offences-act": [],
+ "toy-train-companies-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Hammock (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "53",
+    "46",
+    "11",
+    "43"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Paper Fan (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "53"
+   ],
+   "repeals": false
+  }
+ ],
+ "toy-train-licensing-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Roti Prata (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "21"
+   ],
+   "repeals": false
+  }
+ ],
+ "toy-train-museum-board-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Bamboo Pole (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "15",
+    "14",
+    "32"
+   ],
+   "repeals": false
+  }
+ ],
+ "garden-gnome-tax-act": [],
+ "garden-gnome-savings-scheme-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Abacus (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "47",
+    "31"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Bookmark (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "45",
+    "29",
+    "8"
+   ],
+   "repeals": false
+  }
+ ],
+ "garden-gnome-housing-act": [],
+ "garden-gnome-road-traffic-act": [],
+ "garden-gnome-employment-act": [],
+ "garden-gnome-family-provision-act": [],
+ "garden-gnome-offences-act": [],
+ "garden-gnome-companies-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Hammock (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "25",
+    "55"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
+   "name": "Tissue Packet (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "51"
+   ],
+   "repeals": false
+  }
+ ],
+ "garden-gnome-licensing-act": [],
+ "garden-gnome-museum-board-act": [],
+ "clothes-peg-tax-act": [],
+ "clothes-peg-savings-scheme-act": [],
+ "clothes-peg-housing-act": [],
+ "clothes-peg-road-traffic-act": [],
+ "clothes-peg-employment-act": [],
+ "clothes-peg-family-provision-act": [],
+ "clothes-peg-offences-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Bamboo Pole (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "39",
+    "56"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Snow Globe (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "40",
+    "15",
+    "7",
+    "33"
+   ],
+   "repeals": false
+  }
+ ],
+ "clothes-peg-companies-act": [],
+ "clothes-peg-licensing-act": [],
+ "clothes-peg-museum-board-act": [],
+ "lost-umbrella-tax-act": [],
+ "lost-umbrella-savings-scheme-act": [],
+ "lost-umbrella-housing-act": [],
+ "lost-umbrella-road-traffic-act": [],
+ "lost-umbrella-employment-act": [],
+ "lost-umbrella-family-provision-act": [],
+ "lost-umbrella-offences-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Satay (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "14"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Rice Dumpling (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "28",
+    "43",
+    "51",
+    "14"
+   ],
+   "repeals": false
+  }
+ ],
+ "lost-umbrella-companies-act": [],
+ "lost-umbrella-licensing-act": [],
+ "lost-umbrella-museum-board-act": [],
+ "beach-ball-tax-act": [],
+ "beach-ball-savings-scheme-act": [],
+ "beach-ball-housing-act": [],
+ "beach-ball-road-traffic-act": [],
+ "beach-ball-employment-act": [],
+ "beach-ball-family-provision-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Umbrella (Miscellaneous Amendments) Act 2026",
+   "sections": [
+    "11",
+    "15",
+    "38",
+    "3"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2026/002-sample-amendment-act",
+   "name": "Kopi Stall (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "57",
+    "15",
+    "18"
+   ],
+   "repeals": false
+  }
+ ],
+ "beach-ball-offences-act": [],
+ "beach-ball-companies-act": [
+  {
+   "act": "2023/001-sample-amendment-act",
+   "name": "Abacus (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "61",
+    "32"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Bicycle Bell (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "61",
+    "14",
+    "46",
+    "45"
+   ],
+   "repeals": false
+  }
+ ],
+ "beach-ball-licensing-act": [],
+ "beach-ball-museum-board-act": [],
+ "stamp-album-tax-act": [],
+ "stamp-album-savings-scheme-act": [
+  {
+   "act": "2026/001-sample-amendment-act",
+   "name": "Toy Train (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "5"
+   ],
+   "repeals": false
+  }
+ ],
+ "stamp-album-housing-act": [],
+ "stamp-album-road-traffic-act": [],
+ "stamp-album-employment-act": [],
+ "stamp-album-family-provision-act": [],
+ "stamp-album-offences-act": [],
+ "stamp-album-companies-act": [],
+ "stamp-album-licensing-act": [
+  {
+   "act": "2024/001-sample-amendment-act",
+   "name": "Chapteh (Miscellaneous Amendments) Act 2022",
+   "sections": [
+    "20",
+    "29"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2025/002-sample-amendment-act",
+   "name": "Bamboo Pole (Miscellaneous Amendments) Act 2025",
+   "sections": [
+    "14",
+    "10"
+   ],
+   "repeals": false
+  }
+ ],
+ "stamp-album-museum-board-act": [],
+ "hopscotch-tax-act": [],
  "hopscotch-savings-scheme-act": [],
  "hopscotch-housing-act": [
   {
    "act": "2026/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2025",
+   "name": "Button (Miscellaneous Amendments) Act 2025",
    "sections": [
-    "18",
-    "12",
-    "37",
-    "42"
+    "45"
    ],
    "repeals": false
   }
  ],
  "hopscotch-road-traffic-act": [],
- "hopscotch-employment-act": [],
- "hopscotch-family-provision-act": [
+ "hopscotch-employment-act": [
   {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Wet Market Trolley (Miscellaneous Amendments) Act 2025",
+   "act": "2022/001-sample-amendment-act",
+   "name": "Songbird (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "35",
-    "61"
+    "46",
+    "58",
+    "29",
+    "45"
+   ],
+   "repeals": false
+  },
+  {
+   "act": "2022/002-sample-amendment-act",
+   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2023",
+   "sections": [
+    "16",
+    "20",
+    "47"
    ],
    "repeals": false
   }
  ],
+ "hopscotch-family-provision-act": [],
  "hopscotch-offences-act": [],
  "hopscotch-companies-act": [],
  "hopscotch-licensing-act": [],
@@ -2755,58 +2399,9 @@
  "mahjong-table-tax-act": [],
  "mahjong-table-savings-scheme-act": [],
  "mahjong-table-housing-act": [],
- "mahjong-table-road-traffic-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Garden Gnome (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "55",
-    "20"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2023/002-sample-amendment-act",
-   "name": "Flip-flop (Miscellaneous Amendments) Act 2022",
-   "sections": [
-    "6",
-    "6",
-    "3"
-   ],
-   "repeals": false
-  }
- ],
- "mahjong-table-employment-act": [
-  {
-   "act": "2023/001-sample-amendment-act",
-   "name": "Picnic Mat (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "27"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Durian (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "57",
-    "4"
-   ],
-   "repeals": false
-  }
- ],
- "mahjong-table-family-provision-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Pinwheel (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "14",
-    "33",
-    "35"
-   ],
-   "repeals": false
-  }
- ],
+ "mahjong-table-road-traffic-act": [],
+ "mahjong-table-employment-act": [],
+ "mahjong-table-family-provision-act": [],
  "mahjong-table-offences-act": [],
  "mahjong-table-companies-act": [],
  "mahjong-table-licensing-act": [],
@@ -2815,99 +2410,59 @@
  "rice-dumpling-savings-scheme-act": [
   {
    "act": "2025/001-sample-amendment-act",
-   "name": "Doorbell (Miscellaneous Amendments) Act 2024",
+   "name": "Tissue Packet (Miscellaneous Amendments) Act 2022",
    "sections": [
-    "28",
-    "8"
+    "41",
+    "26"
    ],
    "repeals": false
   }
  ],
  "rice-dumpling-housing-act": [],
- "rice-dumpling-road-traffic-act": [
-  {
-   "act": "2025/001-sample-amendment-act",
-   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "46"
-   ],
-   "repeals": false
-  }
- ],
+ "rice-dumpling-road-traffic-act": [],
  "rice-dumpling-employment-act": [],
  "rice-dumpling-family-provision-act": [],
  "rice-dumpling-offences-act": [],
  "rice-dumpling-companies-act": [],
- "rice-dumpling-licensing-act": [],
+ "rice-dumpling-licensing-act": [
+  {
+   "act": "2022/001-sample-amendment-act",
+   "name": "Teh Tarik (Miscellaneous Amendments) Act 2024",
+   "sections": [
+    "54",
+    "9"
+   ],
+   "repeals": false
+  }
+ ],
  "rice-dumpling-museum-board-act": [],
  "pandan-cake-tax-act": [],
  "pandan-cake-savings-scheme-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Tiffin Carrier (Miscellaneous Amendments) Act 2025",
+   "act": "2025/001-sample-amendment-act",
+   "name": "Potted Plant (Miscellaneous Amendments) Act 2026",
    "sections": [
-    "59",
-    "7",
-    "18",
-    "9"
-   ],
-   "repeals": true
-  },
-  {
-   "act": "2022/002-sample-amendment-act",
-   "name": "Void Deck Chess (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "42",
-    "58",
-    "46",
-    "47"
+    "19",
+    "41",
+    "49",
+    "60"
    ],
    "repeals": false
   }
  ],
  "pandan-cake-housing-act": [],
- "pandan-cake-road-traffic-act": [
-  {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Clog (Miscellaneous Amendments) Act 2025",
-   "sections": [
-    "10",
-    "51",
-    "16"
-   ],
-   "repeals": false
-  },
-  {
-   "act": "2025/002-sample-amendment-act",
-   "name": "Umbrella (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "43",
-    "61",
-    "60",
-    "47"
-   ],
-   "repeals": false
-  }
- ],
- "pandan-cake-employment-act": [
-  {
-   "act": "2024/001-sample-amendment-act",
-   "name": "Balloon (Miscellaneous Amendments) Act 2023",
-   "sections": [
-    "42",
-    "61",
-    "7"
-   ],
-   "repeals": false
-  }
- ],
+ "pandan-cake-road-traffic-act": [],
+ "pandan-cake-employment-act": [],
  "pandan-cake-family-provision-act": [],
  "pandan-cake-offences-act": [
   {
-   "act": "2022/001-sample-amendment-act",
-   "name": "Mahjong Table (Miscellaneous Amendments) Act 2022",
+   "act": "2024/001-sample-amendment-act",
+   "name": "Garden Gnome (Miscellaneous Amendments) Act 2024",
    "sections": [
-    "11"
+    "22",
+    "24",
+    "34",
+    "35"
    ],
    "repeals": false
   }

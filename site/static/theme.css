@@ -1,0 +1,16 @@
+/* The look of the site: every colour, font and corner. Change them here and nowhere else.
+   Colours: wall white, raintree green and the bougainvillea pink of Singapore's overhead bridges.
+   Pink means one thing: something lost, or a reference that leads nowhere. */
+@font-face{font-family:Anek;src:url("anek-latin.woff2") format("woff2");font-weight:100 800;font-display:optional;unicode-range:U+0020-007E,U+00A0-00FF,U+2009,U+2013,U+2014,U+2018,U+2019,U+201C,U+201D,U+2022,U+2026,U+2191,U+2193,U+2212}
+@font-face{font-family:Anek;src:url("anek-tamil.woff2") format("woff2");font-weight:100 800;font-display:optional;unicode-range:U+0B82-0BFA,U+200C-200D}
+:root{color-scheme:light dark;
+--wall:#F8FAF9;--card:#FFF;--ink:#14231D;--soft:#52635B;--rule:#D3DCD7;--edge:#7C8D85;
+--accent:#00714F;--on-accent:#FFF;--mark:#00714F;--loss:#C01A5F;--loss-mark:#D6246E;--tint:#E8F1ED;
+--han:"PingFang SC","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei";
+--sans:Anek,-apple-system,"Segoe UI",Roboto,"Noto Sans",var(--han),"Tamil Sangam MN","Noto Sans Tamil","Nirmala UI",sans-serif;
+--law:"Times New Roman",Times,"Liberation Serif",serif;--code:ui-monospace,Menlo,Consolas,monospace;
+--menu:-apple-system,"Segoe UI","Noto Sans",var(--han),"Tamil Sangam MN","Noto Sans Tamil","Nirmala UI",sans-serif;
+--r1:2px;--r2:3px;--r3:4px;--r4:6px}
+@media(prefers-color-scheme:dark){:root{--wall:#0F1C17;--card:#14261F;--ink:#E6EEEA;--soft:#A3B5AC;--rule:#2B4038;--edge:#6B8277;
+--accent:#5CCBA2;--on-accent:#0B1914;--mark:#2FB586;--loss:#FF8DB9;--loss-mark:#D63F80;--tint:#1C332A}}
+:lang(zh-Hant){--han:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei"}

@@ -23,8 +23,10 @@ for (const [i, a] of acts.entries()) {
   a.refs = a.sections * 2 + rand(200);
   a.broken = Array.from({ length: i % 9 === 0 ? 1 + rand(7) : 0 }, () => {
     const n = 2 + rand(40), t = 50 + rand(150);
-    return { where: rand(8) ? `section-${String(n).padStart(3, '0')}${rand(5) ? '' : 'a'}` : `schedule-0${1 + rand(3)}`, cites: `section ${t}(${1 + rand(4)})(b)`, quote: `A person who has given notice under section ${t}(2)(b) must return the item within 14 days after the date of the notice.` };
+    return { reason: 'fault', note: 'The section was repealed; finding S01-03', where: rand(8) ? `section-${String(n).padStart(3, '0')}${rand(5) ? '' : 'a'}` : `schedule-0${1 + rand(3)}`, cites: `section ${t}(${1 + rand(4)})(b)`, quote: `A person who has given notice under section ${t}(2)(b) must return the item within 14 days after the date of the notice.` };
   });
+  a.explained = Array.from({ length: i % 7 ? 0 : 1 + rand(3) }, () => ({ where: 'section-008', at: '8(4)', cites: 'Kite Tax Act 1967, 200A', quote: 'in force under section 200A immediately before 1 November 2007', reason: ['old law on purpose', 'spent', 'renumbered', 'a reason with no string'][rand(4)], note: '' }));
+  a.outside = rand(5); a.unclear = rand(3);
   a.lean = `acts/${a.id.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join('')}.lean`;
   amendments[a.id] = rand(4) ? [] : Array.from({ length: 1 + rand(2) }, (_, n) => ({
     act: `202${2 + rand(5)}/00${n + 1}-sample-amendment-act`, name: `${subjects[rand(subjects.length)]} (Miscellaneous Amendments) Act 202${2 + rand(5)}`,
@@ -86,7 +88,7 @@ const chartSlide = {
       { label: { en: 'Change in takings' }, column: 3, prefix: 'S$', signed: true },
     ],
     scenarios: [
-      { label: { en: 'The law' }, note: { en: 'Compared with 1,000 umbrellas. The levy covers all of them once the limit is passed.' }, points: law, drop: [at(1000), at(1001)], marks: [{ point: at(1000), label: { en: 'Limit' } }], start: at(1001) },
+      { label: { en: 'The law' }, note: { en: 'Compared with 1,000 umbrellas. The levy covers all of them once the limit is passed.' }, points: law, drop: [at(1000), at(1001)], marks: [{ point: at(1001), label: { en: 'No. 1,001:' } }], start: at(1001) },
       { label: { en: 'Extra only' }, note: { en: 'If the levy covered only the umbrellas above 1,000.' }, points: counts.map(row((n) => +(4.8 * Math.max(0, n - 1000)).toFixed(2))), start: at(1001) },
       { label: { en: 'No levy' }, note: { en: 'If there were no levy at all.' }, points: counts.map(row(() => 0)), start: at(1001) },
     ],

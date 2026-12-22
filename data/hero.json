@@ -598,13 +598,13 @@
       ],
       "marks": [
        {
-        "point": 20,
+        "point": 21,
         "label": {
-         "en": "60 days",
-         "zh-hans": "60天",
-         "zh-hant": "60天",
-         "ms": "60 hari",
-         "ta": "60 நாள்கள்"
+         "en": "Day 61:",
+         "zh-hans": "第61天：",
+         "zh-hant": "第61天：",
+         "ms": "Hari ke-61:",
+         "ta": "நாள் 61:"
         }
        }
       ],
@@ -920,13 +920,13 @@
       ],
       "marks": [
        {
-        "point": 20,
+        "point": 21,
         "label": {
-         "en": "60 days",
-         "zh-hans": "60天",
-         "zh-hant": "60天",
-         "ms": "60 hari",
-         "ta": "60 நாள்கள்"
+         "en": "Day 61:",
+         "zh-hans": "第61天：",
+         "zh-hant": "第61天：",
+         "ms": "Hari ke-61:",
+         "ta": "நாள் 61:"
         }
        }
       ],
@@ -1242,13 +1242,13 @@
       ],
       "marks": [
        {
-        "point": 20,
+        "point": 21,
         "label": {
-         "en": "60 days",
-         "zh-hans": "60天",
-         "zh-hant": "60天",
-         "ms": "60 hari",
-         "ta": "60 நாள்கள்"
+         "en": "Day 61:",
+         "zh-hans": "第61天：",
+         "zh-hant": "第61天：",
+         "ms": "Hari ke-61:",
+         "ta": "நாள் 61:"
         }
        }
       ],

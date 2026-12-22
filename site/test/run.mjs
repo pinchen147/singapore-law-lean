@@ -76,20 +76,24 @@ const empty = path.join(nothing, 'site/out');
 
 // ---- the numbers behind the hero: data/hero.json must be what Lean calculates ----------------------
 if (real) try { console.log(execFileSync('node', [path.join(SITE, 'hero.mjs'), '--check'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()); } catch (e) { fail('Lean', 'data/hero.json', (e.stdout?.trim() || e.stderr?.trim().split('\n').find((l) => /Error/.test(l)) || e.message).slice(0, 200)); }
-// What each slide must show in English for every state its controls can reach, in the order of the controls.
+// What each slide must show in one language for every state its controls can reach, in the order of the controls.
 const heroData = real ? JSON.parse(fs.readFileSync(path.join(SITE, '../data/hero.json'), 'utf8')) : hero;
-const term = (m) => (m === 0 ? 'None' : m % 12 ? `Up to ${m} month${m === 1 ? '' : 's'}` : `Up to ${m / 12} year${m === 12 ? '' : 's'}`);
-const expected = heroData.slides.map((s) => {
-  if (s.chart) return { finding: s.finding, chart: s.chart.scenarios.map((c) => c.points.map((p) => s.chart.readouts.map((r) => format(p[r.column], r)))), strip: s.chart.strip && s.chart.scenarios.map((c) => c.points.map((p) => p[s.chart.strip.column])) };
+const expectedIn = (code) => heroData.slides.map((s) => {
+  const file = path.join(I18N, `ui.${code}.json`), own = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+  const say = (k, vars = {}) => (own[k] || enUi[k]).replace(/\{(\w+)\}/g, (_, v) => vars[v]);
+  const term = (m) => (m === 0 ? say('diagram.none') : m % 12 ? say(m === 1 ? 'diagram.month' : 'diagram.months', { n: m }) : say(m === 12 ? 'diagram.year' : 'diagram.years', { n: m / 12 }));
+  const said = (v) => v[code] ?? v.en;
+  if (s.chart) return { finding: s.finding, own: s.chart.scenarios.map((c) => c.drop && format(c.points[c.drop[1]][0])), chart: s.chart.scenarios.map((c) => c.points.map((p) => s.chart.readouts.map((r) => format(p[r.column], r)))), strip: s.chart.strip && s.chart.scenarios.map((c) => c.points.map((p) => p[s.chart.strip.column])) };
   if (!s.diagram) return { finding: s.finding };
   const d = s.diagram, all = Object.entries(d.states);
   if (!all.some(([, x]) => x.bad) || all.every(([, x]) => x.bad)) fail('diagram', s.finding, 'has only one side');
   if (d.states[d.stepper ? d.stepper.start : d.choices.map((c) => c.start).join()].bad) fail('diagram', s.finding, 'does not start on the safe side');
   const wanted = d.stepper ? d.stepper.max - (d.stepper.min ?? 0) + 1 : d.choices.reduce((n, c) => n * c.options.length, 1);
-  const states = Object.fromEntries(all.filter(([k]) => !d.stepper || (+k >= (d.stepper.min ?? 0) && +k <= d.stepper.max)).map(([k, x]) => [k, { bad: x.bad, verdict: (d.verdicts?.[k] ?? (x.bad ? d.bad : d.safe)).en, jail: term(x.jail), fine: x.fine ? `Up to ${format(x.fine, { prefix: 'S$' })}` : 'None', share: x.jail / Math.max(...all.map(([, y]) => y.jail)) }]));
+  const states = Object.fromEntries(all.filter(([k]) => !d.stepper || (+k >= (d.stepper.min ?? 0) && +k <= d.stepper.max)).map(([k, x]) => [k, { bad: x.bad, verdict: said(d.verdicts?.[k] ?? (x.bad ? d.bad : d.safe)), jail: term(x.jail), fine: x.fine ? say('diagram.upto', { amount: format(x.fine, { prefix: 'S$' }) }) : say('diagram.none'), share: x.jail / Math.max(...all.map(([, y]) => y.jail)) }]));
   if (Object.keys(states).length !== wanted) fail('diagram', s.finding, `has ${Object.keys(states).length} outcomes for ${wanted} settings`);
   return { finding: s.finding, states };
 });
+const expected = { '': expectedIn('en'), 'ta/': expectedIn('ta') };
 
 // ---- HTML checks on every file ------------------------------------------------------------------
 const pagesOf = (root) => fs.readdirSync(root, { recursive: true }).filter((f) => f.endsWith('index.html')).map((f) => `/${f.slice(0, -10)}`).sort();
@@ -148,14 +152,35 @@ const chartPages = Object.entries(awkward).map(([name, chart]) => {
 {
   const starts = JSON.parse(fs.readFileSync(path.join(SITE, real ? '../data/commencement.json' : 'sample/commencement.json'), 'utf8'));
   const SAY = { 'in force': /In force since \d/, 'partly in force': /Partly in force/, 'not in force': /Not started/, unknown: /No start notice found/ };
+  // Findings scored below 3, or dropped, have no page. They must still be on record in findings/.
+  const kept = path.join(SITE, '../findings'), record = !real ? [] : fs.readdirSync(kept).filter((f) => f.endsWith('.verified.json')).flatMap((f) => JSON.parse(fs.readFileSync(path.join(kept, f), 'utf8')));
+  const unpublished = new Set(record.filter((f) => f.verdict === 'killed' || (f.wow || 0) < 3).map((f) => f.id));
   for (const [act, x] of Object.entries(starts)) for (const id of x.findings) {
     const p = `/findings/${id.toLowerCase()}/`, file = path.join(main, p, 'index.html');
-    if (!fs.existsSync(file)) { fail('start date', p, 'names a finding that does not exist'); continue; }
+    if (!fs.existsSync(file)) { if (!unpublished.has(id)) fail('start date', p, 'names a finding that does not exist'); continue; }
     const h = fs.readFileSync(file, 'utf8');
     if (!SAY[x.status].test(h)) fail('start date', p, `does not show "${x.status}"`);
     if (x.source_kind === 'official' ? !h.includes(`href="${esc(x.source)}"`) : x.source && h.includes(`href="${esc(x.source)}"`)) fail('start date', p, x.source_kind === 'official' ? `no source link for ${act}` : `links ${x.source}, which nobody opened`);
     if (x.source && x.source_kind !== 'official' && !h.includes('Seen in a search result, not opened')) fail('start date', p, 'does not say the source was not opened');
   }
+}
+// The numbers on the home page, counted again from the data and the Lean files. Faults and other missing targets never share a total.
+{
+  const at = path.join(SITE, real ? '..' : 'sample'), rows = JSON.parse(fs.readFileSync(path.join(at, real ? 'data/acts.json' : 'acts.json'), 'utf8'));
+  const cases = fs.readdirSync(path.join(at, 'cases')).filter((f) => f.endsWith('.lean'));
+  const proved = cases.flatMap((f) => fs.readFileSync(path.join(at, 'cases', f), 'utf8').match(/^#print axioms /gm) ?? []).length;
+  const sum = (k) => rows.reduce((n, a) => n + (Array.isArray(a[k]) ? a[k].length : a[k]), 0), n = (x) => x.toLocaleString('en-SG');
+  const h = fs.readFileSync(path.join(main, 'index.html'), 'utf8'), refs = h.slice(h.indexOf('id="references"'), h.indexOf('id="acts"'));
+  const theorems = +(/<strong>([\d,]+)<\/strong> <span>Lean theorems/.exec(h)?.[1] ?? '0').replace(/,/g, '');
+  if (Math.abs(theorems - proved) > proved * 0.05 || !theorems) fail('totals', '/', `${theorems} theorems shown, ${proved} have a #print axioms line`);
+  if (!refs.includes(`${n(sum('broken'))} faults in ${n(rows.filter((a) => a.broken.length).length)} Acts, out of ${n(sum('refs'))}`)) fail('totals', '/', 'wrong count of faults');
+  for (const k of ['explained', 'outside', 'unclear']) if (!refs.includes(n(sum(k)))) fail('totals', '/', `no count of ${k}`);
+  if (refs.indexOf('faults in') > refs.indexOf('class="missing"')) fail('totals', '/', 'faults must come first');
+  for (const m of [...h.matchAll(/<dt>([\d,]+)<\/dt>/g)]) if (m[1] === n(sum('broken') + sum('explained'))) fail('totals', '/', 'faults and explained targets are added together');
+  // Every Lean file that a page links to must exist under that name.
+  for (const p of fs.readdirSync(path.join(main, 'findings'))) for (const m of fs.readFileSync(path.join(main, 'findings', p, 'index.html'), 'utf8').matchAll(/blob\/main\/cases\/(\w+\.lean)/g)) if (real && !cases.includes(m[1])) fail('broken link', `/findings/${p}/`, `cases/${m[1]} is not in the repository`);
+  // The look lives in one file.
+  for (const f of ['style.css', 'mark.svg', 'app.js']) if (/#[0-9a-f]{3,8}\b(?!")|border-radius:[^;}]*\dpx/i.test(fs.readFileSync(path.join(SITE, 'static', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/#[a-z][\w-]*/gi, ''))) fail('theme', f, 'has a colour or radius of its own');
 }
 const mainPages = checkHtml(main), stressPages = checkHtml(stress);
 for (const root of [empty]) checkHtml(root);
@@ -289,8 +314,8 @@ const TOUR = `(async () => {
   return bad;
 })()`;
 // Moves every control of one card through every setting, as a reader would, and compares what the page shows with Lean.
-const DRIVE = (want, sel, english) => `(async () => {
-  const want = ${JSON.stringify(want)}, english = ${english}, bad = new Set(), root = document.querySelector(${JSON.stringify(sel)}), card = root?.querySelector('.chart, .diagram');
+const DRIVE = (want, sel) => `(async () => {
+  const want = ${JSON.stringify(want)}, bad = new Set(), root = document.querySelector(${JSON.stringify(sel)}), card = root?.querySelector('.chart, .diagram');
   if (!card) return ['the card is missing'];
   const check = (ok, what) => { if (!ok) bad.add(what); }, same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const box = document.querySelector('.slides') ?? card, tall = box.getBoundingClientRect().height;
@@ -301,6 +326,9 @@ const DRIVE = (want, sel, english) => `(async () => {
     const s = card.querySelector('.slider input'), tabs = card.querySelectorAll('[data-scenario]');
     want.chart.forEach((points, k) => {
       if (tabs.length) press(tabs[k]);
+      // The amount above the drop must be named by its own point, never by the one before it.
+      const key = [...card.querySelectorAll('.plot g:not(.off) .key')].map((x) => x.textContent).find((x) => /[−+]/.test(x)) ?? '', name = key.split(/[−+]/)[0];
+      if (want.own[k] && /\\d/.test(name)) check(name.includes(want.own[k]), 'the drop is labelled ' + key + ' but happens at ' + want.own[k]);
       check(+s.max === points.length - 1, 'the slider has the wrong length');
       points.forEach((cells, v) => {
         s.value = v; s.dispatchEvent(new Event('input', { bubbles: true }));
@@ -319,7 +347,7 @@ const DRIVE = (want, sel, english) => `(async () => {
     if (!w) return bad.add('no outcome for ' + key);
     check(card.classList.contains('bad') === w.bad, key + ': wrong side of the line');
     check(Math.abs(parseFloat(card.querySelector('.term .fill').getAttribute('width')) - w.share * 100) < .01, key + ': wrong bar');
-    if (english) for (const n in got) check(got[n] === w[n], key + ': shows ' + got[n] + ' for ' + w[n]);
+    for (const n in got) check(got[n] === w[n], key + ': shows ' + got[n] + ' for ' + w[n]);
     check(Object.values(got).every((x) => x && status.textContent.includes(x)), key + ': is not announced');
     still();
   };
@@ -346,7 +374,7 @@ const drive = async (t, origin) => {
   const key = async (k, code) => { for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: k, code: k === ' ' ? 'Space' : k, windowsVirtualKeyCode: code, ...(k === ' ' && type === 'keyDown' ? { text: ' ' } : {}) }); };
   for (const [size, scheme] of [[360, 'light'], [1280, 'dark']]) for (const lang of ['', 'ta/']) {
     await t.scheme(scheme, 'no-preference'); await t.size(size, 900);
-    for (const [i, want] of expected.entries()) {
+    for (const [i, want] of expected[lang].entries()) {
       if (!want.chart && !want.states) continue;
       const page = `/${lang} slide ${i + 1} (${want.finding}) at ${size}`;
       await t.go(`${origin}/${lang}`);
@@ -361,11 +389,11 @@ const drive = async (t, origin) => {
       if (await t.run("document.querySelector('#hero').classList.contains('playing')")) fail('diagram', page, 'using it does not stop the rotation');
       await t.go(`${origin}/${lang}`);
       await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
-      for (const x of await t.run(DRIVE(want, '.slide.on', true))) fail('diagram', page, x);
+      for (const x of await t.run(DRIVE(want, '.slide.on'))) fail('diagram', page, x);
       await t.run(AXE);
       for (const x of await t.run(CONTRAST)) fail('contrast after the flip', page, x);
       await t.go(`${origin}/${lang}findings/${want.finding.toLowerCase()}/`);
-      for (const x of await t.run(DRIVE(want, '.detail', true))) fail('diagram', `${page}, own page`, x);
+      for (const x of await t.run(DRIVE(want, '.detail'))) fail('diagram', `${page}, own page`, x);
     }
     for (const x of t.errors) fail('console', `/${lang} diagrams`, x);
   }

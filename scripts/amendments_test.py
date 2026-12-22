@@ -13,6 +13,9 @@ The automatic checks do not use the parser's own reading of a provision:
   printed    every '63C.—(1)' printed in inserted words must be in the output
   gaps       new sections from one provision that skip a letter (63A, 63B, 63D)
   silent     provisions that hold amending words but gave us nothing
+  waiting    for Acts of 2020 and 2021, which we list only where the main text lacks the change: a section they add must
+             not be in the main text already
+Provisions of 2020 and 2021 that the main text already holds are left out of all the checks.
 """
 import sys,os,re,json,glob,random,collections
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -26,10 +29,22 @@ for pid,es in D.items():
     for e in es:
         for c in e['changes']: BY[(e['act'],top(c['by']))].append((pid,c))
         if e['repeals']: BY[(e['act'],top(e['repeal']['by']))].append((pid,dict(e['repeal'],repealed='whole Act')))
-def source():
-    for y in A.YEARS:
+def started():
+    """Provisions of 2020 and 2021 that we did not list because the main text has them, or because they are in A.SKIP."""
+    names=A.Names(A.load()); out=set()
+    for y in A.EARLIER:
         for d in sorted(glob.glob(f'{ROOT}/acts-as-passed/{y}/*')):
-            for num,files,mk,q in A.units(d): yield f'{y}/{os.path.basename(d)}',num,files,mk,q
+            a=A.Amender(d,names)
+            for pid,e in a.run().items():
+                for r in [r for g in('sections','schedules','other') for v in e[g].values() for r in v]+([e['repeals']] if e['repeals'] else []):
+                    if pid in A.SKIP or A.printed(a.id,pid,r['by']): out.add((a.id,top(r['by'])))
+    return out-set(BY)
+STARTED=started()
+def source():
+    for y in (*A.EARLIER,*A.YEARS):
+        for d in sorted(glob.glob(f'{ROOT}/acts-as-passed/{y}/*')):
+            for num,files,mk,q in A.units(d):
+                if (f'{y}/{os.path.basename(d)}',num) not in STARTED: yield f'{y}/{os.path.basename(d)}',num,files,mk,q
 VERB=re.compile(r'\b(?:is|are) (?:further )?(?:amended|repealed)\b|(?:^|[,(—)]\s*|\band )(?:delete|replace|insert|Repeal|renumber|rename) |renumber',re.M)
 def amending(num,mk):
     b=re.sub(r'^#.*\n','',mk)
@@ -73,6 +88,9 @@ def auto():
     for pid,es in D.items():
         for e in es:
             for c in e['changes']:
+                if c.get('waiting') and c.get('how')=='new' and 'section' in c:
+                    n['waiting']+=1
+                    if sect(pid,c['section']) is not None: bad['waiting'].append((pid,c['section'],e['act'],c['by'],c['quote'][:140]))
                 if c.get('how')!='amended' or 'section' not in c: continue
                 m=re.search(r'(?:delete|replace|after|before|deleting (?:the )?words?|deleting)\s+“([^“”]{4,200})”',c['quote'])
                 t=sect(pid,c['section'])

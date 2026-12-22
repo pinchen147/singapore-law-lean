@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""What changed a section between 2022 and 2026?
+"""What changed a section after our main text (31 December 2021)?
 
     python3 scripts/amended.py penal-code 377A
     python3 scripts/amended.py income-tax-act "Second Schedule"
     python3 scripts/amended.py sale-of-food-act            every change to the Act
 
-Reads data/amendments.json (made by scripts/amendments.py). Exit code: 0 no change found, 1 changed, 2 unknown Act or section."""
+Covers the Acts of 2022 to 2026, and what the main text leaves out of the Acts of 2020 and 2021 because it had not
+started by then. Reads data/amendments.json (made by scripts/amendments.py). Exit code: 0 no change found, 1 changed, 2 unknown Act or section."""
 import json, os, re, sys
 import law
 
@@ -35,11 +36,12 @@ def main(argv):
     found = changes(act, section); there = exists(act, section or '')
     if not found:
         if there is None and act not in json.load(open(DATA)): print(f'No Act called {act}.'); return 2
-        if section and there is False: print(f'{act} has no section {section} in the 2021 text, and no Act of 2022 to 2026 adds one.'); return 2
-        print(f'{act} {section or ""}: no change found in the Acts of 2022 to 2026. Subsidiary legislation is not covered.'); return 0
+        if section and there is False: print(f'{act} has no section {section} in the 2021 text, and no Act of 2020 to 2026 adds one.'); return 2
+        print(f'{act} {section or ""}: no change found in the Acts of 2020 to 2026. Subsidiary legislation is not covered.'); return 0
     for e, c in found:
         what = c.get('section') and 'section ' + c['section'] or c.get('schedule') or c.get('other') or 'the whole Act'
         print(f"{act}, {what}: {c['how']} by {e['name']}, {'' if c['by'].startswith('schedule') else 'section '}{c['by']}")
+        if c.get('waiting'): print('  passed before our main text but not in it, because it had not started by 31 December 2021')
         print(f"  file: acts-as-passed/{e['act']}\n  in force: {c['commencement']}\n  {c['quote']}\n")
     return 1
 

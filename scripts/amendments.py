@@ -1,4 +1,5 @@
-"""Lists which sections of every Act were changed by Acts passed from 2022 to 2026.
+"""Lists which sections of every Act were changed by Acts passed from 2022 to 2026, and by those parts of Acts passed in
+2020 and 2021 that had not started by 31 December 2021 and so are missing from our main text.
 
     SG_LAW=/path/to/lex python3 scripts/amendments.py        writes data/amendments.json
     ... --log FILE                                           also writes everything the parser could not place
@@ -6,10 +7,15 @@
 How it reads an amending Act. Quoted words are masked first, so that only the amending instructions are left. The
 instructions form a tree, (1) > (a) > (i), and each leaf inherits the Act and the section named above it. New section
 numbers are read from the quoted words, and must fall between the section they follow and the next one in the Act.
+
+How it tells what is missing for 2020 and 2021. The Legislative History of each Act in the main text lists every amending
+Act already worked in, with the sections that started and those left out ("except sections 14, 24"). An amendment that is
+not listed there, or is left out, is recorded with "waiting": true.
 """
 import os,re,glob,json,sys,collections
 from law import ROOT,key
 YEARS=range(2022,2027)
+EARLIER=(2020,2021)  # only what the main text leaves out
 OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'data','amendments.json')
 LOG=[]
 def log(kind,where,text): LOG.append((kind,where,re.sub(r'\s+',' ',text)[:300]))
@@ -43,7 +49,8 @@ class Names:
     def __init__(s,idx):
         s.idx=idx; s.known_as={}; b=idx.get('building-maintenance-and-strata-management-act')
         if b: s.known_as={('building-strata-management-act',y):b[0] for y in(2004,None)}  # renamed by section 48(b) of Act 5 of 2020, before our period
-        full=sorted([*idx,'building-strata-management-act'],key=len,reverse=True); pats=[]
+        if idx.get('wildlife-act'): s.known_as.update({('wild-animals-and-birds-act',y):idx['wildlife-act'][0] for y in(1965,None)})  # renamed by Act 18 of 2020
+        full=sorted([*idx,'wild-animals-and-birds-act','building-strata-management-act'],key=len,reverse=True); pats=[]
         for sl in full: pats.append(words(sl)+(r'[^;“”]{0,60}?\bAct' if len(sl)>=66 and not sl.endswith('act') else ''))
         s.known=re.compile(r'\b(?:'+'|'.join(pats)+r')\b(?: \(No\. \d\))?(?: ((?:18|19|20)\d\d))?',re.I)
         s.known=re.compile(s.known.pattern.replace(r'\b(?:',r'\b(?:Finance Companies(?= 1967)|',1),re.I)  # printed so in Act 18 of 2022, section 199(2)
@@ -133,6 +140,10 @@ def mask(t):
     if d: q.append(b); out.append(f'⟦{len(q)-1}⟧')
     return t,''.join(out),q
 def unmask(t,q): return re.sub(r'⟦(\d+)⟧',lambda m:'“'+q[int(m.group(1))]+'”',t)
+def arabic(n):
+    m=re.match(r'([IVXL]+)([A-Z]?)$',n)
+    if not m: return n
+    v=[dict(I=1,V=5,X=10,L=50)[c] for c in m.group(1)]; return str(sum(-a if a<b else a for a,b in zip(v,v[1:]+[0])))+m.group(2)
 class Node:
     def __init__(s,label,text,parent): s.label=label; s.text=text; s.parent=parent; s.kids=[]
     def path(s): return (s.parent.path() if s.parent else [])+([s] if s.text or s.label else [])
@@ -366,6 +377,8 @@ class Amender:
         def num(h): m=re.match(r'(?:PART|Part|Division|DIVISION|Subdivision|CHAPTER|Chapter)\s+(\(?\w+\)?)',h); return norm(m.group(1)) if m else None
         i={'Part':0,'Division':1,'Chapter':2}.get(ty)
         if i is None: return added
+        if not any(num(p.secs[k][i]) in rng for k in p.keys):  # the 2020 Revised Edition turned Part VA into Part 5A
+            rng=[arabic(n) for n in rng]; of=arabic(of) if of else of
         return sorted(set(added)|{k for k in p.keys if num(p.secs[k][i]) in rng and (not of or num(p.secs[k][0])==of)},key=order)
     def rename(s,p,full,lf,q,where,quote):
         if isinstance(p,str) or not re.search(r'\b(?:section 1\b|short title|citation|Section 1\b)',full): return
@@ -547,6 +560,31 @@ def clip(t,n=260):
     t=t.strip()
     if len(t)<=n: return t
     return t[:n].rsplit(' ',1)[0]+' …'
+# ---------------------------------------------------------------- what the main text already holds
+SKIP={'copyright-act',  # Acts of 2021 that name it change the repealed Copyright Act 1987, not our Copyright Act 2021
+      'constitution-of-the-republic-of-singapore'}  # our copy is a later print, with the changes of 2020 and 2021 in it
+HISTORY={}
+def history(pid):
+    """{(year, number of the amending Act): what its Commencement line says} from the Act's Legislative History."""
+    if pid not in HISTORY:
+        t=re.split(r'\bAbbreviations C\.P\.',re.sub(r'\s+',' ',read(f'{ROOT}/acts/{pid}/legislative-history.md')))[0]; h=HISTORY[pid]={}
+        for e in re.split(r'(?=\b\d{1,3}\. Act \d+ of \d{4}\b)',t):
+            m=re.match(r'\d+\. Act (\d+) of (\d{4})\b',e)
+            if m: h[(int(m.group(2)),int(m.group(1)))]=e.split('Commencement :',1)[1].strip() if 'Commencement :' in e else ''
+    return HISTORY[pid]
+def printed(act,pid,where):
+    """True if the main text of Act pid already has the change made by provision `where` of an Act of 2020 or 2021."""
+    if '/' in pid: return False
+    line=history(pid).get((int(act[:4]),int(act[5:8])))
+    if line is None: return False
+    w=tuple(re.findall(r'\w+',re.sub(r' para \w+','',where)))
+    hit=lambda ps: any(covers(a,b,where) or not b and a[:len(w)]==w for a,b in ps)
+    for c in re.split(r'\d{1,2} [A-Z][a-z]+ \d{4}',line)[1:]:
+        c=c.strip(); body,_,out=c.partition('except')
+        if 'section' not in c.lower() and 'paragraph' not in c: return True
+        if out and not hit(provs(out)): return True
+        if not out and (hit(provs(body)) or where.startswith('schedule') and 'Schedule' in body): return True
+    return False
 NEWALL=collections.defaultdict(set)
 PARTNEW={}  # (Act, 'Part', number) -> sections, for Parts put in after our copy of the Act was made
 def build():
@@ -554,11 +592,17 @@ def build():
     for y in(2019,2020,2021):  # only to learn which sections a not yet printed Part holds
         for d in sorted(glob.glob(f'{ROOT}/acts-as-passed/{y}/*')):
             if 'mend' in d: Amender(d,names).run()
-    LOG.clear()
-    for y in YEARS:
+    LOG.clear(); NEWALL.clear()
+    for y in(*EARLIER,*YEARS):
         for d in sorted(glob.glob(f'{ROOT}/acts-as-passed/{y}/*')):
             a=Amender(d,names)
             for pid,e in a.run().items():
+                if y in EARLIER:
+                    if pid in SKIP: continue
+                    left=lambda rs:[dict(r,waiting=True) for r in rs if not printed(a.id,pid,r['by'])]
+                    for g in('sections','schedules','other'): e[g]=collections.OrderedDict((k,l) for k,v in e[g].items() if (l:=left(v)))
+                    e['repeals']=(left([e['repeals']]) or [None])[0] if e['repeals'] else None
+                    if not(e['sections'] or e['schedules'] or e['other'] or e['repeals']): continue
                 rec=dict(act=a.id,name=a.name,sections=sorted(e['sections'],key=order),repeals=bool(e['repeals']))
                 if e['repeals']: rec['repeal']=e['repeals']
                 if pid in a.renamed: rec['renamed_to']=a.renamed[pid]
@@ -566,7 +610,7 @@ def build():
                 rec['commencement']=sorted({r['commencement'] for g in('sections','schedules','other') for v in e[g].values() for r in v}|({e['repeals']['commencement']} if e['repeals'] else set()))
                 rec['changes']=[dict(section=k,**r) for k in rec['sections'] for r in e['sections'][k]]+[dict(schedule=k,**r) for k,v in e['schedules'].items() for r in v]+[dict(other=k,**r) for k,v in e['other'].items() for r in v]
                 res[pid].append(rec)
-            for pid,v in a.new.items(): NEWALL[pid]|=v
+            for pid,v in a.new.items(): NEWALL[pid]|=v if y in YEARS else {c['section'] for r in res.get(pid,[]) if r['act']==a.id for c in r['changes'] if 'section' in c}
     return idx,dict(sorted(res.items()))
 if __name__=='__main__':
     idx,res=build(); byid={p.id:p for v in idx.values() for p in v}

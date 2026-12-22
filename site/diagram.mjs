@@ -48,7 +48,7 @@ export function diagramCard(d, { t, pick, raw, la, esc }, id) {
     const lift = (i) => (tray && i >= tray ? 14 : 0), rows = Math.ceil(s.max / cols);
     const W = cols * (w + gap) - gap + 16, Ht = rows * (h + gap) - gap + 16 + lift(s.max - 1);
     const items = Array.from({ length: s.max }, (_, i) => `<g class="it${i < s.start ? ' in' : ''}">${draw(8 + (i % cols) * (w + gap), 8 + Math.floor(i / cols) * (h + gap) + lift(i))}</g>`).join('');
-    const frame = tray ? `<rect x="1" y="1" width="${W - 2}" height="${(tray / cols) * (h + gap) - gap + 14}" rx="8" class="tray"/>` : '';
+    const frame = tray ? `<rect x="1" y="1" width="${W - 2}" height="${(tray / cols) * (h + gap) - gap + 14}" class="tray"/>` : '';
     steps = `<svg viewBox="0 0 ${W} ${Ht}" class="items ${s.art}" aria-hidden="true">${frame}${items}</svg>
 <div class="step"><button type="button" data-by="-1"><span aria-hidden="true">−</span> ${text(s.remove)}</button><p><strong data-count>${s.start}</strong> ${text(s.label)}</p><button type="button" data-by="1" class="add"><span aria-hidden="true">+</span> ${text(s.add)}</button></div>`;
   }

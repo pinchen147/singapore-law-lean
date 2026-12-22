@@ -53,8 +53,14 @@ function localise(f) {
   return out;
 }
 
+// "Companies Act 1967, 200A" -> "Companies Act 1967, section 200A"; "Sch3:Art2A" -> "Schedule 3, Article 2A".
+const target = (cites) => cites
+  .replace(/(^|, )(?=\d)/, '$1section ')
+  .replace(/(^|, )Sch(\w*)(?::|$)(?=(\d)?)/, (m, lead, n, digit) => `${lead}Schedule${n && ` ${n}`}${m.endsWith(':') ? `, ${digit ? 'paragraph ' : ''}` : ''}`)
+  .replace(/\bArt(?=\d)/, 'Article ').replace(/\bPart(?=[\dX])/, 'Part ').replace(/(,? ?)Div(?=\d)/, (m, gap) => (gap ? `${gap}Division ` : ', Division '));
+
 export function makeSite(data) {
-  const { sample, ui, translated, assets, downloads, amendments, lean, hero, starts = {} } = data;
+  const { sample, ui, translated, assets, downloads, amendments, lean, theorems, hero, starts = {} } = data;
   const acts = [...data.acts].sort(byName);
   const findings = data.findings.map(localise).sort((a, b) => (b.wow ?? 0) - (a.wow ?? 0));
   const actById = new Map(acts.map((a) => [a.id, a]));
@@ -89,7 +95,10 @@ export function makeSite(data) {
     sections: acts.reduce((n, a) => n + (a.sections ?? 0), 0),
     refs: acts.reduce((n, a) => n + (a.refs ?? 0), 0),
     broken: acts.reduce((n, a) => n + broken(a), 0),
-    theorems: findings.reduce((n, f) => n + (f.theorems?.length ?? 0), 0),
+    theorems,
+    explained: acts.reduce((n, a) => n + (a.explained?.length ?? 0), 0),
+    outside: acts.reduce((n, a) => n + (a.outside ?? 0), 0),
+    unclear: acts.reduce((n, a) => n + (a.unclear ?? 0), 0),
   };
   const pages = [], urls = [];
 
@@ -121,7 +130,7 @@ export function makeSite(data) {
     const kindName = (k) => (ui.en[`kind.${k}`] ? t(`kind.${k}`) : en(k));
     const where = (w) => {
       const m = /^(section|article|schedule)-0*(\d+)([a-z]*)$/.exec(w);
-      return m ? t(`where.${m[1]}`, { n: m[2] + m[3].toUpperCase() }) : en(w);
+      return m ? t(`where.${m[1]}`, { n: m[2] + m[3].toUpperCase() }) : w === 'schedule' ? t('where.schedule', { n: '' }) : en(w);
     };
     const actLink = (id, name) => (actById.has(id) ? `<a href="${base}acts/${id}/"${enAttr}>${esc(name)}</a>` : en(name));
     const findingUrl = (f) => `${base}findings/${slug(f.id)}/`;
@@ -226,7 +235,11 @@ ${f.theorems?.length ? part('finding.theorems', theorems(f), 'finding.theorems.n
 </div>`;
     };
 
-    const brokenList = (list) => `<ul class="broken">${list.map((b) => `<li><p><span>${t('refs.where')} <strong>${where(b.where)}</strong></span> <span>${t('refs.points')} <span class="plate lost"${enAttr}>${esc(b.cites)}</span></span></p>${b.quote ? `<blockquote lang="en">${esc(b.quote)}</blockquote>` : ''}</li>`).join('')}</ul>`;
+    // Why a target is missing. A reason with no string of its own is shown as the data has it.
+    const reason = (r) => { const key = `reason.${slug(r)}`; return ui.en[key] ? t(key) : en(r); };
+    // One missing target. Faults are pink; targets with an explanation are not.
+    const missingList = (list, known) => `<ul class="broken">${list.map((b) => `<li><p><span>${t('refs.where')} <strong>${/^\d/.test(b.at ?? '') ? t('where.section', { n: b.at }) : where(b.where)}</strong></span> <span>${t('refs.points')} <span class="plate ${known ? 'known' : 'lost'}"${enAttr}>${esc(target(b.cites))}</span></span></p>${known ? `<p>${reason(b.reason)}</p>` : b.note ? `<p>${en(b.note.replace(/; finding [\w-]+$/, ''))}</p>` : ''}${b.quote ? `<blockquote lang="en"${known ? ' class="known-quote"' : ''}>${esc(b.quote)}</blockquote>` : ''}</li>`).join('')}</ul>`;
+    const brokenList = (list) => missingList(list, false);
 
     // ---- home ----------------------------------------------------------------------------------
     const card = (x, id) => (x?.diagram?.states ? `<div class="figure">${diagramCard(x.diagram, words, id)}${x.compare ? `<div class="nojs figure">${compareCard(x.compare, words)}</div>` : ''}</div>` : x?.chart ? chartCard(x.chart, words, id) : x?.compare ? compareCard(x.compare, words) : '');
@@ -281,14 +294,18 @@ ${findings.length > FIRST ? `<p class="js"><button type="button" id="more" class
 <template id="loading">${t('findings.loading')}</template><template id="failed">${t('findings.failed')}</template>`}
 </section>`;
 
+    const reasons = Object.entries(acts.flatMap((a) => a.explained ?? []).reduce((n, b) => ({ ...n, [b.reason]: (n[b.reason] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]);
     const worst = acts.filter(broken).sort((a, b) => broken(b) - broken(a));
     const refsHtml = `<section id="references" class="block wrap">
 <h2>${t('refs.title')}</h2><p class="lede">${t('refs.intro')}</p>
-${!acts.length ? `<p class="none">${t('refs.empty')}</p>` : !worst.length ? `<p class="none">${t('refs.clean')}</p>` : `<p class="count">${t('refs.count', { broken: num(totals.broken), total: num(totals.refs), acts: num(worst.length) })}</p>
+${!acts.length ? `<p class="none">${t('refs.empty')}</p>` : `${!worst.length ? `<p class="none">${t('refs.clean')}</p>` : `<p class="count">${t('refs.count', { broken: num(totals.broken), total: num(totals.refs), acts: num(worst.length) })}</p>
 <p>${t('refs.caution')}</p>
 <h3>${t('refs.most')}</h3>
-<ul class="rows">${worst.slice(0, 8).map((a) => `<li><details><summary><strong${enAttr}>${esc(a.name)}</strong><span class="n">${num(broken(a))}</span></summary><div class="open">${brokenList(a.broken.slice(0, 4))}<p><a href="${base}acts/${a.id}/#broken">${t('refs.more', { n: num(broken(a)) })}</a></p></div></details></li>`).join('\n')}</ul>
+<ul class="rows">${worst.map((a) => `<li><details><summary><strong${enAttr}>${esc(a.name)}</strong><span class="n">${num(broken(a))}</span></summary><div class="open">${brokenList(a.broken.slice(0, 4))}<p><a href="${base}acts/${a.id}/#broken">${t('refs.more', { n: num(broken(a)) })}</a></p></div></details></li>`).join('\n')}</ul>
 <p class="js"><a href="#acts" data-sort-acts="broken">${t('refs.all')}</a></p>`}
+${totals.explained ? `<h3>${t('refs.rest')}</h3><p>${t('refs.rest.text', { n: num(totals.explained) })}</p>
+<dl class="missing">${reasons.map(([r, n]) => `<dt>${num(n)}</dt><dd>${reason(r)}</dd>`).join('')}</dl>` : ''}
+${totals.outside || totals.unclear ? `<h3>${t('refs.skipped')}</h3><p>${t('refs.skipped.text', { outside: num(totals.outside), unclear: num(totals.unclear) })}</p>` : ''}`}
 </section>`;
 
     const COLS = ['sections', 'refs', 'broken', 'findings', 'changed'];
@@ -310,7 +327,7 @@ ${!acts.length ? `<p class="none">${t('acts.empty')}</p>` : `<div class="bar js"
     const downloadLinks = Object.entries(downloads).map(([k, href]) => `<li><a href="${href}" download>${t(`method.data.${k}`)}</a></li>`).join('');
     const methodHtml = `<section id="method" class="block wrap">
 <h2>${t('method.title')}</h2><p class="lede">${t('method.intro')}</p>
-<div class="four">${['which', 'refs', 'rules', 'open'].map((k) => `<div><h3>${t(`method.${k}`)}</h3><p>${t(`method.${k}.text`)}</p></div>`).join('')}</div>
+<div class="four">${['which', 'refs', 'rules', 'open'].map((k) => `<div><h3>${t(`method.${k}`)}</h3><p>${t(`method.${k}.text`)}</p>${k === 'refs' && totals.theorems ? `<p>${t('method.refs.separate', { n: num(totals.theorems) })}</p>` : k === 'rules' ? `<p>${t('method.score')} <a href="${REPO}/tree/main/findings">${t('method.score.link')}</a></p>` : ''}</div>`).join('')}</div>
 <ul class="rows"><li><details><summary><strong>${t('method.data')}</strong></summary><div class="open"><p>${t('method.data.text')}</p>${downloadLinks ? `<ul>${downloadLinks}</ul>` : `<p>${t('method.data.none')}</p>`}</div></details></li>
 <li><details><summary><strong>${t('method.check')}</strong></summary><div class="open"><ol><li>${t('method.check.1')}<pre tabindex="0"><code>curl -sSf https://elan.lean-lang.org/elan-init.sh | sh</code></pre></li><li>${t('method.check.2')}<pre tabindex="0"><code>git clone ${REPO}.git
 cd singapore-law-lean</code></pre></li><li>${t('method.check.3')}<pre tabindex="0"><code>./check.sh cases/*.lean</code></pre></li></ol></div></details></li></ul>
@@ -328,6 +345,9 @@ ${actsHtml}
 ${methodHtml}`,
     });
 
+    // A Lean file: its place on GitHub, then the file itself.
+    const leanFile = (name) => `<p><a href="${REPO}/blob/main/cases/${esc(name)}.lean">${t('finding.proof.file')}</a> <code>cases/${esc(name)}.lean</code></p>${lean[name] ? `<pre class="lean" lang="en" tabindex="0"><code>${leanHtml(lean[name])}</code></pre>` : ''}`;
+
     // ---- findings ------------------------------------------------------------------------------
     findings.forEach((f, i) => {
       const title = field(f, 'title'), summary = field(f, 'summary');
@@ -340,9 +360,7 @@ ${methodHtml}`,
 <header><p class="kind">${kindName(f.kind)}</p>${el('h1', title)}${plate(f)}${status(f)}</header>
 ${detail(f, `${el('p', summary, 'lede')}
 <p class="js"><button type="button" id="copy"><span>${t('finding.copy')}</span><span hidden>${t('finding.copied')}</span></button></p>`, card(slides.find((x) => x.f === f), 'chart'))}
-<section class="part" id="proof"><h2>${t('finding.proof')}</h2><div>${lean[f.lean]
-          ? `<pre class="lean" lang="en" tabindex="0"><code>${leanHtml(lean[f.lean])}</code></pre><p><a href="${REPO}/blob/main/cases/${esc(f.lean)}.lean">${t('finding.proof.file')}</a></p>`
-          : f.lean ? `<p><a href="${REPO}/blob/main/cases/${esc(f.lean)}.lean">${t('finding.proof.file')}</a></p>` : `<p>${t('finding.proof.none')}</p>`}</div></section>
+<section class="part" id="proof"><h2>${t('finding.proof')}</h2><div>${f.lean ? leanFile(f.lean) : `<p>${t('finding.proof.none')}</p>`}${slides.some((x) => x.f === f) && lean[`Hero_${f.id.replace(/-/g, '_')}`] ? `<p>${t('finding.proof.slide')}</p>${leanFile(`Hero_${f.id.replace(/-/g, '_')}`)}` : ''}</div></section>
 <nav class="steps" aria-labelledby="steps-label"><span class="vh" id="steps-label">${t('findings.title')}</span>${step(prev, 'finding.previous')}${step(next, 'finding.next')}</nav>
 </article>`,
       });
@@ -360,6 +378,7 @@ ${detail(f, `${el('p', summary, 'lede')}
 <dl class="facts">${facts.map(([k, n]) => `<div><dt>${t(`acts.${k}`)}</dt><dd>${num(n)}</dd></div>`).join('')}</dl></header>
 <section class="part"><h2>${t('act.findings')}</h2><div>${list.length ? `<ul class="links">${list.map((f) => `<li><a href="${findingUrl(f)}"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</a> <span class="kind">${kindName(f.kind)}</span></li>`).join('')}</ul>` : `<p>${t('act.findings.none')}</p>`}</div></section>
 <section class="part" id="broken"><h2>${t('act.broken')}</h2><div>${broken(a) ? `<p class="note">${t('refs.caution')}</p>${brokenList(a.broken)}` : `<p>${t('act.broken.none')}</p>`}</div></section>
+${a.explained?.length ? `<section class="part"><h2>${t('act.explained')}</h2><div>${missingList(a.explained, true)}</div></section>` : ''}
 <section class="part"><h2>${t('act.changed')}</h2><div>${!amendments ? `<p>${t('act.changed.pending')}</p>` : changed.length ? `<ul class="links">${changed.map((c) => `<li><strong${enAttr}>${esc(c.name)}</strong>${c.repeals ? ` <span>${t('act.changed.repeals')}</span>` : ''}${c.sections?.length ? `<br>${t('act.changed.sections')}: ${esc(c.sections.join(', '))}` : ''}</li>`).join('')}</ul>` : `<p>${t('act.changed.none')}</p>`}</div></section>
 ${a.lean ? `<p><a href="${REPO}/blob/main/${esc(a.lean)}">${t('act.lean')}</a></p>` : ''}
 </article>`,

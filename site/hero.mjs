@@ -33,7 +33,7 @@ if (slide('B01-01')) for (const [i, wage] of [1000, 500, 2000].entries()) {
   const points = lean(['B01_01'], '', `(List.range 41).map fun (i : Nat) => let d : Nat := i + 40
     [(d : Int), ((B01_01.visitorTax d (${wage} * d) / 1000 : Nat) : Int), B01_01.takeHome ${wage} d / 1000,
      (B01_01.takeHome ${wage} d - B01_01.takeHome ${wage} 60) / 1000, if B01_01.visitorTax d (${wage} * d) = 0 then 0 else (d : Int)]`);
-  Object.assign(slide('B01-01').chart.scenarios[i], { points, drop: [20, 21], start: 20, marks: [{ ...slide('B01-01').chart.scenarios[i].marks[0], point: 20 }] });
+  Object.assign(slide('B01-01').chart.scenarios[i], { points, drop: [20, 21], start: 20, marks: [{ ...slide('B01-01').chart.scenarios[i].marks[0], point: 21 }] });
 }
 // 4. Carbon: [tonnes, tax, tax added by the last tonne]
 const tonnes = [20000, 21000, 22000, 23000, 24000, 24500, 24900, 24990, 24998, 24999, 25000, 25001, 25010, 25100, 25500, 26000, 27000, 28000, 29000, 30000];
@@ -57,7 +57,7 @@ if (slide('B12-01')) {
   const items = ['real', 'candy'], buyers = ['child', 'adult'];
   states('B12-01', lean(['B12_01', 'Hero_B12_01'], '', `[${items.flatMap((a, i) => buyers.map((b, j) => `((${i} : Nat), (${j} : Nat), Hero_B12_01.Item.${a}, Hero_B12_01.Buyer.${b})`))}].map fun (i, j, a, b) =>
     let p := Hero_B12_01.penalty a b
-    let q := if a = .candy then B12_01.imitation2026 false else if b = .child then B12_01.realToChild false else ⟨0, 0⟩
+    let q := if a = .candy then B12_01.imitation false else if b = .child then B12_01.realToChild false else ⟨0, 0⟩
     [((10 * i + j : Nat) : Int), if 0 < p.jail then 1 else 0, p.jail, p.fine, if p.jail = q.jail ∧ p.fine = q.fine then 1 else 0]`), (r) => `${items[Math.floor(r[0] / 10)]},${buyers[r[0] % 10]}`);
 }
 if (slide('B09-01')) states('B09-01', lean(['B09_01', 'Hero_B09_01'], '', `(List.range 41).map fun (n : Nat) =>

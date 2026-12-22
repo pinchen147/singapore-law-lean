@@ -1,0 +1,392 @@
+import Law
+import Tables.GenevaConventionsAct
+import Tables.CriminalProcedureCode
+/-! Geneva Conventions Act 1973. 2020 Revised Edition. 353 cross-references, each written `where it stands | the words used | what it cites`. -/
+namespace Law.GenevaConventionsAct
+
+/-- To provisions of this Act. -/
+noncomputable def own : Tree Ref := refs% "
+Sch1 | 2 | 2
+Sch1 | 3(1) | 3(1)
+Sch1:Art6 | 10 | Sch1:Art10
+Sch1:Art6 | 15 | Sch1:Art15
+Sch1:Art6 | 23 | Sch1:Art23
+Sch1:Art6 | 28 | Sch1:Art28
+Sch1:Art6 | 31 | Sch1:Art31
+Sch1:Art6 | 36 | Sch1:Art36
+Sch1:Art6 | 37 | Sch1:Art37
+Sch1:Art6 | 52 | Sch1:Art52
+Sch1:Art14 | 12 | Sch1:Art12
+Sch1:Art17 | 16 | Sch1:Art16
+Sch1:Art22 | 19 | Sch1:Art19
+Sch1:Art26 | 24 | Sch1:Art24
+Sch1:Art27 | 40 | Sch1:Art40
+Sch1:Art28 | 24 | Sch1:Art24
+Sch1:Art28 | 26 | Sch1:Art26
+Sch1:Art28(b) | 26 | Sch1:Art26
+Sch1:Art29 | 25 | Sch1:Art25
+Sch1:Art30 | 28 | Sch1:Art28
+Sch1:Art31 | 30 | Sch1:Art30
+Sch1:Art32 | 27 | Sch1:Art27
+Sch1:Art36 | 38 | Sch1:Art38
+Sch1:Art36 | 24 | Sch1:Art24
+Sch1:Art40 | 24 | Sch1:Art24
+Sch1:Art40 | 26 | Sch1:Art26
+Sch1:Art40 | 27 | Sch1:Art27
+Sch1:Art40 | 16 | Sch1:Art16
+Sch1:Art41 | 25 | Sch1:Art25
+Sch1:Art42 | 27 | Sch1:Art27
+Sch1:Art42 | 42 | Sch1:Art42
+Sch1:Art44 | 38 | Sch1:Art38
+Sch1:Art44 | 26 | Sch1:Art26
+Sch1:Art49 | 105 | Sch3:Art105
+Sch1:Art53 | 38 | Sch1:Art38
+Sch1:Art54 | 53 | Sch1:Art53
+Sch1:Art62 | 2 | Sch1:Art2
+Sch1:Art62 | 3 | Sch1:Art3
+Sch2 | 2 | 2
+Sch2 | 3(1) | 3(1)
+Sch2:Art6 | 10 | Sch2:Art10
+Sch2:Art6 | 18 | Sch2:Art18
+Sch2:Art6 | 31 | Sch2:Art31
+Sch2:Art6 | 38 | Sch2:Art38
+Sch2:Art6 | 39 | Sch2:Art39
+Sch2:Art6 | 40 | Sch2:Art40
+Sch2:Art6 | 43 | Sch2:Art43
+Sch2:Art6 | 53 | Sch2:Art53
+Sch2:Art16 | 12 | Sch2:Art12
+Sch2:Art24 | 22 | Sch2:Art22
+Sch2:Art25 | 22 | Sch2:Art22
+Sch2:Art26 | 22 | Sch2:Art22
+Sch2:Art26 | 24 | Sch2:Art24
+Sch2:Art26 | 25 | Sch2:Art25
+Sch2:Art27 | 22 | Sch2:Art22
+Sch2:Art27 | 24 | Sch2:Art24
+Sch2:Art30 | 22 | Sch2:Art22
+Sch2:Art30 | 24 | Sch2:Art24
+Sch2:Art30 | 25 | Sch2:Art25
+Sch2:Art30 | 27 | Sch2:Art27
+Sch2:Art31 | 22 | Sch2:Art22
+Sch2:Art31 | 24 | Sch2:Art24
+Sch2:Art31 | 25 | Sch2:Art25
+Sch2:Art31 | 27 | Sch2:Art27
+Sch2:Art32 | 22 | Sch2:Art22
+Sch2:Art32 | 24 | Sch2:Art24
+Sch2:Art32 | 25 | Sch2:Art25
+Sch2:Art32 | 27 | Sch2:Art27
+Sch2:Art37 | 12 | Sch2:Art12
+Sch2:Art37 | 13 | Sch2:Art13
+Sch2:Art39 | 41 | Sch2:Art41
+Sch2:Art39 | 36 | Sch2:Art36
+Sch2:Art39 | 37 | Sch2:Art37
+Sch2:Art42 | 36 | Sch2:Art36
+Sch2:Art42 | 37 | Sch2:Art37
+Sch2:Art42 | 19 | Sch2:Art19
+Sch2:Art43 | 22 | Sch2:Art22
+Sch2:Art43 | 24 | Sch2:Art24
+Sch2:Art43 | 25 | Sch2:Art25
+Sch2:Art43 | 27 | Sch2:Art27
+Sch2:Art43(b) | 31 | Sch2:Art31
+Sch2:Art43(b) | 41 | Sch2:Art41
+Sch2:Art44 | 43 | Sch2:Art43
+Sch2:Art45 | 43 | Sch2:Art43
+Sch2:Art50 | 105 | Sch3:Art105
+Sch2:Art61 | 2 | Sch2:Art2
+Sch2:Art61 | 3 | Sch2:Art3
+Sch3 | 2 | 2
+Sch3 | 3(1) | 3(1)
+Sch3 | 4(4) | 4(4)
+Sch3:Art4(2) | 8 | Sch3:Art8
+Sch3:Art4(2) | 10 | Sch3:Art10
+Sch3:Art4(2) | 15 | Sch3:Art15
+Sch3:Art4(2) | 30 | Sch3:Art30
+Sch3:Art4(2) | 33 | Sch3:Art33
+Sch3:Art5 | 4 | Sch3:Art4
+Sch3:Art5 | 4 | Sch3:Art4
+Sch3:Art6 | 10 | Sch3:Art10
+Sch3:Art6 | 23 | Sch3:Art23
+Sch3:Art6 | 28 | Sch3:Art28
+Sch3:Art6 | 33 | Sch3:Art33
+Sch3:Art6 | 60 | Sch3:Art60
+Sch3:Art6 | 65 | Sch3:Art65
+Sch3:Art6 | 66 | Sch3:Art66
+Sch3:Art6 | 67 | Sch3:Art67
+Sch3:Art6 | 72 | Sch3:Art72
+Sch3:Art6 | 73 | Sch3:Art73
+Sch3:Art6 | 75 | Sch3:Art75
+Sch3:Art6 | 109 | Sch3:Art109
+Sch3:Art6 | 110 | Sch3:Art110
+Sch3:Art6 | 118 | Sch3:Art118
+Sch3:Art6 | 119 | Sch3:Art119
+Sch3:Art6 | 122 | Sch3:Art122
+Sch3:Art6 | 132 | Sch3:Art132
+Sch3:Art18 | 64 | Sch3:Art64
+Sch3:Art32 | 49 | Sch3:Art49
+Sch3:Art35 | 33 | Sch3:Art33
+Sch3:Art35 | 71 | Sch3:Art71
+Sch3:Art41 | 6 | Sch3:Art6
+Sch3:Art43 | 4 | Sch3:Art4
+Sch3:Art50(f) | 78 | Sch3:Art78
+Sch3:Art51 | 52 | Sch3:Art52
+Sch3:Art54 | 62 | Sch3:Art62
+Sch3:Art54 | 123 | Sch3:Art123
+Sch3:Art59 | 18 | Sch3:Art18
+Sch3:Art59 | 64 | Sch3:Art64
+Sch3:Art61 | 64 | Sch3:Art64
+Sch3:Art64(2) | 63 | Sch3:Art63
+Sch3:Art67 | 60 | Sch3:Art60
+Sch3:Art67 | 63 | Sch3:Art63
+Sch3:Art67 | 68 | Sch3:Art68
+Sch3:Art68 | 54 | Sch3:Art54
+Sch3:Art68 | 18 | Sch3:Art18
+Sch3:Art68 | 123 | Sch3:Art123
+Sch3:Art70 | 123 | Sch3:Art123
+Sch3:Art71 | 70 | Sch3:Art70
+Sch3:Art74 | 122 | Sch3:Art122
+Sch3:Art74 | 123 | Sch3:Art123
+Sch3:Art75 | 70 | Sch3:Art70
+Sch3:Art75 | 71 | Sch3:Art71
+Sch3:Art75 | 72 | Sch3:Art72
+Sch3:Art75 | 77 | Sch3:Art77
+Sch3:Art75(a) | 123 | Sch3:Art123
+Sch3:Art75(a) | 122 | Sch3:Art122
+Sch3:Art77 | 123 | Sch3:Art123
+Sch3:Art78 | 71 | Sch3:Art71
+Sch3:Art81 | 71 | Sch3:Art71
+Sch3:Art84 | 105 | Sch3:Art105
+Sch3:Art89(1) | 60 | Sch3:Art60
+Sch3:Art92 | 91 | Sch3:Art91
+Sch3:Art92 | 88 | Sch3:Art88
+Sch3:Art93 | 83 | Sch3:Art83
+Sch3:Art94 | 122 | Sch3:Art122
+Sch3:Art95 | 97 | Sch4:Art97
+Sch3:Art95 | 98 | Sch3:Art98
+Sch3:Art96 | 25 | Sch3:Art25
+Sch3:Art96 | 29 | Sch3:Art29
+Sch3:Art98 | 78 | Sch3:Art78
+Sch3:Art98 | 126 | Sch3:Art126
+Sch3:Art100 | 87 | Sch3:Art87
+Sch3:Art101 | 107 | Sch3:Art107
+Sch3:Art103 | 97 | Sch4:Art97
+Sch3:Art103 | 98 | Sch3:Art98
+Sch3:Art108 | 78 | Sch3:Art78
+Sch3:Art108 | 126 | Sch3:Art126
+Sch3:Art108 | 87 | Sch3:Art87
+Sch3:Art119 | 46 | Sch3:Art46
+Sch3:Art119 | 48 | Sch3:Art48
+Sch3:Art119 | 118 | Sch3:Art118
+Sch3:Art119 | 18 | Sch3:Art18
+Sch3:Art119 | 122 | Sch3:Art122
+Sch3:Art120 | 122 | Sch3:Art122
+Sch3:Art120 | 17 | Sch3:Art17
+Sch3:Art122 | 4 | Sch3:Art4
+Sch3:Art122 | 4 | Sch3:Art4
+Sch3:Art122 | 123 | Sch3:Art123
+Sch3:Art122 | 17 | Sch3:Art17
+Sch3:Art123 | 125 | Sch3:Art125
+Sch3:Art124 | 74 | Sch3:Art74
+Sch3:Art129 | 105 | Sch3:Art105
+Sch3:Art141 | 2 | Sch3:Art2
+Sch3:Art141 | 3 | Sch3:Art3
+Sch4 | 2 | 2
+Sch4 | 3(1) | 3(1)
+Sch4:Art4 | II | Sch4:PartII
+Sch4:Art4 | 13 | Sch4:Art13
+Sch4:Art6 | 2 | Sch4:Art2
+Sch4:Art7 | 11 | Sch1:Art11
+Sch4:Art7 | 14 | Sch4:Art14
+Sch4:Art7 | 15 | Sch4:Art15
+Sch4:Art7 | 17 | Sch4:Art17
+Sch4:Art7 | 36 | Sch4:Art36
+Sch4:Art7 | 108 | Sch4:Art108
+Sch4:Art7 | 109 | Sch4:Art109
+Sch4:Art7 | 132 | Sch4:Art132
+Sch4:Art7 | 133 | Sch4:Art133
+Sch4:Art7 | 149 | Sch4:Art149
+Sch4:Art13 | II | Sch4:PartII
+Sch4:Art18 | 19 | Sch4:Art19
+Sch4:Art21 | 18 | Sch4:Art18
+Sch4:Art25 | 140 | Sch4:Art140
+Sch4:Art30 | 143 | Sch4:Art143
+Sch4:Art37 | 27 | Sch4:Art27
+Sch4:Art37 | 41 | Sch4:Art41
+Sch4:Art39 | 40 | Sch4:Art40
+Sch4:Art39 | 30 | Sch4:Art30
+Sch4:Art40 | 30 | Sch4:Art30
+Sch4:Art41 | 42 | Sch4:Art42
+Sch4:Art41 | 43 | Sch4:Art43
+Sch4:Art41 | 39 | Sch4:Art39
+Sch4:Art41 | III | Sch4:PartIII
+Sch4:Art48 | 35 | Sch4:Art35
+Sch4:Art50 | 136 | Sch4:Art136
+Sch4:Art54 | 51 | Sch4:Art51
+Sch4:Art56 | 18 | Sch4:Art18
+Sch4:Art56 | 20 | Sch4:Art20
+Sch4:Art56 | 21 | Sch4:Art21
+Sch4:Art60 | 55 | Sch4:Art55
+Sch4:Art60 | 56 | Sch4:Art56
+Sch4:Art60 | 59 | Sch4:Art59
+Sch4:Art66 | 64 | Sch4:Art64
+Sch4:Art68 | 66 | Sch4:Art66
+Sch4:Art68 | 64 | Sch4:Art64
+Sch4:Art68 | 65 | Sch4:Art65
+Sch4:Art74 | 71 | Sch4:Art71
+Sch4:Art75 | 143 | Sch4:Art143
+Sch4:Art78 | 39 | Sch4:Art39
+Sch4:Art79 | 41 | Sch4:Art41
+Sch4:Art79 | 42 | Sch4:Art42
+Sch4:Art79 | 43 | Sch4:Art43
+Sch4:Art79 | 68 | Sch4:Art68
+Sch4:Art79 | 78 | Sch4:Art78
+Sch4:Art82 | IX | Sch4:ChapIX
+Sch4:Art87 | 102 | Sch4:Art102
+Sch4:Art91 | 140 | Sch4:Art140
+Sch4:Art93 | 107 | Sch4:Art107
+Sch4:Art93 | 112 | Sch4:Art112
+Sch4:Art95 | 40 | Sch4:Art40
+Sch4:Art95 | 51 | Sch4:Art51
+Sch4:Art97 | 98 | Sch4:Art98
+Sch4:Art97 | 98 | Sch4:Art98
+Sch4:Art98 | 27 | Sch4:Art27
+Sch4:Art104 | 107 | Sch4:Art107
+Sch4:Art106 | 140 | Sch4:Art140
+Sch4:Art110 | 136 | Sch4:Art136
+Sch4:Art110 | 140 | Sch4:Art140
+Sch4:Art111 | 106 | Sch4:Art106
+Sch4:Art111 | 107 | Sch4:Art107
+Sch4:Art111 | 108 | Sch4:Art108
+Sch4:Art111 | 113 | Sch3:Art113
+Sch4:Art111(a) | 140 | Sch4:Art140
+Sch4:Art111(a) | 136 | Sch4:Art136
+Sch4:Art112 | 140 | Sch4:Art140
+Sch4:Art119(1) | 95 | Sch4:Art95
+Sch4:Art120 | 118 | Sch4:Art118
+Sch4:Art122 | 124 | Sch4:Art124
+Sch4:Art122 | 125 | Sch4:Art125
+Sch4:Art125 | 107 | Sch4:Art107
+Sch4:Art125 | 143 | Sch4:Art143
+Sch4:Art125 | 71 | Sch4:Art71
+Sch4:Art125 | 76 | Sch3:Art76
+Sch4:Art129 | 140 | Sch4:Art140
+Sch4:Art130 | 136 | Sch4:Art136
+Sch4:Art135 | 45 | Sch4:Art45
+Sch4:Art137 | 140 | Sch4:Art140
+Sch4:Art137 | 140 | Sch4:Art140
+Sch4:Art139 | 136 | Sch4:Art136
+Sch4:Art140 | 136 | Sch4:Art136
+Sch4:Art140 | 142 | Sch4:Art142
+Sch4:Art141 | 110 | Sch4:Art110
+Sch4:Art146 | 105 | Sch4:Art105
+Sch4:Art157 | 2 | Sch4:Art2
+Sch4:Art157 | 3 | Sch4:Art3
+Sch5 | 2 | 2
+Sch5:Art2(4) | 1 | Sch5:Art2(1)
+Sch5:Art3(2) | 1 | Sch5:Art3(1)
+Sch5:Art3(3) | 2 | Sch5:Art2
+Sch5:Art3(4) | 1 | Sch5:Art3(1)
+Sch5:Art4 | 2 | Sch5:Art2
+Sch5:Art5 | 1 | Sch5:Art1
+Sch5:Art5 | 2 | Sch5:Art2
+Sch5:Art6(1) | 1 | Sch5:Art1
+Sch5:Art6(1) | 2 | Sch5:Art2
+Sch5:Art6(2) | 1 | Sch5:Art6(1)
+Sch5:Art14(4) | 1 | Sch5:Art14(1)
+Sch5:Art15(a) | 8 | Sch5:Art8
+Sch5:Art15(a) | 9 | Sch5:Art9
+Sch5:Art15(a) | 10 | Sch5:Art10
+Sch5:Art15(b) | 11 | Sch5:Art11
+Sch5:Art15(c) | 13 | Sch5:Art13
+Sch5:Art15(d) | 14 | Sch5:Art14
+Sch6 | 2 | 2
+2 | Fourth | Sch4
+2 | Third | Sch3
+2 | Fourth | Sch4
+2 | 1 | Sch6:Part1
+2 | Sixth | Sch6
+2 | 2 | Sch6:Part2
+2 | Sixth | Sch6
+2 | 3 | Sch6:Part3
+2 | Sixth | Sch6
+2 | 4 | Sch6:Part4
+2 | Sixth | Sch6
+3(1)(a) | First | Sch1
+3(1)(b) | Second | Sch2
+3(1)(c) | Third | Sch3
+3(1)(d) | Fourth | Sch4
+4(1)(b) | (2) | 4(2)
+4(2) | (1) | 4(1)
+4(3)(b) | (1) | 4(1)
+4(4) | Third | Sch3
+5(1)(a) | 3 | 3
+5(2) | (1)(d) | 5(1)(d)
+5(3) | (1) | 5(1)
+5(3) | (2) | 5(2)
+5(3) | (1)(d) | 5(1)(d)
+5(4) | (3) | 5(3)
+6(2) | (1) | 6(1)
+9(b) | (a) | 9(a)
+10A(2) | (1) | 10A(1)
+10A(2)(b)(i) | (1) | 10A(1)
+10A(2)(b)(iii) | (1) | 10A(1)
+10A(3) | (2)(a)(i) | 10A(2)(a)(i)
+10A(3) | (iii) | 10A(2)(a)(iii)
+10A(4)(b) | (2) | 10A(2)
+10A(4)(c) | (2) | 10A(2)
+11 | IV | PartIV"
+
+theorem own_checked : Checked provisions provisions own .nil :=
+  checked sorted (by decide +kernel)
+
+/-- To Criminal Procedure Code 2010. -/
+noncomputable def toCriminalProcedureCode : Tree Ref := refs% "
+6(2) | 377(2) | 377(2)"
+
+theorem toCriminalProcedureCode_checked : Checked provisions CriminalProcedureCode.provisions toCriminalProcedureCode .nil :=
+  checked CriminalProcedureCode.sorted (by decide +kernel)
+
+/-- Point to something this collection does not hold as a table. -/
+noncomputable def outside : Tree Aside := aside% "
+Sch1:Art16(h) | 122 | treaty
+Sch2:Art19(h) | 122 | treaty
+Sch3:Art33(b) | 26 | treaty
+Sch3:Art135 | II | subsidiary
+Sch4:Art18 | 38 | treaty
+Sch4:Art20 | 38 | treaty
+Sch4:Art21 | 38 | treaty
+Sch4:Art22 | 38 | treaty
+Sch4:Art140 | 123 | treaty
+Sch5 | 26 | treaty
+Sch5 | 38 | treaty
+Sch5 | 42 | treaty
+Sch5 | 44 | treaty
+Sch5 | 18 | treaty
+Sch5 | 38 | treaty
+Sch5 | 12 | treaty
+Sch5 | 44 | treaty
+3(1)(a) | 50 | treaty
+3(1)(b) | 51 | treaty
+3(1)(c) | 130 | treaty
+3(1)(d) | 147 | treaty
+3(4) | 2 | treaty
+4(4) | 79 | treaty"
+
+theorem outside_placed : Placed provisions outside := placed (by decide +kernel)
+
+/-- Not settled by the words as printed, so not looked up. -/
+noncomputable def unclear : Tree Aside := aside% "
+Sch4:Art120 | 3 | treatyNumbering
+Sch5:Art16(1) | 102 | unclearAct"
+
+theorem unclear_placed : Placed provisions unclear := placed (by decide +kernel)
+
+def counts : Counts := ⟨799, 328, 0, 23, 2⟩
+
+/-- Provisions, references looked up, of which missing, pointing outside, and unclear. -/
+theorem counted : counts = ⟨provisions.size, own.size + toCriminalProcedureCode.size, 0, outside.size, unclear.size⟩ := by
+  decide +kernel
+
+#print axioms counted
+#print axioms own_checked
+#print axioms toCriminalProcedureCode_checked
+
+end Law.GenevaConventionsAct
