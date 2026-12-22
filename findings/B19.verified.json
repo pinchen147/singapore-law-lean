@@ -1,0 +1,712 @@
+[
+ {
+  "id": "B19-01",
+  "title": "A baby born abroad can miss citizenship by descent because both parents are Singaporean",
+  "kind": "contradiction",
+  "summary": "On its words, the Constitution says a baby born abroad is not a citizen by descent if either parent is a citizen by registration and the birth country gives citizenship at birth. So a married mother who is a citizen by birth passes on citizenship if her husband is a foreigner, but not if he became Singaporean by registration. The Government can still register the child as a citizen later.",
+  "provisions": [
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-122",
+    "label": "Constitution, Art 122(1)(b)",
+    "quote": "either his father or mother is a citizen of Singapore, by birth, registration or descent"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-122",
+    "label": "Constitution, Art 122(2)(b)",
+    "quote": "he would not acquire the citizenship of the country in which he was born by reason of his birth in that country where"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-122",
+    "label": "Constitution, Art 122(2)(b)(ii)",
+    "quote": "either his father or mother is a citizen of Singapore by registration at the time of his birth"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "schedule-03",
+    "label": "Constitution, Third Schedule, para 15(1)",
+    "quote": "references to a person’s father or to his parent or to one of his parents shall, in relation to a person who is illegitimate, be construed as references to his mother"
+   }
+  ],
+  "assumptions": [
+   "Birth is on or after the 2004 amendment took effect and is registered in time.",
+   "The birth country gives citizenship to everyone born there.",
+   "The parents are married to each other, and the mother is a citizen by birth.",
+   "Discretionary registration of the child under Art 124 is a separate, later step and is not counted."
+  ],
+  "example": "Mother is a Singapore citizen by birth; the baby is born in a country that gives citizenship by birth. Case A, father is a foreigner: Art 122(1)(b) is met by the mother; neither parent is a citizen by registration, so (2)(b)(ii) does not bite; the baby is a citizen by descent. Case B, same mother, father is a citizen by registration: Art 122(1)(b) is met twice, but one parent is a citizen by registration and the baby gets the birth country's citizenship, so (2)(b) fails and the baby is not a citizen by descent. Case C, same couple as B but unmarried: the Third Schedule reads 'father' as the mother, so the bar does not bite and the baby is a citizen by descent.",
+  "innocent": "The clause was written when only fathers counted and was meant to limit what a registered citizen passes on. A court or the Registry might read it as applying only when the claim depends on the registered parent. Art 124 also lets the Government register the child once it lives in Singapore.",
+  "amended": "Searched all Constitution amendment Acts 2022 to 2025 (Acts 19, 25, 40 of 2022; 13, 26, 35 of 2023; 31 of 2024; 9 of 2025); no 2026 Act in the set names it. Act 26 of 2023 only allows the Art 122(4) oath by video link. Art 122(1) to (3) unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Read Arts 120 to 127 and the Third Schedule. The bar in Art 122(2)(b)(ii) says 'either his father or mother' and nothing limits it to the parent through whom the child claims. Corrected: the finding said 'naturalised' husband, but registration and naturalisation are separate routes (Art 120(2)) and only registration triggers the bar. Added: Third Schedule para 15(1) reads 'father' as the mother for an illegitimate child, so the same couple's baby is not barred if they are unmarried. Caveats: a court or the Registry might read the bar more narrowly, and Art 124 lets the Government register the child later.",
+  "current": "unchanged since 2021",
+  "lean": "B19_01",
+  "theorems": [
+   "foreign_husband_no_bar: a born-citizen mother with a foreign husband passes on citizenship wherever the baby is born, if the birth is registered in time",
+   "registered_husband_bars: if the married father is a citizen by registration and the birth country gives citizenship, the baby is never a citizen by descent, whoever the mother is",
+   "unmarried_no_bar: if the parents are unmarried, the born-citizen mother passes on citizenship whatever the father's status",
+   "fathers_registration_never_helps: the father becoming a citizen by registration can never help the child of a born-citizen mother",
+   "example_families: the four families compared side by side"
+  ],
+  "rechecked": "Confirmed Arts 122 to 124 and the Third Schedule, all unchanged; retitled because only citizenship by descent is lost, and put the later registration route in the summary."
+ },
+ {
+  "id": "B19-02",
+  "title": "A crime with no jail term can mean more jail for unpaid fines",
+  "kind": "penalty",
+  "summary": "If you do not pay a fine, the longest default jail term depends on the offence. For an offence that carries no imprisonment at all, it is up to 6 months. For an offence punishable with up to 12 months in jail it is capped at one third, which is 4 months. That compares default terms only: the second offender can also be jailed for the offence itself.",
+  "provisions": [
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-319",
+    "label": "Criminal Procedure Code 2010, s 319(1)(d)(ii)",
+    "quote": "if the offence is punishable with imprisonment for a term of less than 24 months, it must not exceed one third of the maximum term of imprisonment fixed for the offence"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-319",
+    "label": "Criminal Procedure Code 2010, s 319(1)(d)(iii)",
+    "quote": "if the offence is not punishable with imprisonment, it must be 6 months or less"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-319",
+    "label": "Criminal Procedure Code 2010, s 319(1)(d)(i)",
+    "quote": "if the offence is punishable with imprisonment for a term of 24 months or more, it must not exceed one half of the maximum term of imprisonment fixed for the offence"
+   }
+  ],
+  "assumptions": [
+   "The offence has no default-jail rule of its own.",
+   "Only the maximum default terms are compared, not the terms courts usually give."
+  ],
+  "example": "Offence A is fine-only: default jail up to 6 months. Offence B carries up to 6 months' jail: 6 / 3 = 2 months. Offence C carries up to 12 months: 12 / 3 = 4 months. An offence must carry more than 18 months before its default ceiling passes that of a fine-only offence (18 / 3 = 6). There is also a jump: a 23-month offence gives 7.67 months, a 24-month offence gives 12 months.",
+  "innocent": "These are ceilings. A court fixes the default term in proportion to the fine and can also collect by instalments or seizure. The person convicted of B or C can also be sent to jail for the offence itself.",
+  "amended": "Searched every 2022 to 2026 Act that names the Criminal Procedure Code 2010. Act 32 of 2024 s 4 amends s 319(1)(f), (g), (h) and adds (i) on release and payment methods. The limits in s 319(1)(d) are unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 319(1)(d) says exactly this and the division is right. The three limbs cover every offence, and no neighbouring section evens them out. It applies only where the law has no special rule for the fine, and these are ceilings on the default term only. The 2024 changes to section 319 leave paragraph (d) alone.",
+  "current": "changed since 2021, but not on this point: Act 32 of 2024 s 4 adds rules on release from prison and how to pay in s 319(1)(f) to (i). Those edits have been in force since 25 November 2024 and 30 December 2025.",
+  "lean": "B19_02",
+  "theorems": [
+   "six_months_needs_eighteen: 6 months of default jail is allowed only if the offence itself carries at least 18 months",
+   "jailable_offence_is_never_worse_below_18: for every offence carrying under 18 months, the default jail stays below 6 months, always less than for a fine-only offence",
+   "one_month_more_adds_five: in whole months the ceiling is 7 for a 23-month offence and 12 for a 24-month offence",
+   "example_ceilings: 6 months for a fine-only offence, 2 for a 6-month offence, 4 for a 12-month offence"
+  ],
+  "rechecked": "Confirmed the three limits in s 319(1)(d) and that the 2024 edits leave them alone; added to the summary that only default terms are compared. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-03",
+  "title": "Proving your money came from robbery is not enough to rebut a drug-money presumption",
+  "kind": "oddity",
+  "summary": "After a drug dealing conviction, wealth you cannot explain is presumed to come from drug dealing. The Act says that proof it came from other crime is not enough by itself to rebut that. The mirror rule for other serious crimes says that proof it came from drugs is not enough either. This is deliberate: it stops people escaping one rule by pointing to the other.",
+  "provisions": [
+   {
+    "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
+    "file": "section-006",
+    "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, s 6(8)",
+    "quote": "is not rebutted merely by adducing proof to the effect that the property or interest therein was derived from criminal conduct"
+   },
+   {
+    "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
+    "file": "section-007",
+    "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, s 7(8)",
+    "quote": "is not rebutted merely by adducing proof to the effect that the property or interest in the property (including income accruing from that property or interest) was derived from drug dealing"
+   },
+   {
+    "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
+    "file": "section-006",
+    "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, s 6(6)",
+    "quote": "is until the contrary is proved presumed to have derived benefits from drug dealing"
+   }
+  ],
+  "assumptions": [
+   "The defendant has been convicted of an offence of the matching kind and the Public Prosecutor applies for an order.",
+   "The property is out of proportion to known income.",
+   "'Merely' means something beyond proof of the other crime is needed."
+  ],
+  "example": "A drug dealer holds $100,000 and proves that every dollar came from a robbery. Under s 6(8) that proof alone does not rebut the presumption, so the $100,000 can still be assessed as drug benefits. A robber who proves that the $100,000 came only from drug dealing meets s 7(8): still presumed to be benefits of criminal conduct.",
+  "innocent": "It is deliberate. Without it, a defendant could escape each regime by pointing to the other. The word merely leaves room for more evidence, and ss 10(2) and 11(2) leave out sums already covered by an earlier order.",
+  "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 24 of 2024 s 6 only changes the heading of s 6, and s 9 adds a cross-reference in s 31(4). Sections 6(8) and 7(8) unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Both mirror provisions are real, and s 31(7) repeats them for people who have died. It is plainly deliberate: it stops a defendant escaping one regime by pointing to the other. It still surprises. Caveats: 'merely' leaves room for more evidence; and the presumption only arises if the holding is not explained to the court's satisfaction, so a court that accepts the robbery story might say it never arose, though that would leave subsection (8) with little to do.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2024 s 6 only changes the heading of s 6; s 7 is unchanged. Act 24 of 2024 has been in force since 14 November 2024.",
+  "lean": "B19_03",
+  "theorems": [
+   "crime_proof_never_enough: under either regime, however much evidence is given, if none of it shows a lawful source the whole amount stays exposed",
+   "subsection_8_makes_the_difference: without subsection (8), proof of robbery would answer the drug presumption, and the other way round",
+   "example_robbery_money: $100,000 proved to be from robbery stays fully exposed; proved lawful, nothing does"
+  ],
+  "rechecked": "Confirmed ss 6 and 7; the 2024 edit touches only a heading; the summary now says the rule is deliberate. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-04",
+  "title": "Drain cleaner in the wrong bottle can be presumed meant for hurting someone",
+  "kind": "oddity",
+  "summary": "In a prosecution for having a corrosive substance to hurt someone, the substance is presumed to be meant for causing hurt if it was in a container of an unusual kind. The accused must then prove the opposite. The offence carries up to 10 years in jail plus caning. The presumption works only once someone is prosecuted, and the offence itself needs circumstances that point to such an intention, so an ordinary household has little to fear.",
+  "provisions": [
+   {
+    "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
+    "file": "section-011",
+    "label": "Corrosive and Explosive Substances and Offensive Weapons Act 1958, s 11(2)",
+    "quote": "it shall be presumed until the contrary is proved that any substance was intended to be used for the purpose of causing hurt if"
+   },
+   {
+    "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
+    "file": "section-011",
+    "label": "Corrosive and Explosive Substances and Offensive Weapons Act 1958, s 11(2)(c)",
+    "quote": "the substance was kept in a container other than a container of a kind in which the substance is ordinarily kept for domestic purposes"
+   },
+   {
+    "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
+    "file": "section-003",
+    "label": "Corrosive and Explosive Substances and Offensive Weapons Act 1958, s 3",
+    "quote": "shall be liable on conviction to imprisonment for a term not exceeding 10 years"
+   },
+   {
+    "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
+    "file": "section-002",
+    "label": "Corrosive and Explosive Substances and Offensive Weapons Act 1958, s 2",
+    "quote": "shall be deemed to include all substances which are capable on application to the human body of causing hurt through corrosive action"
+   }
+  ],
+  "assumptions": [
+   "The cleaner is corrosive, for example sodium hydroxide, which is in the First Schedule.",
+   "A drink bottle is not a kind of container in which it is ordinarily kept at home.",
+   "The person is prosecuted under s 3."
+  ],
+  "example": "Two neighbours own the same drain cleaner. One leaves it in the shop bottle: s 11(2)(c) presumes nothing. The other pours half into an empty water bottle: s 11(2)(c) presumes it was intended to be used for causing hurt, and s 3 then carries up to 10 years, unless the contrary is proved.",
+  "innocent": "The presumption only works inside a prosecution, and prosecutors would not charge an ordinary household. An innocent explanation can rebut it. The rule was aimed at people carrying acid in disguised containers.",
+  "amended": "Searched all 2022 to 2026 Acts naming this Act. Section 11 unchanged. Act 21 of 2025 s 15 changes s 3 from mandatory caning of at least 6 strokes to liable to caning, from a date to be notified; the 10-year maximum stays.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 11(2)(c) needs only the wrong kind of container, and the three limbs are joined by 'or'. Sodium hydroxide is item 9 of the First Schedule. Title corrected: the law presumes an intention to hurt, not violence. Caveats: the presumption works only inside a prosecution under section 3 or 5, and section 3 itself needs circumstances that raise a reasonable presumption of intent; an innocent explanation rebuts it. The 2025 Act makes the caning in section 3 optional from a date to be notified.",
+  "current": "changed since 2021, but not on this point: Act 21 of 2025, s 15 makes the caning in s 3 optional instead of at least 6 strokes, and Act 3 of 2021, s 94 changes the meaning of explosive substance. Section 11 and the 10-year maximum are untouched. The 2025 change has been in force since 17 August 2026, and the 2021 Act since 1 July 2025.",
+  "lean": "B19_04",
+  "theorems": [
+   "bottle_alone_is_enough: any amount in an unusual container is presumed to be meant for causing hurt unless the contrary is proved",
+   "only_the_bottle_decides: for a normal amount kept in a normal place, the presumption arises exactly when the container is unusual",
+   "example_neighbours: a full shop bottle raises nothing; half as much in a water bottle does"
+  ],
+  "rechecked": "Confirmed ss 2, 3 and 11(2)(c) and read the 2021 and 2025 amending sections, which leave the presumption alone; the limits of the presumption are now in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-05",
+  "title": "Missing with an umbrella can mean life in jail; a bruising punch, three years",
+  "kind": "penalty",
+  "summary": "On its words, a 1958 Act punishes maliciously using, or trying to use, anything likely to cause hurt as a weapon with up to life in prison and at least 6 strokes of the cane, even if nobody is hurt. Causing simple hurt with bare hands carries up to 3 years. Prosecutors choose the charge, a court could read the Act narrowly, and women and men over 50 cannot be caned.",
+  "provisions": [
+   {
+    "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
+    "file": "section-004",
+    "label": "Corrosive and Explosive Substances and Offensive Weapons Act 1958, s 4",
+    "quote": "whether any hurt has actually been caused or not, be guilty of an offence and shall be liable on conviction to imprisonment for life and shall also be punished with caning with not less than 6 strokes"
+   },
+   {
+    "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
+    "file": "section-002",
+    "label": "Corrosive and Explosive Substances and Offensive Weapons Act 1958, s 2",
+    "quote": "includes any instrument which if used as a weapon of offence is likely to cause hurt"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-323",
+    "label": "Penal Code 1871, s 323",
+    "quote": "voluntarily causes hurt, shall be punished with imprisonment for a term which may extend to 3 years, or with fine which may extend to $5,000, or with both"
+   }
+  ],
+  "assumptions": [
+   "The umbrella, swung as a weapon, is likely to cause hurt.",
+   "The act is unlawful and malicious and is done to cause hurt.",
+   "The attacker is a man aged 50 or under, since women and older men cannot be caned (a court may add up to 12 months' jail instead).",
+   "The punch causes simple hurt only. If it causes grievous hurt, other sections allow more, such as 5 years under s 323A."
+  ],
+  "example": "Person A punches someone and bruises him: Penal Code s 323, at most 3 years or $5,000 or both. Person B swings an umbrella at someone to hurt him and misses: s 4 is met by the attempt, no hurt is needed, and the punishment is up to life imprisonment plus at least 6 strokes.",
+  "innocent": "Prosecutors choose the charge and would normally use the Penal Code. The section was written for acid and gang attacks, and a court may read offensive weapon and maliciously narrowly. Life may be read as a maximum.",
+  "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 21 of 2025 ss 15 to 17 soften the caning in ss 3, 6 and 7 but do not mention s 4, so s 4 keeps its mandatory 6 strokes. No 2025 change to Penal Code s 323 was found in that Act.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 4 covers attempts and says 'whether any hurt has actually been caused or not'. The definition of offensive weapon takes in any instrument likely to cause hurt when used as a weapon. Wording corrected: life is the maximum ('liable'), while the 6 strokes are fixed. Caveats: 'maliciously' may be read narrowly; women and men over 50 cannot be caned; prosecutors choose the charge, and the Penal Code overlaps. The 2025 Act makes caning optional in sections 3, 6 and 7 but not in section 4.",
+  "current": "changed since 2021, but not on this point: Act 21 of 2025, in force since 17 August 2026, makes caning optional in ss 3, 6 and 7 of the 1958 Act but not in s 4. Act 3 of 2021, in force since 1 July 2025, changed other definitions in s 2, not “offensive weapon”.",
+  "lean": "B19_05",
+  "theorems": [
+   "missing_makes_no_difference: under section 4 the punishment is the same whether or not anyone is hurt",
+   "miss_and_punch: any weapon attack that misses faces up to life and at least 6 strokes; any bare-hand attack that causes simple hurt faces at most 36 months",
+   "section_4_not_softened: section 4 is not among the sections whose caning the 2025 Act makes optional"
+  ],
+  "rechecked": "Confirmed ss 2 and 4 and Penal Code s 323, and that the 2025 Act skips s 4; retitled so the punch is a simple-hurt punch, since grievous hurt carries more, and put the caveats in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-06",
+  "title": "An old conviction can bar you from advising the President, not from being President",
+  "kind": "contradiction",
+  "summary": "A person sentenced to a year or more in jail is disqualified from Parliament and the presidency, but that ends 5 years after release. The same conviction bars a person from the Council of Presidential Advisers with no end date, unless pardoned. A past finding of unsound mind differs too: on the words, past and present for the President, past alone for the adviser. A presidential candidate must still satisfy a committee of his integrity and meet strict experience rules.",
+  "provisions": [
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-037e",
+    "label": "Constitution, Art 37E(a)",
+    "quote": "is or has been found or declared to be of unsound mind"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-045",
+    "label": "Constitution, Art 45(1)(a)",
+    "quote": "is and has been found or declared to be of unsound mind"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-045",
+    "label": "Constitution, Art 45(2)",
+    "quote": "may be removed by the President and shall, if not so removed, cease at the end of 5 years"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-019",
+    "label": "Constitution, Art 19(2)(d)",
+    "quote": "is not subject to any of the disqualifications specified in Article 45"
+   }
+  ],
+  "assumptions": [
+   "The conviction is one that Art 37E(c) and Art 45(1)(e) both cover, and there is no free pardon.",
+   "The person meets every other test for each office."
+  ],
+  "example": "A person is jailed for 1 year and released on 1 January 2020. For the presidency, Art 45(2) ends the disqualification 5 years later, at the start of 2025. For the Council of Presidential Advisers, Art 37E(c) has no such ending, so in 2035 he is still barred. This bar no longer stops him being President, but he may not sit on the council that advises the President.",
+  "innocent": "A President must also satisfy a committee of his integrity, good character and reputation, which an ex-offender may fail, and voters decide. Advisers are appointed, so a stricter rule may be intended.",
+  "amended": "Act 19 of 2022 rewrote the conviction rule in Arts 37E, 45, 46 and 72 in matching words and left out any 5-year end for Art 37E. No later Constitution amendment Act to 2025 touches Art 37E or 45. The mismatch remains.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Checked Arts 19, 37D, 37E, 44, 45 and 72 and the 2022 amending Act. Article 45(2) ends the disqualification 5 years after release (or after the fine), and Art 19(2)(d) borrows Art 45 whole. Article 37E has no such ending. The unsound-mind words differ too: 'is and has been' against 'is or has been'. Caveat: a presidential candidate must also satisfy a committee of his integrity, good character and reputation, so clearing this bar does not make him eligible. The 2022 Act matched the conviction wording and left the 5-year gap.",
+  "current": "changed by Act 19 of 2022, in force 27 May 2022, which rewrote the conviction rule in Arts 37E and 45 in matching words and gave Art 37E no 5-year end. The text quoted already includes it. Later Constitution amendment Acts do not touch these Articles.",
+  "lean": "B19_06",
+  "theorems": [
+   "president_bar_implies_adviser_bar: anyone barred from the presidency on these two grounds is also barred from the council",
+   "after_five_years: for every qualifying conviction without a pardon, once 5 years have passed the presidency bar is gone and the adviser bar remains",
+   "recovered_illness: a person once declared of unsound mind and now recovered is barred as adviser but not as President"
+  ],
+  "rechecked": "Confirmed Arts 19, 37D, 37E and 45 in the text as amended in 2022 and that later amendment Acts leave them alone; the integrity and experience tests are now in the summary."
+ },
+ {
+  "id": "B19-07",
+  "title": "As written, reporting a chemical weapon first is a defence even to using it",
+  "kind": "gap",
+  "summary": "Under the Chemical Weapons (Prohibition) Act, using a chemical weapon carries up to life imprisonment and a fine of up to $1 million. It is a defence that, as soon as reasonably practicable after first knowing or suspecting what it was, the accused took all reasonable steps to tell an authorised officer. Nothing in that defence says the person must then not use it. A court would almost certainly refuse it to a deliberate attacker, and murder and other charges remain.",
+  "provisions": [
+   {
+    "act": "chemical-weapons-prohibition-act",
+    "file": "section-008",
+    "label": "Chemical Weapons (Prohibition) Act 2000, s 8(3)",
+    "quote": "In proceedings for an offence under subsection (1)(a), (c), (d), (e) or (g) relating to an object, it is a defence for the accused to prove that"
+   },
+   {
+    "act": "chemical-weapons-prohibition-act",
+    "file": "section-008",
+    "label": "Chemical Weapons (Prohibition) Act 2000, s 8(3)(b)",
+    "quote": "the accused took all reasonable steps to inform an authorised officer of the accused’s knowledge or suspicion"
+   },
+   {
+    "act": "chemical-weapons-prohibition-act",
+    "file": "section-008",
+    "label": "Chemical Weapons (Prohibition) Act 2000, s 8(1)(a)",
+    "quote": "uses a chemical weapon"
+   }
+  ],
+  "assumptions": [
+   "The person finds the weapon and did not develop or produce it, because s 8(1)(b) is outside the defence.",
+   "Only this Act is considered; murder and terrorism laws still apply."
+  ],
+  "example": "On Monday a person finds a canister, realises it is a chemical weapon, and at once reports it to the police. On Tuesday, before officers arrive, he releases it on purpose. He uses a chemical weapon under s 8(1)(a), but he did inform an officer as soon as reasonably practicable after first knowing, so s 8(3)(b) as written is met.",
+  "innocent": "The defence is plainly for people who find, hold or set off such an object without meaning harm. A court would very likely refuse it to a deliberate attacker, who would also face murder and other charges.",
+  "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 19 of 2026 s 33 repeals the 2019 amending Act; Act 5 of 2024 mentions this Act only in lists of offences in the Criminal Procedure Code. No change to s 8 by 2022 to 2026 Acts was found.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 8(3) lists paragraph (a), 'uses a chemical weapon', and limb (b) asks only whether the person told an authorised officer promptly. Every police officer is an authorised officer (section 2). Nothing in sections 8 to 10 adds a duty not to use it afterwards. Caveat: a court would almost certainly refuse this reading to a deliberate attacker, and murder and terrorism charges remain. This is a drafting gap, not a real escape.",
+  "current": "unchanged since 2021",
+  "lean": "B19_07",
+  "theorems": [
+   "later_deliberate_use_covered: once a finder has reported promptly, the written defence is met for a deliberate use on any later day",
+   "defence_ignores_use: when and why the weapon was used never enters the defence",
+   "maker_has_no_defence: someone who developed or produced the weapon can never rely on it",
+   "example_monday_tuesday: reported on Monday, released on purpose on Tuesday, still within the words"
+  ],
+  "rechecked": "Confirmed s 8(1) to (4) with no amendment to s 8; the title now says 'as written' and the summary says a court would almost certainly refuse this reading."
+ },
+ {
+  "id": "B19-08",
+  "title": "Habitual company with prostitutes or the penniless can mean a court bond, then jail",
+  "kind": "oddity",
+  "summary": "A court may order a good-behaviour bond of up to 2 years because a person habitually associates with thieves, prostitutes or people with no apparent means of subsistence. No offence by that person is required, but the court must first hold an inquiry and find a bond necessary. Someone who then fails to give the bond can be jailed for up to as long as the bond would have run.",
+  "provisions": [
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-045",
+    "label": "Criminal Procedure Code 2010, s 45(b)",
+    "quote": "the person habitually associates with robbers, housebreakers, thieves, prostitutes or people who have no apparent means of subsistence"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-045",
+    "label": "Criminal Procedure Code 2010, s 45",
+    "quote": "ordered to execute a bond for his or her good behaviour for a period not exceeding 2 years"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-054",
+    "label": "Criminal Procedure Code 2010, s 54(1)",
+    "quote": "the court may commit the person to prison for a period not exceeding the period for which the security is ordered to be given"
+   }
+  ],
+  "assumptions": [
+   "The court decides after the inquiry that a bond is necessary.",
+   "The person fails to give the security by the start date."
+  ],
+  "example": "A volunteer spends every evening with homeless people who have no visible income. Section 45(b) is met by that company alone. If the court finds a bond necessary and orders one for 2 years, and the volunteer does not give it, s 54(1) allows up to 2 years in prison. Someone who visits once is not covered, because the word is habitually.",
+  "innocent": "The court may, not must, act. It holds an inquiry, must be satisfied a bond is necessary, and must set an amount the person has a fair chance of meeting (s 50). No court would treat a volunteer this way.",
+  "amended": "Searched every 2022 to 2026 Act that names the Criminal Procedure Code 2010. Section 44(1)(c)(i) loses a reference to Penal Code s 298A (Act 10 of 2025 s 48). Sections 45, 50 and 54 unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Sections 43 to 55 read in full. Section 45(b) needs no offence, and section 54(1) allows prison for as long as the bond period. Caveats: the court 'may' act, must inquire and find a bond necessary, and must set an amount the person has a fair chance of meeting; a person who gives the security is not jailed, and the court can release early (section 55). The volunteer is an illustration of the words, not a likely case.",
+  "current": "unchanged since 2021",
+  "lean": "B19_08",
+  "theorems": [
+   "company_alone_is_a_ground: habitual company with the listed people is enough by itself to start proceedings",
+   "no_offence_needed: the longest committal equals the bond period, whether or not the person has ever offended",
+   "never_above_two_years: it can never exceed 24 months",
+   "safe_if_given_or_unnecessary: it is zero if the security is given or the court finds no bond is needed",
+   "example_volunteer: a person with no offences faces up to 24 months"
+  ],
+  "rechecked": "Confirmed ss 43 to 55; ss 45 and 54 are unchanged; retitled because jail follows only a failure to give the bond."
+ },
+ {
+  "id": "B19-09",
+  "title": "A tent peg near a buried power cable looks like earthworks needing a licensed check",
+  "kind": "oddity",
+  "summary": "The Electricity Act counts driving or sinking any rod, pole or picket into the ground as earthworks, with no minimum depth or size. Doing earthworks near a low voltage cable without first having a licensed cable detection worker check is an offence, with up to a $10,000 fine, 12 months in jail, or both. The Act does not define how near counts, and a court could read these words as aimed at building work.",
+  "provisions": [
+   {
+    "act": "electricity-act",
+    "file": "section-002",
+    "label": "Electricity Act 2001, s 2, definition of earthworks, para (d)",
+    "quote": "the driving or sinking of any bar, rod, pole, picket, casing or tube into the ground"
+   },
+   {
+    "act": "electricity-act",
+    "file": "section-079",
+    "label": "Electricity Act 2001, s 79(1)",
+    "quote": "any earthworks within the vicinity of any low voltage electricity cable which belongs to or which is under the management or control of an electricity licensee unless the person has caused cable detection work to be carried out by a licensed cable detection worker"
+   },
+   {
+    "act": "electricity-act",
+    "file": "section-079",
+    "label": "Electricity Act 2001, s 79(5)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   }
+  ],
+  "assumptions": [
+   "A metal tent peg is a rod, picket or bar.",
+   "A cable owned or managed by an electricity licensee runs nearby.",
+   "No safety emergency applies under s 79(2)."
+  ],
+  "example": "A camper pushes one 20 cm peg into the grass in the vicinity of a buried low voltage cable. Paragraph (d) makes that earthworks. No licensed worker has checked, so s 79(1) is broken, up to $10,000 or 12 months or both. If the same peg goes in where no such cable is nearby, there is no offence.",
+  "innocent": "The rule targets building sites and protects against electrocution and blackouts. A court could read driving or sinking as construction work, and nobody is likely to be charged for a tent.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Electricity Act. Act 27 of 2024 s 21 changes only s 80(10) on high voltage cables, and s 7 changes another definition. The earthworks definition and s 79 were not changed.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Paragraph (d) of the definition stands alone, with no depth, size or machine requirement, while paragraph (c) next to it does require mechanical means. The section 79(2) and (3) exceptions do not help a camper. Caveats: calling a tent peg a 'rod' or 'picket' and pushing it in 'driving' is a literal reading; 'vicinity' is undefined, so a court could read it narrowly. The 2024 Act changed section 80(10) and another definition only.",
+  "current": "changed since 2021, but not on this point: Acts 43 of 2022 and 27 of 2024 change other definitions in s 2; the earthworks definition and s 79 are the same. Act 43 of 2022 has been in force since 8 December 2023; Act 27 of 2024 started in stages from 8 November 2024.",
+  "lean": "B19_09",
+  "theorems": [
+   "any_depth_by_hand: near a licensee's cable, unchecked, with no safety reason, driving in a rod breaks the section at any depth, by hand or machine",
+   "no_cable_no_offence: with no such cable nearby there is no offence",
+   "boring_needs_a_machine_but_a_rod_does_not: boring by hand falls outside paragraph (c), but pushing in a rod by hand falls inside paragraph (d)"
+  ],
+  "rechecked": "Confirmed the earthworks definition and s 79; later edits to s 2 concern other definitions; softened the title to 'looks like'. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-10",
+  "title": "The 24-stroke cap on total caning covers only sentences given at one sitting",
+  "kind": "order",
+  "summary": "When an adult is sentenced for several caning offences at the same sitting, the total cannot exceed 24 strokes, though up to 12 months' jail can replace the rest. The words cover only sentences given at the same sitting. Split the same offences across two sittings and this cap does not limit the total. A separate rule limits what is inflicted at any one time to 24, and the second court may still give less for overall fairness.",
+  "provisions": [
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-328",
+    "label": "Criminal Procedure Code 2010, s 328(1)",
+    "quote": "where an accused is sentenced at the same sitting for 2 or more offences punishable by caning"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-328",
+    "label": "Criminal Procedure Code 2010, s 328(6)",
+    "quote": "the specified limit is 24 strokes in the case of an adult and 10 strokes in the case of a juvenile"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-330",
+    "label": "Criminal Procedure Code 2010, s 330(2)",
+    "quote": "The maximum number of strokes of the cane that can be inflicted on the offender at any one time is 24 strokes for an adult"
+   }
+  ],
+  "assumptions": [
+   "Each offence by itself is given 15 strokes and the offender is an adult man under 50.",
+   "No other law sets a lower limit.",
+   "The court can lawfully give 15 strokes: the High Court, or a lower court under a special law, because s 303 limits a District Court to 12."
+  ],
+  "example": "Two offences, 15 strokes each. Same sitting: 15 + 15 = 30, cut to 24, with up to 12 months' jail in place of the 6 lost strokes. Two sittings: 15 at the first and 15 at the second, each below 24, so s 328 allows 30. Section 330(2) only limits what is inflicted at any one time.",
+  "innocent": "The second court would look at the total punishment and could give less. A person who offends again after a first sentence should not get a free pass. In the one-sitting case, jail can replace the missing strokes.",
+  "amended": "Searched every 2022 to 2026 Act that names the Criminal Procedure Code 2010. Act 5 of 2024 s 39 changes s 329 on how caning is carried out. Sections 328 and 330 unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "The words 'at the same sitting' are in section 328(1), and section 330(2) limits only what is inflicted at any one time. No other section of the Code caps the total. Caveats: much of this is intended, since a later offence should not be free; the second court may give less for overall fairness; and in the one-sitting case up to 12 months' jail can replace the lost strokes. Sentences of 15 strokes normally need the High Court, because section 303 limits a District Court to 12.",
+  "current": "changed since 2021, but not on this point: Act 5 of 2024, s 39 edits s 329 on how caning is carried out. Sections 328 and 330 are untouched. The last phase of Act 5 of 2024 started on 31 July 2026.",
+  "lean": "B19_10",
+  "theorems": [
+   "two_offences: one sitting gives the sum capped at 24; two sittings give the full sum",
+   "split_is_worse_iff: splitting costs more strokes exactly when the two sentences add up to more than 24",
+   "no_overall_limit: n sittings of 15 strokes each give 15 times n, with no ceiling in this section",
+   "example_fifteen_twice: 24 strokes in one sitting, 30 in two"
+  ],
+  "rechecked": "Confirmed ss 303, 328 and 330 with no amendment; the title now says 'cap on total caning', because s 330(2) is a second 24-stroke limit that applies whatever the sitting, and both are in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-11",
+  "title": "Confiscation orders: one dollar over $20,000 lifts maximum default jail from 2 to 5 years",
+  "kind": "cliff",
+  "summary": "A court can order a drug trafficker or other serious criminal to pay over the benefits of the crime. If the money is not paid, the maximum jail for default follows a stepped scale: 2 years for an order of $20,000, 5 years for $20,001, and 10 years for anything above $100,000. These are ceilings, and paying the money ends the term.",
+  "provisions": [
+   {
+    "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
+    "file": "section-017",
+    "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, s 17(1)(b)(i)",
+    "quote": "if the amount does not exceed $20,000"
+   },
+   {
+    "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
+    "file": "section-017",
+    "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, s 17(1)(b)(ii)",
+    "quote": "if the amount exceeds $20,000 but does not exceed $50,000 — imprisonment for a term not exceeding 5 years"
+   },
+   {
+    "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
+    "file": "section-017",
+    "label": "Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, s 17(1)(b)(iv)",
+    "quote": "if the amount exceeds $100,000 — imprisonment for a term not exceeding 10 years"
+   }
+  ],
+  "assumptions": [
+   "The whole amount is unpaid.",
+   "Maximum terms are compared."
+  ],
+  "example": "Order for $20,000, unpaid: up to 2 years. Order for $20,001, unpaid: up to 5 years. The extra $1 raises the ceiling by 3 years. The next steps are 7 years above $50,000 and 10 years above $100,000, and after that $100,001 and $100 million share the same 10-year ceiling.",
+  "innocent": "These are maximums and a judge can smooth them out. Bands are a common and simple way to write such scales. Paying ends the default term.",
+  "amended": "Searched all 2022 to 2026 Acts naming this Act, including Act 24 of 2024 and Act 21 of 2025. None amends s 17. Unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 17(1)(b) sets fixed bands with no smoothing, and the arithmetic is right. Bands are a deliberate choice and these are maximums. Paying part of the order can shorten the term under section 319. None of the 2022 to 2026 Acts naming this Act touches section 17.",
+  "current": "unchanged since 2021 for s 17 and its bands. Act 32 of 2024, s 4 edits s 319 of the Criminal Procedure Code, which s 17 borrows, on release and how to pay, not on this point. Those edits have been in force since 25 November 2024 and 30 December 2025. Act 25 of 2021 changed only procedural wording in s 17, from 1 April 2022.",
+  "lean": "B19_11",
+  "theorems": [
+   "never_falls: a bigger order never has a lower ceiling",
+   "jumps: one more dollar changes the ceiling only at $20,000 (3 years), $50,000 (2 years) and $100,000 (3 years)",
+   "flat_above_100000: every order above $100,000 has the same 10-year ceiling",
+   "example_numbers: 2 years at $20,000, 5 years at $20,001, and the same ceiling at $100,001 and $100 million"
+  ],
+  "rechecked": "Confirmed s 17(1)(b), which no later Act edits, and noted the 2024 edits to the borrowed s 319; the title now carries the figures and says 'maximum', because the old one read as an automatic three extra years. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-12",
+  "title": "An unmarried father is left off the list for bereavement damages when his child is killed",
+  "kind": "gap",
+  "summary": "When someone is wrongly killed, the Civil Law Act fixes bereavement damages at $15,000. If the person killed was a child of unmarried parents, only the mother is listed as a parent. The same Act treats that father as a parent for claims for lost support. He could get bereavement money only by a narrow side route, if the mother is dead and he had raised the child as part of another marriage.",
+  "provisions": [
+   {
+    "act": "civil-law-act",
+    "file": "section-021",
+    "label": "Civil Law Act 1909, s 21(2)(c)",
+    "quote": "the parents of the deceased or, if the deceased was illegitimate, his mother"
+   },
+   {
+    "act": "civil-law-act",
+    "file": "section-020",
+    "label": "Civil Law Act 1909, s 20(9)(b)",
+    "quote": "an illegitimate person shall be treated as the legitimate child of his mother and reputed father"
+   },
+   {
+    "act": "civil-law-act",
+    "file": "section-021",
+    "label": "Civil Law Act 1909, s 21(4)",
+    "quote": "the sum to be awarded as damages under this section shall be $15,000"
+   }
+  ],
+  "assumptions": [
+   "The child left no spouse or children.",
+   "The parents never married each other and the child was not adopted or later made legitimate.",
+   "The father did not treat the child as a child of the family in a marriage to someone else (s 21(2)(d)).",
+   "The Minister has not changed the $15,000 by order; such orders were not in the text searched."
+  ],
+  "example": "A child is killed by a careless driver. Married parents: they share $15,000, or $7,500 each. Unmarried parents who raised the child together: the mother gets $15,000 and the father $0. Yet under s 20(9)(b) the father counts as a parent for a claim for lost support. If the mother had already died, the child's brother or sister would take the $15,000, and the father still $0 unless he had raised the child in a marriage to someone else.",
+  "innocent": "Fatherhood was once hard to prove, so the law named the mother. Section 20(9) is limited to deducing relationships for s 20(8). The father may still claim funeral costs or lost support.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Civil Law Act. Act 20 of 2022 changes s 20(10) and adds rules for adopted children; Act 5 of 2024 s 40 refers to s 21 but does not amend it. Section 21(2)(c) unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Section 21(2)(c) names only the mother of an illegitimate person. Section 20(9)(b), which counts the reputed father, is limited to section 20(8) and so does not reach section 21. The Legitimacy Act helps only if the parents later marry. If the mother is already dead, a brother or sister takes the money ahead of the father. Corrected: section 21(2)(d) can let him in if the mother is dead, the child was a minor and he treated the child as a child of the family in a marriage to someone else. The father can still claim lost support and funeral costs. We could not check whether an order has changed the $15,000.",
+  "current": "changed since 2021, but not on this point: Act 20 of 2022 s 79 updates the adoption reference in s 20(10); s 21 is unchanged. Act 20 of 2022 has been in force since 15 October 2024.",
+  "lean": "B19_12",
+  "theorems": [
+   "unmarried_father_gets_nothing: the father of an illegitimate child gets $0 whenever the mother is alive, or whenever he did not raise the child in a marriage to someone else",
+   "side_route: with the mother dead, a father who raised a minor child in another marriage can take the $15,000 (shared if his spouse also has a claim)",
+   "married_parents_split: married parents of a child with no spouse or children get $7,500 each",
+   "sibling_comes_before_father: if the mother is dead and the side route is closed, a lone brother or sister takes the whole $15,000 and the father $0",
+   "example_two_couples: $7,500 each for the married couple; $15,000 and $0 for the unmarried one"
+  ],
+  "rechecked": "Corrected: s 21(2)(d) is a narrow route by which such a father can be paid, so the title, summary and proof no longer say he never is; ss 20 and 21 otherwise confirmed. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B19-13",
+  "title": "Six essential-service workers with no union cannot give a valid strike notice",
+  "kind": "gap",
+  "summary": "Workers in most essential services may strike only after 14 days' notice. The notice must be signed by at least 7 of the employer's workers who are concerned in the strike, or by 7 representatives of their union. A workplace with 6 non-union workers cannot produce a valid notice, and striking without one carries up to $2,000, 12 months' jail, or both. They can join a union, and a strike in answer to an illegal lock-out needs no notice.",
+  "provisions": [
+   {
+    "act": "criminal-law-temporary-provisions-act",
+    "file": "section-006",
+    "label": "Criminal Law (Temporary Provisions) Act 1955, s 6(5)(b)",
+    "quote": "be signed by not less than 7 workmen employed by the employer and concerned in the strike, or by 7 representatives of the trade union of which the workmen are members"
+   },
+   {
+    "act": "criminal-law-temporary-provisions-act",
+    "file": "section-006",
+    "label": "Criminal Law (Temporary Provisions) Act 1955, s 6(2)(a)",
+    "quote": "unless at least 14 days before striking he has given to his employer notice of intention to strike as provided by this section"
+   },
+   {
+    "act": "criminal-law-temporary-provisions-act",
+    "file": "section-009",
+    "label": "Criminal Law (Temporary Provisions) Act 1955, s 9(1)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "criminal-law-temporary-provisions-act",
+    "file": "section-008",
+    "label": "Criminal Law (Temporary Provisions) Act 1955, s 8",
+    "quote": "a strike declared in consequence of an illegal lock-out shall not be deemed to be illegal"
+   }
+  ],
+  "assumptions": [
+   "The employer has exactly 6 workers and none belongs to a union.",
+   "The work is an essential service in the First Schedule, such as private health services, and not water, gas or electricity, where strikes are banned outright.",
+   "The strike is not a reply to an illegal lock-out by the employer (s 8)."
+  ],
+  "example": "A private clinic has 7 staff: all 7 sign, wait 14 days, and the notice is valid. A clinic with 6 staff: at most 6 signatures, 6 is less than 7, and there is no union to supply 7 representatives. No valid notice can exist, so any strike breaks s 6(2)(a), unless it answers an illegal lock-out.",
+  "innocent": "Workers can join a union, whose representatives can sign for them. The number may simply show that a strike has real support.",
+  "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 18 of 2024 only extends the Act for 5 years; Act 26 of 2022 changes body sample rules. Section 6 unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 6(5)(b) allows only two kinds of signatures, and Form 1 has 7 numbered lines. Corrected: 'never lawfully' was too strong, because section 8 says a strike in answer to an illegal lock-out is not illegal and so needs no notice. Workers can also join a union and have 7 of its representatives sign. The rule therefore blocks an ordinary strike by a small non-union workplace, not every strike.",
+  "current": "unchanged since 2021",
+  "lean": "B19_13",
+  "theorems": [
+   "strike_possible_iff: without an illegal lock-out, a lawful strike is possible exactly when there are at least 7 workers or 7 union representatives",
+   "small_workplace_never: with 6 workers or fewer and no union, no valid notice can exist",
+   "example_six_seven: 6 workers cannot; 7 workers can; 6 workers with 7 union representatives can; 6 workers facing an illegal lock-out can"
+  ],
+  "rechecked": "Confirmed ss 6 to 9 and Form 1 with no amendment; the summary now gives the fine, the ways out and the condition that the 7 signers must be concerned in the strike."
+ },
+ {
+  "id": "B19-14",
+  "title": "A 1955 law called temporary now runs until October 2029",
+  "kind": "oddity",
+  "summary": "The Criminal Law (Temporary Provisions) Act dates from 1955 and expires unless renewed. Parliament renewed it again in 2024 for 5 years from 21 October 2024. By the end of that term the temporary law will be 74 years old, less one day.",
+  "provisions": [
+   {
+    "act": "criminal-law-temporary-provisions-act",
+    "file": "section-001",
+    "label": "Criminal Law (Temporary Provisions) Act 1955, s 1(2)",
+    "quote": "This Act continues in force for a period of 5 years beginning on 21 October 2019"
+   },
+   {
+    "act": "2024/018-criminal-law-temporary-provisions-amendment-act",
+    "file": "section-002",
+    "label": "Criminal Law (Temporary Provisions) (Amendment) Act 2024, s 2",
+    "quote": "This Act continues in force for a period of 5 years starting on 21 October 2024"
+   }
+  ],
+  "assumptions": [
+   "Commencement on 21 October 1955 is taken from the legislative history published with the Act."
+  ],
+  "example": "Start: 21 October 1955. The renewal starting 21 October 2024 lasts 5 years and ends with 20 October 2029, one day short of 74 years after the start.",
+  "innocent": "The short renewals are the point: Parliament must debate the powers again each time. The name describes the expiry clause, not how long the law has lasted.",
+  "amended": "Changed by Act 18 of 2024 s 2, which replaced s 1(2) to run 5 years from 21 October 2024. No repeal found in the 2025 or 2026 Acts.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The legislative history gives commencement as 21 October 1955, and section 2 of the 2024 Act restarts the 5 years on 21 October 2024, so the law runs to the end of 20 October 2029, one day short of 74 years. The renewals are by design, to force a debate each time. There is no rule here worth proving.",
+  "current": "changed by Act 18 of 2024, in force 21 October 2024: section 1(2) now runs for 5 years from that date.",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Confirmed the 21 October 1955 start in the legislative history and the 2024 renewal; the last day is 20 October 2029 and no later Act changes it."
+ },
+ {
+  "id": "B19-15",
+  "title": "Accused of an offence? Giving your true address abroad can be enough for arrest",
+  "kind": "oddity",
+  "summary": "For offences where police normally need a warrant, they may arrest a suspect who refuses to give a name and address. They may also arrest one who gives a residential address outside Singapore. Under this section a tourist who answers honestly can be arrested where a local who answers honestly cannot. The power is 'may', not 'must', and a 2024 change lets police release the person once the details are verified.",
+  "provisions": [
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-065",
+    "label": "Criminal Procedure Code 2010, s 65(2)",
+    "quote": "A police officer may arrest such a person who gives a residential address outside Singapore, or a name or residential address which the police officer has reason to believe is false"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-065",
+    "label": "Criminal Procedure Code 2010, s 65(1)",
+    "quote": "who commits in the view or presence of the police officer, a non-arrestable offence"
+   },
+   {
+    "act": "2024/005-criminal-procedure-miscellaneous-amendments-act",
+    "file": "section-008",
+    "label": "Criminal Procedure (Miscellaneous Amendments) Act 2024, s 8(c)",
+    "quote": "be released without being brought to a police station upon verification of his or her name, residential address and unique identification number"
+   }
+  ],
+  "assumptions": [
+   "The person is accused of, or is seen committing, a non-arrestable offence.",
+   "The tourist's only home is abroad, and no other power of arrest applies."
+  ],
+  "example": "Two people commit the same non-arrestable offence in front of an officer, and both give true names and addresses. The first lives in Singapore: s 65 gives no power to arrest. The second gives a true address abroad: s 65(2) lets the officer arrest at once.",
+  "innocent": "A summons is hard to serve abroad and a visitor can leave. The power is may, not must, and the person can be released on a bond.",
+  "amended": "Act 5 of 2024 s 8 amends s 65, adding identification numbers and allowing release without going to a station once details are verified. It leaves the words on an address outside Singapore in place. Its start date was not checked.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 65(2) makes a residential address outside Singapore a ground of arrest on its own, separate from a suspected lie. The 2024 Act (start date set by Gazette notice, not in the texts) adds identification numbers and keeps the foreign-address words. It also lets police release the person on the spot once the details are verified, which softens the effect. It applies to anyone living abroad, including Singaporeans, and the power is 'may'. Other arrest powers, such as section 64, are separate.",
+  "current": "changed since 2021, but not on this point: Act 5 of 2024, s 8 adds identification numbers to s 65 and allows release on the spot once details are verified. The words on an address outside Singapore stay. Section 8 has been in force since 31 May 2024.",
+  "lean": "B19_15",
+  "theorems": [
+   "honest_foreign_address: any answer with an address abroad allows arrest",
+   "only_the_address_decides: for a complete answer nobody doubts, arrest is allowed exactly when the home is abroad",
+   "truth_is_not_tested: whether the answer is actually true makes no difference to the power",
+   "example_tourist_and_liar: an honest tourist may be arrested; a local whose lie is not suspected may not"
+  ],
+  "rechecked": "Confirmed s 65(1) to (5) and the full text of Act 5 of 2024 s 8; the title now says the person must be accused of an offence, which the old one left out. Start dates checked on 22 December 2026."
+ }
+]

@@ -1,0 +1,694 @@
+[
+ {
+  "id": "B27-01",
+  "title": "On its words, an all-foreign limited partnership counts as \"Singapore-controlled\" for political donations",
+  "kind": "gap",
+  "summary": "The foreign interference law mainly limits donations to parties and candidates to citizens and \"Singapore entities\". A company needs a majority of citizen directors and members, and an ordinary firm needs a majority of citizen partners. A limited partnership needs only to be registered in Singapore: the definition asks nothing about who its partners are. It must still do business wholly or mainly in Singapore, and other powers in the Act could be used against a real foreign scheme.",
+  "provisions": [
+   {
+    "act": "2021/028-foreign-interference-countermeasures-act",
+    "file": "section-055",
+    "label": "Foreign Interference (Countermeasures) Act 2021, s 55(1), \"Singapore-controlled partnership\"",
+    "quote": "a firm registered under the Business Names Registration Act 2014 in Singapore, the majority of whose partners are citizens of Singapore or one or more Singapore entities; or … a limited partnership registered under the Limited Partnerships Act 2008 in Singapore"
+   },
+   {
+    "act": "2021/028-foreign-interference-countermeasures-act",
+    "file": "section-055",
+    "label": "s 55(1), \"permissible donor\"",
+    "quote": "a Singapore entity which carries on business wholly or mainly in Singapore and is not prohibited by written law or its own constitution from donating"
+   },
+   {
+    "act": "2021/028-foreign-interference-countermeasures-act",
+    "file": "section-056",
+    "label": "s 56",
+    "quote": "a politically significant person must not accept any political donation if it is offered by a person … is not a permissible donor"
+   },
+   {
+    "act": "political-donations-act",
+    "file": "section-002",
+    "label": "Political Donations Act 2000 (the law it replaced), s 2(1), \"permissible donor\"",
+    "quote": "a Singapore-controlled company that carries on business wholly or mainly in Singapore"
+   }
+  ],
+  "assumptions": [
+   "The limited partnership carries on business wholly or mainly in Singapore and nothing in its own agreement or other law bars the gift.",
+   "The recipient is a party, candidate or other person who is not a designated \"Part 4\" person (those follow a separate prohibited-donor directive).",
+   "The money is the partnership's own and not passed on for a hidden foreign donor."
+  ],
+  "example": "Three partners, none a citizen, 0 of 3 Singaporean. Registered as an ordinary firm: needs a majority of citizen partners, has 0, so not a permissible donor. Same three people registered as a limited partnership in Singapore: paragraph (b) is met by registration alone, so it is a Singapore entity and a permissible donor.",
+  "innocent": "Paragraph (b) may have been drafted on the footing that the citizenship words were meant to cover both types, or other powers in the Act (such as directives and the foreign-interference offences) may catch a real case. On the page, though, the citizenship test sits only in paragraph (a).",
+  "amended": "Searched 2022-2026 for the Act name and for \"Singapore-controlled\". Act 8 of 2023 s 46, Act 30 of 2024 s 110 and Act 19 of 2025 s 29 amend other parts of the Act; none touches the s 55 donor definitions. Unchanged. Commencement of Part 5 is by Gazette and was not checked.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The citizenship test sits only in paragraph (a), for ordinary firms. Paragraph (b) asks a limited partnership for nothing but registration, and the Limited Partnerships Act has no citizenship rule either. The older Political Donations Act did not list partnerships as donors at all, so this opening came with the 2021 Act. Other powers in the Act may still catch a real foreign scheme, and the files do not show when Part 5 started.",
+  "current": "enacted in 2021; the Act has been fully in force since 29 December 2023 and replaced the Political Donations Act. Later Acts amend other parts of it (ss 3, 25, 29, 33, 45, 51, 58, 62, 117 and others), but not ss 55 or 56.",
+  "lean": "B27_01",
+  "theorems": [
+   "limited_partnership_donor_iff: for a limited partnership, who the partners are never matters",
+   "foreign_firm_never: an ordinary firm with no citizen or Singapore entity as partner can never be a permissible donor",
+   "same_partners_opposite_answers: any number of foreign partners are barred as a firm and allowed as a limited partnership"
+  ],
+  "rechecked": "Confirmed that the citizenship test sits only in paragraph (a) and that no later Act changes ss 55 or 56; the title now says 'on its words' and the summary gives the business-in-Singapore condition. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B27-02",
+  "title": "On hiring and firing, 1% of a newspaper company's shares outvotes the other 99%",
+  "kind": "cliff",
+  "summary": "A newspaper company must issue management shares equal to at least 1% of its capital, which only approved holders may own. On appointing or dismissing directors or staff, each management share carries 200 votes. So 1% of the shares gives 200 votes against 99, about 66.9% of the total. On everything else, the shares vote equally. This is deliberate.",
+  "provisions": [
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-010",
+    "label": "Newspaper and Printing Presses Act 1974, s 10(4)",
+    "quote": "every newspaper company must issue a number of management shares as is equal to 1% or more of its issued and paid-up capital"
+   },
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-010",
+    "label": "s 10(11)",
+    "quote": "A holder of management shares is entitled either on a poll or by a show of hands to 200 votes for each management share … on any resolution relating to the appointment or dismissal of a director or any member of the staff"
+   },
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-010",
+    "label": "s 10(1)(c)",
+    "quote": "management shares must not be issued or transferred except to citizens of Singapore or corporations who or which have been granted the Minister’s written approval"
+   }
+  ],
+  "assumptions": [
+   "Each ordinary share carries one vote and shares are of equal value.",
+   "All management shares vote the same way, on a resolution about a director or staff."
+  ],
+  "example": "100 shares: 1 management, 99 ordinary. Management votes 1 x 200 = 200. Ordinary votes 99 x 1 = 99. 200 / 299 = 66.9%. Break-even: a share m of the capital wins once 200m > 1 - m, i.e. m > 1/201, about 0.498%. On any other resolution the same holder has 1 vote in 100.",
+  "innocent": "Entirely deliberate: the Act wants approved holders to control who runs a newspaper. The surprise is the arithmetic, not a mistake.",
+  "amended": "Searched 2022-2026. Act 31 of 2022 s 23 deletes s 14 only; Act 13 of 2026 and others only mention the Act. s 10 unchanged.",
+  "wow": 5,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 10(4) sets the 1% floor and s 10(11) gives 200 votes a share on hiring and firing directors and staff. Nothing else in the Act limits this. It is plainly deliberate, but the arithmetic surprises: the 1% always holds more than two-thirds of those votes.",
+  "current": "unchanged since 2021",
+  "lean": "B27_02",
+  "theorems": [
+   "management_always_wins: in every compliant newspaper company, of any size, management shares win every vote on directors and staff",
+   "always_over_two_thirds: they always hold more than two-thirds of the votes",
+   "break_even: they win exactly when they hold more than 1 share in 201",
+   "hundred_shares: 1 share against 99 gives 200 votes to 99 on staff, and 1 vote to 99 on other matters"
+  ],
+  "rechecked": "Confirmed ss 10(1), (4) and (11) and the arithmetic, with no amendment to s 10; the title now limits the claim to hiring and firing."
+ },
+ {
+  "id": "B27-03",
+  "title": "Delivering four letters for a friend looks like a crime; three looks allowed",
+  "kind": "cliff",
+  "summary": "Carrying letters is a postal monopoly. The Act excuses up to 3 letters delivered for free, which seems to cover a friend; there is no such exception for 4. Conveying a letter without a licence and outside the exceptions carries up to $10,000, 3 years' jail, or both. Ministerial orders or licences for a class of people could change this, and we could not check them.",
+  "provisions": [
+   {
+    "act": "postal-services-act",
+    "file": "section-005",
+    "label": "Postal Services Act 1999, s 5(1)(a)",
+    "quote": "letters not exceeding 3 in number sent by a person for delivery by the person to another without hire, reward or other profit"
+   },
+   {
+    "act": "postal-services-act",
+    "file": "section-033",
+    "label": "s 33(a)",
+    "quote": "conveys any letter or performs any service incidental to such conveyance without a licence granted under section 6"
+   },
+   {
+    "act": "postal-services-act",
+    "file": "section-052",
+    "label": "s 52",
+    "quote": "be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "postal-services-act",
+    "file": "section-002",
+    "label": "s 2(2)",
+    "quote": "any communication in written form on any kind of physical medium (not exceeding 500 grams in weight) to be conveyed and delivered (otherwise than electronically) to a particular addressee"
+   }
+  ],
+  "assumptions": [
+   "Four addressed letters, each 500 g or less, from one sender on one occasion.",
+   "The carrier is a friend, not the sender or either correspondent's employee, and no other exception (direct mail, consignee's letter, mailroom, messenger service), ministerial order or licence for a class of persons under s 6 applies.",
+   "The limit of 3 is read as applying to one errand.",
+   "\"For delivery by the person\" in s 5(1)(a) is read as covering an unpaid friend. If it means only the sender, the friend may not carry even one letter."
+  ],
+  "example": "You ask a friend to drop off addressed wedding cards for free. 3 cards: exception (a) applies, no offence. 4 cards: more than 3, so exception (a) does not apply; s 33(a) is met; s 52 maximum is $10,000 and 3 years. If you deliver all 4 yourself, s 5(1)(d)(ii) exempts you.",
+  "innocent": "A monopoly on letters needs a small-favour exception, and any number will be a cliff. No sensible prosecutor would charge a friend, and the Minister may widen the exceptions by order.",
+  "amended": "Searched 2022-2026. Only Act 15 of 2026 s 20 amends the Act, renaming a cited strata Act. ss 2(2), 5, 33 and 52 unchanged. Subsidiary orders under s 5(2) were not available to check.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Four letters carried by a friend are an offence on any reading: exception (a) stops at 3 and no other exception fits. The weak point is the other side. The words \"sent by a person for delivery by the person\" could mean only the sender, and then even one letter carried by a friend is not excused. Orders under s 5(2) could change the exceptions and could not be checked.",
+  "current": "changed since 2021, but not on this point: Act 15 of 2026, s 20(10) only renames a strata Act cited in s 2(1). Sections 2(2), 5, 33 and 52 are the same. That change has been in force since 1 July 2026.",
+  "lean": "B27_03",
+  "theorems": [
+   "friend_offence_iff: on the generous reading, an unpaid friend commits an offence exactly from the fourth letter on",
+   "four_is_offence_on_any_reading: four or more letters carried by a friend are an offence on either reading",
+   "strict_reading_one_letter: on the strict reading even one letter is an offence",
+   "sender_never: the sender may personally carry any number"
+  ],
+  "rechecked": "Confirmed ss 4, 5, 6, 33 and 52; the title no longer states as fact that three is lawful, because s 5(1)(a) can be read to cover only the sender, and orders and class licences are now flagged. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B27-04",
+  "title": "Repainting a monument without permission: over triple the maximum fine for defacing it",
+  "kind": "penalty",
+  "summary": "Repainting a national monument without written permission carries up to $100,000, 12 months' jail, or both for an individual. The same Act's offence of wilfully defacing or damaging it carries up to $30,000, 6 months, or both. The comparison holds only between these two offences: serious damage may also count as altering the monument, with the higher maximum, and the Vandalism Act can bring up to 3 years' jail and caning.",
+  "provisions": [
+   {
+    "act": "preservation-of-monuments-act",
+    "file": "section-015",
+    "label": "Preservation of Monuments Act 2009, s 15(1)(b)",
+    "quote": "repair, renovate, repaint or redecorate a national monument or proposed national monument or any part thereof"
+   },
+   {
+    "act": "preservation-of-monuments-act",
+    "file": "section-015",
+    "label": "s 15(4)(c)",
+    "quote": "in the case of an individual, to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "preservation-of-monuments-act",
+    "file": "section-022",
+    "label": "s 22(1)",
+    "quote": "wilfully defaces, damages or otherwise interferes with any national monument … to a fine not exceeding $30,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "vandalism-act",
+    "file": "section-003",
+    "label": "Vandalism Act 1966, s 3 (2020 edition)",
+    "quote": "a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 years, and shall also … be punished with caning"
+   }
+  ],
+  "assumptions": [
+   "Both offenders are individuals.",
+   "The vandal is charged under s 22, the section written for defacing and damaging."
+  ],
+  "example": "A touches up faded paint on a monument without permission: s 15, maximum $100,000 and 12 months. B wilfully scratches the same wall: s 22, maximum $30,000 and 6 months. Ratio of fines 100,000 / 30,000 = 3.33; ratio of jail terms 2.",
+  "innocent": "Section 15 is aimed at owners and developers who profit from unauthorised works. Serious vandalism might also be charged under s 15 as an alteration, or under s 15(1A)(e) if the monument is a site, or under the Vandalism Act, so the lower maximum need not be the last word.",
+  "amended": "No change found to the Preservation of Monuments Act. The Vandalism Act, cited for comparison, has a new s 3 under Act 21 of 2025, s 73: caning becomes up to 8 strokes with no minimum, the fine ($2,000) and jail (3 years) stay, and marking a national monument with paint is covered even if it is private property. Start date not in our files.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The figures are right, and motive makes no difference under s 15. But the comparison holds only inside this Act. If the monument is public property, a vandal can be charged under the Vandalism Act, with up to 3 years' jail and caning, though its fine is only $2,000. Serious damage might also count as altering the monument under s 15.",
+  "current": "unchanged since 2021 for the two monument offences. The Vandalism Act, cited for comparison, is changed by Act 21 of 2025, ss 72 and 73. We could not confirm a start date for ss 72 and 73; other parts of that Act started on 30 December 2025 and 17 August 2026.",
+  "lean": "B27_04",
+  "theorems": [
+   "repainting_fine_over_triple: for any offender, the top fine for unauthorised repainting is more than three times the top fine for defacing",
+   "repainting_jail_double: for an individual, the jail ceiling is exactly double",
+   "vandalism_act_longer_jail: where the Vandalism Act applies, its jail ceiling is above both"
+  ],
+  "rechecked": "Confirmed both maximums; the title now says 'without permission' and 'maximum', and the 2025 rewrite of the Vandalism Act penalty is recorded. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B27-05",
+  "title": "As written, park law forbids swatting a mosquito in the Botanic Gardens",
+  "kind": "oddity",
+  "summary": "In a national park or nature reserve you must not do anything you know may injure or kill any animal, and \"animal\" expressly includes insects. The section makes no exception for a biting mosquito, and its maximum is a $50,000 fine, 6 months' jail, or both. A conviction is very unlikely: a general rule in the Penal Code excuses harm too slight to complain of.",
+  "provisions": [
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-009",
+    "label": "Parks and Trees Act 2005, s 9(2)",
+    "quote": "any activity within any national park or nature reserve which the person knows or ought reasonably to know causes or may cause injury to, or the death of, any animal or any other organism"
+   },
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-002",
+    "label": "s 2, \"animal\"",
+    "quote": "any mammal (other than man), bird, reptile, amphibian, fish (including shellfish), insect or any other living creature, vertebrate or invertebrate"
+   },
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-009",
+    "label": "s 9(4)",
+    "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-095",
+    "label": "Penal Code 1871, s 95",
+    "quote": "if that harm is so slight that no person of ordinary sense and temper would complain of such harm"
+   }
+  ],
+  "assumptions": [
+   "Swatting is an \"activity\".",
+   "The visitor is not a park officer or other person exempted by s 9(5), and no exemption order under s 58 applies.",
+   "Whether the harm is \"slight\" under Penal Code s 95 is for a court."
+  ],
+  "example": "In the Botanic Gardens (listed in the Schedule as a national park) you slap a mosquito on your arm, knowing it will die. Insect = animal; activity known to cause death; s 9(2) forbids it; the stated maximum is $50,000 and 6 months. A court would then ask whether the harm is too slight to count under Penal Code s 95. The same slap on the pavement outside is not covered by s 9.",
+  "innocent": "Nobody would prosecute, and Penal Code s 95 would very likely answer a real charge. The wide definition protects butterflies and spiders from collectors.",
+  "amended": "Searched 2022-2026. Act 42 of 2022 s 41 amends ss 4, 42, 46 and 63 and adds new sections; Act 23 of 2023 s 22 adds s 59A. ss 2 (\"animal\") and 9 unchanged.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The ban in s 9(2) does cover the mosquito: insects are named, and unlike s 9(1) this ban has no approval exception. The reader's title went too far in calling it an offence. Penal Code s 40(2) carries the \"slight harm\" exception in s 95 into other Acts, and that would very likely prevent a conviction.",
+  "current": "changed since 2021, but not on this point: Act 42 of 2022 s 41 and Act 23 of 2023 s 22 amend or add other sections. Sections 2 (“animal”) and 9 are untouched.",
+  "lean": "B27_05",
+  "theorems": [
+   "every_creature_covered: a visitor who knowingly kills any creature but a human in the park breaks s 9(2), even with approval",
+   "outside_not_covered: the same swat outside the park is not covered",
+   "only_slight_harm_saves: for a visitor swatting a mosquito, the only way out in the model is the general slight-harm exception"
+  ],
+  "rechecked": "Confirmed ss 2, 9 and 58, the Schedule and Penal Code ss 40(2) and 95; the title now says 'as written', and the score is lowered because B29-06 makes a similar point about a different Act, the Wildlife Act."
+ },
+ {
+  "id": "B27-06",
+  "title": "Parks Act: picking a reserve's leaf can mean jail; felling giants elsewhere, only fines",
+  "kind": "penalty",
+  "summary": "Under the Parks and Trees Act, picking part of a plant in a nature reserve without approval can mean a fine of up to $50,000, up to 6 months' jail, or both. Felling a tree with a girth over one metre in a tree conservation area or on vacant land carries the same maximum fine and no jail under that Act. A tree of exactly one metre is outside that rule.",
+  "provisions": [
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-008",
+    "label": "Parks and Trees Act 2005, s 8(1)(a)",
+    "quote": "cut, collect or displace any tree or plant or any part thereof"
+   },
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-008",
+    "label": "s 8(3)",
+    "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-014",
+    "label": "s 14(1)",
+    "quote": "cut any tree with a girth exceeding one metre growing on"
+   },
+   {
+    "act": "parks-and-trees-act",
+    "file": "section-014",
+    "label": "s 14(2)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000"
+   }
+  ],
+  "assumptions": [
+   "No approval was given in either case.",
+   "The giant tree stands in a tree conservation area, which s 13(1) places outside national parks and nature reserves, or on vacant land outside them.",
+   "Only the penalties in these two sections are compared."
+  ],
+  "example": "Leaf from a reserve plant: \"any part thereof\", maximum $50,000 plus 6 months. Tree of girth 3.00 m in a conservation area, felled: maximum $50,000, 0 months. Tree of girth 1.00 m there: not \"exceeding one metre\", so s 14 does not apply; 1.01 m: it does.",
+  "innocent": "Reserves are meant to be stricter than built-up conservation areas, and s 14(3) tells the court to set the fine by the profit made. A developer who fells a tree may face other laws.",
+  "amended": "Searched 2022-2026. Acts 42 of 2022 and 23 of 2023 amend other sections; ss 8 and 14 unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The penalties are as quoted, and no other section of the Act adds jail for s 14. The two rules protect different places, though: felling the same tree inside a reserve would also risk 6 months. Reserves are meant to be stricter, and s 14(3) aims the fine at the profit made.",
+  "current": "changed since 2021, but not on this point: Act 42 of 2022 and Act 23 of 2023 amend other sections. Sections 8, 13 and 14 are untouched.",
+  "lean": "B27_06",
+  "theorems": [
+   "no_jail_for_any_tree: however large the tree, s 14 never allows jail, while picking the leaf does",
+   "fine_never_higher: the top fine for the biggest tree is never above that for the leaf",
+   "protected_iff: s 14 starts just above one metre of girth, so a tree of exactly one metre is outside it"
+  ],
+  "rechecked": "Confirmed ss 8, 13 and 14 and that ss 10 to 59 add no jail for felling; the title now names the Act, because other laws may apply, and vacant land, which s 14 also covers, was added."
+ },
+ {
+  "id": "B27-07",
+  "title": "Under the spying law, base photos from aircraft lose a protection that ground photos get",
+  "kind": "oddity",
+  "summary": "The Official Secrets Act makes it an offence to photograph a prohibited place, such as a military base, unless you prove the photo is harmless. For photos taken from outside, the prosecution must instead prove harmful intent, but that protection does not apply to photos taken from an aircraft. The maximum is $20,000 and 14 years' jail. A ground photo is not always safe: if the base is a declared protected area, any photo without permission is a separate offence, with up to $20,000, 2 years' jail, or both.",
+  "provisions": [
+   {
+    "act": "official-secrets-act",
+    "file": "section-003",
+    "label": "Official Secrets Act 1935, s 3(2)",
+    "quote": "shall, unless he proves that the thing so taken or made is not prejudicial to the safety or interests of Singapore and is not intended to be directly or indirectly useful to a foreign Power"
+   },
+   {
+    "act": "official-secrets-act",
+    "file": "section-003",
+    "label": "s 3(2), proviso",
+    "quote": "This proviso does not apply to any photograph taken from an aircraft."
+   },
+   {
+    "act": "official-secrets-act",
+    "file": "section-017",
+    "label": "s 17(1)",
+    "quote": "a fine not exceeding $20,000 and to imprisonment for a term not exceeding 14 years"
+   },
+   {
+    "act": "infrastructure-protection-act",
+    "file": "section-029",
+    "label": "Infrastructure Protection Act 2017, s 29(1), a separate offence",
+    "quote": "A person must not take any photograph of a protected area or a protected place (whether from inside, outside or above that protected area or that protected place) without the permission of the authority"
+   }
+  ],
+  "assumptions": [
+   "The base visible in the picture is a \"prohibited place\" (s 2 lists air force stations and camps).",
+   "The passenger has no permit under s 3(3).",
+   "Singapore law applies to the flight.",
+   "Only the offence in s 3(2) is compared. The purpose-based offence in s 3(1), where s 3(6) can presume a harmful purpose, and the photography ban in Infrastructure Protection Act 2017, s 29 are left out; either may catch a ground photo."
+  ],
+  "example": "Same base, same phone, same picture, looking only at s 3(2). From a rooftop outside: no offence under s 3(2) unless the prosecution proves harmful intent. From a window seat: the proviso is gone, so it is an offence unless the passenger proves the picture is harmless and not meant for a foreign power. If the base is a protected area, both photos may also breach Infrastructure Protection Act s 29.",
+  "innocent": "Aerial photographs were a real spying method when the rule was written, and a holiday snap would be easy to explain. It is a deliberate line; the surprise is that window seats fall on the wrong side.",
+  "amended": "Searched 2022-2026. Acts 14 of 2022, 4 of 2025 and 17 of 2026 change only the Schedule of organisations; others only list the Act. ss 3 and 17 unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The proviso protects pictures taken from outside a prohibited place unless harmful intent is proved, and its last sentence removes it for \"any photograph taken from an aircraft\". But the earlier text said a ground photo is normally no offence, which is wrong: Infrastructure Protection Act s 29 bans photos of a protected area from inside, outside or above without permission, whatever the intent, and s 3(6) helps the prosecution under s 3(1). The contrast holds only within s 3(2). A prosecution needs the Public Prosecutor's consent (s 14).",
+  "current": "unchanged since 2021",
+  "lean": "B27_07",
+  "theorems": [
+   "silence_decides: under s 3(2), with no evidence of intent either way, the ground photo is no offence and the aircraft photo is one",
+   "aircraft_iff: under s 3(2), from an aircraft, everything turns on whether the photographer proves the picture harmless",
+   "ground_needs_intent: under s 3(2), from the ground outside, there is no offence unless harmful intent is proved",
+   "aircraft_same_as_inside: under s 3(2), a passenger is treated exactly like someone photographing from inside the base"
+  ],
+  "rechecked": "Corrected: the s 3(2) contrast is real, but a ground photo of a protected area is banned by Infrastructure Protection Act s 29, so the title and summary now claim only the difference inside the spying law."
+ },
+ {
+  "id": "B27-08",
+  "title": "Repeatedly failing to show insurance has a higher jail maximum than having none",
+  "kind": "penalty",
+  "summary": "Driving uninsured carries up to $1,000, 3 months' jail, or both, however many times it is done. Failing to give your details and show the insurance certificate when police ask carries only a fine the first time, but up to $1,000 or 6 months' jail from the second conviction. Drivers have 5 days to produce the certificate. The uninsured driver is also normally banned from driving for 12 months, so may be worse off overall.",
+  "provisions": [
+   {
+    "act": "motor-vehicles-third-party-risks-and-compensation-act",
+    "file": "section-003",
+    "label": "Motor Vehicles (Third-Party Risks and Compensation) Act 1960, s 3(2)",
+    "quote": "a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "motor-vehicles-third-party-risks-and-compensation-act",
+    "file": "section-016",
+    "label": "s 16(2)",
+    "quote": "in the case of a second or subsequent conviction, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months"
+   },
+   {
+    "act": "motor-vehicles-third-party-risks-and-compensation-act",
+    "file": "section-016",
+    "label": "s 16(1)",
+    "quote": "give the person’s name and address and the name and address of the owner of the motor vehicle and produce his or her certificate"
+   }
+  ],
+  "assumptions": [
+   "The certificate was not produced within the 5 days allowed by s 16(3).",
+   "Only maximum jail terms are compared."
+  ],
+  "example": "Driver A, insured, fails to produce the certificate and is convicted twice: second time up to $1,000 or 6 months. Driver B, uninsured, is convicted twice: second time still up to $1,000 or 3 months or both. 6 > 3.",
+  "innocent": "The uninsured driver is also normally disqualified for 12 months under s 3(3) and can receive both fine and jail, so the overall sentence may be heavier. An insured driver has 5 days to turn up with the paper.",
+  "amended": "Section 3(3) was changed by Act 2 of 2025, s 14 and Act 18 of 2026, s 25: the 12-month disqualification runs from conviction or, if jailed, from release. Act 31 of 2022, s 22(6) amends s 9(14), Act 30 of 2024, s 114 amends s 4, and Act 26 of 2026, s 87 amends s 3A. The penalties in ss 3(2) and 16(2) are unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds",
+  "reason": "The figures are as quoted, and s 3 has no higher maximum for repeat offenders. Only the jail ceiling is upside down. An uninsured driver can get fine and jail together and is normally disqualified for 12 months, and a first paperwork offence carries no jail.",
+  "current": "changed since 2021, but not on this point: Act 2 of 2025, s 14 and Act 18 of 2026, s 25 change when the 12-month driving ban in s 3(3) starts. The fines and jail terms in ss 3(2) and 16(2) are the same. Section 14 has been in force since 1 January 2026; no start notice was found for s 25 of the 2026 Act.",
+  "lean": "B27_08",
+  "theorems": [
+   "paperwork_harsher_iff: the paperwork offence has the higher jail ceiling exactly when it is a repeat, whatever the uninsured driver's record",
+   "repeat_is_double: from the second conviction on, its jail ceiling is exactly double, with the same maximum fine"
+  ],
+  "rechecked": "Confirmed both maximums; recorded the 2025 and 2026 edits to the driving ban, which the earlier note missed, and put the ban and the 5-day grace period in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B27-09",
+  "title": "Refusing a ship inspector's question can mean jail; sailing off with them aboard, only fines",
+  "kind": "penalty",
+  "summary": "Under the maritime labour Act, a shipowner or master who takes a labour inspector to sea without consent faces a fine of up to $10,000 and no jail under that section. Refusing to answer the same inspector's lawful question can mean up to 12 months' jail, and obstructing them up to 2 years. Taking an inspector to sea on purpose might also be charged as obstruction.",
+  "provisions": [
+   {
+    "act": "merchant-shipping-maritime-labour-convention-act",
+    "file": "section-065",
+    "label": "Merchant Shipping (Maritime Labour Convention) Act 2014, s 65(1)",
+    "quote": "is taken to sea in a ship without his or her consent, the shipowner and the master shall each be guilty of an offence and shall each be liable on conviction to a fine not exceeding $10,000"
+   },
+   {
+    "act": "merchant-shipping-maritime-labour-convention-act",
+    "file": "section-064",
+    "label": "s 64(b)",
+    "quote": "refuses to answer any question lawfully put to the person"
+   },
+   {
+    "act": "merchant-shipping-maritime-labour-convention-act",
+    "file": "section-064",
+    "label": "s 64",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "merchant-shipping-maritime-labour-convention-act",
+    "file": "section-063",
+    "label": "s 63",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Charges are brought only under the section written for each act."
+  ],
+  "example": "Master refuses to answer: up to $5,000 and 12 months. Master sails with the inspector still aboard: up to $10,000, 0 months, plus the cost of the inspector's return.",
+  "innocent": "Section 65 also catches owners who did not know, which may be why it has no jail. A deliberate abduction could be charged as obstruction under s 63 or under the general criminal law.",
+  "amended": "Searched 2022-2026 for the Act name: no hits. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The figures are as quoted, and s 65 has no jail. But taking an inspector to sea on purpose could also be charged as obstruction under s 63, with up to 2 years. Section 65 also catches owners who knew nothing, and its fine is double, so the fine-only maximum has a sensible reason.",
+  "current": "unchanged since 2021",
+  "lean": "B27_09",
+  "theorems": [
+   "only_taking_to_sea_has_no_jail: of obstructing, refusing to answer and taking to sea, only taking to sea has no jail",
+   "fine_and_jail_disagree: among these three offences, a higher maximum fine always comes with a lower maximum jail term"
+  ],
+  "rechecked": "Confirmed ss 63 to 65 and no later change; the penalties are now given as maximums, and the possible obstruction charge for a deliberate taking to sea is in the summary."
+ },
+ {
+  "id": "B27-10",
+  "title": "Selling a newspaper to a foreigner needs the Minister's approval, read literally",
+  "kind": "oddity",
+  "summary": "Nobody may receive, for the purposes of a newspaper, any funds from a foreign source without the Minister's prior approval. A foreign source includes any non-citizen, even one living in Singapore, and funds means money. Read literally that covers a tourist paying for a copy, with up to $50,000 and 3 years' jail.",
+  "provisions": [
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-019",
+    "label": "Newspaper and Printing Presses Act 1974, s 19(1)",
+    "quote": "receive on behalf or for the purposes of any newspaper to which this Part applies any funds from a foreign source without the Minister’s prior approval"
+   },
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-019",
+    "label": "s 19(5)(c)",
+    "quote": "any person who is not a citizen of Singapore whether or not the person is resident in Singapore"
+   },
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-019",
+    "label": "s 19(5)",
+    "quote": "money, securities, movable or immovable property or other valuable consideration"
+   },
+   {
+    "act": "newspaper-and-printing-presses-act",
+    "file": "section-019",
+    "label": "s 19(7)",
+    "quote": "a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The paper appears at least weekly and is not exempted (s 7(1)).",
+   "The price of a copy is received \"for the purposes of\" the newspaper.",
+   "The Minister has not given a standing approval."
+  ],
+  "example": "The company sells one copy for $1 to a citizen: not a foreign source, no rule. It sells the next copy for $1 to a permanent resident: money, from a non-citizen, for the paper; prior approval needed under s 19(1). There is no minimum sum.",
+  "innocent": "The section targets hidden foreign funding. s 19(2) lets the Minister approve genuine commercial money, and a general approval for sales and advertising may exist. A court could read \"funds\" more narrowly than a purchase price.",
+  "amended": "Searched 2022-2026. Act 31 of 2022 s 23 deletes s 14 only; the rest only mention the Act. s 19 unchanged.",
+  "wow": 1,
+  "confidence": 2,
+  "verdict": "killed",
+  "reason": "Killed: it depends on treating the price of a copy as funds received 'for the purposes of' the newspaper. Section 19 speaks of a 'donor', of returning money to its 'sender' and of approval before receipt, and its heading is about funding a newspaper. The better reading is outside funding, not a sale to a reader, so the claim would not survive a government lawyer's answer.",
+  "current": "unchanged since 2021",
+  "lean": "B27_10",
+  "theorems": [
+   "no_minimum: any sum from a non-citizen received for the newspaper without approval is caught, wherever they live",
+   "citizen_never: money from a citizen buyer is never caught under this limb",
+   "turns_on_purpose: a one-dollar sale to a non-citizen is a breach exactly when the price counts as received for the newspaper"
+  ],
+  "rechecked": "Killed after re-reading all of s 19: the words 'donor' and 'sender' point to outside funding, not to the price of a copy."
+ },
+ {
+  "id": "B27-11",
+  "title": "A 1933 law shuts Christians out of the Ngee Ann Kongsi, even Teochew MPs",
+  "kind": "oddity",
+  "summary": "A 1933 Ordinance, still in force and amended in 2007, makes every applicant to join the Kongsi, a Teochew temple and charity body, sign a form saying they are \"a non-Christian\". Elected committee members must profess a Teochew religion \"other than the Christian religion\". Every Chinese Member of Parliament who is Teochew gets an automatic committee seat, but only if eligible for membership. A Christian MP could not truthfully sign the form.",
+  "provisions": [
+   {
+    "act": "ngee-ann-kongsi-incorporation-ordinance",
+    "file": "schedule-01",
+    "label": "Ngee Ann Kongsi (Incorporation) Ordinance 1933, First Schedule",
+    "quote": "being a non-Christian and a member of the Teochew Community of Singapore"
+   },
+   {
+    "act": "ngee-ann-kongsi-incorporation-ordinance",
+    "file": "section-003",
+    "label": "s 3(2)(b)",
+    "quote": "he fills up and signs a declaration in the form set forth in the First Schedule"
+   },
+   {
+    "act": "ngee-ann-kongsi-incorporation-ordinance",
+    "file": "section-007",
+    "label": "s 7(2)",
+    "quote": "if he is eligible for membership of the Corporation, whether or not he is a member of the Corporation: … every Chinese Member of Parliament who is a Teochew"
+   },
+   {
+    "act": "ngee-ann-kongsi-incorporation-ordinance",
+    "file": "section-007",
+    "label": "s 7(11)(a)",
+    "quote": "is a person professing the religions (other than the Christian religion) professed by members"
+   }
+  ],
+  "assumptions": [
+   "Being \"eligible for membership\" includes being able truthfully to sign the First Schedule declaration, which s 3(2)(b) requires.",
+   "Both people meet the age, residence and district rules in s 3(2)(a)."
+  ],
+  "example": "Two Teochew MPs aged 40, both resident for 2 years and from one of the Eight Districts. The Buddhist can sign \"being a non-Christian\", so is eligible and sits automatically under s 7(2)(a). The Christian cannot truthfully sign, so fails s 3(2)(b), is not eligible, and has no seat.",
+  "innocent": "The Kongsi exists to maintain a temple and its rites (s 6), and religious bodies commonly restrict who runs them.",
+  "amended": "Searched 2022-2026 for \"Ngee Ann Kongsi\": no hits. Unchanged since Act 37 of 2007.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 3(2)(b) makes signing the First Schedule form a condition of eligibility, and the form says \"being a non-Christian\". Section 7(2) gives a Teochew MP a seat only if eligible for membership. It assumes the form must be signed truthfully; the Ordinance does not say so in terms. The body runs a temple, so a religious test is not strange in itself.",
+  "current": "unchanged since 2021",
+  "lean": "B27_11",
+  "theorems": [
+   "christian_excluded: no Christian qualifies for membership, an automatic seat or election, whatever else is true of them",
+   "same_mp_different_faith: of two Teochew MPs alike except in faith, one sits and the other cannot",
+   "no_religion_joins_but_not_elected: a person with no religion can join, and can sit as an MP, but can never be elected to the committee"
+  ],
+  "rechecked": "Confirmed ss 3, 6 and 7 and the First Schedule, with no Act of 2022 to 2026 naming the Kongsi; the summary now says what the body does and that the bar on MPs works through the membership form."
+ },
+ {
+  "id": "B27-12",
+  "title": "A Singapore ordinance still lists an East India Company lease running to 2826",
+  "kind": "oddity",
+  "summary": "The Portuguese Missions Ordinance of 1910 still lists land held on 999-year leases granted by the East India Company. One dated 25 January 1827 was let at $20 a year for the whole term. The Ordinance lets the owner sell, so the lease itself may no longer exist.",
+  "provisions": [
+   {
+    "act": "portuguese-missions-ordinance",
+    "file": "schedule-01",
+    "label": "Portuguese Missions Ordinance, First Schedule",
+    "quote": "an indenture of lease No. 205 dated 25 January 1827 and made between the United Company of Merchants of England trading to the East Indies of the one part"
+   },
+   {
+    "act": "portuguese-missions-ordinance",
+    "file": "schedule-01",
+    "label": "First Schedule",
+    "quote": "for the term of 999 years from the date thereof at the annual rent of $20"
+   }
+  ],
+  "assumptions": [
+   "The term runs from the date of the lease, as the Schedule says.",
+   "The lease has not been surrendered, acquired or replaced; land records were not checked."
+  ],
+  "example": "1827 + 999 = 2826. Total rent over the term at $20 a year: 999 x $20 = $19,980.",
+  "innocent": "Long leases were normal then and this is only a description of land being transferred. The land may since have been sold, acquired or retitled.",
+  "amended": "Searched 2022-2026 for \"Portuguese Mission\": no hits. Unchanged.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The First Schedule describes the lease in these words, and 1827 plus 999 is 2826. Section 3 vested the land for the rest of that term. This is a description from 1910, and the Ordinance lets the owner sell, so nothing here shows the lease still exists. There is only a sum to check, so no proof was written.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Confirmed the First Schedule and the sum 1827 + 999 = 2826; the title now says the ordinance lists the lease, because nothing shows the lease still exists."
+ },
+ {
+  "id": "B27-13",
+  "title": "The postal grants rule points to the secrecy rule by mistake",
+  "kind": "reference",
+  "summary": "Section 45(8) says money for grants \"under subsection (6)\" comes from the Consolidated Fund. Subsection (6) is about keeping directions secret and gives no grants. The grants are in subsection (7).",
+  "provisions": [
+   {
+    "act": "postal-services-act",
+    "file": "section-045",
+    "label": "Postal Services Act 1999, s 45(8)",
+    "quote": "Any sums required by the Minister for making grants under subsection (6) must be paid out of the Consolidated Fund."
+   },
+   {
+    "act": "postal-services-act",
+    "file": "section-045",
+    "label": "s 45(6)",
+    "quote": "must not disclose any directions given to that person"
+   },
+   {
+    "act": "postal-services-act",
+    "file": "section-045",
+    "label": "s 45(7)",
+    "quote": "The Minister may make grants to postal licensees for defraying or contributing towards any losses"
+   },
+   {
+    "act": "2021/010-postal-services-amendment-act",
+    "file": "section-017",
+    "label": "Postal Services (Amendment) Act 2021, s 17",
+    "quote": "by inserting, immediately after subsection (4), the following subsection"
+   }
+  ],
+  "assumptions": [
+   "The cross-reference is read as printed."
+  ],
+  "example": "A licensee loses $1 million obeying a direction. The Minister makes a grant under s 45(7). s 45(8) funds only grants under s 45(6); there are none, so as printed it funds nothing.",
+  "innocent": "A plain numbering slip left when a subsection was inserted in 2021. Any court would read (6) as (7).",
+  "amended": "Searched 2022-2026. Act 15 of 2026 s 20(10) amends ss 2, 16 and 23A only. s 45 unchanged.",
+  "wow": 1,
+  "confidence": 5,
+  "verdict": "killed",
+  "reason": "Killed as dull, not as wrong. Section 45(8) does cite (6) instead of (7), because Act 10 of 2021 inserted a subsection and the number was not moved. But any court would read it as (7), nobody is affected, and it is a numbering slip that an ordinary reader would not care about.",
+  "current": "unchanged since 2021",
+  "lean": "B27_13",
+  "theorems": [
+   "cites_secrecy_not_grants: subsection (6) is the secrecy rule, and grants appear only in (7)",
+   "insertion_broke_it: the number was right until the 2021 insertion moved every later subsection down by one"
+  ],
+  "rechecked": "Killed as dull: the wrong number is real and unedited, but it is a harmless renumbering slip."
+ },
+ {
+  "id": "B27-14",
+  "title": "Until May 2026, selling poison to a child was punished less than mislabelling it",
+  "kind": "penalty",
+  "summary": "Until 1 May 2026, selling poison to a person under 18 had its own penalty in the Poisons Act: up to $1,000, 6 months' jail, or both. Keeping poison in a badly labelled bottle fell under the general penalty of up to $10,000, 2 years, or both. Both can now bring up to $50,000, 5 years, or both. The old general penalty might also have been used for a child sale.",
+  "provisions": [
+   {
+    "act": "poisons-act",
+    "file": "section-019",
+    "label": "Poisons Act 1938, s 19(2), before 1 May 2026",
+    "quote": "a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "poisons-act",
+    "file": "section-016",
+    "label": "Poisons Act 1938, s 16(1), before 1 May 2026",
+    "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "poisons-act",
+    "file": "section-009",
+    "label": "Poisons Act 1938, s 9(1)(b)",
+    "quote": "distinctly labelled with the name of the substance contained therein"
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-027",
+    "label": "Act 9 of 2026, s 27",
+    "quote": "replace “a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months” with “a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years”"
+   }
+  ],
+  "assumptions": [
+   "The child sale is charged under s 19(2), its own section, and not under s 16(1).",
+   "The seller holds a licence to sell poisons."
+  ],
+  "example": "Before: unlabelled bottle at home, up to $10,000 and 2 years; sale to a 10-year-old, up to $1,000 and 6 months. Fine ratio 10 to 1, jail ratio 4 to 1. Since 1 May 2026: both up to $50,000 and 5 years.",
+  "innocent": "Section 19 was a separate later rule with its own small penalty, and Parliament has now levelled the two.",
+  "amended": "Changed by Act 9 of 2026: s 26 (s 16(1)) and s 27 (s 19(2)) raise both to $50,000 and 5 years, from a date the Minister appoints; that date was not found in the files.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The old and new figures are right, and the 2026 Act does level them. But s 16(1) punishes a breach of \"any of the provisions of this Act\", so a child sale might also have been charged there. The lighter maximum applies if the section's own penalty is used, which is the natural reading. The 2026 changes started on 1 May 2026, so this is told as history.",
+  "current": "changed: Act 9 of 2026, ss 26 and 27, in force since 1 May 2026, raised both maximums to $50,000 and 5 years, which removed the gap.",
+  "lean": "B27_14",
+  "theorems": [
+   "before_ratios: the label offence had 10 times the fine and 4 times the jail of selling poison to a child",
+   "after_level: since 1 May 2026 both have the same maximum",
+   "child_sale_increase: the 2026 Act multiplied the child-sale fine by 50 and its jail by 10"
+  ],
+  "rechecked": "Confirmed ss 9, 16 and 19 and Act 9 of 2026; corrected the title and summary, which treated the old penalties as history although the 2026 Act has no known start date. Start dates checked on 22 December 2026."
+ }
+]

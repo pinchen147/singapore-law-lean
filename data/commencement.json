@@ -1,4 +1,116 @@
 {
+ "2019/015-criminal-law-reform-act": {
+  "status": "in force",
+  "date": "2020-01-01",
+  "sections": "Main date. s 139 (new Penal Code s 424B, R1-06): 2023-07-28",
+  "source": "https://sso.agc.gov.sg/Acts-Supp/15-2019/",
+  "source_kind": "search snippet",
+  "checked": "2026-12-22",
+  "findings": [
+   "R1-06"
+  ]
+ },
+ "2019/031-maintenance-of-religious-harmony-amendment-act": {
+  "status": "in force",
+  "date": "2022-11-01",
+  "sections": "New Part and s 17F, and the change to Penal Code s 298",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-maintenance-of-religious-harmony-amendment-act-2019-and-section-3-of-the-criminal-law-miscellaneous-amendments-act-2021/",
+  "source_kind": "official",
+  "checked": "2026-12-22",
+  "findings": [
+   "B30-02"
+  ]
+ },
+ "2020/012-building-control-amendment-act": {
+  "status": "in force",
+  "date": "2025-10-01",
+  "sections": "ss 21, 45(b), 48, 49: 2025-10-01. ss 9 to 11, 22 to 26, 37 to 41 and others: 2022-01-01. ss 2(h), (j), 36, 42, 45(c): 2022-12-09. ss 4 to 8, 27 to 35 and others: 2024-06-15",
+  "source": "https://sso.agc.gov.sg/Acts-Supp/12-2020/",
+  "source_kind": "search snippet",
+  "checked": "2026-12-22",
+  "findings": [
+   "B13-07",
+   "B23-03"
+  ]
+ },
+ "2020/040-personal-data-protection-amendment-act": {
+  "status": "partly in force",
+  "date": "2021-02-01",
+  "sections": "s 14 (data portability, R1-04) has no start notice that we found; 2026 guides say it is still waiting",
+  "source": "https://sso.agc.gov.sg/Acts-Supp/40-2020/",
+  "source_kind": "search snippet",
+  "checked": "2026-12-22",
+  "findings": [
+   "R1-04"
+  ],
+  "waiting": [
+   "section-014"
+  ]
+ },
+ "2021/001-payment-services-amendment-act": {
+  "status": "in force",
+  "date": "2024-04-04",
+  "sections": "s 94 changes (R1-08)",
+  "source": "https://www.mas.gov.sg/regulation/notifications/expanded-scope-of-the-payment-services-act-2019",
+  "source_kind": "official",
+  "checked": "2026-12-22",
+  "findings": []
+ },
+ "2021/003-guns-explosives-and-weapons-control-act": {
+  "status": "in force",
+  "date": "2025-07-01",
+  "sections": "Main date. Repeals the Arms and Explosives Act 1913 and amends the Arms Offences Act 1973",
+  "source": "https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-guns-explosives-and-weapons-control-act/",
+  "source_kind": "official",
+  "checked": "2026-12-22",
+  "findings": [
+   "B18-01",
+   "B24-11",
+   "B29-10"
+  ]
+ },
+ "2021/019-child-development-co-savings-amendment-act": {
+  "status": "in force",
+  "date": "2022-05-29",
+  "sections": "s 39(2) and s 2(2), definitions of stillborn child (B14-02)",
+  "source": "https://www.allenandgledhill.com/sg/publication/articles/21955/child-development-co-savings-act-2021-amended-to-implement-family-friendly-policies-at-the-workplace",
+  "source_kind": "law firm",
+  "checked": "2026-12-22",
+  "findings": []
+ },
+ "2021/025-courts-civil-and-criminal-justice-reform-act": {
+  "status": "in force",
+  "date": "2022-04-01",
+  "sections": "Main date (S 250/2022), including s 54 (B22-08), which is within the listed range ss 30 to 56(1). ss 56(2), 69(b): 2022-10-01. ss 3(2), 29, 96, 132 and others: 2024-10-15",
+  "source": "https://sso.agc.gov.sg/Acts-Supp/25-2021/",
+  "source_kind": "search snippet",
+  "checked": "2026-12-22",
+  "findings": [
+   "B22-08"
+  ]
+ },
+ "2021/028-foreign-interference-countermeasures-act": {
+  "status": "in force",
+  "date": "2023-12-29",
+  "sections": "Fully in force. First part: 2022-07-07",
+  "source": "https://www.malaymail.com/news/singapore/2023/12/12/singapores-anti-foreign-interference-law-to-come-into-full-force-on-dec-29-after-provisions-on-local-proxies-take-effect/107111",
+  "source_kind": "press, quoting MHA",
+  "checked": "2026-12-22",
+  "findings": [
+   "B27-01"
+  ]
+ },
+ "2021/039-central-provident-fund-amendment-act": {
+  "status": "in force",
+  "date": "2022-04-01",
+  "sections": "In stages (S 1012/2021, S 118/2022); which notice covers each section was not confirmed",
+  "source": "https://sso.agc.gov.sg/Acts-Supp/39-2021/",
+  "source_kind": "search snippet",
+  "checked": "2026-12-22",
+  "findings": [
+   "B05-04"
+  ]
+ },
  "2022/001-gambling-duties-act": {
   "status": "in force",
   "date": "2022-07-29",
@@ -32,6 +144,9 @@
   "findings": [
    "B18-05",
    "B18-11"
+  ],
+  "waiting": [
+   "section-020"
   ]
  },
  "2022/015-gambling-control-act": {
@@ -55,12 +170,12 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B10-04",
    "B04-06",
    "B05-06",
+   "B05-14",
    "B07-01",
    "B09-07",
-   "B05-14",
+   "B10-04",
    "R2-05"
   ]
  },
@@ -86,9 +201,9 @@
   "checked": "2026-12-22",
   "findings": [
    "B17-09",
-   "B19-12",
    "B17-13",
-   "B17-15"
+   "B17-15",
+   "B19-12"
   ]
  },
  "2022/021-endangered-species-import-and-export-amendment-act": {
@@ -157,6 +272,10 @@
   "checked": "2026-12-22",
   "findings": [
    "B04-12"
+  ],
+  "waiting": [
+   "section-032",
+   "section-038"
   ]
  },
  "2022/031-statutes-miscellaneous-amendments-act": {
@@ -193,9 +312,9 @@
   "findings": [
    "B01-01",
    "B01-04",
+   "B02-09",
    "B03-02",
    "B03-08",
-   "B02-09",
    "B04-09"
   ]
  },
@@ -303,12 +422,12 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B20-02",
    "B03-09",
+   "B14-15",
    "B20-01",
+   "B20-02",
    "B20-03",
-   "B26-03",
-   "B14-15"
+   "B26-03"
   ]
  },
  "2023/013-constitution-of-the-republic-of-singapore-amendment-act": {
@@ -377,8 +496,8 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B30-07",
-   "B22-04"
+   "B22-04",
+   "B30-07"
   ]
  },
  "2023/026-constitution-of-the-republic-of-singapore-amendment-no-2-act": {
@@ -412,15 +531,15 @@
   "checked": "2026-12-22",
   "findings": [
    "B01-01",
+   "B02-06",
+   "B02-09",
+   "B02-10",
+   "B02-13",
+   "B02-14",
    "B03-01",
    "B03-05",
    "B03-06",
-   "B02-06",
-   "B02-10",
-   "B03-08",
-   "B02-09",
-   "B02-13",
-   "B02-14"
+   "B03-08"
   ]
  },
  "2023/031-immigration-amendment-act": {
@@ -511,14 +630,28 @@
  "2024/005-criminal-procedure-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2024-05-31",
-  "sections": "s 8 (B19-15): 2024-05-31. s 40 (B11-14): 2024-08-01. Others 2025-02-14, 2025-05-26 and, for the public-protection sentences, 2026-07-31. s 34 (B24-11) is in no list we saw: unconfirmed",
+  "sections": "s 8 (B19-15): 2024-05-31. s 40 (B11-14): 2024-08-01. Others 2025-02-14, 2025-05-26 and, for the public-protection sentences, 2026-07-31. s 34 (B24-11) is in no list we saw: unconfirmed. The final phase started 2026-07-31",
   "source": "https://sso.agc.gov.sg/Acts-Supp/5-2024/",
   "source_kind": "search snippet",
   "checked": "2026-12-22",
   "findings": [
+   "B11-14",
    "B19-15",
-   "B24-11",
-   "B11-14"
+   "B24-11"
+  ]
+ },
+ "2024/006-prevention-of-proliferation-financing-and-other-matters-act": {
+  "status": "in force",
+  "date": "2024-05-01",
+  "sections": "Whole Act as reported (S 371/2024). The registrar's notice lists the changes to ss 2, 16, 17, 18, 19 and 22 of the Precious Stones and Precious Metals Act 2019",
+  "source": "https://acd.mlaw.gov.sg/news/amendments-to-the-pspm-act-1-may-2024/",
+  "source_kind": "official",
+  "checked": "2026-12-22",
+  "findings": [
+   "B07-03",
+   "B07-04",
+   "B07-06",
+   "B07-08"
   ]
  },
  "2024/007-society-of-saint-maur-incorporation-amendment-act": {
@@ -555,6 +688,10 @@
    "B08-02",
    "B08-06",
    "R1-08"
+  ],
+  "waiting": [
+   "section-032",
+   "section-091"
   ]
  },
  "2024/013-infectious-diseases-amendment-act": {
@@ -681,19 +818,19 @@
   "findings": [
    "B01-01",
    "B05-03",
-   "B17-01",
-   "B18-02",
-   "B29-03",
-   "B11-01",
-   "B12-08",
    "B05-13",
    "B10-10",
+   "B11-01",
    "B12-06",
+   "B12-08",
+   "B17-01",
    "B17-02",
    "B17-11",
    "B17-12",
+   "B18-02",
    "B18-08",
-   "B18-13"
+   "B18-13",
+   "B29-03"
   ]
  },
  "2024/032-statutes-miscellaneous-amendments-no-2-act": {
@@ -740,8 +877,8 @@
   "checked": "2026-12-22",
   "findings": [
    "B01-11",
-   "B03-01",
    "B02-06",
+   "B03-01",
    "B03-02"
   ]
  },
@@ -812,9 +949,9 @@
   "checked": "2026-12-22",
   "findings": [
    "B20-02",
+   "B27-08",
    "B28-01",
-   "B28-05",
-   "B27-08"
+   "B28-05"
   ]
  },
  "2025/003-insolvency-restructuring-and-dissolution-amendment-act": {
@@ -837,8 +974,8 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B24-09",
-   "B03-12"
+   "B03-12",
+   "B24-09"
   ]
  },
  "2025/006-customs-amendment-act": {
@@ -866,10 +1003,26 @@
    "B09-03",
    "B09-04",
    "B09-05",
+   "B09-06",
    "B12-14",
    "B14-15",
-   "B24-11",
-   "B09-06"
+   "B24-11"
+  ],
+  "waiting": [
+   "section-042",
+   "section-043",
+   "section-044",
+   "section-045",
+   "section-046",
+   "section-047",
+   "section-048",
+   "section-092",
+   "section-160",
+   "section-161",
+   "section-202",
+   "section-203",
+   "section-204",
+   "section-298"
   ]
  },
  "2025/008-workplace-fairness-act": {
@@ -935,7 +1088,7 @@
  "2025/017-transport-sector-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2026-02-01",
-  "sections": "ss 6(e), (f), (i) to (l), 7, 8, 9(a), (b), (c), (h), 13. ss 6(a), (g), (h) (R1-05, R2-06) are not in S 47/2026. A search snippet points to a further date, 2026-09-23, with no section list",
+  "sections": "ss 6(e), (f), (i) to (l), 7, 8, 9(a), (b), (c), (h), 13. ss 6(a), (g), (h) (R1-05, R2-06) are not in S 47/2026. A search snippet points to a further date, 2026-09-23, with no section list. Act 17 of 2025 s 3 (Multimodal Transport Act): 2026-09-23 per the official consolidation",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/047.pdf",
   "source_kind": "official",
   "checked": "2026-12-22",
@@ -943,7 +1096,19 @@
    "B26-03",
    "R1-05",
    "R2-06"
+  ],
+  "waiting": [
+   "section-006"
   ]
+ },
+ "2025/018-careshield-life-and-long-term-care-amendment-act": {
+  "status": "in force",
+  "date": "2026-01-01",
+  "sections": null,
+  "source": "https://lawplayer.com/sg/act/CLLTCA2019/6",
+  "source_kind": "third-party consolidation",
+  "checked": "2026-12-22",
+  "findings": []
  },
  "2025/019-statutes-miscellaneous-amendments-act": {
   "status": "in force",
@@ -964,13 +1129,18 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B19-05",
-   "B22-09",
+   "B15-13",
    "B17-08",
    "B17-09",
+   "B19-05",
    "B21-13",
-   "B27-04",
-   "B15-13"
+   "B22-09",
+   "B27-04"
+  ],
+  "waiting": [
+   "section-072",
+   "section-073",
+   "section-074"
   ]
  },
  "2025/022-workplace-fairness-dispute-resolution-act": {
@@ -993,15 +1163,18 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B10-01",
-   "B10-04",
-   "B09-12",
-   "B10-02",
    "B08-09",
    "B09-09",
    "B09-11",
+   "B09-12",
+   "B10-01",
+   "B10-02",
+   "B10-04",
    "B10-12",
    "R1-07"
+  ],
+  "waiting": [
+   "section-155"
   ]
  },
  "2025/025-finance-income-taxes-act": {
@@ -1013,9 +1186,9 @@
   "checked": "2026-12-22",
   "findings": [
    "B01-01",
-   "B02-04",
    "B01-04",
    "B01-07",
+   "B02-04",
    "B04-11"
   ]
  },
@@ -1027,26 +1200,26 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B18-09",
-   "B18-04"
+   "B18-04",
+   "B18-09"
   ]
  },
  "2026/005-land-transport-and-related-matters-act": {
   "status": "partly in force",
   "date": "2026-02-27",
-  "sections": "s 52 (B28-02): 2026-02-27. Others 2026-04-08, 04-14, 05-04 and 06-01 (S 216, 219, 277, 352 of 2026); remaining sections not traced",
+  "sections": "s 52 (B28-02) and s 2(c) to (h), (j), (o) to (q), (t) to (v): 2026-02-27. s 75: 2026-04-14. s 4, s 28 and the rest of s 2: 2026-05-04. s 26: 2026-06-01. Others on these dates and 2026-04-08 (S 78, 216, 219, 277, 352 of 2026; section lists from search snippets)",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/078.pdf",
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
+   "B09-06",
    "B20-02",
-   "B28-01",
-   "B22-10",
-   "B28-02",
    "B22-05",
    "B22-06",
-   "B09-06",
-   "B22-11"
+   "B22-10",
+   "B22-11",
+   "B28-01",
+   "B28-02"
   ]
  },
  "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters": {
@@ -1058,10 +1231,10 @@
   "checked": "2026-12-22",
   "findings": [
    "B12-01",
-   "B21-05",
    "B12-02",
    "B12-03",
    "B12-14",
+   "B21-05",
    "B26-03",
    "B27-14"
   ]
@@ -1076,6 +1249,12 @@
   "findings": [
    "B30-11",
    "B30-13"
+  ],
+  "waiting": [
+   "section-023",
+   "section-026",
+   "section-029",
+   "section-056"
   ]
  },
  "2026/015-statutes-miscellaneous-amendments-act": {
@@ -1086,15 +1265,15 @@
   "source_kind": "official",
   "checked": "2026-12-22",
   "findings": [
-   "B25-01",
-   "B27-03",
+   "B14-15",
+   "B23-15",
    "B24-14",
+   "B25-01",
    "B25-04",
+   "B27-03",
    "B29-07",
    "R1-02",
-   "B14-15",
-   "R2-04",
-   "B23-15"
+   "R2-04"
   ]
  },
  "2026/017-skills-and-workforce-development-agency-act": {
@@ -1117,10 +1296,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B20-02",
-   "B28-01",
-   "B28-04",
    "B22-06",
-   "B27-08"
+   "B27-08",
+   "B28-01",
+   "B28-04"
+  ],
+  "waiting": [
+   "section-008",
+   "section-020",
+   "section-021",
+   "section-025"
   ]
  },
  "2026/019-civil-defence-shelter-and-fire-safety-miscellaneous-amendments-act": {
@@ -1153,10 +1338,10 @@
   "source_kind": null,
   "checked": "2026-12-22",
   "findings": [
-   "B30-07",
    "B22-01",
-   "B30-06",
    "B22-04",
+   "B30-06",
+   "B30-07",
    "B30-09"
   ]
  },
@@ -1181,10 +1366,19 @@
   "findings": [
    "B01-01",
    "B02-01",
+   "B02-06",
    "B04-01",
    "B04-02",
-   "B02-06",
    "B04-09"
+  ],
+  "waiting": [
+   "section-027",
+   "section-028",
+   "section-032",
+   "section-034",
+   "section-037",
+   "section-039",
+   "section-050"
   ]
  },
  "2026/024-financial-services-and-markets-amendment-act": {
@@ -1221,9 +1415,9 @@
   "source_kind": null,
   "checked": "2026-12-22",
   "findings": [
-   "B22-10",
    "B14-07",
    "B22-05",
+   "B22-10",
    "B22-11",
    "B22-15"
   ]

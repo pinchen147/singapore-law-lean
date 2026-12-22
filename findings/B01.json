@@ -1,0 +1,590 @@
+[
+ {
+  "id": "B01-01",
+  "title": "A 61st day of work costs a visitor $9,150 in tax",
+  "kind": "cliff",
+  "summary": "A non-resident employee who works in Singapore for up to 60 days in a year pays no tax on that pay. On day 61 all the pay becomes taxable from the first dollar, at 15%. Because the 60 days are counted separately for each calendar year, 120 days in a row over New Year can be tax free.",
+  "provisions": [
+   {
+    "act": "income-tax-act",
+    "file": "section-013",
+    "label": "Income Tax Act 1947, s 13(6)",
+    "quote": "any employment exercised in Singapore for not more than 60 days in the year preceding any year of assessment by a person who is not resident in Singapore in that year of assessment"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-040b",
+    "label": "Income Tax Act 1947, s 40B(2)(a)",
+    "quote": "by reduction of the rate of tax to 15% on every dollar of the chargeable income"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-040b",
+    "label": "Income Tax Act 1947, s 40B(3)",
+    "quote": "the tax payable in respect of such income must not be less than that which would be payable by a resident of Singapore in the same circumstances"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-002",
+    "label": "Income Tax Act 1947, s 2(1), “resident in Singapore”",
+    "quote": "for 183 days or more during the year preceding the year of assessment"
+   }
+  ],
+  "assumptions": [
+   "The worker is an ordinary employee, not a company director or public entertainer (s 13(7)).",
+   "The worker does not otherwise reside in Singapore and is present under 183 days in each year.",
+   "Every day of the stay counts as a day the employment is exercised.",
+   "No deductions or reliefs, no other Singapore income, no tax treaty."
+  ],
+  "example": "Pay is $1,000 a day. 60 days: $60,000 earned, tax $0. 61 days: $61,000 earned, tax 15% x $61,000 = $9,150. A resident on $61,000 would pay 2% x 10,000 + 3.5% x 10,000 + 7% x 21,000 = $2,020, so the s 40B(3) floor does not bind. The last $1,000 of pay cost $9,150. New Year version: work 2 Nov to 31 Dec 2025 (60 days) and 1 Jan to 1 Mar 2026 (60 days). Each year has 60 days, so all $120,000 is exempt, while 61 days inside one year is taxed.",
+  "innocent": "A short-stay exemption needs a line somewhere, and 60 days is a deliberate one. A tax officer might argue that a long unbroken stay makes the person a resident on the general 'resides in Singapore' limb, although 120 days is well under 183.",
+  "amended": "Searched every 2022 to 2026 Act naming the Income Tax Act 1947, and read the s 13 amendments in Acts 33 of 2022, 30 of 2023, 25 of 2025 and 23 of 2026. s 13(6) and s 40B unchanged. Act 33 of 2022 only raised top resident rates and the s 43(1)(b) rate to 24%; neither changes the example.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B01-02",
+  "title": "A customs fine can carry more default jail than the crime itself",
+  "kind": "penalty",
+  "summary": "If you do not pay a Customs Act fine, s 119 sets the maximum jail by the size of the fine alone, up to 6 years. A $5,000 fine can mean 54 months for non-payment, even when the offence itself carries no jail at all. The general criminal rule would cap that at 6 months.",
+  "provisions": [
+   {
+    "act": "customs-act",
+    "file": "section-119",
+    "label": "Customs Act 1960, s 119",
+    "quote": "with one additional month for every $100 after the first $200 of the fine until a maximum period of 6 years is reached"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-119",
+    "label": "Customs Act 1960, s 119 (opening words)",
+    "quote": "Despite the provisions of the Criminal Procedure Code 2010"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-139",
+    "label": "Customs Act 1960, s 139",
+    "quote": "for which no penalty is expressly provided the offender shall be liable to a fine not exceeding $5,000"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-138",
+    "label": "Customs Act 1960, s 138(1)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-136",
+    "label": "Customs Act 1960, s 136(1)",
+    "quote": "shall be liable on conviction to a fine not exceeding $500"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-319",
+    "label": "Criminal Procedure Code 2010, s 319(1)(d)(iii)",
+    "quote": "if the offence is not punishable with imprisonment, it must be 6 months or less"
+   }
+  ],
+  "assumptions": [
+   "The court imposes the maximum fine and the maximum default term.",
+   "The fine is wholly unpaid.",
+   "Section 119 displaces the general code, as its opening words say."
+  ],
+  "example": "Scale: first $200 of fine gives up to 6 months, then 1 month per extra $100. $500 fine for leaving Singapore with too little petrol: 6 + 3 = 9 months, for an offence with no jail. $5,000 fine under the catch-all s 139: 6 + 48 = 54 months, again for an offence with no jail. A customs officer who takes a bribe faces at most 36 months for the crime but 54 months for not paying its $5,000 fine. The 72-month ceiling is reached at a fine of $6,800.",
+  "innocent": "These are ceilings. The court must choose what 'will satisfy the justice of the case', and default jail exists to make people pay. A long default term is aimed at large smuggling fines.",
+  "amended": "Customs Act 1960 amended by Act 6 of 2025 (Customs (Amendment)); also touched by Acts 31 of 2022, 33 of 2023, 16 of 2026 on other sections. None amends s 119, 136, 138 or 139. Searched 2022 to 2026 Acts for CPC s 319, including Act 5 of 2024. Act 32 of 2024 s 4 amends s 319(1)(f), (g) and (h) on release and payment; s 319(1)(d) is unchanged.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B01-03",
+  "title": "Collecting fake GST is punished less if you pose as the taxman",
+  "kind": "penalty",
+  "summary": "Anyone who wrongly collects money as GST faces a penalty of 3 times the amount plus a fine of up to $10,000. The section then excludes a person who poses as a tax official. The impostor's own offence has no 3-times penalty, only a fine of up to $10,000, up to 3 years' jail, or both.",
+  "provisions": [
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-064a",
+    "label": "Goods and Services Tax Act 1993, s 64A(2)(a)",
+    "quote": "pay a penalty equal to 3 times the amount which the person collected or attempted to collect"
+   },
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-064a",
+    "label": "Goods and Services Tax Act 1993, s 64A(3)(c)",
+    "quote": "a person who is not mentioned in paragraph (b), but represents or holds himself, herself or itself out as such"
+   },
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-065",
+    "label": "Goods and Services Tax Act 1993, s 65(b)",
+    "quote": "represents or holds himself, herself or itself out as such, collects or attempts to collect tax under this Act"
+   },
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-065",
+    "label": "Goods and Services Tax Act 1993, s 65",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "interpretation-act",
+    "file": "section-041",
+    "label": "Interpretation Act 1965, s 41",
+    "quote": "punishable upon conviction by a penalty not exceeding (except as may be otherwise expressly mentioned in the written law) the penalty provided"
+   }
+  ],
+  "assumptions": [
+   "The shopkeeper is not registered, not required to be, and not otherwise a 'specified person'.",
+   "The shopkeeper acted without reasonable excuse or through negligence, so s 64A(2) applies.",
+   "Only the GST Act is compared, not the Penal Code or compensation orders."
+  ],
+  "example": "Each collects $50,000 of fake GST. Shopkeeper under s 64A(2): penalty 3 x $50,000 = $150,000, plus a fine up to $10,000, up to 3 years' jail, or both; most money at stake $160,000. Man claiming to be a tax officer under s 65(b): fine up to $10,000, up to 3 years' jail, or both; most money at stake $10,000. The jail ceilings match, but the impostor's money exposure is one sixteenth.",
+  "innocent": "Posing as an official to take money would normally also be charged as cheating or impersonation under the general criminal law, with heavier jail. The GST Act may simply leave those cases to it.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Goods and Services Tax Act 1993, including Acts 33 and 35 of 2022, 30 of 2023, 14 of 2024, 25 of 2025 and 23 of 2026. ss 64A and 65 unchanged. Act 35 of 2022 added s 62C on fraud arrangements, which is a different offence.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B01-04",
+  "title": "One dollar profit is taxed as five million, one dollar loss is not",
+  "kind": "cliff",
+  "summary": "When a tax-exempt 'pioneer' company runs a second business, a thin profit on it is deemed to be 5% of sales. The rule applies only if there is a profit. A $1 profit on $100 million of sales is taxed as $5 million, while a $1 loss brings no deemed income at all.",
+  "provisions": [
+   {
+    "act": "economic-expansion-incentives-relief-from-income-tax-act",
+    "file": "section-008",
+    "label": "Economic Expansion Incentives (Relief from Income Tax) Act 1967, s 8(3)",
+    "quote": "amounts to less than 5% of the full sum receivable from the sale of goods or the provision of services, the statutory income from that source is deemed to be 5%"
+   },
+   {
+    "act": "economic-expansion-incentives-relief-from-income-tax-act",
+    "file": "section-008",
+    "label": "Economic Expansion Incentives (Relief from Income Tax) Act 1967, s 8(2)",
+    "quote": "the loss must be brought into the computation of the income of the pioneer enterprise from the old trade or business for that period"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-043",
+    "label": "Income Tax Act 1947, s 43(1)(a)",
+    "quote": "tax at the rate of 17% on every dollar of the chargeable income"
+   }
+  ],
+  "assumptions": [
+   "The Comptroller has not specified a rate below 5%.",
+   "The second business is not 'subordinate and incidental' under s 8(4).",
+   "The company is still in its tax relief period.",
+   "No other deductions, partial exemptions or minimum tax."
+  ],
+  "example": "Sales of the second business are $100,000,000. Costs $99,999,999: profit $1, below 5%, so income is deemed 5% x $100,000,000 = $5,000,000 and tax is 17% = $850,000. Costs $100,000,001: loss $1, s 8(3) does not apply, and the $1 is set against the exempt business. Tax on the second business is $0. Spending $2 more saves $850,000.",
+  "innocent": "This is an anti-avoidance rule to stop profit being shifted into the exempt business. The Comptroller can set a lower rate, the exempt business's income is reduced to match, and other anti-avoidance rules could reach an artificial loss.",
+  "amended": "Read the section lists of Acts 9 of 2022, 39 of 2023 and 41 of 2024 (the amending Acts) and searched Act 23 of 2026. s 8 unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B01-05",
+  "title": "Attempting to overclaim $1 of customs refund can bring a $3 million fine",
+  "kind": "penalty",
+  "summary": "A wrong claim for 'drawback' (refund of duty on goods sent abroad again) is fined by the value of the goods, not by the amount overclaimed. The figure is 3 times the value or $5,000, whichever is greater. Evading duty is instead fined by reference to the duty evaded.",
+  "provisions": [
+   {
+    "act": "customs-act",
+    "file": "section-134",
+    "label": "Customs Act 1960, s 134",
+    "quote": "which is greater than the amount so payable or allowable, the person shall be guilty of an offence and shall be liable on conviction to a fine of 3 times the value of the goods or $5,000, whichever is the greater"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-128l",
+    "label": "Customs Act 1960, s 128L(2)(b)",
+    "quote": "not more than 20 times the amount of the customs duty, excise duty or tax the payment of which would have been so evaded"
+   },
+   {
+    "act": "interpretation-act",
+    "file": "section-041",
+    "label": "Interpretation Act 1965, s 41",
+    "quote": "punishable upon conviction by a penalty not exceeding (except as may be otherwise expressly mentioned in the written law) the penalty provided"
+   }
+  ],
+  "assumptions": [
+   "The goods qualify for drawback and the claim is $1 too high.",
+   "Under Interpretation Act s 41 the 3-times figure is read as a ceiling, not a fixed sum.",
+   "The smuggling comparison is a first offence without tobacco, using the text before the 2025 amendment."
+  ],
+  "example": "Goods worth $1,000,000 are sent abroad again and the refund claimed is $1 too much. Ceiling: 3 x $1,000,000 = $3,000,000. A smuggler who evades $1,000 of duty faces at most the greater of 20 x $1,000 and $5,000 = $20,000. The $1 overclaim has a ceiling 150 times higher.",
+  "innocent": "Prosecutors and judges have discretion, and a $1 mistake would not be charged. Fines tied to goods value are common in customs law.",
+  "amended": "Customs Act 1960 amended by Act 6 of 2025 (Customs (Amendment)); also touched by Acts 31 of 2022, 33 of 2023, 16 of 2026 on other sections. s 134 unchanged. Act 6 of 2025 s 15 raised only a $5,000 cap in s 128L(2) to $10,000 and added jail of up to 12 months; the $20,000 figure in the example stays the same.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B01-06",
+  "title": "Lending $1,000 to a smuggler can cost more than smuggling",
+  "kind": "penalty",
+  "summary": "Knowingly advancing any money for a business in goods on which duty was not paid carries a fine of at least $100,000 and up to 6 years' jail. The person who evades $1,000 of duty for the first time faces a fine of $5,000 to $20,000. The lender's minimum does not depend on how much was lent or evaded.",
+  "provisions": [
+   {
+    "act": "customs-act",
+    "file": "section-132",
+    "label": "Customs Act 1960, s 132",
+    "quote": "a fine of not less than $100,000 and not more than $1 million and shall also be liable to imprisonment for a term not exceeding 6 years"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-128l",
+    "label": "Customs Act 1960, s 128L(2)(a)",
+    "quote": "not less than 10 times the amount of the customs duty, excise duty or tax the payment of which would have been evaded by the commission of the offence or $5,000, whichever is the lesser amount"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-128l",
+    "label": "Customs Act 1960, s 128L(2)(b)",
+    "quote": "not more than 20 times the amount of the customs duty, excise duty or tax the payment of which would have been so evaded or $5,000, whichever is the greater amount"
+   },
+   {
+    "act": "2025/006-customs-amendment-act",
+    "file": "section-015",
+    "label": "Customs (Amendment) Act 2025, s 15(b)",
+    "quote": "shall be liable to imprisonment for a term not exceeding 12 months in addition to the punishment prescribed"
+   }
+  ],
+  "assumptions": [
+   "The smuggler is a first offender and no tobacco is involved.",
+   "The lender knows the money is for a business dealing in uncustomed goods.",
+   "The smuggler is not also charged under s 132 for putting in his own money."
+  ],
+  "example": "Duty evaded: $1,000. Smuggler: minimum is the lesser of $10,000 and $5,000 = $5,000; maximum is the greater of $20,000 and $5,000 = $20,000; no jail in the 2021 text, up to 12 months under the 2025 amendment. Friend who knowingly lent $1,000 for the business: minimum fine $100,000, maximum $1,000,000, jail up to 6 years.",
+  "innocent": "The section targets syndicate financiers, who are often more blameworthy than couriers. A smuggler who funds the business himself could be charged under s 132 too.",
+  "amended": "Customs Act 1960 amended by Act 6 of 2025 (Customs (Amendment)); also touched by Acts 31 of 2022, 33 of 2023, 16 of 2026 on other sections. s 132 unchanged. Act 6 of 2025 s 15 adds up to 12 months' jail for the first-time smuggler and raises a $5,000 cap to $10,000. The gap stays large. I could not confirm its commencement date from the text.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B01-07",
+  "title": "Court-ordered maintenance is expressly tax free only for a woman",
+  "kind": "oddity",
+  "summary": "The Income Tax Act exempts maintenance under a court order or deed of separation if it 'accrued to a woman'. Family law also lets a court order a woman to maintain an incapacitated husband or former husband. No matching exemption for him appears in s 13(1).",
+  "provisions": [
+   {
+    "act": "income-tax-act",
+    "file": "section-013",
+    "label": "Income Tax Act 1947, s 13(1)(zo)",
+    "quote": "any sum accrued to a woman on or after 1 January 2011 by way of maintenance in accordance with an order of court or a deed of separation"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-113",
+    "label": "Women’s Charter 1961, s 113(1)",
+    "quote": "order a woman to pay maintenance to her incapacitated husband or incapacitated former husband"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-010",
+    "label": "Income Tax Act 1947, s 10(1)(e)",
+    "quote": "any pension, charge or annuity"
+   },
+   {
+    "act": "2025/025-finance-income-taxes-act",
+    "file": "section-031",
+    "label": "Finance (Income Taxes) Act 2025, s 31(1)(a)",
+    "quote": "replace “a wife from whom he” with “a spouse from whom the individual”"
+   }
+  ],
+  "assumptions": [
+   "Maintenance paid to a man would otherwise be income, for example as an annuity or charge under s 10(1)(e) or under s 10(1)(g).",
+   "No administrative concession is counted."
+  ],
+  "example": "A court orders $24,000 a year of maintenance. Paid to an ex-wife: exempt under s 13(1)(zo). Paid to an ex-husband too ill to work: the words 'accrued to a woman' do not cover him, so he must argue the money is not income at all.",
+  "innocent": "Maintenance may not be taxable income in the first place, in which case the exemption is only for certainty and he owes nothing either. The tax office may treat men the same in practice.",
+  "amended": "Read the s 13 amendments in Acts 33 of 2022, 30 of 2023, 25 of 2025 and 23 of 2026: s 13(1)(zo) unchanged. Act 25 of 2025 s 31 made the payer's deduction in s 39 gender neutral but left this wording. Searched the Women’s Charter amending Acts of 2022 and 2023 for section 113: no change found.",
+  "wow": 4,
+  "confidence": 3
+ },
+ {
+  "id": "B01-08",
+  "title": "A Minister may start trade probes alone, yet must have a petition",
+  "kind": "contradiction",
+  "summary": "Subsection (6) lets the Minister start a foreign-subsidy investigation on his or her own accord. Subsection (8) says that, despite anything in the section, no investigation may start unless a written petition has enough industry support. Read literally, the own-accord power can never be used without a petition. The anti-dumping section repeats the same pair.",
+  "provisions": [
+   {
+    "act": "countervailing-and-anti-dumping-duties-act",
+    "file": "section-004",
+    "label": "Countervailing and Anti-Dumping Duties Act 1996, s 4(6)",
+    "quote": "initiate a countervailing duty investigation on his or her own accord where he or she has sufficient evidence of each of the elements specified in section 3(1)"
+   },
+   {
+    "act": "countervailing-and-anti-dumping-duties-act",
+    "file": "section-004",
+    "label": "Countervailing and Anti-Dumping Duties Act 1996, s 4(8)",
+    "quote": "Despite any provision in this section, the Minister must not initiate an investigation unless"
+   },
+   {
+    "act": "countervailing-and-anti-dumping-duties-act",
+    "file": "section-004",
+    "label": "Countervailing and Anti-Dumping Duties Act 1996, s 4(8)(a)",
+    "quote": "that the written petition is supported by domestic producers of like goods whose collective output constitutes more than 50%"
+   },
+   {
+    "act": "countervailing-and-anti-dumping-duties-act",
+    "file": "section-019",
+    "label": "Countervailing and Anti-Dumping Duties Act 1996, s 19(6)",
+    "quote": "initiate an anti-dumping duty investigation on his or her own accord"
+   },
+   {
+    "act": "countervailing-and-anti-dumping-duties-act",
+    "file": "section-019",
+    "label": "Countervailing and Anti-Dumping Duties Act 1996, s 19(8)",
+    "quote": "Despite any provision in this section, the Minister must not initiate an investigation unless"
+   }
+  ],
+  "assumptions": [
+   "'Despite any provision in this section' is given its plain meaning and overrides subsection (6).",
+   "No written petition has been submitted."
+  ],
+  "example": "The Minister has full evidence of a harmful foreign subsidy and no producer has petitioned. s 4(6): may start. s 4(8): must not start unless 'the written petition' has over 50% support of those expressing a view and 25% of total production. There is no petition, so the condition cannot be met. Result: permitted and forbidden at once, and the overriding words favour forbidden.",
+  "innocent": "A court would read the sections together and confine subsection (8) to investigations started by petition, so that subsection (6) has some effect. That is very likely what was meant.",
+  "amended": "Only 2022 to 2026 Act naming it is Act 16 of 2026, which lists it in a schedule. ss 4 and 19 unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B01-09",
+  "title": "A property agent with nothing to answer for can still be reprimanded",
+  "kind": "oddity",
+  "summary": "The estate agents' Disciplinary Committee may find 'no sufficient cause for disciplinary action' and still reprimand the person. It may then add conditions to the licence or registration and order $1,000 in costs. The cleared agent leaves with a reprimand, new conditions and a bill.",
+  "provisions": [
+   {
+    "act": "estate-agents-act",
+    "file": "section-052",
+    "label": "Estate Agents Act 2010, s 52(1)(c)",
+    "quote": "despite there being no sufficient cause for disciplinary action against the person under investigation, the person should still be admonished or reprimanded"
+   },
+   {
+    "act": "estate-agents-act",
+    "file": "section-052",
+    "label": "Estate Agents Act 2010, s 52(5)",
+    "quote": "Where the Disciplinary Committee exercises powers under subsection (3) or (4), it may also exercise such of the following powers"
+   },
+   {
+    "act": "estate-agents-act",
+    "file": "section-052",
+    "label": "Estate Agents Act 2010, s 52(6)",
+    "quote": "in exercising any power under subsection (3), (4) or (5), order the licensee or salesperson to pay the Council fixed costs of $1,000"
+   }
+  ],
+  "assumptions": [
+   "The Committee chooses outcome (c) rather than (a).",
+   "No different costs amount has been prescribed."
+  ],
+  "example": "Outcome (a), no sufficient cause: nothing happens. Outcome (c), also no sufficient cause: written reprimand under s 52(4), new licence conditions under s 52(5)(a), and $1,000 costs under s 52(6). The finding on cause is the same in both.",
+  "innocent": "This works as a middle tier for conduct that is poor but not bad enough for suspension or a financial penalty, and the agent must be heard first (s 52(7)). The label is odd rather than the policy.",
+  "amended": "Act 15 of 2025 s 9 amends s 52(3) and (12) and adds s 52(13) on higher penalties for money-laundering breaches. s 52(1), (4), (5) and (6) unchanged. Act 14 of 2024 and Act 21 of 2024 do not touch s 52.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B01-10",
+  "title": "Skipping a GST check costs you even if checking would have found nothing",
+  "kind": "oddity",
+  "summary": "A trader loses the GST credit on a purchase that was part of someone else's tax fraud if there was a risk and he took no reasonable steps to check. The Act says this holds even if a reasonable person who did check would have found nothing wrong. A 10% surcharge is added.",
+  "provisions": [
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-020",
+    "label": "Goods and Services Tax Act 1993, s 20(2E)(a)",
+    "quote": "even if a reasonable person, after having taken reasonable steps, would have concluded that the supply was not a part of an arrangement"
+   },
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-020",
+    "label": "Goods and Services Tax Act 1993, s 20(2D)(b)(i)",
+    "quote": "did not take reasonable steps to ascertain whether the supply was a part of such arrangement"
+   },
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-020",
+    "label": "Goods and Services Tax Act 1993, s 20(2F)(b)",
+    "quote": "the person is not a person who should have known that the supply was a part of such arrangement"
+   },
+   {
+    "act": "goods-and-services-tax-act",
+    "file": "section-045a",
+    "label": "Goods and Services Tax Act 1993, s 45A(1)",
+    "quote": "a surcharge equal to 10% of the amount of the input tax is imposed on the taxable person"
+   }
+  ],
+  "assumptions": [
+   "The purchase really was part of an arrangement to cause loss of public revenue.",
+   "The circumstances carried a reasonable risk of that (s 20(2D)(a)).",
+   "Neither trader actually knew.",
+   "GST at 9%, the rate from 1 January 2024."
+  ],
+  "example": "Two traders each buy $1,000,000 of phones and pay $90,000 GST. The fraud is so well hidden that any reasonable check comes back clean. Trader A checks, finds nothing, and keeps the $90,000 credit. Trader B does not check: he loses $90,000 and owes a $9,000 surcharge, $99,000 in all. Checking would have changed nothing about what he knew.",
+  "innocent": "This is deliberate and is stated 'to avoid doubt'. It rewards checking and closes the excuse that checking was pointless. The Comptroller may remit the surcharge for good cause.",
+  "amended": "Act 35 of 2022 s 6 added s 20(2BA) so purported supplies are covered, and s 18 made the same change to s 45A. The rule itself is unchanged. Rate raised to 8% and 9% by s 4 of the same Act.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B01-11",
+  "title": "Novelists were taxed on a tenth of royalties, until a phase-out by 2029",
+  "kind": "oddity",
+  "summary": "For years an author's royalties counted as income only up to 10% of the gross amount. The rule never covered work published in a newspaper or periodical. A 2024 Act raises the figure to 40% and then 70%, and ends the rule from year of assessment 2029.",
+  "provisions": [
+   {
+    "act": "income-tax-act",
+    "file": "section-010",
+    "label": "Income Tax Act 1947, s 10(14)(b)",
+    "quote": "an amount equal to 10% of the gross amount of the royalties or other payments, whichever is less"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-010",
+    "label": "Income Tax Act 1947, s 10(15)",
+    "quote": "does not apply to royalties or payments received in respect of any work published in any newspaper or periodical"
+   },
+   {
+    "act": "2024/035-income-tax-amendment-act",
+    "file": "section-002",
+    "label": "Income Tax (Amendment) Act 2024, s 2(a)",
+    "quote": "with the modification that the reference to 10% is to 40%"
+   },
+   {
+    "act": "2024/035-income-tax-amendment-act",
+    "file": "section-002",
+    "label": "Income Tax (Amendment) Act 2024, s 2(a)",
+    "quote": "derived in the basis period for the year of assessment 2029 or any subsequent year of assessment"
+   }
+  ],
+  "assumptions": [
+   "The writer has no deductible expenses, so net royalties equal gross.",
+   "The basis period is the calendar year before the year of assessment.",
+   "The book was not also published in a newspaper or periodical."
+  ],
+  "example": "Royalties of $1,000,000, no expenses. Novel, income of 2025 (assessed 2026): deemed income is the lesser of $1,000,000 and $100,000 = $100,000. The same $1,000,000 for newspaper columns: $1,000,000. Novel income of 2026: $400,000. Of 2027: $700,000. Of 2028 onward: $1,000,000.",
+  "innocent": "It was a deliberate incentive for creative work, and Parliament has already decided to end it. Newspaper writers are usually paid for work like other earners.",
+  "amended": "Changed by Act 35 of 2024 s 2: new s 10(14A) and (14B) phase the rule out as described. Acts of 2022, 2023, 2025 and 2026 do not touch s 10(14).",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B01-12",
+  "title": "A crumb of tobacco over 2 kg multiplies the minimum smuggling fine",
+  "kind": "cliff",
+  "summary": "A first tobacco smuggling offence has a minimum fine that can never exceed $5,000, up to exactly 2 kg. Above 2 kg the minimum becomes 15 times the duty with no such limit. Jail of up to 3 years also becomes possible.",
+  "provisions": [
+   {
+    "act": "customs-act",
+    "file": "section-128l",
+    "label": "Customs Act 1960, s 128L(2)(a)",
+    "quote": "or $5,000, whichever is the lesser amount, subject to a minimum of $1,000 where the specified offence involves goods consisting wholly or partly of relevant tobacco products"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-128l",
+    "label": "Customs Act 1960, s 128L(4)",
+    "quote": "if such tobacco products exceed 2 kilogrammes in weight"
+   },
+   {
+    "act": "customs-act",
+    "file": "section-128l",
+    "label": "Customs Act 1960, s 128L(4)(a)(i)",
+    "quote": "not less than 15 times the amount of the customs duty, excise duty or tax the payment of which would have been evaded"
+   }
+  ],
+  "assumptions": [
+   "First offence.",
+   "Duty evaded is about $1,000 at 2 kg; the real rate is set by order and is not in the Act.",
+   "The court imposes a fine rather than jail alone."
+  ],
+  "example": "Take $1,000 of duty evaded. At 2.000 kg: minimum is the lesser of $10,000 and $5,000 = $5,000. At 2.001 kg: minimum is 15 x $1,000 = $15,000, three times as much. The maximum fine is $20,000 in both cases. Jail goes from none to up to 3 years in the 2021 text.",
+  "innocent": "A weight limit separating personal from commercial smuggling is a normal choice. The court could also choose jail instead of a fine above 2 kg.",
+  "amended": "Act 6 of 2025 s 15 amended s 128L(2) and added s 128L(2A), jail of up to 12 months for a first offence. So the jail step becomes 12 months to 3 years once in force. The minimum fines are unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B01-13",
+  "title": "Repealed 2022: million-dollar betting duty evasion could be settled for $5,000",
+  "kind": "penalty",
+  "summary": "Under the old betting duties Act, evasion could be fined up to 4 times the duty. But the taxman could settle the case for at most double the duty or $5,000, whichever was less. The Act was repealed in 2022, yet its replacement also caps settlements at $5,000.",
+  "provisions": [
+   {
+    "act": "betting-and-sweepstake-duties-act",
+    "file": "section-011",
+    "label": "Betting and Sweepstake Duties Act 1950, s 11(1)(b)",
+    "quote": "a sum not exceeding double the amount of duty payable or $5,000, whichever is less"
+   },
+   {
+    "act": "betting-and-sweepstake-duties-act",
+    "file": "section-010",
+    "label": "Betting and Sweepstake Duties Act 1950, s 10(2)",
+    "quote": "a fine not exceeding $1,000 or 4 times the amount of the duty payable, whichever is higher"
+   },
+   {
+    "act": "2022/001-gambling-duties-act",
+    "file": "section-051",
+    "label": "Gambling Duties Act 2022, s 51",
+    "quote": "The Betting and Sweepstake Duties Act is repealed"
+   },
+   {
+    "act": "2022/001-gambling-duties-act",
+    "file": "section-037",
+    "label": "Gambling Duties Act 2022, s 37(1)",
+    "quote": "a sum not exceeding the lower of the following"
+   }
+  ],
+  "assumptions": [
+   "The Commissioner chooses to settle; nobody can demand it.",
+   "The duty itself remains payable as a debt (s 8).",
+   "For the new Act, whether evasion is a compoundable offence depends on Regulations I have not seen."
+  ],
+  "example": "Duty evaded: $1,000,000. Conviction: fine up to 4 x $1,000,000 = $4,000,000. Settlement: at most the lesser of $2,000,000 and $5,000 = $5,000, after which 'no further proceedings' may be taken. That is 0.125% of the maximum fine. For $2,000 of duty the settlement ceiling is $4,000, half the $8,000 maximum fine.",
+  "innocent": "Settlement is optional and meant for small cases. The Commissioner would prosecute a large one, and still collect the duty.",
+  "amended": "Whole Act repealed by s 51 of the Gambling Duties Act 2022 (Act 1 of 2022). Its s 30 sets a special fine of 4 times the duty for evasion, and s 37 caps composition at the lower of half the maximum fine or $5,000 for prescribed offences.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B01-14",
+  "title": "History: one $10 million house escaped estate duty, two $500,000 houses did not",
+  "kind": "cliff",
+  "summary": "For deaths from 1 April 1982 to 31 March 1984, homes were exempt up to $600,000 in total. But a single home worth more than $600,000 was exempt at its full value. One mansion could pass free while two modest homes were partly taxed. Estate duty no longer applies to deaths from 15 February 2008.",
+  "provisions": [
+   {
+    "act": "estate-duty-act",
+    "file": "section-014",
+    "label": "Estate Duty Act 1929, s 14(2)(a)",
+    "quote": "where the deceased has an interest in any dwelling house which exceeds the amount prescribed, the value of that interest"
+   },
+   {
+    "act": "estate-duty-act",
+    "file": "section-014",
+    "label": "Estate Duty Act 1929, s 14(8)",
+    "quote": "in relation to a person dying on or after 1 January 1981 and before 1 April 1984, is $600,000"
+   },
+   {
+    "act": "estate-duty-act",
+    "file": "section-014",
+    "label": "Estate Duty Act 1929, s 14(5)",
+    "quote": "the excess value shall not qualify for relief under subsection (1)(b), (2)(b), (3)(b) or (4)(b)"
+   },
+   {
+    "act": "estate-duty-act",
+    "file": "section-005",
+    "label": "Estate Duty Act 1929, s 5",
+    "quote": "in the case of any person dying on or after 28 February 1996 and before 15 February 2008"
+   }
+  ],
+  "assumptions": [
+   "Death in the two-year window.",
+   "No house was used for business (s 14(6)).",
+   "The estate holds only these houses."
+  ],
+  "example": "Estate A: one house worth $10,000,000. It exceeds $600,000, so all $10,000,000 is relieved and $0 is dutiable. Estate B: two houses worth $500,000 each. Neither exceeds $600,000, so the total relief is $600,000. The other $400,000 is dutiable, because s 14(5) bars it from the $100,000 general relief.",
+  "innocent": "It was a generous way to protect the family home when prices rose fast, and it lasted two years. The 1984 rule replaced it with a flat $3 million cap.",
+  "amended": "Only 2022 to 2026 Act naming it is Act 5 of 2025 (electronic Gazette). s 14 unchanged. The duty itself ended for deaths from 15 February 2008.",
+  "wow": 3,
+  "confidence": 4
+ }
+]

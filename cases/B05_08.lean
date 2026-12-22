@@ -1,0 +1,47 @@
+/-!
+An IOU payable to bearer on demand can be fined at its full face value.
+Provisions: Currency Act 1967, s 14(1)(a), (2), (3); s 23(1)(a).
+Assumptions: whole dollars; one instrument, one offence; destroying the cash is charged as one offence;
+the fine "equal to the amount" is a maximum (Interpretation Act 1965, s 41).
+-/
+namespace B05_08
+
+structure Instrument where
+  amount : Nat
+  toBearer : Bool
+  onDemand : Bool
+  permitted : Bool
+  chequeOnBanker : Bool
+
+/-- Section 14(1)(a), with the exception for cheques and drafts on bankers in s 14(2). -/
+def forbidden (i : Instrument) : Bool :=
+  i.toBearer && i.onDemand && !i.permitted && !i.chequeOnBanker
+
+/-- The largest fine. Section 14(3): "a fine equal to the amount of the bill, note or engagement". -/
+def bearerFineMax (i : Instrument) : Nat := if forbidden i then i.amount else 0
+
+/-- Section 23(1): destroying currency notes, at most $2,000 whatever their value. -/
+def burningFineMax (valueBurnt : Nat) : Nat := if valueBurnt = 0 then 0 else 2000
+
+/-- No ceiling: for any figure there is a forbidden note whose maximum fine is larger. -/
+theorem no_ceiling (cap : Nat) : ∃ i : Instrument, forbidden i = true ∧ cap < bearerFineMax i :=
+  ⟨⟨cap + 1, true, true, false, false⟩, rfl, by simp [bearerFineMax, forbidden]⟩
+
+/-- Any forbidden note above $2,000 has a higher maximum fine than burning any quantity of cash. -/
+theorem worse_than_burning (i : Instrument) (hf : forbidden i = true) (ha : 2000 < i.amount)
+    (burnt : Nat) : burningFineMax burnt < bearerFineMax i := by
+  simp only [burningFineMax, bearerFineMax, hf, ite_true]; split <;> omega
+
+/-- Naming a payee instead of "bearer" always brings the fine to zero. -/
+theorem naming_a_payee_escapes (i : Instrument) :
+    bearerFineMax { i with toBearer := false } = 0 := by simp [bearerFineMax, forbidden]
+
+/-- $1,000,000 promised to bearer against $1,000,000 burnt: 500 times the maximum fine. -/
+theorem example_million :
+    bearerFineMax ⟨1000000, true, true, false, false⟩ = 500 * burningFineMax 1000000 := by decide
+
+#print axioms no_ceiling
+#print axioms worse_than_burning
+#print axioms naming_a_payee_escapes
+#print axioms example_million
+end B05_08

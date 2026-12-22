@@ -1,0 +1,681 @@
+[
+  {
+    "id": "B20-01",
+    "title": "First drug-use conviction: up to 10 years. Third: capped at 7",
+    "kind": "penalty",
+    "summary": "A first conviction for consuming a controlled drug carries 1 to 10 years in prison. A third conviction for consuming a specified drug, such as methamphetamine or cannabis, carries 5 to 7 years plus 3 to 6 strokes of the cane. The third-timer is worse off overall, because the minimum is higher and caning is added. But the maximum prison term falls by 3 years, so 8 years is open to a judge for a first conviction and not for a third.",
+    "provisions": [
+      {
+        "act": "misuse-of-drugs-act",
+        "file": "section-033",
+        "label": "Misuse of Drugs Act 1973, s 33(3A)",
+        "quote": "imprisonment for a term of not less than one year but not more than 10 years"
+      },
+      {
+        "act": "misuse-of-drugs-act",
+        "file": "section-033a",
+        "label": "Misuse of Drugs Act 1973, s 33A(1)(b)",
+        "quote": "2 previous convictions for consumption of a specified drug under section 8(b)"
+      },
+      {
+        "act": "misuse-of-drugs-act",
+        "file": "section-033a",
+        "label": "Misuse of Drugs Act 1973, s 33A(1)(g)-(h)",
+        "quote": "imprisonment for a term of not less than 5 years and not more than 7 years; and (h) not less than 3 strokes and not more than 6 strokes of the cane"
+      }
+    ],
+    "assumptions": [
+      "The offences are committed on or after 1 April 2019",
+      "All three convictions are for consuming a specified drug, such as methamphetamine",
+      "The third offender has not already been punished under s 33A(1), which would move him to s 33A(2)",
+      "Only the length of imprisonment is compared, not caning"
+    ],
+    "example": "First conviction: s 33(3A) range is 1 to 10 years, so 8 years is lawful. Third conviction: s 33A(1) range is 5 to 7 years with 3 to 6 strokes, so 8 years is not lawful. A further conviction after that: s 33A(2), 7 to 13 years.",
+    "innocent": "The third-conviction regime is harsher overall, with a 5-year floor and compulsory caning. Courts are unlikely to give a first-time user anything near 10 years.",
+    "amended": "Act 12 of 2023 amends ss 33 and 33A, but not the 10-year figure in s 33(3A) or the 5 to 7 year range in s 33A(1); it only rewords s 33A(1B) and (5)(bb). No later Act found changing either range.",
+    "wow": 4,
+    "confidence": 4,
+    "verdict": "holds",
+    "reason": "Section 33(3A) sets 1 to 10 years and gives way only to ss 33(4), (4AA), (4AB) and 33A, none of which covers a first conviction. Section 33A(1) fixes 5 to 7 years once there are two earlier convictions, and s 33A(2) needs an earlier s 33A(1) conviction, so the third-timer cannot get more than 7. The third-timer is still worse off overall: the minimum is five times higher and caning is compulsory. Many first-time users are sent to treatment under s 34 instead of court.",
+    "current": "changed since 2021, but not on this point: Act 12 of 2023 (ss 25 and 26) adds rules on repeat possession and psychoactive substances to s 33 and rewords s 33A(1B) and (5). The 1 to 10 year and 5 to 7 year ranges are untouched. All of Act 12 of 2023 had started by 1 June 2024.",
+    "lean": "B20_01",
+    "theorems": [
+      "first_range: the first-conviction range is exactly 1 to 10 years",
+      "third_range: the third-conviction range is exactly 5 to 7 years",
+      "harsher_only_for_first: among terms of 5 years or more, those open for a first conviction but not a third are exactly those above 7 years and up to 10",
+      "eight_years: 8 years is lawful for a first conviction, not for a third, and lawful again for a fourth"
+    ],
+    "rechecked": "Confirmed both ranges and that s 33A(1) replaces s 33 for the third conviction; the summary now says the third-timer is worse off overall. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-02",
+    "title": "The smallest drink-driving fine strips a Senior Counsel's title, not an MP's seat",
+    "kind": "contradiction",
+    "summary": "A Senior Counsel automatically loses the title on a fine of $2,000 or more for any offence, unless pardoned. The lowest fine for a first drink-driving conviction is $2,000, so even the minimum fine takes the title away. An MP is disqualified by a fine only from $10,000, the figure put in the Constitution in 2022. At the $10,000 maximum, both would lose out.",
+    "provisions": [
+      {
+        "act": "legal-profession-act",
+        "file": "section-030",
+        "label": "Legal Profession Act 1966, s 30(5)(d)",
+        "quote": "to a fine of not less than $2,000 and has not received a free pardon"
+      },
+      {
+        "act": "road-traffic-act",
+        "file": "section-067",
+        "label": "Road Traffic Act 1961, s 67(1)",
+        "quote": "a fine of not less than $2,000 and not more than $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+      },
+      {
+        "act": "constitution-of-the-republic-of-singapore",
+        "file": "article-045",
+        "label": "Constitution, Art 45(1)(e)(i)",
+        "quote": "to a fine of not less than $10,000"
+      }
+    ],
+    "assumptions": [
+      "First drink-driving conviction, punished with a fine",
+      "No free pardon",
+      "The Senior Counsel is not also a Member of Parliament",
+      "The fine is less than $10,000"
+    ],
+    "example": "Both are convicted of drink-driving and fined $2,000. Senior Counsel: $2,000 is not less than $2,000, so the appointment is deemed revoked. MP: $2,000 is less than $10,000, so Art 45(1)(e) does not disqualify. For another offence, a $1,999 fine would leave the Senior Counsel's title alone.",
+    "innocent": "Senior Counsel is an honour, and losing it may rightly take less than unseating an elected MP. The offence can still lead to separate discipline for both.",
+    "amended": "Searched the 2022 to 2026 Acts for the Legal Profession Act. Acts 8 of 2022, 37 of 2023, 6 and 44 of 2024 and 5 of 2025 amend other parts of it. None changes s 30(5)(d); Act 37 of 2023, s 46 only adds words to s 30(5A)(a). The MP figure is the version put in by Act 19 of 2022, s 3. Road Traffic Act s 67 was amended by Act 2 of 2025 and Acts 5 and 18 of 2026, but the $2,000 minimum fine was not changed.",
+    "wow": 5,
+    "confidence": 5,
+    "verdict": "holds",
+    "reason": "Section 30(5)(d) revokes automatically on a fine of 'not less than $2,000' for any offence, and the lowest fine for a first drink-driving conviction is $2,000. Act 19 of 2022, s 3 put the MP figure at $10,000. Two limits: a court may jail instead of fining, and at the maximum $10,000 fine the MP is disqualified too.",
+    "current": "changed since 2021, but not on this point: Act 37 of 2023 only rewords s 30(5A) of the Legal Profession Act; Act 12 of 2023, Act 2 of 2025 and Acts 5 and 18 of 2026 amend s 67 of the Road Traffic Act on drugs, the alcohol limit and driving bans and leave the $2,000 to $10,000 fine alone. The $10,000 figure for MPs is itself from Act 19 of 2022, in force 27 May 2022. Act 37 of 2023 started in stages in 2024 and 2025 and Act 2 of 2025 from 12 June 2025; Act 5 of 2026 has partly started, and the drink-driving changes in Act 18 of 2026 are due in early 2027.",
+    "lean": "B20_02",
+    "theorems": [
+      "every_fine_revokes: every fine a court may impose for a first drink-driving offence removes the Senior Counsel title",
+      "mp_only_at_maximum: among those fines, only the $10,000 maximum disqualifies the MP",
+      "treated_differently_iff: for any offence, the title goes and the seat stays exactly when the fine is $2,000 to $9,999",
+      "example_minimum: $2,000 costs the title and not the seat; a $1,999 fine for another offence leaves the title alone"
+    ],
+    "rechecked": "Confirmed all three figures and the later amendments; the title now says 'the smallest fine', because a $10,000 fine would also disqualify the MP. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-03",
+    "title": "In a 2023 drug table, slightly more weak opium can mean a far lighter sentence",
+    "kind": "gap",
+    "summary": "The 2023 opium possession table tests both the opium's weight and its morphine content. With 25 grammes of morphine, 1,200 grammes of opium means at least 10 years and 5 strokes. At 1,201 grammes the same morphine fits neither heavy band, leaving the general entry: up to 10 years, a $20,000 fine or both. This is the table for possession only; anyone with over 100 grammes is presumed to be trafficking, a graver charge.",
+    "provisions": [
+      {
+        "act": "2023/012-misuse-of-drugs-amendment-act",
+        "file": "section-034",
+        "label": "Misuse of Drugs Act 1973, Second Schedule, s 8(a) item (8)(b), as replaced by Act 12 of 2023, s 34",
+        "quote": "not more than 1,200 grammes and containing not less than 20 grammes of morphine"
+      },
+      {
+        "act": "2023/012-misuse-of-drugs-amendment-act",
+        "file": "section-034",
+        "label": "Misuse of Drugs Act 1973, Second Schedule, s 8(a) item (8)(c), as replaced by Act 12 of 2023, s 34",
+        "quote": "1,200 grammes 15 strokes and containing more than 30 grammes of morphine"
+      },
+      {
+        "act": "2023/012-misuse-of-drugs-amendment-act",
+        "file": "section-034",
+        "label": "Misuse of Drugs Act 1973, Second Schedule, s 8(a) item (7), as replaced by Act 12 of 2023, s 34",
+        "quote": "Unauthorised possession of controlled drug (except opium) containing a quantity of morphine"
+      }
+    ],
+    "assumptions": [
+      "The charge is possession under s 8(a), not trafficking",
+      "The case arises after 1 June 2024, when all of the 2023 Act had started",
+      "Opium outside items (8)(a) to (c) falls to the general entry in item (9)",
+      "No previous conviction under s 8(a)"
+    ],
+    "example": "1,200 g with 25 g of morphine: weight is within 800 to 1,200 and morphine is at least 20, so (8)(b) applies: 10 to 20 years and 5 to 10 strokes. 1,201 g with 25 g of morphine: over 1,200, so not (8)(b); morphine is not over 30, so not (8)(c); over 800, so not (8)(a). Item (7) excludes opium. Item (9): maximum 10 years or $20,000 or both.",
+    "innocent": "Opium this weak, about 2% morphine, may be rare. Anyone holding more than 100 grammes is presumed to be trafficking under s 17, so this would normally be charged as a graver offence. A court might also resist the literal reading.",
+    "amended": "This is the text put in by Act 12 of 2023, s 34. No later Act found changing the Second Schedule entry.",
+    "wow": 4,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "The replaced table joins weight and morphine with 'and' in items (8)(b) and (8)(c), and item (7) shuts opium out of the morphine-only bands. Opium over 1,200 grammes with 20 to 30 grammes of morphine is therefore in neither band and falls to item (9). Caveats: possession of more than 100 grammes is presumed to be for trafficking under s 17, which is a graver charge; a court may resist the literal reading; and the Act's start date is set by a notification not in the text searched. A repeat possessor faces a 2-year minimum under s 33(3B), not the 10-year minimum of the heavier band.",
+    "current": "changed: this is the table put in by Act 12 of 2023, s 34(b), not amended since. All of that Act had started by 1 June 2024. Orders changing the Schedule were not searched.",
+    "lean": "B20_03",
+    "theorems": [
+      "light_above_1200: any weight above 1,200 grammes with at most 30 grammes of morphine gets the light entry",
+      "middle_up_to_1200: 800 to 1,200 grammes with at least 20 grammes of morphine gets 10 to 20 years and 5 to 10 strokes",
+      "more_opium_less_punishment: with 20 to 30 grammes of morphine, any holding above 1,200 grammes is punished less than any holding of 800 to 1,200",
+      "example_25g: with 25 grammes of morphine, 1,200 grammes of opium gets the middle band and 1,201 gets the light entry"
+    ],
+    "rechecked": "Re-read the whole replaced table and s 17; the title now says which table, and the trafficking presumption is in the summary. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-04",
+    "title": "One Act: set your dog on someone, $1,000 maximum; let a fierce dog loose, $5,000",
+    "kind": "penalty",
+    "summary": "Under one 1906 Act, negligently letting a ferocious dog loose without a muzzle carries a fine of up to $5,000. Deliberately setting a dog on a person to attack or frighten them carries up to $1,000 two sections later. If the dog hurts someone, its owner faces up to $5,000 under that Act. The Penal Code can also apply to setting a dog on someone, with up to 3 months' jail or a $1,500 fine, and more if the victim is hurt.",
+    "provisions": [
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-009",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 9",
+        "quote": "negligently suffers to be at large any ferocious dog without a muzzle shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-011",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 11(1)(g)",
+        "quote": "suffers to be at large any unmuzzled ferocious dog or other animal, or sets on or urges any dog or other animal to attack, worry or put in fear any person or animal"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-011",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 11(1)",
+        "quote": "liable on conviction to a fine not exceeding $1,000"
+      }
+    ],
+    "assumptions": [
+      "Nobody is injured; if someone is, the owner can be fined up to $5,000 under s 10",
+      "The dog that is set on someone was not also negligently let loose",
+      "Only offences in this Act are compared"
+    ],
+    "example": "Owner A forgets the muzzle and her fierce dog wanders out: s 9, maximum $5,000. Owner B orders his dog to frighten a passer-by, who is not hurt: s 11(1)(g), maximum $1,000. The careless owner faces five times the maximum.",
+    "innocent": "Setting a dog on a person can also be charged as criminal force under Penal Code s 352: up to 3 months in prison, a $1,500 fine, or both; or under s 324, up to 7 years, if the dog hurts the person. Careless handling of a dangerous animal can be charged under Penal Code s 289. The two fines were probably raised at different times.",
+    "amended": "Searched the 2022 to 2026 Acts for the Act's name. Acts 24 of 2022, 16 of 2024, 43 of 2024, 21 of 2025 and 21 of 2026 amend other parts of it. None changes s 9, 10 or 11.",
+    "wow": 4,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "Sections 9 and 11(1)(g) read as quoted, and neither gives way to the other. The caveat is the Penal Code: inciting a dog to spring on someone is its own illustration of criminal force (s 350(h)), which adds up to 3 months in prison under s 352. Even there the maximum fine is $1,500, still below the $5,000 for carelessness.",
+    "current": "unchanged since 2021",
+    "lean": "B20_04",
+    "theorems": [
+      "setting_on_tops_at_1000: setting a dog on someone, with no injury and no careless release, always tops out at $1,000",
+      "careless_tops_at_5000: every careless release of an unmuzzled ferocious dog is exposed to $5,000",
+      "s9_always_also_s11: every s 9 offence is also a s 11(1)(g) offence, so one act has two maximum fines",
+      "example_two_owners: $5,000 for the forgetful owner, $1,000 for the one who orders an attack"
+    ],
+    "rechecked": "Confirmed ss 9, 10 and 11 are unchanged; the title is now limited to the one Act and the summary states the Penal Code offences, because those carry jail."
+  },
+  {
+    "id": "B20-05",
+    "title": "On its words, texting anything you know is false can carry three years' jail",
+    "kind": "oddity",
+    "summary": "It is an offence to send by telecommunications any message you know to be false. The maximum is a $10,000 fine, 3 years in prison, or both. The section does not mention harm, a victim, or any intention to deceive, and 'message' includes any writing, image or sound. A court could read it more narrowly, and the Penal Code excuses harm too slight to complain of.",
+    "provisions": [
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-014d",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 14D(1)",
+        "quote": "Any person who transmits or causes to be transmitted a message which the person knows to be false or fabricated shall be guilty of an offence"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-014d",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 14D(1)",
+        "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-014d",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 14D(2)",
+        "quote": "any sign, signal, writing, image, sound, intelligence or information of any nature transmitted by telecommunications"
+      },
+      {
+        "act": "2024/016-law-enforcement-and-other-matters-act",
+        "file": "section-002",
+        "label": "Law Enforcement and Other Matters Act 2024, s 2",
+        "quote": "the transmission of the message has a legitimate purpose related to public order, public safety or national security"
+      }
+    ],
+    "assumptions": [
+      "The section is read literally, with no unwritten requirement of harm or deceit",
+      "General Penal Code exceptions, such as trivial harm, do not apply or are not raised"
+    ],
+    "example": "You text 'I'm five minutes away' while still in bed. It is writing sent by telecommunications, and you know it is false. Each word of the offence is met. The 2024 defence covers only purposes such as public safety and crime prevention, so it does not help.",
+    "innocent": "It is aimed at hoaxes, and prosecutors would not charge a white lie. The Penal Code's exception for trivial harm may also protect it.",
+    "amended": "Act 16 of 2024, s 2 added a narrow defence in s 14D(1A) for messages with a legitimate public-order, safety or crime-prevention purpose. The basic offence and its penalty are unchanged.",
+    "wow": 5,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "The offence in s 14D(1) has two elements, sending and knowing the message is false, and s 14D(2) gives 'message' its widest meaning. The only defence, added in 2024, needs a public-order, safety, security or crime-prevention purpose. Caveat: a court could read the section in light of its aim, and Penal Code s 95 excuses harm too slight for anyone sensible to complain of. No theorem is offered, because the result is simply what the words say.",
+    "current": "changed since 2021, but not on this point: Act 16 of 2024, s 2 adds a defence in s 14D(1A) for messages with a legitimate public-order, safety, security or crime-prevention purpose. The offence and its penalty stay the same. Section 2 has been in force since 17 June 2024.",
+    "lean": "",
+    "theorems": [],
+    "rechecked": "Confirmed the offence, the penalty and the narrow 2024 defence; the title and summary now say this is the literal reading and that a court could read it more narrowly. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-06",
+    "title": "Under one Act, a traffic-blocking kite risks $5,000; a stone thrown by the road, $1,000",
+    "kind": "penalty",
+    "summary": "Under the Miscellaneous Offences Act, flying a kite so that it interferes with road traffic carries a fine of up to $5,000. Throwing a stone, or firing an airgun, in or near a public road carries a fine of up to $1,000. Other laws are harsher when the act is dangerous: rashly endangering people can mean 6 months' jail, and using an airgun without a licence can mean years.",
+    "provisions": [
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-013",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 13(1)(e)",
+        "quote": "flies any kite, or plays at any game, or does any act which obstructs or interferes with the traffic in any public road"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-013",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 13(1)",
+        "quote": "liable on conviction to a fine not exceeding $5,000"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-006",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 6(1)",
+        "quote": "negligently or wilfully discharges any firearm or airgun, or throws or discharges any stone or other missile"
+      }
+    ],
+    "assumptions": [
+      "Only offences in this Act are compared",
+      "The stone or shot hits nobody and does not interfere with traffic, which could itself fall under s 13(1)(e)"
+    ],
+    "example": "A kite string makes cars stop: s 13(1)(e), maximum $5,000. Someone throws a stone beside the road, hits nobody and stops no traffic: s 6(1), maximum $1,000. Under this Act the kite flyer faces five times the maximum.",
+    "innocent": "Other laws are far stricter: using a gun, including an airgun, without a licence can carry up to 3 years' jail under the Guns, Explosives and Weapons Control Act 2021 (ss 11 and 17), and up to 5 years for a prohibited gun. The $1,000 fine is a leftover minor charge, and the road obstruction fines were probably updated separately.",
+    "amended": "Searched the 2022 to 2026 Acts for the Act's name. Acts 24 of 2022, 16 of 2024, 43 of 2024, 21 of 2025 and 21 of 2026 amend other parts of it. None changes s 6 or 13.",
+    "wow": 2,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "Both sections read as quoted. The caveat is that other laws are left out: endangering people by a rash act carries up to 6 months or a $2,500 fine under Penal Code s 336, and the Guns, Explosives and Weapons Control Act 2021 (ss 11 and 17) punishes using an airgun without a licence with up to 3 years' jail or more; that Act starts by notification, on a date not in the texts searched. The title therefore uses the stone, not the airgun. If the stone itself obstructs traffic, s 13(1)(e) and its $5,000 apply to it too.",
+    "current": "unchanged since 2021",
+    "lean": "B20_06",
+    "theorems": [
+      "missile_fine: a shot or stone by the road faces $5,000 only if it obstructs traffic, otherwise $1,000",
+      "obstruction_outranks_missile: any act that obstructs traffic carries a higher maximum than any shot or stone that does not",
+      "example_kite_stone: $5,000 for the kite that stops cars, $1,000 for the stone that stops none"
+    ],
+    "rechecked": "Confirmed ss 6 and 13; replaced the airgun in the title with a stone, because unlicensed airgun use carries years in jail under the 2021 guns Act, and named the limits in the summary."
+  },
+  {
+    "id": "B20-07",
+    "title": "Lawyers who skip the Law Society vote owe $500; skipping Parliament's costs $50",
+    "kind": "oddity",
+    "summary": "Voting is compulsory both in parliamentary elections and in the Law Society's council election. A citizen with no good reason for missing a parliamentary election pays $50 to get back on the electoral register. A lawyer with no good reason for missing the Law Society vote must pay $500 before applying for a practising certificate. Neither is a fine: someone who does not want the vote or the certificate back pays nothing.",
+    "provisions": [
+      {
+        "act": "legal-profession-act",
+        "file": "section-050",
+        "label": "Legal Profession Act 1966, s 50(2)(b)",
+        "quote": "pays a penalty of $500 to the Society"
+      },
+      {
+        "act": "parliamentary-elections-act",
+        "file": "section-043",
+        "label": "Parliamentary Elections Act 1954, s 43(8A)",
+        "quote": "the applicant’s name must be restored to the register on payment of the sum of $50 to the Registration Officer"
+      }
+    ],
+    "assumptions": [
+      "The non-voter has no good reason and was not excused",
+      "The lawyer had a practising certificate in force on nomination day and wants to renew it",
+      "The citizen applies to be restored to the register"
+    ],
+    "example": "A lawyer misses both votes with no good reason. Choosing Parliament: $50 to be restored to the register. Choosing the Law Society council: $500 before applying for the next practising certificate. The professional vote costs ten times as much.",
+    "innocent": "The two payments do different jobs. The $50 restores the right to vote, and people who never pay lose their vote; the $500 is a professional penalty paid by people with a licence to protect.",
+    "amended": "Searched the 2022 to 2026 Acts for the Legal Profession Act. Acts 8 of 2022, 37 of 2023, 6 and 44 of 2024 and 5 of 2025 amend other parts of it. None changes s 50. Act 8 of 2023, s 18 added s 43(1A) and (1B) to the Parliamentary Elections Act, on special polling stations and postal voters, and left the $50 alone. Acts 31 of 2022, 25 of 2023 and 34 of 2024 amend other parts of that Act.",
+    "wow": 4,
+    "confidence": 5,
+    "verdict": "holds with caveat",
+    "reason": "Both figures and both duties are as quoted. The caveat is that neither sum is a fine that must be paid: each is the price of getting something back. The $50 restores a name to the voting register, and the $500 lets a lawyer apply for a practising certificate. A lawyer who does not renew, or a citizen who does not ask to be restored, pays nothing. There is nothing to prove beyond two fixed sums.",
+    "current": "changed since 2021, but not on this point: Act 8 of 2023, s 18 adds s 43(1A) and (1B) to the Parliamentary Elections Act on special polling stations and postal voters. The $50 is untouched, and s 50 of the Legal Profession Act is unchanged. Section 18 has been in force since 14 June 2024.",
+    "lean": "",
+    "theorems": [],
+    "rechecked": "Confirmed both sums; the old title could be read as lawyers paying more in national elections, so it was rewritten, and the summary now says neither sum is a fine. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-08",
+    "title": "Hang up on an emergency line and the law presumes you meant to annoy",
+    "kind": "oddity",
+    "summary": "If you call a declared emergency number and hang up at once or stay silent, you are presumed to have meant to annoy, unless you prove otherwise. That offence carries up to $5,000, one year in prison or both, and up to two years from a public telephone. An obscene remark on such a call carries up to three years, while under the same section a call made to threaten the operator carries up to one.",
+    "provisions": [
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-014a",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 14A(4)(b)",
+        "quote": "refuses to speak or immediately hangs up is presumed until the contrary is proved to have intent to annoy any person answering the telephone call"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-014a",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 14A(1)",
+        "quote": "with intent to annoy, abuse, threaten or harass any person who answers the telephone call"
+      },
+      {
+        "act": "miscellaneous-offences-public-order-and-nuisance-act",
+        "file": "section-014a",
+        "label": "Miscellaneous Offences (Public Order and Nuisance) Act 1906, s 14A(3)(a)",
+        "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 2 years or to both"
+      }
+    ],
+    "assumptions": [
+      "The number has been declared an emergency telephone number by the Minister's order; that order is not in the text searched",
+      "The caller does not prove an innocent reason"
+    ],
+    "example": "You dial an emergency number by mistake and hang up when it is answered. s 14A(4)(b) presumes intent to annoy. Own phone: up to $5,000 or 1 year or both. Public phone: up to $10,000 or 2 years or both. If the caller makes a lewd remark instead: up to $10,000 or 3 years or both on an own phone, $20,000 or 5 years or both on a public one.",
+    "innocent": "The presumption can be rebutted, and an honest misdial is easy to explain. It targets nuisance callers who block emergency lines, and public phones make callers hard to trace. Serious threats can be charged under other laws.",
+    "amended": "Searched the 2022 to 2026 Acts for the Act's name. Acts 24 of 2022, 16 of 2024, 43 of 2024, 21 of 2025 and 21 of 2026 amend other parts of it. None changes s 14A.",
+    "wow": 4,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "The presumption and the penalties are as quoted. Caveats: the list of declared emergency numbers is not in the text searched, so the title no longer names 999, and an honest misdial can be explained to rebut the presumption. If the phone belongs to someone else, its subscriber can also be fined up to $5,000 under s 14B unless he proves due diligence.",
+    "current": "unchanged since 2021",
+    "lean": "B20_08",
+    "theorems": [
+      "silence_worse_than_speaking: with nothing settled about intent, a silent caller is exposed to prison and a speaking caller is not",
+      "silent_caller_escapes_iff: a silent caller escapes only by proving there was no intent",
+      "obscene_outranks_threat: on the same phone, an obscene call always carries a longer maximum than a call proved to be a threat",
+      "example_terms: hanging up 1 year, or 2 by public phone; a threat 1 year; an obscene remark 3 years, or 5 by public phone"
+    ],
+    "rechecked": "Confirmed s 14A(1) to (5) and s 14B with no later change; tightened the title and made every penalty a maximum under that section."
+  },
+  {
+    "id": "B20-09",
+    "title": "On its words, ex-public officers hired as law clerks must swear they never were",
+    "kind": "contradiction",
+    "summary": "A solicitor may employ a former public officer if the Attorney-General consents. But before employing any non-lawyer in the practice, the solicitor must require a statutory declaration that the person had not been employed as a public officer. No exception is written for someone the Attorney-General has approved, so the approved person cannot truthfully make it. A court would probably read in an exception.",
+    "provisions": [
+      {
+        "act": "legal-profession-act",
+        "file": "section-078",
+        "label": "Legal Profession Act 1966, s 78(2)",
+        "quote": "without the consent of the Attorney-General, employ or remunerate any person who to his or her knowledge had been employed as a public officer"
+      },
+      {
+        "act": "legal-profession-act",
+        "file": "section-078",
+        "label": "Legal Profession Act 1966, s 78(7)(a)",
+        "quote": "had not been employed as a public officer"
+      },
+      {
+        "act": "legal-profession-act",
+        "file": "section-078",
+        "label": "Legal Profession Act 1966, s 78(7)",
+        "quote": "any person (other than an advocate and solicitor or a qualified person)"
+      }
+    ],
+    "assumptions": [
+      "The new employee is not a lawyer or a qualified person",
+      "The work is in connection with the solicitor's legal practice",
+      "s 78(7) is read literally"
+    ],
+    "example": "A former government clerk applies for a job at a law firm. Step 1: the Attorney-General consents, so s 78(2) is satisfied. Step 2: s 78(7)(a) still requires a sworn statement that he had not been a public officer. If he signs, it is false. If he does not, the solicitor breaches s 78(7) and can face discipline under s 78(8).",
+    "innocent": "In practice the declaration could state the past job and attach the consent. A court would probably read in an exception. The same wording problem affects bankrupts hired with the court's consent.",
+    "amended": "Searched the 2022 to 2026 Acts for the Legal Profession Act. Acts 8 of 2022, 37 of 2023, 6 and 44 of 2024 and 5 of 2025 amend other parts of it. None changes s 78.",
+    "wow": 4,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "Section 78(3) lifts the ban in subsection (2) once consent has been given, but nothing lifts the declaration in subsection (7), which exempts only lawyers and qualified persons. The declaration must show the person 'had not been employed as a public officer'. The caveat is that a court would probably read in an exception for people already approved. The same trap catches bankrupts and others hired with the court's consent.",
+    "current": "unchanged on this point: no change in the Acts of 2022 to 2026. The Courts (Civil and Criminal Justice) Reform Act 2021, s 38 swaps \"originating summons\" for \"originating application\" in s 78(1) only, in force since 1 April 2022.",
+    "lean": "B20_09",
+    "theorems": [
+      "consent_never_helps: no former public officer who is not a lawyer can meet the section honestly, whatever consents were given",
+      "non_lawyer_iff: among non-lawyers, only people who never needed consent can get through",
+      "example_clerk: a former clerk with the Attorney-General's consent is allowed by s 78(2) and stuck at s 78(7)"
+    ],
+    "rechecked": "Confirmed s 78(1) to (8); added \"on its words\" and limited the title to non-lawyers, and found a wording change to s 78(1) by a 2021 Act that does not touch the point. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-10",
+    "title": "Ordering a gang forgery risks up to 14 years; ordering a gang theft, up to 7",
+    "kind": "cliff",
+    "summary": "Under the Organised Crime Act, a person who instructs a crime for an organised criminal group, and it is committed, faces the crime's own maximum plus an extra amount. The extra is 4 years if that maximum is under 4 years, but 10 years once it reaches 4. Theft (up to 3 years) becomes up to 7 and forgery (up to 4) becomes up to 14: one more year in the basic crime adds seven for the instructor.",
+    "provisions": [
+      {
+        "act": "organised-crime-act",
+        "file": "section-007",
+        "label": "Organised Crime Act 2015, s 7(5)(b)",
+        "quote": "a period equal to the maximum term of imprisonment for the predicate offence plus 4 years"
+      },
+      {
+        "act": "organised-crime-act",
+        "file": "section-007",
+        "label": "Organised Crime Act 2015, s 7(5)(c)",
+        "quote": "a period equal to the maximum term of imprisonment for the predicate offence plus 10 years"
+      },
+      {
+        "act": "penal-code",
+        "file": "section-379",
+        "label": "Penal Code 1871, s 379",
+        "quote": "imprisonment for a term which may extend to 3 years"
+      },
+      {
+        "act": "penal-code",
+        "file": "section-465",
+        "label": "Penal Code 1871, s 465",
+        "quote": "imprisonment for a term which may extend to 4 years"
+      }
+    ],
+    "assumptions": [
+      "The instructed crime is actually committed as a result",
+      "The instructor knows it is at the direction of, or furthers the illegal purpose of, an organised criminal group",
+      "The basic forms of theft and forgery are charged"
+    ],
+    "example": "Theft: maximum 3 years, which is under 4, so 3 + 4 = 7 years. Forgery: maximum 4 years, which is 4 or more, so 4 + 10 = 14 years. The basic crimes differ by 1 year; the instructor's maximum differs by 7.",
+    "innocent": "The step looks deliberate, treating crimes of 4 years or more as serious. These are maximums, and a judge can smooth the difference.",
+    "amended": "Searched the 2022 to 2026 Acts for the Organised Crime Act 2015. Acts 14 of 2022, 24 and 32 of 2024, and 5, 19 and 21 of 2025 amend or touch other parts. None changes s 7. No 2022 to 2026 Act was found changing Penal Code s 379 or 465.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "The arithmetic is right: 3 + 4 = 7 and 4 + 10 = 14. The step at 4 years is a deliberate line, and these are maximums, so judges can smooth it. The jump is still real: no crime at all gives the instructor a maximum between 8 and just under 14 years.",
+    "current": "unchanged since 2021",
+    "lean": "B20_10",
+    "theorems": [
+      "six_extra_years: for any two crimes on either side of the 4-year line, the instructors' maximums differ by 6 years more than the crimes do",
+      "no_extra_on_same_side: for crimes on the same side of the line there is no extra gap",
+      "no_maximum_in_between: no crime gives the instructor a maximum from 8 years up to just under 14",
+      "example_theft_forgery: theft goes from 3 years to 7, forgery from 4 to 14"
+    ],
+    "rechecked": "Confirmed s 7(3) to (8) and Penal Code ss 379 and 465 with no later change; added \"up to\" and the condition that the crime is actually committed."
+  },
+  {
+    "id": "B20-11",
+    "title": "Jail for contempt of Parliament can run years or one day, depending on timing",
+    "kind": "order",
+    "summary": "Parliament can jail a person for contempt, but only until its current session ends. A Parliament can last 5 years from its first sitting, and the section states no other limit. On its words, the same contempt could mean up to years in prison early in a long session, or at most a day near the end. If a session ends too soon, the next one can punish the person again.",
+    "provisions": [
+      {
+        "act": "parliament-privileges-immunities-and-powers-act",
+        "file": "section-020",
+        "label": "Parliament (Privileges, Immunities and Powers) Act 1962, s 20(4)(a)",
+        "quote": "commit him to prison for a term not extending beyond the current session of Parliament"
+      },
+      {
+        "act": "constitution-of-the-republic-of-singapore",
+        "file": "article-065",
+        "label": "Constitution, Art 65(4)",
+        "quote": "Parliament, unless sooner dissolved, shall continue for 5 years from the date of its first sitting"
+      },
+      {
+        "act": "constitution-of-the-republic-of-singapore",
+        "file": "article-002",
+        "label": "Constitution, Art 2(1), definition of “session”",
+        "quote": "terminating when Parliament is prorogued or is dissolved without having been prorogued"
+      },
+      {
+        "act": "parliament-privileges-immunities-and-powers-act",
+        "file": "section-022",
+        "label": "Parliament (Privileges, Immunities and Powers) Act 1962, s 22(3)",
+        "quote": "not been sufficiently punished in one session or in one Parliament by reason of the ending of a session he may again be dealt with"
+      }
+    ],
+    "assumptions": [
+      "The session is not cut short by prorogation or early dissolution",
+      "Parliament chooses the longest term open to it",
+      "Parliament does not deal with the person again in the next session"
+    ],
+    "example": "Take a session of 1,826 days, the full 5 years. Committed on day 30: up to 1,796 days, about 4 years 11 months. The same contempt punished on day 1,825, the day before the session ends: up to 1 day.",
+    "innocent": "This follows an old parliamentary tradition, and the power is rarely used at full length. Under s 22(3), someone punished too lightly because a session ended can be dealt with again in the next one.",
+    "amended": "Act 5 of 2025 is the only 2022 to 2026 Act found that amends this Act, and it does not change s 20 or 22.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "The Constitution defines a session as running until Parliament is prorogued or dissolved, and Parliament can last 5 years, so one session can fill the whole term. The Act states no other limit. Caveats: Art 64(1) requires a session 'once at least in every year', which some may read as pointing to shorter ones; sessions are often ended early; and s 22(3) lets the next session punish again, which softens the short end. The same limit applies to Members under s 20(1)(a).",
+    "current": "changed since 2021, but not on this point: ss 20 and 22 and Art 65 are unchanged. Act 26 of 2023 and Act 9 of 2025 add other text to Art 2 of the Constitution and leave the definition of 'session' alone.",
+    "lean": "B20_11",
+    "theorems": [
+      "longest_is_max: the longest lawful term is exactly the days left in the session",
+      "later_is_shorter: each day later in the session takes exactly one day off the longest term",
+      "never_over_five_years: no term can pass 5 years",
+      "example_early_late: in a full 5-year session, 1,796 days if committed on day 30, one day if on day 1,825"
+    ],
+    "rechecked": "Confirmed s 20, s 22(3) and the definition of session; the summary now states that the next session can punish again, and the title says timing decides."
+  },
+  {
+    "id": "B20-12",
+    "title": "As written, lawyers fined for skipping an ordered course miss the usual appeal",
+    "kind": "contradiction",
+    "summary": "The Law Society's Council can fine a lawyer up to $10,000 directly, or for failing to complete an ordered remedial measure, such as a course. For the direct fine, the Legal Profession Act guarantees a chance to be heard and an application to a judge within 21 days. Those two provisions do not mention the second fine, although the amount can be the same. General fairness rules would probably still give a hearing.",
+    "provisions": [
+      {
+        "act": "legal-profession-act",
+        "file": "section-088",
+        "label": "Legal Profession Act 1966, s 88(1A)(b)(iii)",
+        "quote": "order the regulated legal practitioner to pay a penalty of not more than $10,000"
+      },
+      {
+        "act": "legal-profession-act",
+        "file": "section-088",
+        "label": "Legal Profession Act 1966, s 88(3)",
+        "quote": "orders a regulated legal practitioner to pay a penalty under subsection (1), the Council must notify him or her of its intention to do so"
+      },
+      {
+        "act": "legal-profession-act",
+        "file": "section-095",
+        "label": "Legal Profession Act 1966, s 95(1)",
+        "quote": "ordered to pay a penalty by the Council under section 88(1) or 94(3)(a)"
+      }
+    ],
+    "assumptions": [
+      "Reference to subsection (1) does not include subsection (1A)",
+      "Only rights written in this Act are compared"
+    ],
+    "example": "Lawyer A is fined $10,000 directly under s 88(1): she must be heard first and has 21 days to apply to a judge. Lawyer B misses the deadline for a remedial measure and is fined $10,000 under s 88(1A): neither s 88(3) nor s 95(1) covers him.",
+    "innocent": "General fairness rules would probably still protect Lawyer B, and he had already been through the earlier inquiry. The gap looks like a missed cross-reference from the 2018 amendment.",
+    "amended": "Searched the 2022 to 2026 Acts for the Legal Profession Act. Acts 8 of 2022, 37 of 2023, 6 and 44 of 2024 and 5 of 2025 amend other parts of it. None changes s 88 or 95.",
+    "wow": 2,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "reason": "Section 88(2) and (3) and s 95(1) name subsection (1) only, while the 2018 subsection (1A) has its own $10,000 penalty. Section 88(1B) treats the two as separate powers. The same omission appears in s 94(3A)(b)(ii), up to $20,000. Caveats: general fairness rules probably still give a hearing, and the lawyer had an earlier inquiry. Outside court review is less certain, because s 106 bars proceedings against the Council unless it acted in bad faith.",
+    "current": "unchanged on this point: no change in the Acts of 2022 to 2026. The Courts (Civil and Criminal Justice) Reform Act 2021, s 38 swaps \"originating summons\" for \"originating application\" in s 95(2) only, in force since 1 April 2022.",
+    "lean": "B20_12",
+    "theorems": [
+      "no_application_iff: the 21-day application is missing exactly for the penalties for a missed remedial measure",
+      "same_size_has_application: for each of those there is a penalty of the same maximum size that does carry the application",
+      "example_two_lawyers: two $10,000 maximums under s 88, one with a hearing and an application, one with neither"
+    ],
+    "rechecked": "Confirmed ss 88, 94, 95 and 106; added \"as written\" to the title and the general right to a fair hearing to the summary, and noted a 2021 wording change to s 95(2). Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B20-13",
+    "title": "Sketching a protected place without permission counts as photographing it: up to two years' jail",
+    "kind": "oddity",
+    "summary": "Photographing a protected place without permission carries a fine of up to $20,000, up to 2 years in prison, or both. The Infrastructure Protection Act says taking a photograph includes making a drawing, a map or a measurement. It applies from inside, outside or above the place, so on its words a pencil sketch from across the street counts. The wide meaning is deliberate, and such places must display notices.",
+    "provisions": [
+      {
+        "act": "infrastructure-protection-act",
+        "file": "section-029",
+        "label": "Infrastructure Protection Act 2017, s 29(1)",
+        "quote": "whether from inside, outside or above that protected area or that protected place"
+      },
+      {
+        "act": "infrastructure-protection-act",
+        "file": "section-029",
+        "label": "Infrastructure Protection Act 2017, s 29(5)(c)",
+        "quote": "the making of a drawing, diagram, plan, model, map, measurement, sounding or survey"
+      },
+      {
+        "act": "infrastructure-protection-act",
+        "file": "section-029",
+        "label": "Infrastructure Protection Act 2017, s 29(4)",
+        "quote": "a fine not exceeding $20,000 or to imprisonment for a term not exceeding 2 years or to both"
+      }
+    ],
+    "assumptions": [
+      "The site has been declared a protected area or protected place",
+      "Its authority has not given permission"
+    ],
+    "example": "An artist sits across the road and draws a protected building in pencil. Under s 29(5)(c) the drawing is treated as a photograph. Under s 29(1), being outside makes no difference. Maximum: $20,000 and 2 years.",
+    "innocent": "A detailed plan can help an attacker as much as a photograph, so the wide meaning is deliberate. It is unlikely that a harmless sketch would be prosecuted.",
+    "amended": "Searched for the Infrastructure Protection Act 2017 in the 2022 to 2026 Acts. Only Act 24 of 2023 and Act 16 of 2026 mention it, and neither changes s 29.",
+    "wow": 3,
+    "confidence": 5,
+    "verdict": "holds",
+    "reason": "Section 29(5)(c) puts drawings, maps and measurements on the same footing as photographs, and s 29(1) covers views from outside. The breadth is deliberate. The authority must display notices at a protected place (s 18), so an artist would normally be warned, and an officer would usually just order the sketch destroyed under s 29(2). No theorem is offered, because the result is simply what the definition says.",
+    "current": "unchanged since 2021",
+    "lean": "",
+    "theorems": [],
+    "rechecked": "Confirmed s 29(1), (4) and (5) and s 18 with no later change; added \"without permission\" to the title and the notices to the summary."
+  },
+  {
+    "id": "B20-14",
+    "title": "Marriage secrets stay protected after divorce; wedding-eve secrets never were",
+    "kind": "order",
+    "summary": "A person cannot normally be made to reveal in court what a spouse told them during the marriage, and that lasts even after divorce. The rule covers only communications made 'during marriage'. The same secret told one day before the wedding gets no protection from this section.",
+    "provisions": [
+      {
+        "act": "evidence-act",
+        "file": "section-124",
+        "label": "Evidence Act 1893, s 124(1)",
+        "quote": "No person who is or has been married may be compelled to disclose any communication made to him or her during marriage by any person to whom he or she is or has been married"
+      }
+    ],
+    "assumptions": [
+      "The case is not between the spouses, or about a crime by one against the other",
+      "The secret is not relevant to one of the offences listed in s 124(3)",
+      "The spouse who spoke does not consent to disclosure"
+    ],
+    "example": "Told on the wedding eve: not made 'during marriage', so s 124(1) does not stop a court asking. Told a day after the wedding, with a divorce ten years later: the listener 'has been married' to the speaker, so s 124(1) still protects it.",
+    "innocent": "The rule protects trust within marriage, so it has to start somewhere, and the wedding is the natural line.",
+    "amended": "Searched for amendments to the Evidence Act 1893 in the 2022 to 2026 Acts. Those found change ss 3, 39, 59 and 80, not s 124.",
+    "wow": 1,
+    "confidence": 5,
+    "verdict": "killed",
+    "reason": "The quote is accurate, but this is plainly the intended design. A privilege for communications 'during marriage' must begin at the wedding, and its survival after divorce is written openly into the words 'is or has been married'. Few people would be surprised that a secret told before the marriage is not a marital communication.",
+    "current": "unchanged since 2021",
+    "lean": "",
+    "theorems": []
+  },
+  {
+    "id": "B20-15",
+    "title": "One vote can decide whether a whole team loses its election deposits",
+    "kind": "cliff",
+    "summary": "A losing candidate forfeits the election deposit if their votes do not exceed one-eighth of the valid votes. Exactly 12.5% therefore loses, and one more vote saves it. In a group constituency the group's total is used for each member, so that one vote decides every member's deposit.",
+    "provisions": [
+      {
+        "act": "parliamentary-elections-act",
+        "file": "section-028",
+        "label": "Parliamentary Elections Act 1954, s 28(4A)(a)",
+        "quote": "does not exceed one-eighth of the total number of votes polled"
+      },
+      {
+        "act": "parliamentary-elections-act",
+        "file": "section-028",
+        "label": "Parliamentary Elections Act 1954, s 28(4A)(b)",
+        "quote": "the number of votes polled in that constituency by the group to which the candidate belongs"
+      },
+      {
+        "act": "parliamentary-elections-act",
+        "file": "section-028",
+        "label": "Parliamentary Elections Act 1954, s 28(6)(a)",
+        "quote": "the number of votes counted other than rejected votes"
+      }
+    ],
+    "assumptions": [
+      "The candidates lose the election",
+      "Each member of the group made the required deposit",
+      "The example uses a five-member group and leaves the deposit amount as D, since the Act ties it to an MP's monthly allowance"
+    ],
+    "example": "100,000 valid votes, so one-eighth is 12,500. Group with 12,500 votes: does not exceed one-eighth, so all five deposits (5 x D) are forfeited. With 12,501 of the 100,000 votes, all five are returned.",
+    "innocent": "Any deposit rule needs a cut-off, and this one is meant to discourage frivolous candidates.",
+    "amended": "Act 8 of 2023, s 11 replaced s 28(4), on when deposits are returned, and kept it subject to s 28(4A). Act 34 of 2024, s 2 added s 28(1C), on publishing names. The one-eighth rule is unchanged.",
+    "wow": 2,
+    "confidence": 5,
+    "verdict": "holds with caveat",
+    "reason": "Section 28(4A) says 'does not exceed one-eighth', so exactly 12.5% loses the deposit, and paragraph (b) uses the group's votes for each member. The arithmetic checks. The caveat is that this is a deliberate cut-off of the ordinary kind; what stands out is that one vote moves the whole team's money and that a tie with the line loses.",
+    "current": "changed since 2021, but not on this point: Act 8 of 2023, s 11 replaces s 28(4) on when deposits are returned, still subject to s 28(4A), and Act 34 of 2024, s 2 adds s 28(1C) on publishing names. The one-eighth rule is untouched. Act 8 of 2023, s 11, has been in force since 14 June 2024, and Act 34 of 2024 since 22 January 2025.",
+    "lean": "B20_15",
+    "theorems": [
+      "one_vote: for every total there is a single vote that turns a forfeited deposit into a returned one",
+      "one_vote_whole_team: that vote moves the deposits of the whole team at once",
+      "exactly_one_eighth_loses: exactly one-eighth is never enough",
+      "example_100000: with 100,000 valid votes and five members, 12,500 votes loses five deposits and 12,501 loses none"
+    ],
+    "rechecked": "Confirmed s 28(4A) and (6) and read both later amendments; the title now says 'can decide'. Start dates checked on 22 December 2026."
+  }
+]

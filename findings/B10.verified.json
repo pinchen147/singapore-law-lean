@@ -1,0 +1,695 @@
+[
+ {
+  "id": "B10-01",
+  "title": "A late share notice carries triple the jail maximum of a director's honesty breach",
+  "kind": "penalty",
+  "summary": "A director of an unlisted company must tell the company about a new shareholding within 2 business days. Missing that carries up to 3 years in prison. Breaching the Companies Act duty to act honestly, or misusing the position for gain, carries up to 12 months. Serious dishonesty can also be charged under other laws with higher maximums.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-165",
+    "label": "Companies Act 1967, s 165(2)(a)",
+    "quote": "within 2 business days after"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-165",
+    "label": "Companies Act 1967, s 165(9)",
+    "quote": "Any director or chief executive officer who fails to comply with subsection (1) or (2) … shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $15,000 or to imprisonment for a term not exceeding 3 years"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-157",
+    "label": "Companies Act 1967, s 157(1)",
+    "quote": "A director must at all times act honestly and use reasonable diligence in the discharge of the duties of his or her office."
+   },
+   {
+    "act": "companies-act",
+    "file": "section-157",
+    "label": "Companies Act 1967, s 157(3)(b), before 6 May 2026",
+    "quote": "guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months"
+   },
+   {
+    "act": "2025/024-corporate-and-accounting-laws-amendment-act",
+    "file": "section-058",
+    "label": "Corporate and Accounting Laws (Amendment) Act 2025, s 58",
+    "quote": "to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The company is not listed, so s 165(10) does not move the director to the Securities and Futures Act.",
+   "The director knew of the shareholding, so the s 165(4) defence is not available.",
+   "Only the maximum under these two sections is compared. Other laws, such as the Penal Code, may also apply to dishonesty."
+  ],
+  "example": "Director A buys 100 shares in the company and tells it on the 3rd business day: s 165(2) is breached, maximum 3 years or $15,000. Director B uses the position to gain at the company's expense: s 157(2) is breached, maximum 12 months, $20,000, or both ($5,000 or 12 months before 6 May 2026). 36 months against 12 months.",
+  "innocent": "Hidden share dealing can conceal insider dealing, so the maximum is set for the worst case, while serious dishonesty is normally charged under the Penal Code. Section 157 also covers mere lack of diligence, and makes the officer repay profit and loss.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. Changed by Act 24 of 2025, s 58: the s 157 fine rises from $5,000 to $20,000 and may be added to jail, but the jail maximum stays 12 months. Act 24 of 2025, s 60 changes only wording in s 165(3). The s 165(9) penalty is unchanged, so the jail gap remains. The 2025 Act starts on a date to be notified.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 165(9) allows 3 years for any notice later than 2 business days; s 157(3)(b) stops at 12 months. No proviso closes the gap. Caveat: serious dishonesty is normally charged under other laws with far higher maximums, s 157 also covers mere lack of diligence, and s 165(4) excuses a director who did not know of the holding. The 2025 Act (start date not in the texts) raises only the s 157 fine.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2025, s 58 raises the s 157 fine from $5,000 to $20,000 and allows it with jail, and s 60 changes one word in s 165(3). The jail maximums stay at 3 years and 12 months. Both sections have been in force since 6 May 2026.",
+  "lean": "B10_01",
+  "theorems": [
+   "late_is_triple: every notice given after business day 2 carries exactly three times the jail cap of a s 157 breach, before and after the 2025 Act",
+   "day_two_to_three: jail exposure is 0 on business day 2 and 36 months on business day 3",
+   "reform_moves_only_the_fine: the 2025 Act raises the s 157 fine but not its jail cap"
+  ],
+  "rechecked": "Jail maximums confirmed before and after Act 24 of 2025; title no longer says 'dishonest director', since other laws punish dishonesty harder, and that caveat is in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B10-02",
+  "title": "Knowingly withholding the directors' share register at an AGM can mean three years' jail",
+  "kind": "penalty",
+  "summary": "A company must produce its register of directors' shareholdings at the start of each annual general meeting and keep it open there. Any default under that section carries up to $15,000 or up to 3 years in prison for each officer who knowingly and wilfully allows it. That is three times the jail maximum for breaching the Companies Act duty to act honestly. Forgetting is not enough, and many private companies need not hold the meeting.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-164",
+    "label": "Companies Act 1967, s 164(11)",
+    "quote": "A company must produce its register at the commencement of each annual general meeting of the company and keep it open and accessible during the meeting to all persons attending the meeting."
+   },
+   {
+    "act": "companies-act",
+    "file": "section-164",
+    "label": "Companies Act 1967, s 164(17)",
+    "quote": "If default is made in complying with this section the company and every officer of the company who is in default shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $15,000 or to imprisonment for a term not exceeding 3 years"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-408",
+    "label": "Companies Act 1967, s 408(3)",
+    "quote": "means any officer of the company or corporation who knowingly and wilfully"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-157",
+    "label": "Companies Act 1967, s 157(3)(b)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months"
+   }
+  ],
+  "assumptions": [
+   "The company holds an annual general meeting and must keep this register.",
+   "The officer knowingly and wilfully caused or allowed the default, as s 408(3) requires."
+  ],
+  "example": "The register is accurate and complete but the secretary knowingly leaves it at the office on meeting day. s 164(11) is breached, so s 164(17) applies: up to 3 years or $15,000. A director who breaches s 157(1): up to 12 months. 36 against 12.",
+  "innocent": "One penalty clause covers the whole section, including hiding directors' share dealings, which is serious. The word 'knowingly and wilfully' excludes forgetfulness, and a court would set a trivial case near zero.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. No amendment of s 164 found. Act 17 of 2023, s 6 adds s 173J: when a meeting uses virtual meeting technology, producing the register includes making it available on a website. The s 157 fine rises to $20,000 under Act 24 of 2025, s 58, with jail still at 12 months.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 164(17) covers every subsection, including s 164(11). Caveat: an officer is liable only if he or she knowingly and wilfully causes or permits the default (s 408(3)), and many private companies need not hold an annual general meeting (s 175A). Since the 2023 Act a company using virtual meeting technology may show the register online instead. Overlaps with B10-01, so use only one as a headline.",
+  "current": "changed since 2021, but not on this point: Act 17 of 2023, s 6 (new s 173J) lets a meeting using virtual technology show the register on a website, and Act 24 of 2025, s 58 raises the s 157 fine but not its jail maximum. Section 164 itself is unchanged. The 2023 Act has been in force since 1 July 2023, and s 58 of the 2025 Act since 6 May 2026.",
+  "lean": "B10_02",
+  "theorems": [
+   "not_produced: a knowing failure to produce the register carries three times the honesty cap, whatever the register says",
+   "accuracy_does_not_matter: the cap is the same for a perfect register and a false one",
+   "forgetful_is_safe: an officer who did not act knowingly faces nothing"
+  ],
+  "rechecked": "Sections 164(11), 164(17), 408(3) and the new s 173J confirmed; title now says 'knowingly' and names the right register. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B10-03",
+  "title": "Untrue company accounts: fine only. Accounts audited late: up to two years' jail",
+  "kind": "penalty",
+  "summary": "Directors whose accounts do not give a true and fair view face a fine and no prison, unless fraud is shown. Breaking the other rules in the same Division, such as taking steps to finish the audit 14 days before the meeting, can bring 2 years in prison. A 2023 Act raised the fine for untrue accounts to $250,000 but still added no prison term.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-201",
+    "label": "Companies Act 1967, s 201(2)",
+    "quote": "the financial statements mentioned in subsection (1) must comply with the requirements of the Accounting Standards and give a true and fair view of the financial position and performance of the company"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-204",
+    "label": "Companies Act 1967, s 204(1)",
+    "quote": "If any director of a company fails to comply with section 201(2), (5) or (16), he or she shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000."
+   },
+   {
+    "act": "companies-act",
+    "file": "section-201",
+    "label": "Companies Act 1967, s 201(9)(a)",
+    "quote": "take reasonable steps to ensure that the financial statements are audited as required by this Part not less than 14 days before the annual general meeting of the company"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-204",
+    "label": "Companies Act 1967, s 204(1A)",
+    "quote": "fails to comply with any provision of this Division (other than section 201(2), (5) or (16))"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-204",
+    "label": "Companies Act 1967, s 204(1A)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 2 years"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-204",
+    "label": "Companies Act 1967, s 204(4)",
+    "quote": "A person shall not be sentenced to imprisonment for any offence under this section unless in the opinion of the Court dealing with the case the offence was committed wilfully."
+   },
+   {
+    "act": "2023/017-companies-business-trusts-and-other-bodies-miscellaneous-amendments-ac",
+    "file": "section-009",
+    "label": "Companies, Business Trusts and Other Bodies (Miscellaneous Amendments) Act 2023, s 9",
+    "quote": "in subsection (1), replace “$50,000” with “$250,000”"
+   }
+  ],
+  "assumptions": [
+   "Both breaches are wilful, so s 204(4) does not block prison.",
+   "Neither is committed with intent to defraud or for a fraudulent purpose, so s 204(3) does not apply.",
+   "Members did not all agree to a later audit under s 201(9)(a)."
+  ],
+  "example": "Director A knowingly lays accounts that are not true and fair, without a fraudulent purpose: maximum fine $50,000 (now $250,000), prison 0 months. Director B wilfully takes no steps to have the audit done 14 days before the meeting: maximum fine $10,000, prison 24 months.",
+  "innocent": "The fine for untrue accounts is far larger, and with fraud s 204(3) gives 3 years for both. Knowingly false accounts will often be shown to have a fraudulent purpose or be charged under other sections.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. Changed by Act 17 of 2023, s 9: the s 204(1) fine goes to $250,000, and s 201(16) moves to a new s 204(1AA) with a $50,000 fine. No prison term was added without fraud, and s 204(1A) is untouched. Act 24 of 2025, s 76 changes other parts of s 201. The oddity remains.",
+  "wow": 1,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Another provision closes the gap. Section 401(2) separately punishes anyone who wilfully makes a false or misleading statement in financial statements required by the Act: up to $50,000, 2 years, or both. Section 204(4) allows prison under s 204 only for wilful breaches. So the wilful director with false accounts already faces the same 2 years, and a non-wilful director faces no prison on either side. 'Fine only' is wrong.",
+  "current": "changed",
+  "lean": "",
+  "theorems": []
+ },
+ {
+  "id": "B10-04",
+  "title": "If the only Singapore-resident director dies, directors living abroad cannot resign",
+  "kind": "order",
+  "summary": "No director may resign unless a Singapore-resident director remains, and a resignation that breaks this rule is invalid. If two residents serve, whoever resigns first is free and the second is held. If the only resident dies, even directors living abroad cannot resign until a new resident director is appointed. The Registrar or the court can order the members to appoint one.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-145",
+    "label": "Companies Act 1967, s 145(1)",
+    "quote": "Every company must have at least one director who is ordinarily resident in Singapore"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-145",
+    "label": "Companies Act 1967, s 145(5)",
+    "quote": "a director of a company must not resign or vacate his or her office unless there is remaining in the company at least one director who is ordinarily resident in Singapore; and any purported resignation or vacation of office in breach of this subsection is invalid"
+   }
+  ],
+  "assumptions": [
+   "None of the exceptions in s 145(6) applies, such as disqualification or removal by a regulator.",
+   "No replacement resident director has been appointed."
+  ],
+  "example": "Directors: residents A and B, foreigner C. A resigns on Monday: B remains, so it is valid. B resigns on Tuesday: only C remains, so it is invalid. Reverse the order and A is the one held. Now suppose B dies: C resigns, no resident remains, so C's resignation is invalid although C was never the resident director.",
+  "innocent": "It is meant to stop companies being abandoned with nobody answerable in Singapore. The Registrar or Court can direct members to appoint a resident (s 145(7), (9)), and appointing one frees everybody.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. Act 18 of 2022, s 194 only updates the list of laws in s 145(6)(b). Act 24 of 2025, s 54 only deletes the exception in s 145(6)(c) about removed fund-management directors. s 145(1) and (5) are unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed. Section 145(5) binds 'a director', not just the resident one, applies despite anything in the Act or constitution, and makes the resignation invalid. None of the s 145(6) exceptions covers this case. Appointing a new resident director frees everybody, and the company can still remove a director where s 152 allows, though the same subsection may block that too. Title changed from 'foreign directors' to 'directors living abroad', since residence and not nationality is the test.",
+  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 194 updates the list of laws in s 145(6)(b) and Act 24 of 2025, s 54 deletes the fund-management exception in s 145(6)(c). Section 145(5) is untouched. Act 18 of 2022 started in stages from 28 April 2023, and s 54 of the 2025 Act has been in force since 6 May 2026.",
+  "lean": "B10_04",
+  "theorems": [
+   "all_locked_in: with no resident director left, every resignation is invalid, however many directors remain",
+   "locked_in_forever: no sequence of attempted resignations changes such a board",
+   "abroad_free_with_a_resident: while one resident serves, a director living abroad may leave",
+   "first_out_wins: with two residents, the first to resign is free and the second is held"
+  ],
+  "rechecked": "Section 145(5) and every exception in s 145(6) confirmed, with both amendments read; the way out is now in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B10-05",
+  "title": "Co-op leaders: a paperwork conviction can bar for life, a fraud conviction need not",
+  "kind": "penalty",
+  "summary": "Anyone convicted of any offence under the Co-operative Societies Act is barred from every co-op's committee, with no end date and no power for the Registrar to waive it. Someone jailed for fraud under another law can return to a non-credit co-op 5 years after release, or sooner with the Registrar's approval. Offences under the Act include simply neglecting something it requires. The only way back in the Act is a special exemption order by the Minister.",
+  "provisions": [
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-060",
+    "label": "Co-operative Societies Act 1979, s 60(1)(d)",
+    "quote": "if the individual has been convicted of an offence under this Act"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-060",
+    "label": "Co-operative Societies Act 1979, s 60(3)(a)",
+    "quote": "for a period starting on the date of the individual’s conviction until 5 years after his or her release from prison"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-060",
+    "label": "Co-operative Societies Act 1979, s 60(3)",
+    "quote": "the individual is not eligible to be, or remain, a member of the committee of management of a non-credit society for the following periods except with the Registrar’s written approval"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-100",
+    "label": "Co-operative Societies Act 1979, s 100(1)(g)",
+    "quote": "a society, or any officer or member thereof, neglects or refuses to do any act or thing which is required by or under this Act to be done"
+   }
+  ],
+  "assumptions": [
+   "The society is a non-credit society. In a credit society the fraud bar has no end date, though the Registrar can waive it (s 60(4)).",
+   "The conviction is not a spent record under some other law."
+  ],
+  "example": "Officer A is fined for neglecting to do something the Act requires: s 60(1)(d) applies in year 1, year 10 and year 40, with no approval route. Officer B is jailed for cheating and released on 1 January 2020: the s 60(3) bar ends 5 years later, about 1 January 2025, and could be waived earlier.",
+  "innocent": "Breaking the co-op law itself shows unfitness to run a co-op, and small lapses need not be prosecuted. The missing approval route appears deliberate, since paragraphs (b) and (f) of the same list have one. The Minister can exempt a person or a society by order in the Gazette (ss 97 and 97A).",
+  "amended": "Searched every 2022 to 2026 Act naming the Co-operative Societies Act 1979, including the Co-operative Societies (Amendment) Act 2024 (Act 17 of 2024), which the earlier search missed. None touches s 60, s 97A or s 100: unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 60(1)(d) has no end date and no approval route, while neighbouring paragraphs (b) and (f) and subsection (3) do. The spent-records law does not help with an application for an office from which the conviction disqualifies (Registration of Criminals Act 1949, s 7E(2)(d)). Caveat: this is the non-credit society rule. In a credit society the fraud bar also has no end date, though the Registrar can waive it. Prescribed offences can be compounded (s 100F), which avoids a conviction.",
+  "current": "changed since 2021, but not on this point: Act 25 of 2021, in force since 1 April 2022, changed only procedural wording in one quoted section.",
+  "lean": "B10_05",
+  "theorems": [
+   "coop_offence_bars_for_ever: a conviction under the co-op Act bars on every day, approval or not",
+   "fraud_bar_ends: whatever the sentence, the fraud bar runs out 5 years after release",
+   "fraud_bar_can_be_waived: with the Registrar's approval the fraud bar does not apply",
+   "eventually_only_the_coop_offender: from some day on, only the co-op Act offender is still barred"
+  ],
+  "rechecked": "Corrected 'no waiver': the Registrar has none, but the Minister can exempt a person by order under s 97A. Also checked Act 17 of 2024, which the earlier search missed; it does not touch s 60 or s 100. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B10-06",
+  "title": "A co-op with exactly 3,000 members fits neither delegate-meeting rule",
+  "kind": "gap",
+  "summary": "A primary co-op with more than 3,000 members may replace its general meeting with a meeting of delegates. One with less than 3,000 may ask the Registrar to allow it. On the words, one with exactly 3,000 may do neither, unless the Minister makes a special exemption order.",
+  "provisions": [
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-051",
+    "label": "Co-operative Societies Act 1979, s 51(1)",
+    "quote": "if a primary society has more than 3,000 members, the general meeting of members may be replaced by a meeting of delegates"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-051",
+    "label": "Co-operative Societies Act 1979, s 51(7)",
+    "quote": "The Registrar may, on application by a primary society with less than 3,000 members, allow the society to replace the general meeting of members by a meeting of delegates"
+   }
+  ],
+  "assumptions": [
+   "No other provision of the Act lets a primary society use delegates instead of a general meeting.",
+   "The Minister has made no order for the society under s 97 or s 97A."
+  ],
+  "example": "2,999 members: less than 3,000, so it may apply under s 51(7). 3,000 members: not more than 3,000 and not less than 3,000, so neither subsection applies. 3,001 members: more than 3,000, so s 51(1) applies without asking.",
+  "innocent": "A plain drafting slip with little effect. Membership moves daily, and one member joining or leaving solves it.",
+  "amended": "Searched every 2022 to 2026 Act naming the Co-operative Societies Act 1979, including Act 17 of 2024, which the earlier search missed. None touches s 51: unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed. Section 51(1) says 'more than 3,000' and s 51(7) says 'less than 3,000'. No other section of the Act offers a delegate meeting to a primary society. Small in practice, but the gap is exact.",
+  "current": "unchanged since 2021",
+  "lean": "B10_06",
+  "theorems": [
+   "gap_is_exactly_3000: a society has neither route if and only if it has exactly 3,000 members",
+   "neighbours_have_a_route: 2,999 members may apply and 3,001 may act without asking"
+  ],
+  "rechecked": "Confirmed 'more than' and 'less than' 3,000 and that s 51 is unchanged, including by Act 17 of 2024; added the Minister's exemption power and lowered the score."
+ },
+ {
+  "id": "B10-07",
+  "title": "Before a 2023 Act, three dormant companies struck off together brought no ban",
+  "kind": "order",
+  "summary": "The old rule banned a director for 5 years when a company was struck off and 2 others had been struck off in the 5 years before that date. If all three went on the same day, none came before the others, so no ban applied. A 2023 Act rewrote the test to count 3 companies within a period of 5 years.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-155a",
+    "label": "Companies Act 1967, s 155A(1)(b)",
+    "quote": "within a period of 5 years immediately before the date on which the name of Company A was struck off the register under section 344"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-155a",
+    "label": "Companies Act 1967, s 155A(1)(b)(i)",
+    "quote": "had been a director of not less than 2 other companies whose names had been struck off the register under section 344"
+   },
+   {
+    "act": "2023/017-companies-business-trusts-and-other-bodies-miscellaneous-amendments-ac",
+    "file": "section-005",
+    "label": "Companies, Business Trusts and Other Bodies (Miscellaneous Amendments) Act 2023, s 5",
+    "quote": "had been a director of 3 or more companies which names had been struck off the register under section 344(4) read with section 344(1) within a period of 5 years"
+   }
+  ],
+  "assumptions": [
+   "All companies are struck off under s 344 on or after 3 January 2016, with the person a director at the time.",
+   "'Immediately before the date' excludes the date itself."
+  ],
+  "example": "Old text, different days: X on 1 March, Y on 2 March, Z on 3 March. Taking Z as Company A, 2 others fall before 3 March, so banned. Old text, same day: X, Y and Z all on 3 March. Taking any one as Company A, 0 others fall before 3 March, so no ban. New text: 3 companies within 5 years in both cases, so banned in both.",
+  "innocent": "The period could be read as only fixing how far back to look, with same-day companies included. The gap has been closed in any case.",
+  "amended": "Changed by Act 17 of 2023, s 5: new s 155A(1) counts 3 or more companies within 5 years, and the ban becomes 3 years the first time and 5 years for repeats. Section 5 starts on a date to be notified; I could not confirm that date from the texts. Kept as history.",
+  "wow": 1,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Killed on the last check. It is history, since Act 17 of 2023, s 5 rewrites the test to count 3 companies in 5 years. It is a technical point few readers would care about. And it turns on a contestable reading: a court could have counted companies struck off on the same day, as the section heading suggests.",
+  "current": "changed: Act 17 of 2023, s 5 (start date to be notified, not in the files) replaces s 155A(1) and (3) and deletes s 155A(5)",
+  "lean": "B10_07",
+  "theorems": [
+   "same_day_never_banned: under the old rule, any number of companies struck off on one day never trigger the ban",
+   "new_rule_catches_same_day: under the new rule, 3 or more on one day always do",
+   "successive_days_banned: under the old rule, three companies on three successive days do trigger it"
+  ],
+  "rechecked": "Killed: already rewritten by Act 17 of 2023, dull, and dependent on a contestable reading of the old words."
+ },
+ {
+  "id": "B10-08",
+  "title": "Insolvent company pays shareholders: buyback, up to three years; illegal dividend, up to one",
+  "kind": "penalty",
+  "summary": "A director who approves a share buyback knowing the company is insolvent faces up to $100,000 or 3 years in jail. A director who wilfully pays shareholders a dividend when there are no profits faces up to $5,000 or 12 months. Either way the company's cash goes to its shareholders. The dividend director can also be made to repay creditors, and other insolvency offences may apply to both.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-076f",
+    "label": "Companies Act 1967, s 76F(3)",
+    "quote": "knowing that the company is not solvent shall, without affecting any other liability, be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 3 years"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-403",
+    "label": "Companies Act 1967, s 403(1)",
+    "quote": "No dividend is payable to the share-holders of any company except out of profits."
+   },
+   {
+    "act": "companies-act",
+    "file": "section-403",
+    "label": "Companies Act 1967, s 403(2)(a)",
+    "quote": "shall, without prejudice to any other liability, be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months"
+   }
+  ],
+  "assumptions": [
+   "The company is insolvent and has no profits, and the director knows both.",
+   "Only the criminal maximum under these two sections is compared."
+  ],
+  "example": "The company owes $1,000,000, holds $500,000 and has no profits. Route 1: buy back some shares for $400,000: maximum fine $100,000 or 3 years. Route 2: pay a $400,000 dividend: maximum fine $5,000 or 12 months. The fine is 20 times larger and the jail 3 times longer for the first route.",
+  "innocent": "The offences are not identical: a dividend can break s 403 while the company is still solvent. A director who pays an illegal dividend is also personally liable to creditors for the excess (s 403(2)(b)), and other insolvency offences may apply.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. No amendment of s 76F or s 403 found (Act 24 of 2025, s 50 changes s 76D only): unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: the two maximums differ by 20 times in fine and 3 times in jail. Caveats: a buyback is limited to 20% of a class of shares in each period, with exceptions (s 76B(3)), and needs shareholder authority. A director who pays an illegal dividend is also personally liable to creditors (s 403(2)(b)), and insolvency offences may apply to either. 'Emptying' was dropped from the title because of the 20% limit.",
+  "current": "unchanged since 2021",
+  "lean": "B10_08",
+  "theorems": [
+   "same_cash_different_cap: for every insolvent company without profits and every payment, the buyback carries 20 times the fine and 3 times the jail of the dividend",
+   "example_payout: a $400,000 payout gives $100,000 and 36 months one way, $5,000 and 12 months the other"
+  ],
+  "rechecked": "Confirmed ss 76F and 403 are unchanged; the title now says 'up to', and the summary adds the dividend director's personal liability to creditors."
+ },
+ {
+  "id": "B10-09",
+  "title": "The ban on company loans to directors names a stepdaughter but not a mother",
+  "kind": "gap",
+  "summary": "A company, unless it is an exempt private company, generally may not lend to its director. The ban extends to the director's spouse, sons and daughters, including adopted and step-children. Parents, brothers, sisters and unmarried partners are not named, though the word is 'includes', so a court could read it more widely. The same Act does name parents, brothers and sisters when it tests who is too close to an executive director for the majority of an audit committee.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-162",
+    "label": "Companies Act 1967, s 162(2)",
+    "quote": "a company (other than an exempt private company) must not make a restricted transaction"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-162",
+    "label": "Companies Act 1967, s 162(8)",
+    "quote": "a reference to a director or relevant director therein includes a reference to the director’s spouse, son, adopted son, stepson, daughter, adopted daughter and stepdaughter"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-201b",
+    "label": "Companies Act 1967, s 201B(2)(b)",
+    "quote": "a spouse, parent, brother, sister, son or adopted son or daughter or adopted daughter of an executive director of the company"
+   }
+  ],
+  "assumptions": [
+   "The company is not an exempt private company and no exception in s 162(3), 163A or 163B applies.",
+   "The word 'includes' in s 162(8) is read as adding only the relatives named.",
+   "The loan really is for the mother and is not passed on to the director."
+  ],
+  "example": "The company lends $100,000 to the director's stepdaughter: restricted, and the authorising director faces up to $20,000 or 2 years (s 162(6)). It lends $100,000 to the director's mother: she is not on the list, so s 162 does not restrict it.",
+  "innocent": "'Includes' may be read as open-ended. A loan arranged for the director's own benefit is caught by s 162(1)(e), and duties under s 157 still apply. A line has to be drawn somewhere.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. No amendment of s 162 found: unchanged. Act 24 of 2025, s 59 changes only s 163(3A).",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 162(8) names spouse and children only, and s 163(5)(b) uses the same list. Caveat: the word is 'includes', so a court could read it more widely, and a loan really meant for the director is still caught. The comparison also runs the other way: s 201B(2)(b) names parents and siblings but leaves out stepchildren.",
+  "current": "unchanged since 2021",
+  "lean": "B10_09",
+  "theorems": [
+   "only_audit: the relatives named for the audit committee but not for the loan ban are exactly parents, brothers and sisters",
+   "only_loan: the relatives under the loan ban but not named for the audit committee are exactly stepsons and stepdaughters"
+  ],
+  "rechecked": "Confirmed ss 162 and 201B are unchanged; the title now says 'names' instead of 'covers', because s 162(8) says 'includes' and could be read more widely."
+ },
+ {
+  "id": "B10-10",
+  "title": "In a five-person co-op, the 20% cap forces equal shares unless an exception applies",
+  "kind": "oddity",
+  "summary": "A primary co-op can be registered with 5 members, but no member may hold more than 20% of the share capital. Five times 20% is exactly 100%, so 5 individuals must hold exactly equal amounts. If one buys a single extra share, that member breaks the cap. The Registrar can approve a larger holding, and members that are co-ops or trade unions are exempt.",
+  "provisions": [
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-005",
+    "label": "Co-operative Societies Act 1979, s 5(1)",
+    "quote": "A proposed society cannot be registered as a primary society unless it consists of at least 5 persons"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-043",
+    "label": "Co-operative Societies Act 1979, s 43(1)",
+    "quote": "a member cannot hold more than 20% of the share capital of a society"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-043",
+    "label": "Co-operative Societies Act 1979, s 43(2)",
+    "quote": "if the Registrar grants written approval for that society to issue more than 20% of its share capital to that member"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-043",
+    "label": "Co-operative Societies Act 1979, s 43(3)",
+    "quote": "This section does not apply to a member that is a society or a trade union."
+   }
+  ],
+  "assumptions": [
+   "All 5 members are individuals, so s 43(3) does not exempt any of them.",
+   "The Registrar has given no approval under s 43(2).",
+   "Members hold all the share capital."
+  ],
+  "example": "Five members with 200 shares each: 200/1,000 = 20%, allowed. One buys 1 more: 201/1,001 = 20.08%, over the cap. For any 5 holdings adding to 100%, if one is below 20% then another must be above it.",
+  "innocent": "The Registrar can approve a larger holding, and most co-ops are far larger. The cap exists to stop one member dominating.",
+  "amended": "Searched every 2022 to 2026 Act naming the Co-operative Societies Act 1979 (Acts 18 and 36 of 2022, 30 of 2024, 5 of 2025). Act 30 of 2024, s 107 adds platform work associations to the exemption in s 43(3). The 20% cap and the 5-person minimum are unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed by arithmetic: five holdings of at most 20% can only add to 100% if all are equal. Section 43(3) exempts societies and trade unions, and s 43(2) lets the Registrar approve more, so the result is for five individuals without approval. The 2024 Act only adds platform work associations to the exemption.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2024, s 107(h) adds platform work associations to the exemption in s 43(3) and to s 5(2). The 5-person minimum and the 20% cap are untouched. Act 30 of 2024 has been in force since 1 January 2025.",
+  "lean": "B10_10",
+  "theorems": [
+   "five_must_be_equal: five holdings within the cap are always all equal",
+   "one_more_share_breaks_it: from equal holdings of any size, one extra share breaks the cap",
+   "four_cannot: four individuals could never hold all the capital within the cap"
+  ],
+  "rechecked": "Arithmetic, cap, minimum and the 2024 amendment confirmed; the approval route and exemption are now in the title and summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B10-11",
+  "title": "Two of 1,000 co-op members can vote to transfer everything, but not amend by-laws",
+  "kind": "oddity",
+  "summary": "If a co-op's meeting lacks a quorum after 30 minutes, the members present become the quorum. Such a meeting may not amend the by-laws. Nothing in that rule stops it voting to transfer all the co-op's assets and liabilities to another co-op. Every member must have had notice, and the transfer takes effect only if the Registrar approves it.",
+  "provisions": [
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-056",
+    "label": "Co-operative Societies Act 1979, s 56(2)",
+    "quote": "If a quorum is not present within 30 minutes after the time fixed for a general meeting, the members or delegates present form a quorum"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-056",
+    "label": "Co-operative Societies Act 1979, s 56(2)(a)",
+    "quote": "a general meeting with such reduced quorum does not have the power to amend the by-laws"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-075",
+    "label": "Co-operative Societies Act 1979, s 75(2)",
+    "quote": "by not less than 75% of the members present and voting"
+   },
+   {
+    "act": "co-operative-societies-act",
+    "file": "section-075",
+    "label": "Co-operative Societies Act 1979, s 75(6)",
+    "quote": "the Registrar may approve the transfer"
+   }
+  ],
+  "assumptions": [
+   "An extraordinary general meeting is a 'general meeting' for s 56.",
+   "The meeting was properly called for the transfer, with notice, and the by-laws set no stricter rule.",
+   "Both members present vote in favour. The Registrar must still approve."
+  ],
+  "example": "A co-op with 1,000 members needs a quorum of 30 (20% is 200, and 30 is less). Two members come. After 30 minutes they are the quorum. Vote to change one by-law: no power. Vote to transfer everything: 2 of 2 is 100%, above both 75% and two-thirds, so it passes and goes to the Registrar.",
+  "innocent": "The Registrar must be satisfied the transfer is not against members' interests, creditors get 3 months' notice, and members can opt out. Every member was told of the meeting and could have come.",
+  "amended": "Searched every 2022 to 2026 Act naming the Co-operative Societies Act 1979, including Act 17 of 2024, which the earlier search missed. None touches s 55, s 56 or s 75: unchanged.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The strong version is that a meeting too small to amend a by-law can still pass the transfer: s 56(2)(a) removes only the by-law power, and s 75(2) counts only members present and voting. Caveat: the reader's one-member version depends on one person being a 'meeting', which a court may refuse, so the title and example now use two members. Every member gets notice, and the transfer still needs the Registrar's approval (s 75(6)).",
+  "current": "unchanged since 2021",
+  "lean": "B10_11",
+  "theorems": [
+   "transfer_yes_bylaws_no: in any co-op with more than 5 times p members, p agreeing members (p under 30) can pass the transfer but cannot amend the by-laws",
+   "size_is_irrelevant: the size of the co-op never affects a unanimous transfer vote",
+   "two_of_a_thousand: 2 members of a 1,000-member co-op can do it"
+  ],
+  "rechecked": "Confirmed ss 56 and 75 are unchanged, including by Act 17 of 2024; the title now says 'can vote to transfer', because the Registrar must still approve."
+ },
+ {
+  "id": "B10-12",
+  "title": "A one-person company legally needs a second person",
+  "kind": "oddity",
+  "summary": "The Act lets one person be both the only shareholder and the only director. But every company must also have a secretary, and a sole director may not be that secretary. The post may not be left vacant for more than 6 months. This is deliberate: the secretary is a second pair of eyes.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-145",
+    "label": "Companies Act 1967, s 145(1)",
+    "quote": "where the company only has one member, that sole director may also be the sole member of the company"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-171",
+    "label": "Companies Act 1967, s 171(1)",
+    "quote": "Every company must have one or more secretaries each of whom must be a natural person"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-171",
+    "label": "Companies Act 1967, s 171(1E)",
+    "quote": "Where a director is the sole director of a company, he or she must not act or be appointed as the secretary of the company."
+   },
+   {
+    "act": "companies-act",
+    "file": "section-171",
+    "label": "Companies Act 1967, s 171(4A)",
+    "quote": "The office of secretary must not be left vacant for more than 6 months at any one time."
+   }
+  ],
+  "assumptions": [
+   "The company has one director."
+  ],
+  "example": "One owner who is also the sole director: 1 person fills 2 roles, but the secretary must be someone else, so at least 2 people are needed. With 2 directors, one of them may be secretary, so 2 people still suffice.",
+  "innocent": "Deliberate: the secretary is a second pair of eyes, and firms sell this service cheaply. For the first 6 months of a vacancy one person is enough.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. Act 24 of 2025, s 61 replaces only s 171(3) and (3A), on who appoints the secretary and office attendance. s 145(1) and s 171(1), (1E), (4A) are unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 171(1E) stops a sole director being secretary, and the post may not stay empty beyond 6 months. Caveat: this is plainly deliberate and well known to anyone who has set up a company, so it is a curiosity and not a flaw.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2025, s 61 replaces s 171(3) and (3A), on who appoints the secretary and office attendance. Sections 145(1) and 171(1), (1E) and (4A) are untouched. The change to s 171 is reported to have started on 20 October 2026; we could not confirm it in the official notice.",
+  "lean": "B10_12",
+  "theorems": [
+   "one_person_is_never_enough: no lawful company has the same person in every post",
+   "two_people_suffice: two people are enough, as director and secretary or as two directors"
+  ],
+  "rechecked": "All four provisions and the 2025 amendment confirmed; the summary now says the rule is deliberate. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B10-13",
+  "title": "Two members with 10% can call a company meeting; one with 99% must ask",
+  "kind": "gap",
+  "summary": "Two or more members together holding 10% of the shares may call a company meeting themselves. A single member holding 99% does not meet the words 'two or more members'. Unless the constitution says otherwise, that member must send the directors a formal request, and can act alone only if they do nothing for 21 days. Transferring one share to a friend would also solve it.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-177",
+    "label": "Companies Act 1967, s 177(1)",
+    "quote": "Two or more members holding not less than 10% of the total number of issued shares of the company"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-176",
+    "label": "Companies Act 1967, s 176(1)",
+    "quote": "on the requisition of members holding at the date of the deposit of the requisition not less than 10%"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-176",
+    "label": "Companies Act 1967, s 176(3)",
+    "quote": "If the directors do not within 21 days after the date of the deposit of the requisition proceed to convene a meeting"
+   }
+  ],
+  "assumptions": [
+   "The company has share capital and at least 2 members.",
+   "'Or such lesser number as is provided by the constitution' does not help, because the constitution sets no lower number.",
+   "One member may requisition under s 176, since plural words include the singular."
+  ],
+  "example": "Shares: P has 99, Q has 1. P alone holds 99% but is 1 member, so s 177(1) is not met. In another company R and S hold 5 each of 100: 2 members, 10%, so they may call a meeting at once with 14 days' notice.",
+  "innocent": "Section 176 gives the large holder a route, the constitution may lower the number, and the Court can order a meeting (s 182). P could also transfer one share to a friend to make two members.",
+  "amended": "Searched every 2022 to 2026 Act naming the Companies Act 1967. No amendment of s 176 or s 177 found: unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: the words are 'two or more members', so reading plural as singular does not help a lone holder. Caveat: the large holder can requisition a meeting under s 176, can transfer one share to a second person, or can go to court (s 182), and the constitution may set a lower number. It is a gap between two routes and not a true contradiction, so the kind is now 'gap'.",
+  "current": "unchanged since 2021",
+  "lean": "B10_13",
+  "theorems": [
+   "alone_never: one member can never call a meeting under s 177(1), whatever the holding",
+   "any_two_with_ten_percent: any two members who reach 10% together can",
+   "five_and_five_beat_ninety_nine: of 100 shares, 5 and 5 can call it; 99 alone cannot and must requisition"
+  ],
+  "rechecked": "Confirmed ss 176 and 177 are unchanged; the title no longer says the 99% holder 'cannot', because a request to the directors leads to a meeting."
+ },
+ {
+  "id": "B10-14",
+  "title": "Until a 2024 Act, an unreachable address was punished worse than none",
+  "kind": "penalty",
+  "summary": "A director who listed an alternate address but could not physically be found there faced up to $10,000, 2 years in prison, or both. A director who failed to give the company the required details at all faced a fine of up to $5,000, plus a daily penalty, and no prison. The 2024 reform deleted the harsher offence.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-173h",
+    "label": "Companies Act 1967, s 173H(3)",
+    "quote": "must ensure that the alternate address that he or she has provided is and continues to be an address at which he or she may be located"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-173h",
+    "label": "Companies Act 1967, s 173H(3)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-173h",
+    "label": "Companies Act 1967, s 173H(4)",
+    "quote": "may be physically found at the address after reasonable attempts have been made to contact the person at the address"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-173h",
+    "label": "Companies Act 1967, s 173H(2)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 and also to a default penalty"
+   },
+   {
+    "act": "2024/021-acra-registry-and-regulatory-enhancements-act",
+    "file": "section-041",
+    "label": "ACRA (Registry and Regulatory Enhancements) Act 2024, s 41",
+    "quote": "delete subsections (3) and (4)"
+   }
+  ],
+  "assumptions": [
+   "The director opted for an alternate address in place of a home address.",
+   "The other director breached s 173B by not supplying the required information."
+  ],
+  "example": "Director A gives an office address and moves out without updating it: up to 2 years. Director B gives the company no details: up to $5,000 plus the default penalty, 0 months.",
+  "innocent": "The alternate address was a privacy privilege, so abusing it was treated more harshly. A false address misleads people, while a missing one is visible.",
+  "amended": "Changed by Act 21 of 2024: s 34 ends the alternate address option and brings in contact addresses, and s 41 deletes s 173H(3) and (4). Kept as history.",
+  "wow": 1,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Killed on the last check. The harsher offence is deleted by Act 21 of 2024, so this is history. The difference also has a plain reason: the alternate address was an optional privacy benefit, and giving one where the director cannot be found misleads the public, while giving no details is visible. Few readers would be surprised.",
+  "current": "changed: Act 21 of 2024, s 41 (start date not in the files) deletes s 173H(3) and (4)",
+  "lean": "B10_14",
+  "theorems": [
+   "jail_only_if_unreachable: only an unreachable alternate address could lead to prison",
+   "fine_lower_for_25_days: the fine cap for giving nothing stays lower until 25 days after conviction"
+  ],
+  "rechecked": "Killed: the harsher offence is deleted by Act 21 of 2024, and the difference looks intended."
+ }
+]

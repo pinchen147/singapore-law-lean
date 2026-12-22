@@ -1,0 +1,733 @@
+[
+ {
+  "id": "B11-01",
+  "title": "Injured workers, CPF and the bank can outrank each other in a circle",
+  "kind": "contradiction",
+  "summary": "When a company is wound up, unpaid work injury compensation is paid sixth and CPF contributions seventh. If free assets run out, a listed set of debts is paid ahead of the bank from assets under a floating charge. CPF is on that list and injury compensation is not. So for an employer with no injury insurance, injury pay beats CPF, CPF beats the bank, and the bank beats injury pay.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-203",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 203(1)(f)",
+    "quote": "sixth, all amounts due in respect of work injury compensation"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-203",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 203(1)(g)",
+    "quote": "seventh, all amounts due in respect of contributions payable"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-203",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 203(4)",
+    "quote": "The debts in each class specified in subsection (1) rank in the order specified in that subsection"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-203",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 203(6)",
+    "quote": "insufficient to meet any preferential debts specified in subsection (1)(a), (b), (c), (d), (e), (g) and (h) and any amount payable in priority by virtue of subsection (5), those debts — (a) have priority over the claims of the holders of debentures under any floating charge"
+   },
+   {
+    "act": "2024/030-platform-workers-act",
+    "file": "section-016",
+    "label": "Platform Workers Act 2024, s 16(6)(a)",
+    "quote": "section 203(1)(a), (b), (c), (d), (e), (g) and (h) of the Insolvency, Restructuring and Dissolution Act 2018"
+   }
+  ],
+  "assumptions": [
+   "The employer has no work injury insurance contract, because s 203(10)(a)(ii) switches off paragraph (f) when it has one.",
+   "The winding up is not a mere reconstruction or amalgamation under s 203(10)(a)(i).",
+   "The company's only assets are covered by a valid charge that was created as a floating charge, and the bank is owed at least the full value of them.",
+   "There are no liquidation costs, wages, retrenchment benefits or leave pay owing, to keep the numbers simple."
+  ],
+  "example": "Assets under the floating charge $100,000; no other assets. Injury compensation owed $50,000, CPF owed $50,000, bank owed $100,000. Free assets are $0, so s 203(6) applies. (f) is not on its list and (g) is. CPF takes $50,000, the bank takes the other $50,000, and the injured worker takes $0. With $100,000 of free assets and no bank charge, s 203(1) and (4) would pay the injured worker $50,000 first.",
+  "innocent": "The omission looks deliberate: employers are generally expected to insure, and Parliament repeated the same list in the Platform Workers Act 2024. The circle matters only for an uninsured employer whose free assets run out. A court could also try to read the ranking in s 203(4) into the charged assets.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). s 203 unchanged. Platform Workers Act 2024, s 16(6), repeats the same list and leaves out injury compensation for platform workers too.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 203(1) and (4) put injury compensation (f) before CPF (g), but the s 203(6) list skips (f), so only CPF is lifted above a floating charge. Section 86 on receivership also leaves out injury compensation, and the Platform Workers Act repeats the pattern. Caveats: it bites only when the employer has no injury insurance contract, and the bank outranks the worker only on the assets under its charge. The omission looks deliberate.",
+  "current": "unchanged since 2021 on this point. The Platform Workers Act 2024, s 16, quoted for comparison, has been in force since 1 January 2025.",
+  "lean": "B11_01",
+  "theorems": [
+   "circle: injury compensation comes before CPF, CPF before the bank, and the bank before injury compensation",
+   "no_single_ranking: no single order of payment can respect all three rules",
+   "adding_f_repairs: adding injury compensation to the s 203(6) list would remove the circle",
+   "worker_gets_nothing: with no free assets and a bank owed at least the charged assets, the worker gets $0 while CPF is paid as far as the assets go",
+   "example_100k: $100,000 under the charge pays the worker $0, CPF $50,000 and the bank $50,000"
+  ],
+  "rechecked": "Re-read ss 86 and 203 and Work Injury Compensation Act 2019 ss 28 and 29: nothing lifts injury claims above a floating charge; the title now says 'can' and the uninsured-employer condition is in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B11-02",
+  "title": "If results alternate every year, year one can decide audit duty for good",
+  "kind": "order",
+  "summary": "A private company becomes 'small', and so free of audit, after two passing years in a row, or by passing in its own first or second year. It stops being small only after two failing years in a row. So if results alternate every year, a company that passes in year 1 can stay exempt for ever, while one that fails in years 1 and 2 never qualifies, though their results match from year 2 on. This reads the two-year exit test as failing in both years.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-205c",
+    "label": "Companies Act 1967, s 205C(1)",
+    "quote": "a company that is a small company in respect of a financial year is exempt from audit requirements for that financial year"
+   },
+   {
+    "act": "companies-act",
+    "file": "schedule-13",
+    "label": "Companies Act 1967, Thirteenth Schedule, para 1(a)",
+    "quote": "the company continues to be a small company until it ceases to be a small company under paragraph 5"
+   },
+   {
+    "act": "companies-act",
+    "file": "schedule-13",
+    "label": "Companies Act 1967, Thirteenth Schedule, para 2(b)",
+    "quote": "it satisfies any 2 of the following criteria for each of the 2 financial years immediately preceding the financial year"
+   },
+   {
+    "act": "companies-act",
+    "file": "schedule-13",
+    "label": "Companies Act 1967, Thirteenth Schedule, para 3",
+    "quote": "Despite paragraph 2, where a company has not reached its third financial year after incorporation, a company is a small company"
+   },
+   {
+    "act": "companies-act",
+    "file": "schedule-13",
+    "label": "Companies Act 1967, Thirteenth Schedule, para 5(b)",
+    "quote": "it does not satisfy any 2 of the following criteria for each of the 2 consecutive financial years immediately preceding the financial year"
+   }
+  ],
+  "assumptions": [
+   "Both companies are private throughout, were incorporated after 1 July 2015, and are not a parent or subsidiary.",
+   "Paragraph 5(b) is read as failing the test in both of the two years, not in just one of them.",
+   "No other audit exemption (such as dormancy) applies.",
+   "No member holding 5% demands an audit (s 205B(6), applied by s 205C(2)) and the Registrar does not require audited statements (s 205D)."
+  ],
+  "example": "A year passes if at least 2 of 3 hold: revenue up to $10m, assets up to $10m, up to 50 employees. Company A: pass, fail, pass, fail, pass... Company B: fail, fail, pass, fail, pass... They match in every year except year 1. A is small from year 1 (para 3(a)) and never fails twice in a row, so it stays small. B misses para 3 in years 1 and 2 and never passes twice in a row, so it is never small. In year 20 A is exempt and B must be audited on the same recent figures.",
+  "innocent": "A two-year rule each way is a normal way to stop a company flipping status every year, and any such rule remembers the past. Results that alternate forever are rare. If para 5(b) means failing in either year, A would lose its status.",
+  "amended": "Searched the 2022 to 2026 Acts for '205C' and 'Thirteenth Schedule': no amendment of this section or Schedule found (the only hit is a different s 205C, in the SAF Act).",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed on the ordinary reading of para 5(b), that a company loses the status only after failing in both of the last two years. The wording is slightly ambiguous: if one failing year were enough, company A would lose its status in year 3. The two companies differ in year 1, and results that alternate for ever are unlikely.",
+  "current": "unchanged since 2021",
+  "lean": "B11_02",
+  "theorems": [
+   "never_audited: a company that passes in year 1 and never fails two years running never needs an audit under this test",
+   "always_audited: a company that fails in years 1 and 2 and never passes two years running always needs one",
+   "same_results_opposite_duty: two companies with the same result in every year from year 2 have opposite audit duties for ever",
+   "other_reading_ends_it: if one failing year were enough, company A would lose its status in year 3"
+  ],
+  "rechecked": "Confirmed on the Schedule; softened the absolute title, put the reading of para 5(b) in the summary and added the two ways an audit can still be demanded (ss 205B(6) and 205D)."
+ },
+ {
+  "id": "B11-03",
+  "title": "In votes to settle a bankruptcy, creditors who stay silent count as yes",
+  "kind": "oddity",
+  "summary": "After a bankruptcy order, creditors can vote to accept a settlement of what they are owed. The law treats every creditor who has proved a debt but does not turn up as having voted in favour. Silence in a written vote also counts as a yes. Creditors get 21 days' notice and can object by letter, and the Official Assignee still decides whether to end the bankruptcy.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-357",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 357(8)(a)",
+    "quote": "taking those creditors who do not attend personally or by proxy at the meeting as having voted in favour of the resolution"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-357",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 357(8)(b)",
+    "quote": "taking those creditors who fail to assent to or dissent from the composition or scheme in writing as having assented to the resolution"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-358",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 358(1)(b)",
+    "quote": "if the composition or scheme is accepted by all creditors, annul the bankruptcy order by issuing a certificate of annulment"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-358",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 358(4)",
+    "quote": "is binding on all the creditors so far as it relates to any debts due to them"
+   }
+  ],
+  "assumptions": [
+   "All the creditors counted have proved their debts and received the required 21 days' notice.",
+   "No absent creditor sent a dissent letter under s 357(5).",
+   "The Official Assignee chooses to issue the certificate; s 358(1) says 'may'."
+  ],
+  "example": "100 creditors are owed $1,000 each. For the written vote nobody replies. All 100 are taken as assenting: 100% in number and 100% in value, against the required majority in number and 75% in value. If 25 write 'no' and 75 say nothing, the vote is 75% in number and 75% in value, so it passes without one actual yes. With 26 written noes it is 74% in value and fails.",
+  "innocent": "It is a deliberate cure for creditor apathy. Creditors get notice with an Official Assignee report, can object by post, and the Official Assignee need not issue the certificate. The court can undo a deal obtained by fraud.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). ss 357 and 358 unchanged.",
+  "wow": 5,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed in the definition of special resolution itself, for both meetings and written votes. A creditor can object by letter, which counts as attending. The Official Assignee still decides whether to issue the certificate, and the Court can revoke it for fraud. None of this changes how silence is counted.",
+  "current": "unchanged since 2021",
+  "lean": "B11_03",
+  "theorems": [
+   "total_silence_passes: if no creditor answers at all, the resolution passes",
+   "silence_is_yes: a silent creditor has exactly the same effect as one who votes yes",
+   "hundred_creditors: with 100 equal creditors and nobody voting yes, it passes exactly when at most 25 object"
+  ],
+  "rechecked": "Confirmed the wording of s 357(8)(a) and (b), the arithmetic and no amendment to ss 357 or 358; narrowed the title from all bankruptcy votes to votes on a settlement."
+ },
+ {
+  "id": "B11-04",
+  "title": "Naming a mystery author can end copyright 20 years in the past",
+  "kind": "order",
+  "summary": "If an author stays unidentified, copyright in a work published within 50 years of being made runs 70 years from publication. If the author is identified within those 70 years, it runs 70 years from the author's death instead. So for a work published long after the author died, a late discovery can mean, as written, that copyright expired decades earlier. Special rules cover many works published by the end of 2022.",
+  "provisions": [
+   {
+    "act": "copyright-act",
+    "file": "section-114",
+    "label": "Copyright Act 2021, s 114(1)(a)",
+    "quote": "if the author is identified within 70 years after the end of the year in which the work is first published — 70 years after the end of the year in which the author dies"
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-114",
+    "label": "Copyright Act 2021, s 114(1)(b)",
+    "quote": "if not — 70 years after the end of the year in which the work is first published"
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-012",
+    "label": "Copyright Act 2021, s 12(1)(a)",
+    "quote": "the identity of the author is generally known or can reasonably be ascertained"
+   }
+  ],
+  "assumptions": [
+   "One author, a work made in 1989, the author died in 1990, first published in Singapore in 2030.",
+   "Until 2080 the author's identity is neither generally known nor reasonably ascertainable; in 2080 evidence makes it known.",
+   "The work is not a Government work, was not made available to the public before 2030, and copyright subsists on publication.",
+   "The words of s 114(1)(a) are applied as written, with no saving for people who relied on the earlier position."
+  ],
+  "example": "Published 41 years after making, so s 114(1) applies. Never identified: copyright ends at the end of 2030 + 70 = 2100. Identified in 2080, which is within 70 years of publication: it ends at the end of 1990 + 70 = 2060. So in 2079 the work appears protected until 2100, and in 2080 it turns out to have been free since 2061.",
+  "innocent": "Life plus 70 is the general rule, and publication plus 70 is only a fallback for when the author is unknown. For an author who is alive or recently dead, identification lengthens protection. The facts here are unusual.",
+  "amended": "Read every 2022 to 2026 Act that amends the Copyright Act 2021 (31/2022, 32/2024, 5/2025, 2/2026). ss 12 and 114 unchanged. s 115 covers works published by 31 December 2022 and is avoided by the 2030 date.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 114(1)(a) switches the clock to the author's death if the author is identified within 70 years of publication, and no saving protects people who relied on the longer term. The s 115 exceptions stop at 31 December 2022. Caveat: it needs a work published long after the author died and a late discovery, and it assumes the words apply looking back.",
+  "current": "unchanged since 2021",
+  "lean": "B11_04",
+  "theorems": [
+   "naming_shortens: for a work published after the author's death, naming the author within 70 years cuts copyright by the years between death and publication",
+   "already_over: if the author is named more than 70 years after dying, copyright turns out to have already ended",
+   "example_2080: made 1989, died 1990, published 2030: protected to the end of 2100 if never named, to the end of 2060 if named in 2080"
+  ],
+  "rechecked": "Confirmed ss 12, 110, 114, 115 and 116 and that no later Act edits them; the summary now states the 50-year condition and the special rules for works out by 2022."
+ },
+ {
+  "id": "B11-05",
+  "title": "One classroom copying rule: 5 pages from a 500-page book, 25 from 501",
+  "kind": "cliff",
+  "summary": "One copyright exception lets a person copy a small part of a literary or dramatic work for a course: 5 pages if the edition has 500 pages or less, or 5% of the pages if it has more. One extra page takes that allowance from 5 pages to 25. Schools have a wider exception, usually 10% or one chapter, but the rights owner can sometimes ask to be paid.",
+  "provisions": [
+   {
+    "act": "copyright-act",
+    "file": "section-197",
+    "label": "Copyright Act 2021, s 197(2)(c)(i)",
+    "quote": "if the edition has 500 pages or less — 5 pages"
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-197",
+    "label": "Copyright Act 2021, s 197(2)(c)(ii)",
+    "quote": "if the edition has more than 500 pages — 5% of the total number of pages in the edition"
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-198",
+    "label": "Copyright Act 2021, s 198(4)",
+    "quote": "X must pay equitable remuneration to the rights owner if"
+   }
+  ],
+  "assumptions": [
+   "Only the s 197 permission is used, with its other conditions met: a course of education, on the institution's premises or network, and no copying from the same work in the previous 14 days.",
+   "The edition has pages, and only whole pages are copied."
+  ],
+  "example": "500 pages: limit 5 pages, which is 1% of the book. 501 pages: 5% of 501 = 25.05, so 25 whole pages. 100 pages: 5 pages, which is 5%. So a 100-page and a 500-page book both allow 5, while a 501-page book allows 5 times as much.",
+  "innocent": "Other permissions are wider: s 198 lets a school copy a reasonable portion (s 43: 10% or one chapter), though the rights owner can ask to be paid, and fair use may also apply. So the jump matters mostly for free copying under s 197 alone.",
+  "amended": "Read every 2022 to 2026 Act that amends the Copyright Act 2021 (31/2022, 32/2024, 5/2025, 2/2026). s 197 unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 197(2)(c) fixes 5 pages up to 500 pages and 5% above that, with nothing in between. Caveat: this is only the smallest education permission. Section 198 lets the body running a school copy a reasonable portion (10% or one chapter), sometimes for payment, and fair use may also apply.",
+  "current": "unchanged since 2021",
+  "lean": "B11_05",
+  "theorems": [
+   "up_to_500: every edition of 500 pages or less has the same limit of 5 pages",
+   "above_500: every longer edition allows at least 25 pages",
+   "one_page_more: the most is 5 pages at 500 pages and 25 pages at 501"
+  ],
+  "rechecked": "Confirmed s 197(2)(c); the old title read as if 5 pages were the only limit, so the title now names one rule and the summary mentions the wider s 198 exception."
+ },
+ {
+  "id": "B11-06",
+  "title": "Bribing to become liquidator: lower maximum fine than omitting 'in liquidation'",
+  "kind": "penalty",
+  "summary": "Offering a creditor or member something of value to be appointed liquidator carries a fine of up to $2,000, or up to 6 months in jail. Leaving the words 'in liquidation' off an invoice or website carries a fine of up to $10,000 plus a default penalty, but no jail. The maximum fine for the paperwork slip is five times higher.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-235",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 235",
+    "quote": "with a view to securing his or her own appointment or nomination … shall be liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-194",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 194(1)",
+    "quote": "must have the words “in liquidation” added after the name of the company where it first appears in that document or Internet website"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-194",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 194(3)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 and also to a default penalty"
+   },
+   {
+    "act": "2025/003-insolvency-restructuring-and-dissolution-amendment-act",
+    "file": "section-038",
+    "label": "Insolvency, Restructuring and Dissolution (Amendment) Act 2025, s 38(h), amending s 250L",
+    "quote": "in subsection (2), delete paragraph (f)"
+   }
+  ],
+  "assumptions": [
+   "Only maximum fines under these two sections are compared; s 235 also allows jail and s 194 does not.",
+   "For s 194 the offender is the company, or a person who knowingly and wilfully allowed the omission.",
+   "The company is in an ordinary winding up. In the simplified winding up programme s 194(2) and (3) do not apply; s 235 did not either until Act 3 of 2025 deleted s 250L(2)(f)."
+  ],
+  "example": "Person A offers a creditor $50,000 to vote A in as liquidator: s 235, maximum fine $2,000 (or 6 months' jail). Liquidator B knowingly sends invoices without 'in liquidation': s 194(3), maximum fine $10,000 plus a default penalty. $10,000 / $2,000 = 5.",
+  "innocent": "s 235 carries jail, which is heavier than any fine. Where the person bribed is an agent, such as a creditor's manager, the Prevention of Corruption Act applies too, with fines up to $100,000 and 5 years. The $2,000 looks like an old figure that was never updated.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act. ss 194 and 235 unchanged. Act 3 of 2025, s 38(h), deletes s 250L(2)(f), so s 235 applies in the simplified programme; s 14 adds a new s 72KA with the same $10,000 fine for leaving out 'in simplified debt restructuring'.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "The fines are confirmed: $2,000 against $10,000. Caveat: the bribe can instead bring up to 6 months in jail and the missing words cannot, so the bribe is still the graver offence overall. Section 235 offers a fine or jail, not both. The Prevention of Corruption Act reaches bribes to agents, so it would cover some of these bribes but not a creditor deciding for itself.",
+  "current": "changed since 2021, but not on this point: Act 3 of 2025, s 38(h), deletes s 250L(2)(f), so the bribery offence in s 235 also applies in the simplified winding up programme. Sections 194 and 235 and their fines are the same. Act 3 of 2025 has been in force since 29 January 2026.",
+  "lean": "B11_06",
+  "theorems": [
+   "fines_only_for_the_slip: every fine from $2,001 to $10,000 is open for the missing words and closed for the bribe",
+   "jail_only_for_the_bribe: only the bribe can lead to jail"
+  ],
+  "rechecked": "Confirmed $2,000 against $10,000; corrected the note on the simplified programme, where Act 3 of 2025 switches the bribery offence back on, and added 'no jail' to the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B11-07",
+  "title": "As written, a one-member company can never reach quorum at its final meeting",
+  "kind": "gap",
+  "summary": "A company may legally have one member. When it is wound up voluntarily, the liquidator must advertise a final meeting at least 30 days ahead, and the quorum is fixed at 2 members. With one member the meeting must be called, on pain of a fine, but on these words cannot have a quorum. The law still lets the company dissolve: the liquidator reports that no quorum came.",
+  "provisions": [
+   {
+    "act": "companies-act",
+    "file": "section-020a",
+    "label": "Companies Act 1967, s 20A",
+    "quote": "A company must have at least one member."
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-180",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 180(5)",
+    "quote": "The quorum at a meeting of the company is 2 members"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-180",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 180(2)(c)",
+    "quote": "which must be published at least 30 days before the meeting"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-180",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 180(3)(b)",
+    "quote": "if a quorum is not present at the meeting, a return (with account attached) that the meeting was duly summoned and that no quorum was present at the meeting"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-180",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 180(9)",
+    "quote": "Any liquidator who fails to call a meeting as required by this section shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000"
+   },
+   {
+    "act": "2025/003-insolvency-restructuring-and-dissolution-amendment-act",
+    "file": "section-038",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 250L(7), as replaced by Act 3 of 2025, s 38(k)",
+    "quote": "Section 180 applies as if that section was replaced by the following section"
+   }
+  ],
+  "assumptions": [
+   "The company has exactly one member and is in voluntary winding up.",
+   "'2 members' means two different members, so one person or one proxy cannot count twice.",
+   "No rule elsewhere reduces the quorum; a search of the Act for one-member wording found none, although s 61(2) and (3) adapt it for one-director companies.",
+   "The winding up is outside the simplified programme, which has no final meeting: s 180 is replaced there by a notice procedure (s 250L(7), as replaced by Act 3 of 2025).",
+   "The Court has made no special order about the meeting."
+  ],
+  "example": "Members: 1. Quorum needed: 2. 1 < 2 whatever happens. The liquidator must still advertise in the Gazette and a newspaper, wait 30 days, hold a meeting that cannot be quorate, then lodge the 'no quorum' return. Three months later the company is dissolved.",
+  "innocent": "The law supplies the way out: the no-quorum return works just as well, so the only cost is an advertisement and a wait. A court might also accept a one-person meeting where only one member exists.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act. ss 148 and 180 unchanged. Act 3 of 2025, s 38, amends s 250L, so that a notice procedure without a meeting replaces s 180 in the simplified programme. Companies Act s 20A: no amendment found.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 20A allows one member and s 180(5) fixes the quorum at 2, with no exception for one-member companies. Companies Act s 184G lets a sole member record a resolution but does not change a quorum. Caveat: the law expects failed meetings. A 'no quorum' return leads to dissolution just the same, s 264 stops a missing quorum from undoing the process, and the simplified programme drops the meeting.",
+  "current": "changed since 2021, but not on this point: Act 3 of 2025, s 38, rewrites how s 180 applies in the simplified winding up programme, replacing it with a notice sent to creditors and members and no meeting. For an ordinary voluntary winding up s 180 is the same. Act 3 of 2025 has been in force since 29 January 2026.",
+  "lean": "B11_07",
+  "theorems": [
+   "one_member_never_quorate: with one member on the register, no attendance whatever makes a quorum",
+   "one_member_is_lawful: a one-member company is nevertheless lawful",
+   "two_members_can: two different members are enough"
+  ],
+  "rechecked": "Confirmed s 20A and the 2-member quorum; updated the simplified-programme caveat for Act 3 of 2025 and put the no-quorum way out in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B11-08",
+  "title": "A creditor's fine for wronging a bankrupt's estate can end up with the bankrupt",
+  "kind": "oddity",
+  "summary": "A creditor who hides its security when applying to make someone bankrupt, then fails to hand over the proceeds of that security, can be fined up to $15,000, jailed for up to 3 years, or both. The fine is treated as the bankrupt's own property. It first helps pay the creditors, but if every claim, interest and cost is paid in full, whatever is left goes to the bankrupt.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-313",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 313(4)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $15,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-313",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 313(5)",
+    "quote": "Any fine imposed under subsection (4) is deemed to be part of the property of the bankrupt and vests in the Official Assignee for the purposes of this Act."
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-391",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 391(1)",
+    "quote": "The bankrupt is entitled to any surplus remaining after payment in full of the bankrupt’s creditors"
+   }
+  ],
+  "assumptions": [
+   "The creditor is convicted under s 313(4), fined, and pays.",
+   "All creditors, interest and bankruptcy costs are covered in full, so a surplus exists.",
+   "No court order holds back the surplus under s 391(2)."
+  ],
+  "example": "Debts, interest and costs total $100,000. The estate has $95,000 before the fine. The court fines the creditor $15,000, so the estate becomes $110,000. After paying $100,000, the $10,000 left goes to the bankrupt. Without s 313(5) the bankrupt would get $0 and creditors would be $5,000 short.",
+  "innocent": "It is deliberate: the wrongdoing harmed the estate, so the fine refills it. Most bankruptcies have no surplus, so in practice other creditors benefit.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). ss 313 and 391 unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: s 313(5) makes the fine the bankrupt's property and s 391(1) gives the bankrupt any surplus. Caveat: the bankrupt sees money only if every creditor, all interest and all costs are paid in full, which is rare. The rule is deliberate and mainly helps the other creditors.",
+  "current": "unchanged since 2021",
+  "lean": "B11_08",
+  "theorems": [
+   "solvent_estate_keeps_it_all: if the estate already covers every claim, the bankrupt gets the whole fine",
+   "short_estate_gets_the_rest: otherwise the claims are topped up first and the bankrupt gets what is left of the fine",
+   "example_10k: with $95,000 against $100,000 of claims, a $15,000 fine leaves the bankrupt $10,000"
+  ],
+  "rechecked": "Confirmed ss 313(4), 313(5) and 391; added the jail term and that creditors come first, and lowered the score because a surplus is rare."
+ },
+ {
+  "id": "B11-09",
+  "title": "A debt of exactly $15,000 can bankrupt a person but misses the company test",
+  "kind": "gap",
+  "summary": "A person can face a bankruptcy application over a debt of 'not less than $15,000'. A company is deemed unable to pay after ignoring a demand only for a sum 'exceeding $15,000'. At exactly $15,000 the two rules give different answers, though a creditor can still prove a company insolvent in other ways. Ministers can change both sums by order, and we have not checked for orders.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-311",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 311(1)(a)",
+    "quote": "the amount of the debt, or the aggregate amount of the debts, is not less than $15,000"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-125",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 125(2)(a)",
+    "quote": "a creditor (by assignment or otherwise) to whom the company is indebted in a sum exceeding $15,000 then due has served on the company"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-312",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 312(a)(i)",
+    "quote": "at least 21 days have elapsed since the statutory demand was served"
+   }
+  ],
+  "assumptions": [
+   "One undisputed debt of exactly $15,000, due now; the demand is served properly and ignored for more than 21 days.",
+   "The Minister has not changed either sum by order.",
+   "Only the ignored-demand route is compared; a company can still be shown insolvent under s 125(2)(b) or (c)."
+  ],
+  "example": "Debt $15,000.00. Person: 15,000 >= 15,000, so the threshold is met, and after 21 days inability to pay is presumed. Company: 15,000 > 15,000 is false, so the demand creates no presumption. At $15,000.01 both rules apply.",
+  "innocent": "One cent rarely matters, and a creditor of a company can prove insolvency in other ways. The two rules came from separate older Acts, which probably explains the different wording.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). The sums in ss 125(2)(a) and 311(1)(a) are unchanged by any Act. Ministerial orders are not in the material searched. Correction: Act 24 of 2025, s 109, does edit s 125, deleting subsection (1)(b) (default over the statutory report or meeting). It starts on a date to be notified, not in our sources, and does not touch the $15,000 test in s 125(2)(a).",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed: 'not less than $15,000' against 'exceeding $15,000'. The two tests differ at exactly one amount. No Act has changed either sum, but the Minister can change them by order, and orders were not available to check. A creditor can also prove a company insolvent in other ways.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 109 deletes a different winding-up ground, s 125(1)(b). No Act changes either sum; ministerial orders were not checked. We could not confirm a start date for s 109; other parts of the Act started on 6 May and 20 October 2026.",
+  "lean": "B11_09",
+  "theorems": [
+   "disagree_only_at_15000: the two tests disagree at one amount only, exactly $15,000",
+   "company_implies_person: any debt that trips the company test also trips the person test"
+  ],
+  "rechecked": "Both sums confirmed; found that Act 24 of 2025 s 109 edits s 125 on another point, recorded it, and moved the ministerial-order caveat into the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B11-10",
+  "title": "In bankruptcy, one $98 dividend is paid; two $49 dividends can pay nothing",
+  "kind": "order",
+  "summary": "In a bankruptcy, 'no dividend is to be paid to any creditor which does not amount to $50'. As written, the test applies to each dividend. So splitting the same money into two smaller payouts can cut a small creditor's share to zero. The Act says nothing about carrying small dividends forward; we could not check the bankruptcy rules.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-385",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 385(6)",
+    "quote": "No dividend is to be paid to any creditor which does not amount to $50."
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-434",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 434(3)(a)",
+    "quote": "dividends or balances in the Bankruptcy Estates Account which do not exceed $50"
+   }
+  ],
+  "assumptions": [
+   "Each declared dividend is tested separately, as s 385(6) is written.",
+   "Unpaid small dividends are not carried forward. The Act has no carry-forward rule that I found; subsidiary rules were not available to check."
+  ],
+  "example": "A creditor proves $980 and the estate can pay 10 cents in the dollar. One dividend of 10%: $98, which is at least $50, so it is paid. Two dividends of 5%: $49 and $49, each below $50, so $0 is paid. Under s 434(3)(a) sums not exceeding $50 go to the Insolvency Assistance Fund. At exactly $50 a dividend is payable under s 385(6) yet still small enough to be swept.",
+  "innocent": "It saves the cost of sending out tiny payments. The Official Assignee can choose the timing, and might in practice add small amounts together before paying.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). ss 385 and 434 unchanged.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed on the words of s 385(6): each dividend must amount to $50 to be paid. Amendments to nearby ss 384 and 433 do not touch it. Caveat: the Act is silent on carrying small dividends forward, and the bankruptcy rules, which might do so, were not available to check.",
+  "current": "unchanged since 2021",
+  "lean": "B11_10",
+  "theorems": [
+   "small_dividends_pay_nothing: however much they add up to, dividends that are each below $50 pay nothing",
+   "example_980: on a $980 debt, one 10% dividend pays $98 and two 5% dividends pay $0",
+   "fifty_is_both: exactly $50 is the only amount both payable and small enough to be swept into the assistance fund"
+  ],
+  "rechecked": "Confirmed ss 385(6) and 434(3)(a), both unedited; the title now names bankruptcy and says 'can', and the missing carry-forward rule is in the summary."
+ },
+ {
+  "id": "B11-11",
+  "title": "One more dollar of loss lifts the $200,000 cap on copyright damages",
+  "kind": "cliff",
+  "summary": "A copyright owner can choose statutory damages of up to $10,000 per work, capped at $200,000 for all works. The cap disappears if the owner proves actual loss above $200,000. With 100 works, one more dollar of loss raises the ceiling from $200,000 to $1,000,000.",
+  "provisions": [
+   {
+    "act": "copyright-act",
+    "file": "section-308",
+    "label": "Copyright Act 2021, s 308(2)(a) and (b)",
+    "quote": "$10,000 for each work or performance that is the subject of the action; (b) $200,000 for all the works that are the subject of the action"
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-308",
+    "label": "Copyright Act 2021, s 308(3)",
+    "quote": "subsection (2)(b) and (c) does not apply if the claimant proves that the claimant’s actual loss for all the works or performances that are the subject of the action exceeds $200,000"
+   }
+  ],
+  "assumptions": [
+   "The action concerns 100 separate works, not assembled into one whole (s 308(4)), and no performances.",
+   "The claimant elects for statutory damages.",
+   "The figures are ceilings; the court sets the actual sum under s 308(5)."
+  ],
+  "example": "100 works x $10,000 = $1,000,000. Proven loss $200,000: does not exceed $200,000, so the ceiling is $200,000. Proven loss $200,001: the total cap goes, so the ceiling is $1,000,000. Extra loss $1, extra ceiling $800,000.",
+  "innocent": "Lifting the cap is the point: someone with a large proven loss should not be limited to $200,000. The court still decides a suitable amount, so a real award need not jump.",
+  "amended": "Read every 2022 to 2026 Act that amends the Copyright Act 2021 (31/2022, 32/2024, 5/2025, 2/2026). s 308 unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "killed",
+  "reason": "Merely dull, and the intended design. Section 308(3) lifts the total cap openly so that an owner with a large proven loss is not held to $200,000. The figures are only ceilings, the court sets the award under s 308(5), and nobody is worse off for the extra dollar.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Arithmetic is right, but killed: lifting the cap for large proven losses is the stated purpose of s 308(3) and would surprise nobody."
+ },
+ {
+  "id": "B11-12",
+  "title": "A special copyright rule for older recordings that, as written, changes no result",
+  "kind": "reference",
+  "summary": "The Copyright Act 2021 gives sound recordings first published by the end of 2022 their own rule: 70 years from publication. But recordings completed before 10 April 1987 are excluded. Every finished recording left was published within about 35 years of being made, and the ordinary rule already gives 70 years from publication up to 50 years. So the special rule gives the same date.",
+  "provisions": [
+   {
+    "act": "copyright-act",
+    "file": "section-122",
+    "label": "Copyright Act 2021, s 122(1)(a)",
+    "quote": "if the recording is first published within 50 years after the end of the year in which the recording is made — 70 years after the end of the year in which the recording is first published"
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-122",
+    "label": "Copyright Act 2021, s 122(2)",
+    "quote": "If a sound recording is first published on or before 31 December 2022, any copyright in the recording expires 70 years after the end of the year in which the recording is first published."
+   },
+   {
+    "act": "copyright-act",
+    "file": "section-122",
+    "label": "Copyright Act 2021, s 122(3)",
+    "quote": "If the making of a sound recording was completed before 10 April 1987 — (a) this section does not apply to the recording"
+   }
+  ],
+  "assumptions": [
+   "A recording is not published before the year it is made. Section 55 counts release of a part as publication, so a partly released, unfinished recording is left out.",
+   "The year a recording is made is the year its making was completed."
+  ],
+  "example": "For s 122(2) to matter, a recording must be made in 1987 or later (s 122(3)) and published in 2022 or earlier. The longest possible gap is 2022 - 1987 = 35 years, below 50. So s 122(1)(a) always applies and also gives publication year + 70. Example: made 1987, published 2022: both rules give the end of 2092.",
+  "innocent": "Harmless extra wording that makes the change-over date explicit. The same date matters for other kinds of work, so the drafters may have kept the pattern.",
+  "amended": "Read every 2022 to 2026 Act that amends the Copyright Act 2021 (31/2022, 32/2024, 5/2025, 2/2026). s 122 unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed: s 122(3) excludes recordings completed before 10 April 1987 and s 122(2) stops at 2022, so the longest gap is 35 years, inside the 50 years of the ordinary rule. One corner is left out: a recording partly released before the year it was completed, since s 55 counts release of a part as publication.",
+  "current": "unchanged since 2021",
+  "lean": "B11_12",
+  "theorems": [
+   "never_matters: for every recording the special rule reaches, it gives the same date as the ordinary rule",
+   "matters_iff: it could matter only for a recording published more than 50 years after it was made",
+   "not_before_2038: no recording covered by s 122 can be that late until 2038"
+  ],
+  "rechecked": "Confirmed ss 55, 122 and 522; checked that a recording made and published in the same year also gets the same date on either branch of s 122(1)."
+ },
+ {
+  "id": "B11-13",
+  "title": "On its words, revoking a dead insolvency practitioner's licence requires written notice to the dead",
+  "kind": "oddity",
+  "summary": "Death is a listed ground for revoking an insolvency practitioner's licence. Before revoking on any ground, the licensing officer must give the licensee written notice of the intention and the reason. The Act switches off the hearing, the notice of the order and the 14-day wait for a dead licensee, but not that first letter.",
+  "provisions": [
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-056",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 56(1)(l)",
+    "quote": "the licensee has died"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-056",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 56(3)",
+    "quote": "The licensing officer must give the licensee written notice of — (a) the licensing officer’s intention to exercise any power under subsection (1) or (2), and the ground for the exercise of such power"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-056",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 56(9)",
+    "quote": "Subsections (4), (5) and (6) do not apply where the licensing officer revokes a licence on the ground mentioned in subsection (1)(l)."
+   }
+  ],
+  "assumptions": [
+   "'The licensee' means the person who held the licence, not the estate.",
+   "The officer uses the death ground rather than letting the licence run out."
+  ],
+  "example": "A practitioner dies on 1 March. The officer wants to revoke under s 56(1)(l). s 56(1) is 'Subject to subsection (3)', so written notice to the licensee, stating the ground 'the licensee has died', is still required. The hearing (4), the notice of the order (5) and the 14-day wait (6) are all switched off by (9).",
+  "innocent": "A small drafting slip with no victim. In practice a letter to the last address or the estate would do, and nobody is likely to challenge it.",
+  "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). s 56 unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Confirmed: s 56(9) switches off subsections (4), (5) and (6) for a dead licensee but not (3), and s 56(1) is expressly subject to (3). 'Licensee' means the holder of the licence (s 2). Nothing in the Act redirects the notice to the estate, though s 429 allows notices to be left at or posted to a last known address, so the step can be met on paper. It is a drafting slip with no real victim.",
+  "current": "unchanged since 2021",
+  "lean": "B11_13",
+  "theorems": [
+   "only_the_letter_survives: for a dead licensee exactly one step remains, written notice to the licensee",
+   "others_get_all: for every other ground all four steps apply"
+  ],
+  "rechecked": "Confirmed s 56(1), (3) and (9); added s 429, which lets the notice go to a last known address, and limited the title to the words of the Act."
+ },
+ {
+  "id": "B11-14",
+  "title": "One law caps a victim's compensation at $1,000; another sets no cap",
+  "kind": "contradiction",
+  "summary": "A court convicting a trader of a false trade description may order compensation of up to $1,000 under the trade descriptions law. The Criminal Procedure Code tells the court to consider compensation for any offence and states no maximum. The same loss from the same crime has two different limits.",
+  "provisions": [
+   {
+    "act": "consumer-protection-trade-descriptions-and-safety-requirements-act",
+    "file": "section-031",
+    "label": "Consumer Protection (Trade Descriptions and Safety Requirements) Act 1975, s 31(1)",
+    "quote": "make an order requiring the person to pay such compensation, not exceeding $1,000 as the court thinks just"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-359",
+    "label": "Criminal Procedure Code 2010, s 359(1)",
+    "quote": "The court before which a person is convicted of any offence must, after the conviction, consider whether or not to make an order for the payment by that person of a sum to be fixed by the court by way of compensation"
+   },
+   {
+    "act": "2024/005-criminal-procedure-miscellaneous-amendments-act",
+    "file": "section-040",
+    "label": "Criminal Procedure (Miscellaneous Amendments) Act 2024, s 40",
+    "quote": "The court before which an offender is convicted of any offence must, after the conviction, decide whether to make an order for the payment by the offender of compensation"
+   }
+  ],
+  "assumptions": [
+   "The buyer's loss counts as injury to property under s 359.",
+   "The specific $1,000 rule is not read as silently excluding the general rule."
+  ],
+  "example": "A buyer loses $5,000 on a falsely described item and the seller is convicted. Under s 31 the order can be at most $1,000, leaving $4,000. Under s 359 the court fixes the sum and may order $5,000.",
+  "innocent": "Courts often let a specific rule override a general one, which would leave $1,000 as the limit. The buyer can also sue for the rest; s 31(2) says so. The $1,000 may simply be an old figure.",
+  "amended": "s 31 unchanged; Act 13 of 2025 (s 10) and Act 7 of 2025 (s 329) amend other parts of that Act. Act 5 of 2024, s 40, rewrote CPC s 359(1): still 'any offence' and still no stated maximum.",
+  "wow": 2,
+  "confidence": 3,
+  "verdict": "killed",
+  "reason": "Dull and too weak to publish. A court may well treat the specific $1,000 limit in s 31(1) as displacing the general power, so the two need not clash, and s 31(2) keeps the buyer's right to sue for the rest. Whether a buyer's overpayment is injury to 'property' under s 359 is also unsettled on the text.",
+  "current": "changed since 2021: Act 5 of 2024 s 40 rewrote Criminal Procedure Code s 359(1); its start date is not in our sources",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Texts are right, but killed: the clash depends on ignoring the ordinary rule that a specific provision limits a general one."
+ },
+ {
+  "id": "B11-15",
+  "title": "Hire-Purchase Act protection stops at a $55,000 car, a figure used since 1989",
+  "kind": "cliff",
+  "summary": "The Hire-Purchase Act covers a motor vehicle only if its value does not exceed $55,000. One dollar more and the Act's repossession notice rules do not apply. The Schedule shows the same $55,000 for agreements from 1 April 1989, but since 15 July 1994 it has left out the certificate of entitlement, which raised the real limit. The Minister can change the figure by order, and we have not checked for orders.",
+  "provisions": [
+   {
+    "act": "hire-purchase-act",
+    "file": "schedule-01",
+    "label": "Hire-Purchase Act 1969, First Schedule, para 2(1)",
+    "quote": "On or after 1 April 1989 but before 15 July 1994, any motor vehicle the value of which does not exceed $55,000"
+   },
+   {
+    "act": "hire-purchase-act",
+    "file": "schedule-01",
+    "label": "Hire-Purchase Act 1969, First Schedule, para 2(2)",
+    "quote": "On or after 15 July 1994, any motor vehicle the value of which does not exceed $55,000"
+   },
+   {
+    "act": "hire-purchase-act",
+    "file": "section-002",
+    "label": "Hire-Purchase Act 1969, s 2(1)",
+    "quote": "which relates to the goods specified in the First Schedule"
+   },
+   {
+    "act": "hire-purchase-act",
+    "file": "section-015",
+    "label": "Hire-Purchase Act 1969, s 15(1)",
+    "quote": "the period fixed by the notice has expired, which shall not be less than 7 business days after the service of the notice"
+   }
+  ],
+  "assumptions": [
+   "The hirer does not trade in vehicles.",
+   "The car is not brought in as 'consumer goods' under para 1, whose limit is lower at $20,000.",
+   "Only protection under this Act is compared; the contract or other laws may give some.",
+   "No ministerial order after the 2020 Revised Edition has changed the Schedule."
+  ],
+  "example": "Car valued at $55,000 without its certificate of entitlement: a regulated agreement, so the owner must serve notice and wait at least 7 business days before repossessing for missed instalments (s 15(1)). Car valued at $55,001: not regulated, so s 15 requires no notice.",
+  "innocent": "Every consumer law needs a ceiling, and buyers of dearer cars may need less help. Leaving the certificate out in 1994 raised the real limit.",
+  "amended": "Searched 2022 to 2026 Acts for 'Hire-Purchase Act': only definitions in Act 43 of 2022 mention it. No Act changes the Schedule; ministerial orders were not available.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed: para 2 uses $55,000 for both periods, and the s 15 notice rule covers only regulated agreements. Caveat: leaving out the certificate of entitlement from 15 July 1994 raised the real limit, and s 1(4) lets the Minister change the Schedule by order. Orders were not available to check, so today's figure may differ.",
+  "current": "No Act of 2022 to 2026 changes it, but ministerial orders were not checked, so today's figure is unknown",
+  "lean": "B11_15",
+  "theorems": [
+   "one_dollar: whatever the certificate cost, a $55,000 car is protected and a $55,001 car is not",
+   "change_only_widened: every car protected under the 1989 rule is protected under the 1994 rule",
+   "newly_covered: the 1994 rule added exactly the cars that the certificate alone had pushed over the limit"
+  ],
+  "rechecked": "Confirmed ss 1(4), 2(1), 15 and the First Schedule; the title now names the Act, and the ministerial-order caveat is in the summary."
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "B04-01",
+  "title": "For the self-employed, $1 of expenses can unlock a tax deduction of up to $10,000",
+  "kind": "cliff",
+  "summary": "From the year of assessment 2027, a self-employed individual can deduct a flat 20% of gross income instead of actual expenses, if gross income from the trade is $50,000 or less. But section 14ZL of the Income Tax Act 1947 covers only income that has some deductible expense. With $0 of expenses the deduction is $0; with $1 of real expense it can be $10,000 on $50,000 gross.",
+  "provisions": [
+   {
+    "act": "2026/023-finance-income-taxes-act",
+    "file": "section-014zl",
+    "label": "Income Tax Act 1947, new s 14ZL(1) (inserted by Finance (Income Taxes) Act 2026, s 13)",
+    "quote": "in respect of which there are outgoings or expenses that are deductible under this Part"
+   },
+   {
+    "act": "2026/023-finance-income-taxes-act",
+    "file": "section-014zl",
+    "label": "Income Tax Act 1947, new s 14ZL(3) (inserted by Finance (Income Taxes) Act 2026, s 13)",
+    "quote": "in lieu of the outgoings or expenses mentioned in subsection (1), an amount computed in accordance with the formula A × B"
+   },
+   {
+    "act": "2026/023-finance-income-taxes-act",
+    "file": "section-014zl",
+    "label": "Income Tax Act 1947, new s 14ZL(3)(a) (inserted by Finance (Income Taxes) Act 2026, s 13)",
+    "quote": "A is 20% or such other percentage as may be prescribed"
+   }
+  ],
+  "assumptions": [
+   "Individual sole trader, not a partner, and not in a trade covered by s 14ZA, 14ZB or 14ZH",
+   "No rules have changed the 20% or $50,000 figures",
+   "No election out under s 14ZL(5)"
+  ],
+  "example": "Gross $50,000 in both cases. Expenses $0: s 14ZL does not apply, deduction $0, net $50,000. Expenses $1: deduction is 20% x $50,000 = $10,000 in place of the $1, net $40,000. One dollar of cost removes $10,000 of taxable income.",
+  "innocent": "It is a simplification rule and almost every real business has some expense, so the zero-expense case is rare. The older s 14ZB (commission agents, 25%) is written the same way.",
+  "amended": "The provision is itself from Act 23 of 2026, the newest amending Act in the collection. No later change found.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds",
+  "reason": "Section 14ZL(1) limits the section to income 'in respect of which there are outgoings or expenses that are deductible', and s 14ZL(3) then swaps those expenses for 20% of gross. Nothing in the section gives a deduction to someone with no expenses. The expense must be a real deductible one. The older s 14ZB uses the same wording.",
+  "current": "new since 2021: s 14ZL was added by Act 23 of 2026, s 13, in force from 4 November 2026, and applies from the year of assessment 2027. No later change found.",
+  "lean": "B04_01",
+  "theorems": [
+   "no_expense_no_deduction: with no expenses the deduction is zero at every income, even with the right to elect out",
+   "first_dollar: at any gross income up to $50,000 the first dollar of expense brings the full 20%",
+   "later_dollars_add_nothing: spending more does not change the flat deduction",
+   "first_dollar_pays_for_itself: for any gross from $6 to $50,000 that first dollar removes more than a dollar of income",
+   "example_50000: $50,000 gross deducts $0 with no expenses and $10,000 with one dollar"
+  ],
+  "rechecked": "Confirmed s 14ZL(1), (3) and (4) and the start date; the title now says who it covers and 'can', and the status no longer says 'unchanged since 2021' about a 2026 rule."
+ },
+ {
+  "id": "B04-02",
+  "title": "Two $50,000 side businesses get the flat deduction; one $50,001 business gets none",
+  "kind": "cliff",
+  "summary": "The $50,000 ceiling on the new 20% flat deduction is tested separately for each trade. One dollar over the ceiling removes the flat deduction for that trade completely. Splitting the same income across two genuine trades can keep $20,000 of deductions that a single trade would lose.",
+  "provisions": [
+   {
+    "act": "2026/023-finance-income-taxes-act",
+    "file": "section-014zl",
+    "label": "Income Tax Act 1947, new s 14ZL(4) (inserted by Finance (Income Taxes) Act 2026, s 13)",
+    "quote": "does not apply to the individual’s specified income from any one trade, business, profession or vocation in that basis period if the gross amount of that specified income exceeds $50,000"
+   },
+   {
+    "act": "2026/023-finance-income-taxes-act",
+    "file": "section-014zl",
+    "label": "Income Tax Act 1947, new s 14ZL(3)(b) (inserted by Finance (Income Taxes) Act 2026, s 13)",
+    "quote": "B is the gross amount of the individual’s specified income derived in the basis period"
+   }
+  ],
+  "assumptions": [
+   "Actual deductible expenses are small: $100 per trade in the example",
+   "The two trades are genuinely separate",
+   "No rules have changed the 20% or $50,000 figures",
+   "No election out under s 14ZL(5)"
+  ],
+  "example": "Cliff: gross $50,000 gives a deduction of $10,000, net $40,000. Gross $50,001 gives actual expenses only, $100, net $49,901. $1 more gross adds $9,901 of net income. Split: tutoring $50,000 plus photography $50,000 gives 2 x $10,000 = $20,000, net $80,000. Tutoring alone at $100,000 with $200 of expenses gives net $99,800.",
+  "innocent": "A ceiling keeps the simplified method for small businesses, and anyone above it can still claim real expenses, so nothing is lost by a business whose costs really exceed 20%. Contrast s 14ZB, which adds all prescribed commission activities together before testing $50,000.",
+  "amended": "The provision is itself from Act 23 of 2026, the newest amending Act in the collection. No later change found.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "killed",
+  "reason": "Killed as a repeat of B02-01, which makes the same point about the same section with the same $50,000 and $20,000 figures. The text and sums here are right.",
+  "current": "new since 2021: s 14ZL was added by Act 23 of 2026, s 13, in force from 4 November 2026, and applies from the year of assessment 2027. No later change found.",
+  "lean": "B04_02",
+  "theorems": [
+   "cliff: for any expenses above zero, the dollar from $50,000 to $50,001 raises net income by $10,001 less those expenses",
+   "two_trades: two trades each within the ceiling deduct 20% of their combined gross",
+   "one_trade: the same income in one trade above the ceiling deducts only actual expenses",
+   "example_cliff: with $100 of expenses, net income is $40,000 at $50,000 gross and $49,901 at $50,001",
+   "example_split: $20,000 deducted in two trades, $200 in one"
+  ],
+  "rechecked": "Text and sums confirmed, but killed as a repeat of B02-01."
+ },
+ {
+  "id": "B04-03",
+  "title": "As written, a bank director's spouse, parents and children count as 'directors' too",
+  "kind": "oddity",
+  "summary": "The Banking Act 1970's Fifth Schedule says that, for section 28, 'director' of a bank includes the director's spouse, parents and children. Section 28 makes every director declare interests in the bank's lending to the board, or face a fine of up to $125,000, up to 3 years' jail, or both. Read literally, a director's child who borrows from the bank has to declare it to the board. Other wording in section 28 suggests it was meant for real board members, and a court could well say so.",
+  "provisions": [
+   {
+    "act": "banking-act",
+    "file": "schedule-05",
+    "label": "Banking Act 1970, Fifth Schedule, para 1",
+    "quote": "For the purposes of sections 27, 28 and 29 and this Schedule"
+   },
+   {
+    "act": "banking-act",
+    "file": "schedule-05",
+    "label": "Banking Act 1970, Fifth Schedule, para 1, 'director'",
+    "quote": "includes the spouse, parent and child of a director of the bank"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-028",
+    "label": "Banking Act 1970, s 28(1)",
+    "quote": "must as soon as practicable declare the nature of the director’s interest to the board of directors of that bank"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-028",
+    "label": "Banking Act 1970, s 28(7)",
+    "quote": "to a fine not exceeding $125,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The Schedule's opening words are taken at face value for s 28",
+   "The family member has a more than trivial interest in a loan from the bank"
+  ],
+  "example": "Mei sits on a bank's board. Her son takes a business loan from that bank. Son is a child of a director, so under para 1 he is a 'director' for s 28. s 28(1): every director with an interest in a credit facility must declare it. He does not. s 28(7): up to $125,000, 3 years, or both. Without para 1 the son has no duty under s 28.",
+  "innocent": "s 28(8) imports only the word 'exposure' from the Fifth Schedule, while ss 27(6) and 29A(7) expressly import 'director'. That suggests the wide meaning was not wanted in s 28. s 28(5) also speaks of a person who 'becomes a director', which fits a real board member only. The family extension is sensible for measuring related-party lending in s 27.",
+  "amended": "Checked every 2022 to 2026 Act that mentions the Banking Act 1970: no Act of 2022 to 2026 changes the provisions cited here.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "Paragraph 1 of the Fifth Schedule says in terms that its definitions apply 'for the purposes of sections 27, 28 and 29', and it has no 'unless the context otherwise requires'. But s 28(8) imports only 'exposure', while ss 27(6) and 29A(7) expressly import 'director', and s 28(5) speaks of someone who 'becomes a director'. A court could well confine s 28 to real board members. The chain of relatives beyond one step also depends on feeding the word 'director' back into its own definition.",
+  "current": "unchanged since 2021",
+  "lean": "B04_03",
+  "theorems": [
+   "relative_commits_offence: on either reading, a board member's spouse, parent or child with an undeclared interest commits the s 28 offence",
+   "literal_iff_chain: on the literal reading the 'directors' are exactly the people joined to a board member by family links, however long the chain",
+   "example_mother_in_law: the mother-in-law of a director's son counts on the literal reading, but not if the definition is read once"
+  ],
+  "rechecked": "Confirmed the Fifth Schedule, para 1 and s 28; the title now says 'as written', the summary admits that a court could limit s 28 to real board members, and wow drops to 3."
+ },
+ {
+  "id": "B04-04",
+  "title": "As written, a bank that argues against an MAS lending recommendation always ends up bound",
+  "kind": "order",
+  "summary": "Under section 42 of the Banking Act 1970, when the Monetary Authority of Singapore (MAS) recommends lending limits and the banks accept or stay silent, MAS 'may' turn the recommendation into a direction. If a bank objects and sends its case in time, MAS may reject it or amend the recommendation, but 'in either event' it 'must' issue a direction. The Act names no outcome in which MAS drops the matter after hearing the bank, though the amended direction can be milder.",
+  "provisions": [
+   {
+    "act": "banking-act",
+    "file": "section-042",
+    "label": "Banking Act 1970, s 42(3)",
+    "quote": "the Authority may issue a direction in writing to each bank"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-042",
+    "label": "Banking Act 1970, s 42(5)",
+    "quote": "in either event, the Authority must thereupon issue a direction in writing to the banks or bank"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-042",
+    "label": "Banking Act 1970, s 42(6)",
+    "quote": "must comply with the direction under subsection (5)"
+   }
+  ],
+  "assumptions": [
+   "The objection is made within 14 days and representations follow within one month",
+   "'may' and 'must' carry their ordinary different meanings"
+  ],
+  "example": "MAS recommends a cap on a type of loan. Bank A says nothing: under s 42(3) MAS may or may not issue a direction, so no order is possible. Bank B objects in time and sends representations: under s 42(5) MAS rejects them or amends the recommendation, and in either event must issue a direction. Bank B is certain to be bound.",
+  "innocent": "The scheme gives objecting banks a fair hearing followed by a definite answer. The amended direction can be milder, and the word 'may' at the start of s 42(5) could be read as leaving MAS free to do neither.",
+  "amended": "Checked every 2022 to 2026 Act that mentions the Banking Act 1970: no Act of 2022 to 2026 changes the provisions cited here.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The words check out: 'may issue' in s 42(3) and 'must thereupon issue' in s 42(5). Two limits. Objecting is not enough: the bank must also send its representations in time, otherwise s 42(3) applies. And 'may' at the start of s 42(5) might leave room to do neither. The amended direction can also be milder.",
+  "current": "unchanged since 2021",
+  "lean": "B04_04",
+  "theorems": [
+   "free_ending_iff: the process can end with no order exactly when the banks have not argued their case",
+   "arguing_always_binds: every ending allowed after representations binds the bank"
+  ],
+  "rechecked": "Confirmed s 42(3) to (6); the title now names MAS, says 'as written' and is limited to a bank that argues its case."
+ },
+ {
+  "id": "B04-05",
+  "title": "MAS can use up a bank's required reserve, then penalise the bank's shortfall",
+  "kind": "oddity",
+  "summary": "Under section 38 of the Banking Act 1970, the Monetary Authority of Singapore (MAS) may use a bank's required liquid assets to settle the bank's own payments, even if that puts the bank below its legal minimum. The Act then says the bank is treated as having failed the requirement even though MAS caused it. MAS can call for a daily financial penalty, and the bank may not make new loans without approval. The Act says this openly, so it looks deliberate.",
+  "provisions": [
+   {
+    "act": "banking-act",
+    "file": "section-038",
+    "label": "Banking Act 1970, s 38(6A)",
+    "quote": "even if this may result in the bank failing to comply with any requirement imposed under subsection (1)"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-038",
+    "label": "Banking Act 1970, s 38(8)",
+    "quote": "even if such failure is the result of an action of the Authority under subsection (6A)"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-038",
+    "label": "Banking Act 1970, s 38(7)",
+    "quote": "shall be liable to pay, on being called upon to do so by the Authority, for every day or part of a day of such failure, a financial penalty"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-038",
+    "label": "Banking Act 1970, s 38(4)",
+    "quote": "without the approval of the Authority, grant further advances to any person"
+   }
+  ],
+  "assumptions": [
+   "The bank held exactly the minimum before MAS acted",
+   "The penalty formula, set by order, gives a positive amount"
+  ],
+  "example": "Minimum is $100m and the bank holds $100m. MAS uses $5m under s 38(6A) to settle the bank's payments, leaving $95m. s 38(8) treats the bank as in breach for ss 38(4) and 38(7). MAS may call for a penalty for each day, and new lending without approval is an offence under s 38(8A): a fine of up to $250,000, then up to $25,000 for each day it continues after conviction.",
+  "innocent": "This is stated openly ('To avoid doubt'). The money settles the bank's own debts, so the bank is responsible for keeping enough, and MAS does not have to call for the penalty.",
+  "amended": "Checked every 2022 to 2026 Act that mentions the Banking Act 1970: no Act of 2022 to 2026 changes the provisions cited here.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Sections 38(6A) and 38(8) say this openly, so it is a deliberate design and not a contradiction. The kind was changed to oddity. It stays because the result surprises: a bank with any cushion can be put in breach by the regulator's own act. The assets go to settle the bank's own payments, and the penalty is due only if the Authority calls for it.",
+  "current": "unchanged since 2021",
+  "lean": "B04_05",
+  "theorems": [
+   "no_cushion_is_safe: however much the bank holds, some use of its assets by the Authority puts it in breach",
+   "breach_iff: a compliant bank falls into breach exactly when the Authority uses more than its cushion",
+   "consequences: that bank owed nothing before, can be charged a penalty after, and may not lend without approval",
+   "example_100m: $100m held against a $100m minimum, $5m used, leaves $95m and a breach"
+  ],
+  "rechecked": "Confirmed s 38(4), (6A), (7), (8) and (8A); the title now names MAS and says 'can', and the daily fine is stated as a maximum."
+ },
+ {
+  "id": "B04-06",
+  "title": "Knowingly receiving a leaked bank inspection report: a crime without stated punishment",
+  "kind": "gap",
+  "summary": "A person who receives a confidential central bank inspection report on a bank, knowing it was leaked, is guilty of an offence under section 46(6). The subsection gives no fine and no jail term. The Act's general penalty section covers only banks and merchant banks, so an individual recipient has no stated maximum. It looks like a drafting slip, and a prosecutor might charge the person with helping the leak instead.",
+  "provisions": [
+   {
+    "act": "banking-act",
+    "file": "section-046",
+    "label": "Banking Act 1970, s 46(6)",
+    "quote": "that the report was disclosed to the person in contravention of subsection (1) shall be guilty of an offence, unless the person proves that"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-046",
+    "label": "Banking Act 1970, s 46(5)",
+    "quote": "Any person who contravenes subsection (1) or fails to comply with any condition imposed by the Authority under subsection (3) shall be guilty of an offence and shall be liable on conviction"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-071",
+    "label": "Banking Act 1970, s 71",
+    "quote": "Any bank or merchant bank which contravenes any of the provisions of this Act for which no penalty is expressly provided"
+   },
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-028",
+    "label": "Compare Financial Services and Markets Act 2022, s 28(6)",
+    "quote": "in contravention of subsection (1) shall be guilty of an offence and shall be liable on conviction"
+   }
+  ],
+  "assumptions": [
+   "The recipient is not a bank or merchant bank",
+   "No other statute supplies a default punishment; a word search of the Interpretation Act, Penal Code and Criminal Procedure Code for a 'no penalty is' clause found none"
+  ],
+  "example": "A bank officer leaks a report to a journalist who knows it is a leak. Officer: s 46(5)(a), up to $125,000, 3 years, or both. Journalist: guilty under s 46(6), but s 46(6) states no penalty, s 46(5) covers only subsections (1) and (3), and s 71 covers only banks. Stated maximum for the journalist: none.",
+  "innocent": "Probably a drafting slip. A prosecutor could charge the recipient with abetting the leak where the facts allow. A default sentencing rule may exist elsewhere that the word search missed.",
+  "amended": "I checked every 2022 to 2026 Act that mentions the Banking Act 1970. The ones that amend it touch other sections and the Third Schedule only, not the provisions cited here: unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 46(6) creates the offence and stops. Section 46(5) covers only subsections (1) and (3), and s 71 covers only banks and merchant banks. No default penalty was found in the Interpretation Act, Penal Code or Criminal Procedure Code. The gap looks like a slip: s 28(6) of the Financial Services and Markets Act 2022 has nearly the same words and does state a penalty ($125,000 or 3 years for an individual). Caveat: a court might still have an unwritten power to sentence, and abetment is another route.",
+  "current": "unchanged since 2021 (Banking Act ss 46 and 71). The 2022 Act used for comparison has been in force since 28 April 2023; Act 24 of 2026, s 11, which has no start notice that we found, would only swap 'AML/CFT' for 'AML/CFT/CPF' in its s 28(1).",
+  "lean": "B04_06",
+  "theorems": [
+   "no_maximum_iff: within s 46, the only case with no stated maximum is receiving the report when the recipient is not a bank",
+   "example_journalist: the person who leaks faces $125,000 and 3 years, the individual who receives has no stated maximum"
+  ],
+  "rechecked": "Confirmed that s 46(6) states no penalty, s 46(5) and s 71 do not reach an individual recipient, and no default penalty was found in the general Acts; the summary now carries the caveat."
+ },
+ {
+  "id": "B04-07",
+  "title": "When both sides can seek review, a builder may owe the award twice",
+  "kind": "contradiction",
+  "summary": "A losing party in a construction payment dispute must pay the full award to the nominating body before asking for a review. Normally section 22(1) excuses it from also paying the claimant. When the claimant could also seek a review, section 22(2) applies instead, and it contains no such excuse.",
+  "provisions": [
+   {
+    "act": "building-and-construction-industry-security-of-payment-act",
+    "file": "section-018",
+    "label": "Building and Construction Industry Security of Payment Act 2004, s 18(3)",
+    "quote": "unless the respondent has paid the adjudicated amount to the authorised nominating body"
+   },
+   {
+    "act": "building-and-construction-industry-security-of-payment-act",
+    "file": "section-022",
+    "label": "Same Act, s 22(1)",
+    "quote": "then except as provided in subsection (2) and section 18(3), the respondent must pay that amount"
+   },
+   {
+    "act": "building-and-construction-industry-security-of-payment-act",
+    "file": "section-022",
+    "label": "Same Act, s 22(2)",
+    "quote": "and the claimant is entitled under section 18(2) to lodge an application for the review of the adjudication determination, the respondent must pay that amount"
+   },
+   {
+    "act": "building-and-construction-industry-security-of-payment-act",
+    "file": "section-022",
+    "label": "Same Act, s 22(2)(a)",
+    "quote": "not earlier than 7 days but within 10 days after the respondent is served the adjudicator’s determination"
+   }
+  ],
+  "assumptions": [
+   "Both gaps meet the prescribed amount in s 18(1), which is set by regulations not in the collection",
+   "'must pay that amount' in s 22(2) means pay the claimant",
+   "Only the respondent actually lodges a review"
+  ],
+  "example": "Claim $1,000,000, response $0, award $500,000. Both sides may seek review under s 18(1). Day 5: respondent pays $500,000 to the nominating body, as s 18(3) requires, and lodges its review. Days 7 to 10: s 22(2)(a) says it must pay 'that amount', another $500,000. Total out: $1,000,000 on a $500,000 award. If the claimant had no review right, s 22(1) with s 18(3) would leave the total at $500,000.",
+  "innocent": "s 22(3) and (4) assume the money sits with the nominating body until the review ends and is then released, so a court would very likely treat that payment as enough. The missing cross-reference looks like a slip.",
+  "amended": "Searched 2022 to 2026 Acts for 'Security of Payment': no hits, so unchanged.",
+  "wow": 1,
+  "confidence": 3,
+  "verdict": "killed",
+  "reason": "Other provisions answer it. Section 22(3) sends the money held by the nominating body to whoever is entitled once the review ends. Section 22(4) says that if the review award is higher, a respondent who has already paid the nominating body pays only 'the difference'. That makes sense only if the payment under s 18(3) counts. Section 22(2) also never says 'pay the claimant again', so the double payment needs an added assumption. At most a cross-reference to s 18(3) is missing.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": []
+ },
+ {
+  "id": "B04-08",
+  "title": "In some building disputes the window for paying the winner opens only on day 7",
+  "kind": "oddity",
+  "summary": "Where the claimant could still seek a review, the loser must pay 'not earlier than 7 days but within 10 days' after being served. The rights to stop work and enforce arise when payment is not made 'in accordance with section 22'. Full payment on day 2 does not match the words of section 22.",
+  "provisions": [
+   {
+    "act": "building-and-construction-industry-security-of-payment-act",
+    "file": "section-022",
+    "label": "Building and Construction Industry Security of Payment Act 2004, s 22(2)(a)",
+    "quote": "not earlier than 7 days but within 10 days after the respondent is served the adjudicator’s determination"
+   },
+   {
+    "act": "building-and-construction-industry-security-of-payment-act",
+    "file": "section-023",
+    "label": "Same Act, s 23(1)",
+    "quote": "Where a respondent fails to pay the whole or any part of the adjudicated amount to a claimant in accordance with section 22, the claimant may do either or both of the following"
+   }
+  ],
+  "assumptions": [
+   "The claimant is entitled to seek a review under s 18(2)",
+   "No review is lodged and no later date applies under s 22(2)(b) or (c)"
+  ],
+  "example": "Determination served on 1 March for $500,000. Paid in full on 3 March (day 2): earlier than 7 days, so outside s 22(2)(a). Paid on 9 March (day 8): inside the window. When the claimant has no right to a review, s 22(1)(a) says 'within 7 days', so day 2 is on time and day 8 is late.",
+  "innocent": "The wait lets the claimant decide about a review first. Early payment has little practical effect: s 26(1)(d) allows suspension only if the claimant 'has not been paid', and s 27(3) needs an affidavit that money is unpaid.",
+  "amended": "Searched 2022 to 2026 Acts for 'Security of Payment': no hits, so unchanged.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Killed as dull and harmless. The words 'not earlier than 7 days but within 10 days' are there, but paying early has no real consequence: suspension needs a claimant who 'has not been paid' (s 26(1)(d)) and enforcement needs an affidavit of non-payment (s 27(3)). The wait simply lets the claimant decide about a review.",
+  "current": "unchanged since 2021",
+  "lean": "B04_08",
+  "theorems": [
+   "only_day_seven: day 7 is the only day that satisfies both the ordinary rule and this one",
+   "too_early: any payment on days 0 to 6 is on time in the ordinary case and outside the other window",
+   "early_payment_blocks_suspension: once paid, the claimant is not unpaid, so early payment does no practical harm",
+   "example_days: day 2 fits only the ordinary rule, day 8 only the other"
+  ],
+  "rechecked": "Text confirmed, but killed as dull: the finding's own proof shows that early payment does no harm."
+ },
+ {
+  "id": "B04-09",
+  "title": "A 2024 tax law forfeits 'the aforesaid sum' but the section never names one",
+  "kind": "reference",
+  "summary": "The new minimum tax Act says the Board of Review may forfeit 'the aforesaid sum' if an appeal is frivolous. No sum appears anywhere earlier in that section. The Income Tax Act has the same sentence, where it refers to a $250 deposit that was not carried over.",
+  "provisions": [
+   {
+    "act": "2024/036-multinational-enterprise-minimum-tax-act",
+    "file": "section-063",
+    "label": "Multinational Enterprise (Minimum Tax) Act 2024, s 63(6)",
+    "quote": "order that the whole or any part of the aforesaid sum be forfeited and awarded to the Comptroller as costs"
+   },
+   {
+    "act": "2024/036-multinational-enterprise-minimum-tax-act",
+    "file": "section-063",
+    "label": "Same Act, s 63(5)",
+    "quote": "Section 54 applies in respect of an appeal against a determination of the Comptroller under this section"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-093a",
+    "label": "Income Tax Act 1947, s 93A(5)",
+    "quote": "no such appeal may be entertained until the sum of $250 has been deposited with the secretary to the Board of Review"
+   },
+   {
+    "act": "income-tax-act",
+    "file": "section-093a",
+    "label": "Income Tax Act 1947, s 93A(7)",
+    "quote": "order that the whole or any part of the aforesaid sum be forfeited and awarded to the Comptroller as costs"
+   }
+  ],
+  "assumptions": [
+   "No regulations supply a deposit for s 63 appeals; regulations are not in the collection"
+  ],
+  "example": "Frivolous appeal under the Income Tax Act: $250 was deposited, so the Board may forfeit up to $250. Frivolous appeal under the 2024 Act: s 63(1) to (5) name no sum and s 54 asks for no deposit, so the amount the Board can forfeit is undefined, in effect $0.",
+  "innocent": "A harmless copying leftover. The Board still controls the costs of an appeal under Income Tax Act s 80(7) and (8), which s 54(5) applies here, so a frivolous appeal can still cost the taxpayer money.",
+  "amended": "Section 63 is not amended by Act 25 of 2025 or Act 23 of 2026. Income Tax Act s 93A: Act 33 of 2022, s 44(2) deletes a cross-reference in subsection (1A), and Act 23 of 2026, s 32 adds subsection (1AA) on electronic applications from 1 July 2027; the $250 deposit stays. Income Tax Act s 80(11) is deleted by Act 33 of 2022, s 36(d), start date not in our files.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 63(1) to (5) contains neither the word 'sum' nor 'deposit' nor any dollar figure, and s 54, which it applies, asks for no deposit. The same sentence in s 93A(7) of the Income Tax Act points to the $250 deposit in s 93A(5), and the 2024 Act's own s 85 disapplies s 93A for this tax. The earlier note relied on a $250 costs order in s 80(11) of the Income Tax Act, but Act 33 of 2022, s 36(d) deletes that subsection. General costs under s 80(7) and (8) remain.",
+  "current": "enacted in 2024; s 63 unchanged since. Income Tax Act s 93A is changed since 2021, but not on this point: Act 33 of 2022 deletes a cross-reference and Act 23 of 2026 adds electronic filing from 1 July 2027.",
+  "lean": "B04_09",
+  "theorems": [
+   "no_earlier_sum: s 63(6) speaks of 'the aforesaid sum', but the word 'sum' appears nowhere in s 63(1) to (5)",
+   "no_earlier_deposit: no deposit is mentioned there either",
+   "older_law_names_it: the Income Tax Act version does name a sum, $250"
+  ],
+  "rechecked": "Confirmed the missing sum; corrected the background, because the $250 costs power in Income Tax Act s 80(11) that the note relied on is deleted by Act 33 of 2022, s 36(d)."
+ },
+ {
+  "id": "B04-10",
+  "title": "Your sister's bank shares can put you in breach of banking law, even if you own none",
+  "kind": "oddity",
+  "summary": "Under the Banking Act 1970, nobody may become a 12% controller of a Singapore bank without the Minister's prior approval. Holdings are counted 'together with' associates, who include parents, children, brothers and sisters. So, as written, a sibling's purchase alone can make you a controller, with a fine of up to $125,000. There are defences: you must notify the Minister within 14 days, counted from when you learn of the breach if you did not know, and follow any directions.",
+  "provisions": [
+   {
+    "act": "banking-act",
+    "file": "section-015b",
+    "label": "Banking Act 1970, s 15B(3)",
+    "quote": "who alone or together with the person’s associates"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-015b",
+    "label": "Banking Act 1970, s 15B(4)(c)(i)",
+    "quote": "A is the spouse or a parent, remoter lineal ancestor or step-parent or a son, daughter, remoter issue, stepson or stepdaughter or a brother or sister, of B"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-017",
+    "label": "Banking Act 1970, s 17(5)",
+    "quote": "it is not a defence for a person charged with an offence in respect of a contravention of section 15A or 15B to prove that the person did not intend to"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-017",
+    "label": "Banking Act 1970, s 17(4)(c)",
+    "quote": "within 14 days of the date of the contravention, notified the Minister of the contravention"
+   }
+  ],
+  "assumptions": [
+   "'Together with associates' covers a person whose own holding is zero",
+   "The bank is incorporated in Singapore, so it is a designated financial institution"
+  ],
+  "example": "Sister buys 12% of a bank on 1 June. You own 0%. You together with your associate hold 0% + 12% = 12%, so you became a 12% controller without approval. Notify the Minister by 15 June, with no voting pact and following any directions: defence under s 17(4). You know and do nothing: no defence, fine up to $125,000 plus $12,500 a day after conviction. At 20%, jail up to 3 years is added.",
+  "innocent": "Family aggregation is a standard rule against hidden control. s 17(3) protects a person who did not know and who notifies within 14 days of finding out, and s 17(4) was written for exactly this case. A court might also require at least some holding of your own.",
+  "amended": "Checked every 2022 to 2026 Act that mentions the Banking Act 1970: no Act of 2022 to 2026 changes the provisions cited here.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 15B(3) counts holdings 'together with the person's associates', s 15B(4)(c)(i) includes brothers and sisters, and s 17(4) was written for a contravention caused by a relative's purchase, which shows the result is real. Caveats: someone unaware has the s 17(3) defence if they notify within 14 days of becoming aware, someone aware can notify within 14 days of the breach under s 17(4), and a court might want some holding of your own.",
+  "current": "unchanged since 2021",
+  "lean": "B04_10",
+  "theorems": [
+   "owning_nothing: if any one associate holds 12% or more, a person who owns nothing is a 12% or 20% controller",
+   "silence_loses_defence: someone who never notifies the Minister cannot use the s 17(4) defence, whatever the other facts",
+   "example_sister: a sister's 12% makes you a controller, her 11.99% does not"
+  ],
+  "rechecked": "Confirmed ss 15B and 17; corrected the defences, since even a person who did not know must notify the Minister within 14 days of finding out."
+ },
+ {
+  "id": "B04-11",
+  "title": "One dollar of market value can double the cap on a new-listing tax rebate",
+  "kind": "cliff",
+  "summary": "Approved companies that list in Singapore can get a yearly corporate tax rebate for 5 years under section 92K of the Income Tax Act 1947. The yearly cap is $3 million if market value on the listing date is under $1 billion, and $6 million if it is $1 billion or more. One dollar of value on a single day can be worth up to $3 million a year, but only to a company paying more than $15 million of tax a year.",
+  "provisions": [
+   {
+    "act": "2025/025-finance-income-taxes-act",
+    "file": "section-042",
+    "label": "Income Tax Act 1947, new s 92K(12)(a) (inserted by Finance (Income Taxes) Act 2025, s 42)",
+    "quote": "at least $1 billion on the listing date — $6 million"
+   },
+   {
+    "act": "2025/025-finance-income-taxes-act",
+    "file": "section-042",
+    "label": "Same, new s 92K(12)(b)",
+    "quote": "less than $1 billion on the listing date — $3 million"
+   },
+   {
+    "act": "2025/025-finance-income-taxes-act",
+    "file": "section-042",
+    "label": "Same, new s 92K(7)",
+    "quote": "is for a single period of 5 years"
+   }
+  ],
+  "assumptions": [
+   "Primary listing for the whole of each basis period, so the rebate rate is 20%",
+   "Tax payable is $30m a year",
+   "No listing conversion"
+  ],
+  "example": "Tax payable $30m, so 20% is $6m. Market value $1,000,000,000: cap $6m, rebate $6m. Market value $999,999,999: cap $3m, rebate $3m. Difference $3m a year. Over five full years of tax at that level: $15m for $1 of market value on the first day.",
+  "innocent": "A two-step cap is a deliberate and simple policy choice to attract large listings, and only companies with more than $15m of yearly tax feel it.",
+  "amended": "Section 92K was added by Act 25 of 2025, s 42. Act 23 of 2026 does not amend it.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 92K(12) sets two caps with no taper, tested on the listing date (and again only if the type of listing changes). The arithmetic is right: 20% of $30m is $6m, against a $3m cap. It is a deliberate two-step design and matters only when 20% of yearly tax is above $3m, that is, tax of more than $15m.",
+  "current": "new since 2021: s 92K was added by Act 25 of 2025, s 42, in force from 1 February 2025. No later change found.",
+  "lean": "B04_11",
+  "theorems": [
+   "last_dollar: the final dollar of market value is worth at most $3m a year, and exactly $3m once yearly tax is $30m or more",
+   "matters_iff: it matters exactly when 20% of the tax, rounded down, is above $3m",
+   "example_five_years: at $30m of tax a year, $15m over five full years"
+  ],
+  "rechecked": "Confirmed s 92K(7), (10), (12) and (13) and the start date; the title now names the rebate, and the summary says approval is needed and who gains."
+ },
+ {
+  "id": "B04-12",
+  "title": "Business-trust officer who knowingly allows bad records faces half a careless director's maximum fine",
+  "kind": "penalty",
+  "summary": "Under the Business Trusts Act, an officer who knowingly breaks the record-keeping rules faces up to $50,000, 12 months' jail, or both. A director who merely fails to take reasonable steps over the same rules faces a fine of up to $100,000, but cannot be jailed unless the failure was wilful. If it was wilful, the director's jail maximum is 2 years, double the officer's.",
+  "provisions": [
+   {
+    "act": "business-trusts-act",
+    "file": "section-075",
+    "label": "Business Trusts Act 2004, s 75(8)",
+    "quote": "Any officer of the trustee-manager who knowingly contravenes or permits or authorises the contravention of this section shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "business-trusts-act",
+    "file": "section-080",
+    "label": "Business Trusts Act 2004, s 80(1)",
+    "quote": "fails to take all reasonable steps to secure compliance by the trustee-manager with any provision of this Division"
+   },
+   {
+    "act": "business-trusts-act",
+    "file": "section-080",
+    "label": "Business Trusts Act 2004, s 80(1)",
+    "quote": "to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "business-trusts-act",
+    "file": "section-080",
+    "label": "Business Trusts Act 2004, s 80(4)",
+    "quote": "unless, in the opinion of the court dealing with the case, the offence was committed wilfully"
+   }
+  ],
+  "assumptions": [
+   "The knowing officer is not a director, for example a finance manager",
+   "The careless director did not act wilfully, so faces only the fine",
+   "The finance manager is employed in an executive capacity, so is an 'officer'"
+  ],
+  "example": "Records are not kept as s 75(1) requires. Finance manager who knowingly allowed it: up to $50,000, 12 months, or both. Director who carelessly did not check: up to $100,000, no jail because of s 80(4). The careless person's maximum fine is twice the knowing person's.",
+  "innocent": "Directors carry the top responsibility, so a higher maximum is defensible, and the knowing officer can be jailed while the careless director cannot. These are maximums, not actual sentences.",
+  "amended": "Read the section list of the Business Trusts (Amendment) Act 2022 (30/2022) and the amendments in 36/2022, 17/2023 and 5/2025. Act 30/2022 s 32 changes only the word 'accounts' in s 75 and s 38 replaces only s 80(2); neither has a confirmed start date. The penalties are unchanged.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The figures are right, but 'faces less' was too broad. The knowing officer can be jailed for up to 12 months, while the careless director cannot be jailed at all because of s 80(4). Only the fine is upside down. The title now says so. Directors carry more responsibility, so a higher fine is defensible.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2022, ss 32 and 38 change 'accounts' to 'financial statements' in s 75 and restate the defence in s 80(2). No confirmed start date: that Act started in part on 12 March 2024 (S 203/2024), but these two sections are not in that notice and no later one was found. The penalties are the same.",
+  "lean": "B04_12",
+  "theorems": [
+   "director_fine_double: whatever the state of mind, a director's maximum fine is twice any fine an officer faces under s 75(8)",
+   "knowing_officer_v_careless_director: $50,000 and 12 months against $100,000 and no jail"
+  ],
+  "rechecked": "Confirmed both penalties and read the 2022 amendments in full; the title names the business trust and says 'maximum fine', and the status now says ss 32 and 38 have no confirmed start date."
+ },
+ {
+  "id": "B04-13",
+  "title": "A vote to deregister a business trust fails at 90% yes, despite a 75% test",
+  "kind": "oddity",
+  "summary": "Under section 51 of the Business Trusts Act 2004, a trustee-manager may apply to take a business trust off the register only if at least three-fourths of the votes approve and the no votes stay below 10%. When everyone voting says yes or no, fewer than 10% no means more than 90% yes. So the 75% test never decides anything.",
+  "provisions": [
+   {
+    "act": "business-trusts-act",
+    "file": "section-051",
+    "label": "Business Trusts Act 2004, s 51(1)(a)",
+    "quote": "approved by unitholders holding in aggregate at least three-fourths of the voting rights"
+   },
+   {
+    "act": "business-trusts-act",
+    "file": "section-051",
+    "label": "Business Trusts Act 2004, s 51(1)(b)",
+    "quote": "has not been voted against by unitholders holding in aggregate 10% or more of the voting rights"
+   }
+  ],
+  "assumptions": [
+   "Both percentages are measured on voting rights of unitholders who vote on the poll, as each paragraph says",
+   "Every vote cast is either for or against"
+  ],
+  "example": "Votes 85% for, 15% against: passes 75%, fails the 10% test, refused. Votes 90% for, 10% against: 10% is '10% or more', refused. Votes 90.1% for, 9.9% against: approved. The real pass mark is above 90%, not 75%.",
+  "innocent": "The 10% block protects minority investors. The 75% test could matter if a person who attends and abstains counts as voting.",
+  "amended": "Act 30 of 2022 adds separate rules from s 52A onwards but does not amend s 51; nor do Acts 36 of 2022, 17 of 2023 and 5 of 2025.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds",
+  "reason": "Both tests in s 51(1) are measured on the voting rights of unitholders who vote on the poll. If fewer than 10% are against, more than 90% are in favour, so the three-fourths test never decides anything. It is not a contradiction, since the two tests can be met together. The 10% block is a deliberate minority protection.",
+  "current": "s 51 is unchanged since 2021. Act 30 of 2022 (started only in part, as far as we could confirm) adds separate rules from s 52A onwards.",
+  "lean": "B04_13",
+  "theorems": [
+   "three_fourths_redundant: passing the 10% test always means passing the three-fourths test",
+   "real_pass_mark: approval needs strictly more than 90% in favour",
+   "example_votes: 85 to 15 and 90 to 10 fail, 901 to 99 passes"
+  ],
+  "rechecked": "Confirmed s 51(1) and the arithmetic; the title now says it is a deregistration vote, since other trust votes have other rules."
+ },
+ {
+  "id": "B04-14",
+  "title": "As written, lying only about gambling penalty tax brings a 'special fine' of $0",
+  "kind": "gap",
+  "summary": "Under the Gambling Duties Act 2022, lying to evade gambling duty or penalty tax is one offence, punished with a special fine of 4 times the duty underpaid plus an ordinary fine or jail. The formula counts only gambling duty, not penalty tax. So a person who lies only about penalty tax gets a special fine of $0, but can still be fined up to $12,500, jailed for up to 5 years, or both.",
+  "provisions": [
+   {
+    "act": "2022/001-gambling-duties-act",
+    "file": "section-030",
+    "label": "Gambling Duties Act 2022, s 30(1)",
+    "quote": "intent to evade or to assist any other person to evade payment of any gambling duty or penalty tax"
+   },
+   {
+    "act": "2022/001-gambling-duties-act",
+    "file": "section-030",
+    "label": "Gambling Duties Act 2022, s 30(2)",
+    "quote": "an amount that is equal to 4 times the amount of the gambling duty which has been underpaid in consequence of the offence"
+   },
+   {
+    "act": "2022/001-gambling-duties-act",
+    "file": "section-002",
+    "label": "Gambling Duties Act 2022, s 2",
+    "quote": "means a penalty tax imposed under section 13"
+   }
+  ],
+  "assumptions": [
+   "The duty itself was fully declared and paid, though late",
+   "'gambling duty' in s 30(2) does not include penalty tax, since s 30(1) and s 2 treat them as separate"
+  ],
+  "example": "Lie hides $10,000 of duty: special fine up to 4 x $10,000 = $40,000, plus up to $12,500, 5 years, or both. Lie hides $10,000 of penalty tax, with the duty paid in full: duty underpaid is $0, so special fine 4 x $0 = $0. The ordinary fine or jail still applies.",
+  "innocent": "The ordinary punishment of up to $12,500 or 5 years still applies. Penalty tax is itself a sanction, so leaving it out of the multiplier may be deliberate.",
+  "amended": "Only Act 14 of 2022, s 49 amends this Act (new section after s 42, repeal of s 43). Section 30 is unchanged.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 30(1) covers evading 'any gambling duty or penalty tax' but the special fine in s 30(2) is 4 times 'the gambling duty' alone, and s 2 defines penalty tax separately. Section 15 treats penalty tax as gambling duty only for recovery. The Interpretation Act s 41 may make the special fine a maximum. The ordinary fine or jail still applies, and leaving a penalty out of a penalty multiplier may be deliberate.",
+  "current": "enacted in 2022, in force from 29 July 2022; s 30 is unchanged since.",
+  "lean": "B04_14",
+  "theorems": [
+   "zero_fine_iff: the offences with no special fine are exactly those that hide only penalty tax",
+   "one_dollar_beats_any: hiding $1 of duty allows a bigger special fine than hiding any amount of penalty tax alone",
+   "example_10000: hiding $10,000 of duty can cost $40,000 in special fine, hiding $10,000 of penalty tax costs $0"
+  ],
+  "rechecked": "Confirmed ss 2, 13 to 15 and 30 and the start date; the title now says 'as written', and the summary says the ordinary fine and jail still apply."
+ }
+]

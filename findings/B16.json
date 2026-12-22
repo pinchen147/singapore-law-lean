@@ -1,0 +1,574 @@
+[
+ {
+  "id": "B16-01",
+  "title": "Voting is compulsory, but urging someone to vote on polling day is criminal",
+  "kind": "contradiction",
+  "summary": "Every elector must vote in a presidential election. Yet on polling day and the day before, anyone who tries to persuade any person to give his or her vote commits an offence, with a fine of up to $1,500, up to 12 months' jail, or both. The person who skips voting is struck off the register and pays $50 to get back on.",
+  "provisions": [
+   {
+    "act": "presidential-elections-act",
+    "file": "section-026",
+    "label": "Presidential Elections Act 1991, s 26(1)",
+    "quote": "Every elector must record his or her vote at each election in the electoral division for which he or she is registered."
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-062",
+    "label": "Presidential Elections Act 1991, s 62(1)(a)",
+    "quote": "by word, message, writing or in any other manner endeavour to persuade any person to give or dissuade any person from giving his or her vote at the election"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-062",
+    "label": "Presidential Elections Act 1991, s 62(2)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1,500 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-026",
+    "label": "Presidential Elections Act 1991, s 26(8)",
+    "quote": "the applicant’s name must be restored to the register on payment to the Registration Officer of a sum of $50"
+   }
+  ],
+  "assumptions": [
+   "'Persuade any person to give his or her vote' is read as written, so it covers a neutral 'go and vote' that names no candidate.",
+   "It is polling day or the eve of polling day in a presidential election."
+  ],
+  "example": "Ann texts her brother at 5 p.m. on polling day: 'Please go and vote.' She has tried to persuade a person to give his vote: up to $1,500 and 12 months. Her brother stays home. He is struck off the register and restored for $50, or for free with a good reason.",
+  "innocent": "The section is headed 'Prohibition of canvassing', so a court may read it as persuading someone to vote for a candidate. The words do not say that, and the same phrase also covers dissuading a person from voting at all.",
+  "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Act 9 of 2023 s 17 adds only s 26(1A) and (1B) (special and postal voters) and does not amend s 62. Unchanged.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B16-02",
+  "title": "One soldier hitting a superior faces four years; two together face mandatory death",
+  "kind": "cliff",
+  "summary": "A soldier who strikes a superior alone, outside active service, faces at most 4 years' jail (2 years before a 2022 amendment). Mutiny needs only 2 people combining to resist lawful authority, and if it involves violence the Act says they 'shall be punished with death'. No lower sentence is offered in those words.",
+  "provisions": [
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-015",
+    "label": "Singapore Armed Forces Act 1972, s 15(1)",
+    "quote": "if the offence is committed in the face of the enemy or involves the use of violence he or she shall be punished with death"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-015",
+    "label": "Singapore Armed Forces Act 1972, s 15(3)",
+    "quote": "“mutiny” means a combination of 2 or more persons subject to military law … to overthrow or resist lawful authority in the Singapore Armed Forces"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-019",
+    "label": "Singapore Armed Forces Act 1972, s 19(1)(a)",
+    "quote": "strikes or otherwise uses violence to, or offers violence to, a person superior in rank or appointment"
+   },
+   {
+    "act": "2022/024-singapore-armed-forces-and-other-matters-act",
+    "file": "section-007",
+    "label": "Singapore Armed Forces and Other Matters Act 2022, s 7 (new s 19(1A)(b))",
+    "quote": "in any other case — imprisonment for a term not exceeding 4 years or any less punishment authorised by this Act"
+   }
+  ],
+  "assumptions": [
+   "Both soldiers are subject to military law and have combined to resist lawful authority.",
+   "The violence is part of the mutiny, there is no enemy, and no one dies.",
+   "The lone soldier is charged under s 19, not with a separate civil offence."
+  ],
+  "example": "One soldier shoves a sergeant to resist arrest: s 19, at most 4 years. Two soldiers agree to resist and one shoves the sergeant: a combination of 2, resisting lawful authority, with violence. Both took part, so both 'shall be punished with death'. The same mutiny with only a threat of violence: at most 10 years.",
+  "innocent": "Armies treat collective revolt as far graver than one person's outburst. The prosecutor chooses the charge, and s 81(13) requires a unanimous court martial for any offence that can carry death.",
+  "amended": "Searched 2022-2026 Acts for 'Singapore Armed Forces Act' (Act 24 of 2022, Act 12 of 2023, Act 25 of 2023, Act 5 of 2025, Act 9 of 2026 and passing mentions). Act 24 of 2022 s 7 raised the s 19(1)(a) maximum from 2 to 4 years (5 to 7 on active service). No Act amends s 15.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B16-03",
+  "title": "Driving your grandmother to vote can cost you three years of voting",
+  "kind": "gap",
+  "summary": "Using a motor vehicle to take voters to a presidential poll is an illegal practice, unless they are yourself or your family. 'Family' means only spouse, parents and children, so grandparents, siblings and in-laws are left out. The penalty is a fine of up to $2,000 and an automatic 3-year ban on voting or standing.",
+  "provisions": [
+   {
+    "act": "presidential-elections-act",
+    "file": "section-053",
+    "label": "Presidential Elections Act 1991, s 53(1)",
+    "quote": "a person must not let, lend, employ, hire, borrow or use any motor vehicle for the purpose of conveyance of electors or voters to or from the poll"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-053",
+    "label": "Presidential Elections Act 1991, s 53(3)",
+    "quote": "“member of his or her family” means a person’s spouse, parents and children"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-061",
+    "label": "Presidential Elections Act 1991, s 61(1)",
+    "quote": "liable to a fine not exceeding $2,000 and shall become incapable for a period of 3 years from the date of his or her conviction of being registered as an elector or of voting at any election under this Act"
+   }
+  ],
+  "assumptions": [
+   "The driver acts knowingly, as s 53(1A) requires.",
+   "The trip's purpose is to take the voter to or from the poll."
+  ],
+  "example": "Ben drives his mother to the polling station: exempt. On the same trip he takes his grandmother or his sister: an illegal practice, up to $2,000, and he cannot vote or stand for 3 years. The grandmother may be exempt if his mother, whose parent she is, does the driving.",
+  "innocent": "The rule stops parties from ferrying voters, and a prosecution needs the Public Prosecutor's consent (s 61(2)). The family list is a deliberate narrow exception, though it catches ordinary households.",
+  "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Neither amends s 53 or s 61. Unchanged.",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B16-04",
+  "title": "Military courts aren't told to spare women from caning; civilian courts are",
+  "kind": "gap",
+  "summary": "The Criminal Procedure Code bars caning women and men over 50. The Armed Forces Act lists the Code sections that apply in military courts: it includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, and says 'serviceman' includes a servicewoman.",
+  "provisions": [
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-094",
+    "label": "Singapore Armed Forces Act 1972, s 94(1)",
+    "quote": "319 (other than subsection (1)(e) thereof), 320, 326 to 332, 359, 360"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-325",
+    "label": "Criminal Procedure Code 2010, s 325(1)",
+    "quote": "The following persons shall not be punished with caning: (a) women; (b) men who are more than 50 years of age at the time of infliction of the caning"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-118",
+    "label": "Singapore Armed Forces Act 1972, s 118(16)",
+    "quote": "a subordinate military court may sentence the person to caning not exceeding 12 strokes but such sentence must not be carried into effect unless confirmed by the Armed Forces Council"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-002",
+    "label": "Singapore Armed Forces Act 1972, s 2(1)",
+    "quote": "“serviceman” means an officer, a soldier, a military expert or a non-uniformed serviceman of the Singapore Armed Forces, and includes a servicewoman"
+   }
+  ],
+  "assumptions": [
+   "A Code section left off the s 94(1) list does not bind military courts of its own force.",
+   "No order under s 94(5) or regulation, which are outside the Acts searched, adds the bar.",
+   "The Code as it stood before 31 October 2018, which s 94 points to, had the same bar in s 325."
+  ],
+  "example": "A servicewoman is absent without leave (s 22). A court martial may sentence 'the person' to up to 12 strokes, subject to Armed Forces Council confirmation and a medical certificate. If a civilian court convicted her of an offence that carries caning, s 325 would forbid even one stroke.",
+  "innocent": "Section 325 is worded as an absolute ban and might apply anyway. Regulations or an order may exempt women, and the Council must confirm every sentence. The omission may be an oversight that never matters in practice.",
+  "amended": "Searched 2022-2026 Acts for 'Singapore Armed Forces Act' (Act 24 of 2022, Act 12 of 2023, Act 25 of 2023, Act 5 of 2025, Act 9 of 2026 and passing mentions). Act 24 of 2022 ss 21-22 widened caning to civil offences tried by military courts, but did not add s 325 to s 94 or exempt women.",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B16-05",
+  "title": "Losing one joint owner seems to free a foreigner from Singapore's landed-home ban",
+  "kind": "gap",
+  "summary": "Foreigners normally need approval to buy a landed home. One line says 'the provisions of this Act' do not apply to a foreign person who is a surviving joint tenant of 'any estate or interest in land'. Read literally, it exempts the person from the whole Act, not just for the property they survived into.",
+  "provisions": [
+   {
+    "act": "residential-property-act",
+    "file": "section-003",
+    "label": "Residential Property Act 1976, s 3(13)",
+    "quote": "The provisions of this Act do not apply to a foreign person who is a surviving joint tenant of any estate or interest in land."
+   },
+   {
+    "act": "residential-property-act",
+    "file": "section-003",
+    "label": "Residential Property Act 1976, s 3(1)(c)",
+    "quote": "a foreign person must not purchase or acquire any residential property or any estate or interest therein except by way of a mortgage, charge or reconveyance"
+   },
+   {
+    "act": "residential-property-act",
+    "file": "section-004",
+    "label": "Residential Property Act 1976, s 4(1)(a)",
+    "quote": "any flat (including any share in land appurtenant to that flat) that is comprised in any building in a development permitted to be used under the Planning Act 1998 for residential purposes, and that is not a landed dwelling house"
+   }
+  ],
+  "assumptions": [
+   "Section 3(13) is read literally: it describes a person, and is not limited to the property held jointly.",
+   "An interest in a condominium flat is an 'interest in land'.",
+   "The person is still a surviving joint tenant when buying the second home."
+  ],
+  "example": "Two foreigners own a condo flat as joint tenants, which needs no approval. One dies and the other survives as owner. Before the death, buying a bungalow without approval was prohibited and void. After it, 'the provisions of this Act do not apply' to the survivor, so on the literal words the bungalow ban does not either.",
+  "innocent": "The obvious purpose is to let a survivor keep the jointly owned home instead of selling within 5 years as an heir must. A court would very likely limit the exemption to that property.",
+  "amended": "Searched 2022-2026 Acts for 'Residential Property Act': no mention in any of them. Unchanged.",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B16-06",
+  "title": "Your third house call on polling day makes you a presumed criminal",
+  "kind": "oddity",
+  "summary": "On polling day or its eve, anyone who enters, or is merely seen at, more than 2 homes or workplaces of electors in one polling district is presumed guilty of illegal canvassing. The visitor must prove otherwise. The maximum is a $1,500 fine, 12 months' jail, or both.",
+  "provisions": [
+   {
+    "act": "presidential-elections-act",
+    "file": "section-062",
+    "label": "Presidential Elections Act 1991, s 62(5)",
+    "quote": "any person who, on polling day or on the eve of polling day, enters or is seen at more than 2 houses or places of work of electors in the same polling district"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-062",
+    "label": "Presidential Elections Act 1991, s 62(5)",
+    "quote": "is, unless the person proves the contrary, presumed to have committed an offence under subsection (1)(a) and (b)"
+   }
+  ],
+  "assumptions": [
+   "The houses belong to electors and are in the same polling district.",
+   "None of them is the visitor's own home or place of work."
+  ],
+  "example": "A food courier delivers to 2 flats in the district: no presumption. A third flat makes 'more than 2': the courier is presumed to have both canvassed and made an election visit, until the courier proves otherwise.",
+  "innocent": "It helps to catch door-to-door canvassers, and a delivery record would rebut it at once. It shifts the burden of proof and does not make visiting an offence.",
+  "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Neither amends s 62. Unchanged.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B16-07",
+  "title": "You may drive a frail parent to vote, but not wait outside",
+  "kind": "contradiction",
+  "summary": "The Act lets you drive a parent to the poll, and lets a car carrying a sick or disabled voter park beside the polling station. But waiting outside any polling station on polling day, except to go in and vote yourself, is an offence. It carries a fine of up to $2,000, 12 months' jail, or both.",
+  "provisions": [
+   {
+    "act": "presidential-elections-act",
+    "file": "section-064",
+    "label": "Presidential Elections Act 1991, s 64(1)(d)",
+    "quote": "wait outside any polling station on polling day, except for the purpose of gaining entry to the polling station to cast his or her vote"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-053",
+    "label": "Presidential Elections Act 1991, s 53(4)",
+    "quote": "other than a motor vehicle used for the conveyance of any sick, infirm or disabled person for such time as is reasonably necessary to enable the person to cast his or her vote"
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-053",
+    "label": "Presidential Elections Act 1991, s 53(2)",
+    "quote": "conveying to or from the poll himself or herself, or any member of his or her family"
+   }
+  ],
+  "assumptions": [
+   "The driver has already voted or votes elsewhere, so is not waiting to go in and vote.",
+   "Waiting in or beside the parked car just outside counts as waiting outside the polling station."
+  ],
+  "example": "Mei drives her disabled father to vote. Driving him: allowed by s 53(2). Parking within 100 metres while he votes: allowed by s 53(4). Standing outside for the ten minutes he is inside: s 64(1)(d), up to $2,000 and 12 months.",
+  "innocent": "The section is headed 'Undue influence' and aims at intimidation near polling stations. No sensible officer would charge a waiting daughter, and the parking exception may be read as implying permission to wait.",
+  "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Act 9 of 2023 s 40 redrew the 200-metre zone in s 64(1)(e) and (2) but left s 64(1)(d) alone. Section 53 is unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B16-08",
+  "title": "Skipping one vote can block a presidential run unless $50 arrives early",
+  "kind": "order",
+  "summary": "A candidate for President must appear in a current register of electors. Anyone who failed to vote last time is struck off, and can return by paying $50 or showing a good reason. But once the election writ is issued, no name can go back until after nomination day, so the same $50 is suddenly too late.",
+  "provisions": [
+   {
+    "act": "presidential-elections-act",
+    "file": "section-026",
+    "label": "Presidential Elections Act 1991, s 26(11)",
+    "quote": "Where a writ of election has been issued under section 6 for an election, no name may be restored to the register until after nomination day or, if a poll is to be taken, until after polling day."
+   },
+   {
+    "act": "presidential-elections-act",
+    "file": "section-026",
+    "label": "Presidential Elections Act 1991, s 26(5)",
+    "quote": "cause the names of all persons appearing in the list to be expunged from the register of electors"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-019",
+    "label": "Constitution of Singapore, Art 19(2)(c)",
+    "quote": "possesses the qualifications specified in Article 44(2)(c) and (d)"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-044",
+    "label": "Constitution of Singapore, Art 44(2)(c)",
+    "quote": "his name appears in a current register of electors"
+   }
+  ],
+  "assumptions": [
+   "The person was struck off for not voting and meets every other qualification.",
+   "The qualification must be met at nomination.",
+   "No fresh register that includes the person is certified between the writ and nomination day."
+  ],
+  "example": "Two would-be candidates each missed the last presidential vote. One pays $50 two days before the writ: restored the next day and able to stand. The other pays the day after the writ: cannot be restored until after nomination day and cannot stand. A hospital stay as the excuse makes no difference after the writ.",
+  "innocent": "Freezing the register during an election is normal, and candidates have years to fix their entry. The result is harsh only for someone who never checked.",
+  "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Act 9 of 2023 s 17 only adds s 26(1A) and (1B), which treat special-station and postal voters as having voted. Section 26(5), (8) and (11) are unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B16-09",
+  "title": "Careless flying that endangers people is punished less than endangering the plane",
+  "kind": "penalty",
+  "summary": "A soldier whose careless flying is likely to kill someone faces at most 2 years' jail. Carelessly hazarding the aircraft itself carries up to 3 years. So does carelessly endangering life with any other dangerous thing.",
+  "provisions": [
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-054",
+    "label": "Singapore Armed Forces Act 1972, s 54(2)",
+    "quote": "if the person has not acted wilfully or with wilful neglect he or she shall not be liable to be imprisoned for a term exceeding 2 years"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-054",
+    "label": "Singapore Armed Forces Act 1972, s 54(1)",
+    "quote": "causes or is likely to cause loss of life or bodily injury to any person"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-036",
+    "label": "Singapore Armed Forces Act 1972, s 36(b)",
+    "quote": "causes or allows to be lost or hazarded any aircraft of the Singapore Armed Forces"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-036",
+    "label": "Singapore Armed Forces Act 1972, s 36",
+    "quote": "in any other case to imprisonment for a term not exceeding 3 years or any less punishment authorised by this Act"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-041",
+    "label": "Singapore Armed Forces Act 1972, s 41(b)",
+    "quote": "if he or she acted negligently, be guilty of an offence and be liable on conviction by a subordinate military court to imprisonment for a term not exceeding 3 years"
+   }
+  ],
+  "assumptions": [
+   "The conduct is negligent, not wilful or wilfully neglectful.",
+   "Each offence is compared by its own maximum jail term."
+  ],
+  "example": "A pilot carelessly flies low over a crowd without risk to the aircraft: s 54, at most 2 years. A pilot carelessly risks an empty aircraft over open sea: s 36(b), at most 3 years. A soldier carelessly handles explosives near people: s 41(b), at most 3 years.",
+  "innocent": "The offences overlap, so careless flying that endangers people may also be charged under s 41 or s 36 with the 3-year maximum. The s 54 cap may reflect that flying is inherently risky.",
+  "amended": "Searched 2022-2026 Acts for 'Singapore Armed Forces Act' (Act 24 of 2022, Act 12 of 2023, Act 25 of 2023, Act 5 of 2025, Act 9 of 2026 and passing mentions). Act 24 of 2022 does not touch ss 36, 41 or 54. Unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B16-10",
+  "title": "Undercharging a bus passenger is a crime; undercutting a taxi fare isn't",
+  "kind": "oddity",
+  "summary": "A bus fare that is 'different from' the published fare is an offence, so charging less is as illegal as charging more. For taxis and ride-hail, the matching rule bans only a fare that is 'more than' the published one. The bus offence is strict liability, with up to $2,000, 6 months' jail, or both.",
+  "provisions": [
+   {
+    "act": "public-transport-council-act",
+    "file": "section-041",
+    "label": "Public Transport Council Act 1987, s 41(1)(c)",
+    "quote": "is different from the bus fare last published by the licensed bus operator for that bus service"
+   },
+   {
+    "act": "public-transport-council-act",
+    "file": "section-041",
+    "label": "Public Transport Council Act 1987, s 41(3)(b)",
+    "quote": "is more than the street-hail fare last published by the street-hail service licensee authorised to provide that street-hail service"
+   },
+   {
+    "act": "public-transport-council-act",
+    "file": "section-041",
+    "label": "Public Transport Council Act 1987, s 41(7)",
+    "quote": "liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "public-transport-council-act",
+    "file": "section-041",
+    "label": "Public Transport Council Act 1987, s 41(8)",
+    "quote": "an offence under this section is a strict liability offence"
+   }
+  ],
+  "assumptions": [
+   "A fare is demanded or taken, not waived entirely.",
+   "No published concession covers the passenger.",
+   "The lower taxi fare still fits the pricing policy set under the Act."
+  ],
+  "example": "The published bus fare is $2.00. A driver takes $1.50 because the passenger is short of coins: different from the published fare, so an offence. A taxi driver whose published fare is $20.00 takes $15.00: not more than the published fare, so s 41(3)(b) is not breached.",
+  "innocent": "Fixed public fares prevent favouritism and protect shared fare revenue. Taxis compete on price, so only a ceiling is needed. The difference looks deliberate, even if the bus result is startling.",
+  "amended": "Searched 2022-2026 Acts for 'Public Transport Council Act': only Act 17 of 2025 s 4, which amends ss 32, 33, 40 and 67 and not s 41. Unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B16-11",
+  "title": "Soldiers can be caned for being absent, but not for looting the dead",
+  "kind": "penalty",
+  "summary": "A court martial may add up to 12 strokes of the cane for absence without leave or an insubordinate gesture, each with a 2-year maximum. The list leaves out looting from the dead and wounded, which carries up to 7 years. It also leaves out cruel or indecent conduct.",
+  "provisions": [
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-118",
+    "label": "Singapore Armed Forces Act 1972, s 118(16)",
+    "quote": "where a person has been convicted of an offence under sections 17, 19, 21, 22, 23 and 47, a subordinate military court may sentence the person to caning not exceeding 12 strokes"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-022",
+    "label": "Singapore Armed Forces Act 1972, s 22(1)",
+    "quote": "absent without leave from service in the Singapore Armed Forces"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-018",
+    "label": "Singapore Armed Forces Act 1972, s 18(a)",
+    "quote": "steals from or, with intent to steal, searches the person of anyone killed, wounded or captured in the course of warlike operations"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-018",
+    "label": "Singapore Armed Forces Act 1972, s 18",
+    "quote": "shall be guilty of the offence of looting and shall be liable on conviction by a subordinate military court to imprisonment for a term not exceeding 7 years"
+   }
+  ],
+  "assumptions": [
+   "The soldier is charged with the military offence itself, not with a civil offence through s 112.",
+   "The sentence is confirmed by the Armed Forces Council."
+  ],
+  "example": "Soldier A returns to camp a day late: up to 2 years' jail and up to 12 strokes. Soldier B robs a wounded man: up to 7 years' jail and no strokes under s 118(16).",
+  "innocent": "The listed offences all concern obedience and staying in service, so caning is reserved for discipline. Looting still carries far more jail, and the same act could be charged as a civil offence for which caning may be available.",
+  "amended": "Searched 2022-2026 Acts for 'Singapore Armed Forces Act' (Act 24 of 2022, Act 12 of 2023, Act 25 of 2023, Act 5 of 2025, Act 9 of 2026 and passing mentions). Act 24 of 2022 ss 20-22 allow caning for civil offences tried under s 112(1), and its s 7 raised some s 19 maximums, but the s 118(16) list is unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B16-12",
+  "title": "A foreigner may freely buy 99 of 100 condo units, not all",
+  "kind": "cliff",
+  "summary": "Foreigners can buy condominium units without approval. The only limit is on buying 'all the units' in a development. Buying all but one is untouched, while the last unit needs the Minister's approval, with a fine of up to $100,000 and a possible order to sell.",
+  "provisions": [
+   {
+    "act": "residential-property-act",
+    "file": "section-004",
+    "label": "Residential Property Act 1976, s 4(2)",
+    "quote": "a foreign person must not, without the prior approval of the Minister, purchase or acquire (whether in a single transaction or a series of transactions)"
+   },
+   {
+    "act": "residential-property-act",
+    "file": "section-004",
+    "label": "Residential Property Act 1976, s 4(2)(b)",
+    "quote": "all the units in a development approved by the competent authority under the Planning Act 1998 as a condominium development"
+   },
+   {
+    "act": "residential-property-act",
+    "file": "section-004",
+    "label": "Residential Property Act 1976, s 4(3)",
+    "quote": "Any foreign person who contravenes subsection (2) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000."
+   }
+  ],
+  "assumptions": [
+   "Only this Act is considered; taxes and strata rules still apply.",
+   "The remaining unit belongs to someone genuinely independent, not a nominee."
+  ],
+  "example": "A development has 100 units. A foreign buyer takes 99: s 4(1) applies and no approval is needed. The buyer takes the 100th without approval: an offence, up to $100,000, and the Minister may order the whole development or any unit to be sold.",
+  "innocent": "The rule targets a buyer who would control the whole site and its land. Owning 99 units still leaves an independent owner, so 'all' may be a deliberate bright line.",
+  "amended": "Searched 2022-2026 Acts for 'Residential Property Act': no mention in any of them. Unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B16-13",
+  "title": "Before a 2024 amendment, you had to dig before you could dig",
+  "kind": "contradiction",
+  "summary": "The Sewerage and Drainage Act made it an offence to dig or trench with mechanical equipment without 'first' carrying out trial trenches. A trial trench is itself trenching, so the first one always lacked an earlier one. The maximum was a $50,000 fine, 3 years' jail, or both.",
+  "provisions": [
+   {
+    "act": "sewerage-and-drainage-act",
+    "file": "section-013a",
+    "label": "Sewerage and Drainage Act 1999, s 13A(1)",
+    "quote": "Any person who digs, bores, trenches, grades, excavates, tunnels or breaks any ground with any mechanical equipment, tool or explosive"
+   },
+   {
+    "act": "sewerage-and-drainage-act",
+    "file": "section-013a",
+    "label": "Sewerage and Drainage Act 1999, s 13A(1)(b)",
+    "quote": "carrying out trial trenches to physically ascertain the location of any public sewerage system or part thereof that may be interfered with by such works"
+   },
+   {
+    "act": "2024/038-sewerage-and-drainage-amendment-act",
+    "file": "section-009",
+    "label": "Sewerage and Drainage (Amendment) Act 2024, s 9",
+    "quote": "by carrying out trial trenches or by using any other method approved by the Board"
+   }
+  ],
+  "assumptions": [
+   "The trial trench is dug with mechanical equipment or a tool covered by the section.",
+   "No exemption under s 73 applies.",
+   "The wording is that in force before Act 38 of 2024 took effect."
+  ],
+  "example": "To dig trench 1 lawfully you must first dig a trial trench, trench 0. Trench 0 is also trenching, so it needs an earlier trial trench, and so on without end. No first trench is ever lawful on the literal words.",
+  "innocent": "A court would read trial trenches as part of compliance, not as the works being regulated. The Board could also exempt people.",
+  "amended": "Changed by Act 38 of 2024 s 9, which now accepts trial trenches 'or any other method approved by the Board'. An approved method that involves no digging breaks the circle.",
+  "wow": 4,
+  "confidence": 3
+ },
+ {
+  "id": "B16-14",
+  "title": "One unpaid taxi and one unpaid ride-hail trip make two first offences",
+  "kind": "gap",
+  "summary": "A repeat fare dodger faces up to $2,000 and 6 months' jail instead of a $1,000 fine. But taxi convictions count only towards taxis, and ride-hail convictions only towards ride-hail. Someone can alternate and be a first offender twice.",
+  "provisions": [
+   {
+    "act": "public-transport-council-act",
+    "file": "section-056",
+    "label": "Public Transport Council Act 1987, s 56(3)",
+    "quote": "to a fine not exceeding $1,000; or (b) where the person is a repeat offender, to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "public-transport-council-act",
+    "file": "section-056",
+    "label": "Public Transport Council Act 1987, s 56(4)(a)",
+    "quote": "an offence under subsection (1)"
+   },
+   {
+    "act": "public-transport-council-act",
+    "file": "section-056",
+    "label": "Public Transport Council Act 1987, s 56(5)(a)",
+    "quote": "an offence under subsection (2)"
+   }
+  ],
+  "assumptions": [
+   "Both convictions are for offences under s 56 itself, not the older s 24D, which counts towards both.",
+   "The taxi was hailed on the street and the other trip was booked."
+  ],
+  "example": "Two unpaid street-hailed taxis: the second conviction carries up to $2,000 and 6 months. One unpaid street-hailed taxi, then one unpaid booked ride, even in the same taxi: each is a first offence, at most $1,000 and no jail.",
+  "innocent": "The services were given separate offences when the law was redrafted in 2019, and a court can still consider a similar past conviction when setting the fine.",
+  "amended": "Searched 2022-2026 Acts for 'Public Transport Council Act': only Act 17 of 2025 s 4, which does not amend s 56. Unchanged.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B16-15",
+  "title": "A 1934 hospital law still sells life membership for $500",
+  "kind": "oddity",
+  "summary": "The law that set up St Andrew's Mission Hospital gives anyone who has subscribed $500 in total a right to membership for life. Ordinary membership costs $12. It also lists training 'Asiatic girls' as nurses among the hospital's objects, and still draws medical staff from missionary workers.",
+  "provisions": [
+   {
+    "act": "saint-andrews-mission-hospital-ordinance",
+    "file": "section-007",
+    "label": "Saint Andrew’s Mission Hospital Ordinance 1934, s 7(2)",
+    "quote": "every person who shall have subscribed in the aggregate the sum of $500 … shall be entitled to be members for life"
+   },
+   {
+    "act": "saint-andrews-mission-hospital-ordinance",
+    "file": "section-007",
+    "label": "Saint Andrew’s Mission Hospital Ordinance 1934, s 7(3)",
+    "quote": "Every person who in any calendar year shall have subscribed the sum of $12 (twelve dollars) shall be entitled to be a member for the residue of that year, and the next following year"
+   },
+   {
+    "act": "saint-andrews-mission-hospital-ordinance",
+    "file": "section-005",
+    "label": "Saint Andrew’s Mission Hospital Ordinance 1934, s 5(c)",
+    "quote": "to train Asiatic girls to nurse women and children"
+   }
+  ],
+  "assumptions": [
+   "The Ordinance is applied as printed; rules made under it were not checked."
+  ],
+  "example": "Paying $12 every second year keeps membership going, because each payment covers that year and the next. At that pace $500 buys about 41 payments, or roughly 83 years, so the life membership rarely pays off.",
+  "innocent": "It is a private charity's founding law. The sums are historic, the hospital can run on modern rules, and nobody is harmed.",
+  "amended": "Searched 2022-2026 Acts for 'St Andrew' and 'Mission Hospital': no mention. Unchanged.",
+  "wow": 3,
+  "confidence": 4
+ }
+]

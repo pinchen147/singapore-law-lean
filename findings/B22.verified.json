@@ -1,0 +1,775 @@
+[
+ {
+  "id": "B22-01",
+  "title": "Breaking a scam-victim order: up to $3,000. Breaking a scammer-account order, not yet started: up to $1 million",
+  "kind": "penalty",
+  "summary": "A 2026 Act would let a bank be fined up to $1 million for ignoring an order to disable an account suspected of use in scams, but we found no start notice for it. The order already in force tells a bank to stop money leaving a scam victim's account. A bank that breaches that one without reasonable excuse can be fined up to $3,000, whatever sum leaves, or may settle for up to $1,500. The new offence would also carry up to $100,000 a day if it continues after conviction.",
+  "provisions": [
+   {
+    "act": "2025/001-protection-from-scams-act",
+    "file": "section-006",
+    "label": "Protection from Scams Act 2025, s 6(1)",
+    "quote": "Any bank which contravenes a restriction order without reasonable excuse shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $3,000."
+   },
+   {
+    "act": "2025/001-protection-from-scams-act",
+    "file": "section-006",
+    "label": "Protection from Scams Act 2025, s 6(2)",
+    "quote": "a sum not exceeding $1,500"
+   },
+   {
+    "act": "2026/021-scams-countermeasures-and-other-matters-act",
+    "file": "section-007",
+    "label": "Protection from Scams Act 2025, new s 6F(2)(b), inserted by Act 21 of 2026, s 7",
+    "quote": "in any other case, to a fine not exceeding $1 million and, in the case of a continuing offence, to a further fine not exceeding $100,000 for every day or part of a day during which the offence continues after conviction"
+   },
+   {
+    "act": "2026/021-scams-countermeasures-and-other-matters-act",
+    "file": "section-003",
+    "label": "Protection from Scams Act 2025, s 2, definitions inserted by Act 21 of 2026, s 3",
+    "quote": "“service provider” means the provider of a scam‑enabling service"
+   }
+  ],
+  "assumptions": [
+   "The bank is not an individual and has no reasonable excuse in either case.",
+   "One restriction order breached once. Several breaches may be several offences.",
+   "Act 21 of 2026, s 7 has been brought into force; it starts on a date the Minister notifies, and the start date was not found. The $3,000 cap alone is in the 2025 Act.",
+   "Only the criminal fine is compared. Civil claims by the customer and banking regulation are left out."
+  ],
+  "example": "Same bank, same day, no excuse. Order 1 is a restriction order protecting a victim; the bank lets $500,000 go. Maximum fine: $3,000, which is 0.6% of the money. Order 2 is an account disabling order on a suspected scammer's account; the bank leaves it open. Maximum fine: $1,000,000. Ratio: 1,000,000 / 3,000 = about 333 times.",
+  "innocent": "The low cap suits a co-operative duty owed by regulated banks, which also face the banking regulator and civil claims. A disabling order aims at an account used against many victims. The gap may be a choice, not an oversight.",
+  "amended": "Searched for 'Protection from Scams Act'. Only Act 21 of 2026 amends it. Its ss 2 to 12 change the long title and ss 2, 3, 4, 7, 8, 9 and the Schedule and add ss 5A, 9A, 9B and Part 2A. None of them changes s 6, so the $3,000 cap is unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Confirmed. Section 6(1) caps the fine at $3,000 with no daily part and no later Act changes it. New s 6F(2)(b) sets $1 million plus $100,000 a day for the same bank breaching an account disabling order. Caveat: the 2026 Act starts on a date to be notified and no start date was found, so the contrast may not yet be in force.",
+  "current": "s 6 and its $3,000 maximum have been in force since 1 July 2025; the $1 million offence (s 6F, added by Act 21 of 2026, s 7) has no start notice that we found.",
+  "lean": "B22_01",
+  "theorems": [
+   "victim_order_always_333_times_cheaper: however long either breach lasts, the scam-victim ceiling is more than 333 times lower",
+   "gap_grows_each_day: each extra day after conviction widens the gap by $100,000",
+   "example_numbers: $3,000 is 0.6% of $500,000, against $1 million, or $2 million after 10 days"
+  ],
+  "rechecked": "Confirmed both fines and that no later Act changes s 6; the title now says 'up to' and the summary warns that the 2026 offence may not have started."
+ },
+ {
+  "id": "B22-02",
+  "title": "On its words, holding your own stake at illegal gambling is punishable far above gambling it",
+  "kind": "penalty",
+  "summary": "Gambling at a place you know is an unlawful gambling place carries up to $10,000, 6 months' jail, or both. Possessing an unlawful gambling instrument while present at unlawful gambling carries up to $500,000 and also jail of up to 7 years. That term is defined to include any money used for unlawful gambling, which on its words covers a player's own stake. A court could read it more narrowly or accept a reasonable excuse, which is a defence.",
+  "provisions": [
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-020",
+    "label": "Gambling Control Act 2022, s 20(3)",
+    "quote": "shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-036",
+    "label": "Gambling Control Act 2022, s 36(1)",
+    "quote": "An individual who is in possession of any thing that may reasonably be suspected of being an unlawful gambling instrument when he or she is … present at any unlawful gambling"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-036",
+    "label": "Gambling Control Act 2022, s 36(1)(c)",
+    "quote": "shall be liable on conviction to a fine not exceeding $500,000 and shall also be punished with imprisonment for a term not exceeding 7 years"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-003",
+    "label": "Gambling Control Act 2022, s 3(1), “unlawful gambling instrument”",
+    "quote": "means any money or any gambling article that is used … for or in connection with any form of unlawful gambling"
+   }
+  ],
+  "assumptions": [
+   "The player gambles at a place known to be an unlawful gambling place, so s 20(2) is met.",
+   "The game is not social gambling under s 12.",
+   "The player still holds money that is used, or reasonably suspected to be used, in that gambling.",
+   "First offence, and none of the s 36(2) defences is proved. A court might treat being a mere player as relevant to 'reasonable excuse'.",
+   "Statutory maximums are compared, not usual sentences."
+  ],
+  "example": "A player sits down at an illegal card den with $50 of stake money. For gambling: maximum $10,000 and 6 months, and a fine alone is possible. For holding the $50 at the table: maximum $500,000 and 7 years, and the section says the person 'shall also be punished with imprisonment'. The fine ceiling is 50 times higher and the jail ceiling is 14 times longer (84 months against 6).",
+  "innocent": "The section is plainly aimed at runners and operators holding bet records and takings. Prosecutors can charge s 20 for ordinary players, and s 36(2)(c) allows a reasonable excuse.",
+  "amended": "Section 3(1) was changed by Act 31 of 2023, s 70 (adds 'Singapore permanent resident') and Act 29 of 2024, s 93 (replaces 'casino gambling', 'excluded person' and 'gambling ban'), start dates not in our files. Neither touches 'unlawful gambling instrument'. No change found to ss 12, 20 or 36.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The definition says any money used for or in connection with unlawful gambling, and s 36(1)(a) needs only presence at the gambling. No minimum amount and no exception for players. Caveats: a court may find that a mere player has a reasonable excuse (s 36(2)(c)), or that money not yet staked is not yet 'used'.",
+  "current": "enacted in 2022; changed since, but not on this point: Act 31 of 2023, s 70 and Act 29 of 2024, s 93 add or replace other definitions in s 3(1). Sections 20 and 36 are unchanged.",
+  "lean": "B22_02",
+  "theorems": [
+   "holding_beats_gambling: for every player with any money, holding it carries at least 50 times the fine and 14 times the jail of the bet",
+   "bystander_faces_more_than_player: someone who only holds the money faces a higher fine ceiling than someone who gambles",
+   "example_numbers: a $50 stake, $10,000 and 6 months against $500,000 and 84 months"
+  ],
+  "rechecked": "Confirmed the figures, the definition and that later edits to s 3(1) touch other terms; the title and summary now say this is the reading on the words and that a defence exists."
+ },
+ {
+  "id": "B22-03",
+  "title": "As written, two 20-year-olds betting together can each face a $300,000 offence",
+  "kind": "penalty",
+  "summary": "Under the Gambling Control Act 2022, an underaged person who gambles can be fined up to $1,500 and cannot be jailed for not paying. But any 'person' who gambles with an underaged individual can face up to $300,000, 6 years' jail, or both. Nothing in that section excludes a person who is underaged too, so on its words two 20-year-olds betting with each other outside a home are caught by both. The section's own examples are all of betting businesses, so a court may read it more narrowly.",
+  "provisions": [
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-031",
+    "label": "Gambling Control Act 2022, s 31(2)",
+    "quote": "An underaged individual who contravenes subsection (1) shall be guilty of an offence and, subject to subsection (5), shall be liable on conviction to a fine not exceeding $1,500."
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-030",
+    "label": "Gambling Control Act 2022, s 30(1)(a)",
+    "quote": "A person commits an offence if the person … engages in gambling (that is not social gambling) with an underaged individual"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-030",
+    "label": "Gambling Control Act 2022, s 30(3)",
+    "quote": "shall be liable on conviction to a fine not exceeding $300,000 or to imprisonment for a term not exceeding 6 years or to both"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-013",
+    "label": "Gambling Control Act 2022, s 13(1), item 5",
+    "quote": "Any other type of non-remote 21 years of age or a higher age gambling"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-012",
+    "label": "Gambling Control Act 2022, s 12(1)(a)",
+    "quote": "is conducted by an individual in premises that are either the individual’s home or another individual’s home in Singapore"
+   }
+  ],
+  "assumptions": [
+   "Both friends are 20 and play cards for money in a public place, so s 12(1)(a) (a home) fails and it is not social gambling.",
+   "The game falls under item 5 of s 13(1), minimum age 21, and no class licence covers it.",
+   "'Gambles with' includes two players betting against each other, not only a customer and an operator.",
+   "Each knows the other's age, so the s 30(2) defence fails."
+  ],
+  "example": "Two friends aged 20 bet $2 on a card game at a void deck. Under s 31 each faces up to $1,500. Under s 30(1)(a) each has also gambled with an underaged individual: up to $300,000, 6 years, or both. That is 200 times the fine. Move the same game into either friend's home and, if the other social gambling conditions are met, neither offence applies. Other gambling offences, such as gambling at an unlawful gambling place (s 20), are not compared.",
+  "innocent": "Every illustration in s 30 shows an operator taking bets or selling tickets, so a court may read 'with' as meaning a provider. Juvenile sentencing law and prosecution discretion also protect younger players.",
+  "amended": "Act 29 of 2024, s 93 changes definitions of casino gambling, excluded person and gambling ban and some enforcement sections, but not ss 12, 13, 30 or 31. Act 31 of 2023, s 70 adds other definitions.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 30(1) says 'a person' and does not exclude one who is underaged, and s 30(5) makes it strict liability. A game outside a home cannot be social gambling. Caveat: all five illustrations in s 30 show a provider dealing with a customer, so a court may read 'with' that way.",
+  "current": "enacted in 2022, in force from 1 August 2022; changed since, but not on this point: Act 29 of 2024, s 93 edits other definitions and enforcement sections. Sections 12, 13, 30 and 31 are unchanged.",
+  "lean": "B22_03",
+  "theorems": [
+   "both_underaged_both_offences: any two people under 21 gambling together outside a home are each caught by both offences, one with 200 times the fine of the other",
+   "two_adults_neither: two people aged 21 or over commit neither offence",
+   "example_numbers: aged 20, at a void deck $1,500 and $300,000; in a home that meets the other conditions, nothing"
+  ],
+  "rechecked": "Confirmed ss 12, 13, 30 and 31 and the start date; the title now says 'as written' and 'can', and the summary carries the caveat about the section's examples."
+ },
+ {
+  "id": "B22-04",
+  "title": "Defying an online takedown order after conviction: up to $100,000 a day, person or company",
+  "kind": "penalty",
+  "summary": "This rule is in force; a 2026 Act that caps a similar daily fine at $2,000 for individuals has no start notice that we found. Under the Online Criminal Harms Act 2023, an individual who ignores a disabling direction can be fined up to $20,000, against up to $1 million for a company; the individual can also be jailed. But if the breach continues after conviction, the further fine is up to $100,000 a day for both. An internet provider that ignores an access blocking direction is capped at $500,000 in total.",
+  "provisions": [
+   {
+    "act": "2023/024-online-criminal-harms-act",
+    "file": "section-050",
+    "label": "Online Criminal Harms Act 2023, s 50(7)(a)",
+    "quote": "if the person is an individual, to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both and, in the case of a continuing offence, to a further fine not exceeding $100,000 for every day or part of a day during which the offence continues after conviction"
+   },
+   {
+    "act": "2023/024-online-criminal-harms-act",
+    "file": "section-050",
+    "label": "Online Criminal Harms Act 2023, s 50(7)(b)",
+    "quote": "in any other case, to a fine not exceeding $1 million and, in the case of a continuing offence, to a further fine not exceeding $100,000 for every day"
+   },
+   {
+    "act": "2023/024-online-criminal-harms-act",
+    "file": "section-050",
+    "label": "Online Criminal Harms Act 2023, s 50(8)",
+    "quote": "to a fine not exceeding $20,000 for every day or part of a day that the person … but not exceeding in total $500,000"
+   },
+   {
+    "act": "2026/021-scams-countermeasures-and-other-matters-act",
+    "file": "section-007",
+    "label": "Protection from Scams Act 2025, new s 6F(2)(a), for comparison",
+    "quote": "in the case of an individual, to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both and, in the case of a continuing offence, to a further fine not exceeding $2,000 for every day"
+   }
+  ],
+  "assumptions": [
+   "The individual personally runs an online service and is given a disabling direction.",
+   "There is no reasonable excuse and the breach continues after conviction.",
+   "Maximum fines are added up; jail is ignored."
+  ],
+  "example": "The breach continues for 10 days after conviction. Individual: up to 20,000 + 10 x 100,000 = $1,020,000, so 98% of the ceiling is the daily part. Company: up to 1,000,000 + 1,000,000 = $2,000,000. Internet provider under s 50(8): up to $500,000, however long it lasts. The individual's ceiling passes the provider's on day 5 (20,000 + 500,000 = $520,000).",
+  "innocent": "The daily part only applies to someone who still refuses after a conviction, and the harm online is the same whoever runs the site. The court can fix a much lower daily sum.",
+  "amended": "Act 21 of 2026, ss 18 to 30 amend other sections of the Online Criminal Harms Act (s 51 rises to $10 million and $300,000 a day) but not s 50. The same Act uses up to $2,000 a day for individuals in its own similar scam-order offence. No start date found for it.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The text is exact: s 50(7)(a) and (b) carry the same $100,000 daily figure, and s 50(8) stops at $500,000 in total. It applies only to someone who carries on after conviction, and the court can set a much lower sum.",
+  "current": "s 50 has been in force since 1 February 2024 and is unchanged; Act 21 of 2026, which amends other sections and holds the $2,000-a-day comparison, has no start notice that we found.",
+  "lean": "B22_04",
+  "theorems": [
+   "individual_passes_provider_cap_iff: one person's ceiling is above any internet provider's from day 5, and not before",
+   "gap_never_grows: a corporation's ceiling stays exactly $980,000 above an individual's, however many days pass",
+   "example_numbers: 10 days gives $1,020,000 for a person and $2,000,000 for a corporation"
+  ],
+  "rechecked": "Confirmed s 50(7) and (8) and that the 2026 Act leaves s 50 alone; the old title read as if the fine were automatic, so it now says 'up to' and 'after conviction'."
+ },
+ {
+  "id": "B22-05",
+  "title": "Faking a scooter's safety report has a lower maximum penalty than faking a rider's certificate",
+  "kind": "penalty",
+  "summary": "Under the Active Mobility Act, an official examiner who signs a safety report on a device never examined faces up to $1,000, 3 months' jail, or both. Altering a rider's competency certificate to deceive carries up to $5,000, 12 months, or both. Altering a device to break the rules carries up to $20,000, 24 months, or both. Other laws on false documents may also reach the examiner, with heavier penalties.",
+  "provisions": [
+   {
+    "act": "active-mobility-act",
+    "file": "section-035b",
+    "label": "Active Mobility Act 2017, s 35B(3)(a)",
+    "quote": "relating to a bicycle, personal mobility device, motorised wheelchair or mobility scooter that the designated examiner did not examine or assess"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-035b",
+    "label": "Active Mobility Act 2017, s 35B(4)(a)",
+    "quote": "to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-023h",
+    "label": "Active Mobility Act 2017, s 23H(2)",
+    "quote": "shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-035",
+    "label": "Active Mobility Act 2017, s 35(2)(a)(i)",
+    "quote": "to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 24 months or to both"
+   }
+  ],
+  "assumptions": [
+   "All are individuals and first offenders.",
+   "Only these three offences are compared. The false-information offence in s 57 (up to $5,000 or 12 months) or Penal Code offences, such as s 197 on signing false certificates, might also apply to the examiner.",
+   "The Minister has ordered inspections of the device under s 35A; without an order there is no such report to fake.",
+   "The alterer knows, or is reckless about whether, the device is likely to be used on a public path."
+  ],
+  "example": "An examiner signs 1 false report on a device he never saw: maximum $1,000 and 3 months. A rider changes the name on 1 certificate: maximum $5,000 and 12 months. A mechanic makes 1 device non-compliant: maximum $20,000 and 24 months. The professional trusted to catch unsafe devices has the lowest ceiling, 1/20 of the mechanic's fine.",
+  "innocent": "The examiner can also lose the authorisation, and can be charged under a heavier general offence. The specific offence may be meant only as a light regulatory backstop.",
+  "amended": "Searched 2022 to 2026 Acts for 'Active Mobility Act 2017'. The two large amenders are Act 5 of 2026 and Act 26 of 2026, the first started in stages from 27 February 2026, the second has no start notice that we found. Act 5 of 2026, s 28 changes only vehicle wording in s 35B(3)(a). Section 23H is not amended by either Act, and s 17 of Act 26 of 2026 leaves the s 35(2) amounts alone. Penalties unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "All three penalties confirmed, and even a repeat-offending examiner (at most $2,000 or 6 months) stays below a first-time rider. Caveats: s 57 (false document to the Authority, $5,000 or 12 months) may also reach the examiner, and the offence matters only if the Minister has ordered inspections under s 35A.",
+  "current": "changed since 2021, but not on this point: Act 5 of 2026, s 28 (in force since 4 May 2026) and s 26 (since 1 June 2026) change vehicle wording in ss 35B and 35, and Act 26 of 2026, s 17, which has no start notice that we found, changes the export defence and the repeat-offender definition in s 35. The amounts in ss 23H, 35 and 35B are the same.",
+  "lean": "B22_05",
+  "theorems": [
+   "examiner_always_lowest: even a repeat-offending examiner has a lower fine and jail ceiling than a first-time rider or mechanic",
+   "example_numbers: the examiner's $1,000 is one fifth of the rider's fine and one twentieth of the mechanic's"
+  ],
+  "rechecked": "Confirmed all three maximums and that both 2026 Acts leave them alone; the title now says 'maximum penalty' and the summary warns that other false-document offences may apply."
+ },
+ {
+  "id": "B22-06",
+  "title": "The path hit-and-run offence covers injured people, not smashed property or killed animals",
+  "kind": "gap",
+  "summary": "A driver or rider on a public path must stop and give details after an accident that injures someone or damages property, including an animal. The Act's offence for failing to do so applies only if a person was killed or injured. Its list also leaves out the duty to report property damage to the police. Deliberately not telling the police might still be caught by a general Penal Code offence, with up to a month's jail, a $1,500 fine, or both.",
+  "provisions": [
+   {
+    "act": "active-mobility-act",
+    "file": "section-023",
+    "label": "Active Mobility Act 2017, s 23(1)",
+    "quote": "any individual is injured or any property (including any animal) is damaged or destroyed, the driver of the vehicle must comply"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-023",
+    "label": "Active Mobility Act 2017, s 23(3)(b)",
+    "quote": "had resulted in an individual being killed or suffering injury"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-023",
+    "label": "Active Mobility Act 2017, s 23(3)(c)",
+    "quote": "the driver of the vehicle does not comply with the requirements of subsection (1)(a), (b), (c), (d) or (e) in relation to the accident"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-084",
+    "label": "Road Traffic Act 1961, s 84(7), for comparison",
+    "quote": "If any person fails to comply with any of the provisions of this section, he or she shall be guilty of an offence."
+   },
+   {
+    "act": "penal-code",
+    "file": "section-176",
+    "label": "Penal Code 1871, s 176(1), the possible fallback",
+    "quote": "being legally bound to give any notice or to furnish information on any subject to any public servant, as such, intentionally omits to give such notice"
+   }
+  ],
+  "assumptions": [
+   "Nobody is killed or injured.",
+   "The Act has no general penalty for breaching a duty. A text search and the headings of Parts 5 and 6 showed none.",
+   "Penal Code s 176 (intentionally failing to give a public servant information the law requires) may reach a deliberate failure to report to the police. It does not cover failing to stop or to give details to the owner.",
+   "Regulations were not available to check. Other laws, such as mischief or careless riding, need more than a failure to stop."
+  ],
+  "example": "Rider A knocks over a stroller, bruises a child and rides off: up to $3,000 and 12 months. Rider B smashes a $5,000 shop window or kills a dog on the same path and rides off: s 23(1) says he must stop, give his name and report to a police station, but s 23(3) needs a person killed or injured, so s 23 has no penalty for him. If he deliberately fails to report to the police, Penal Code s 176 might apply: up to $1,500 and one month. A car driver doing the same on a road commits an offence under Road Traffic Act s 84(7).",
+  "innocent": "Parliament may have chosen to leave minor property damage to civil claims, using the duty mainly to help owners identify the rider.",
+  "amended": "Searched 2022 to 2026 Acts for 'Active Mobility Act 2017'. The two large amenders are Act 5 of 2026 and Act 26 of 2026, the first started in stages from 27 February 2026, the second has no start notice that we found. Neither has a clause amending s 23, and the other hits (Act 31 of 2022, s 20 and later references) do not touch it. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 23(3) needs a person killed or injured, and its list of duties stops at paragraph (e). No other section of the Act, and no general penalty, fills the gap. The earlier title said there was no penalty at all, which went too far: Penal Code s 176 punishes intentionally failing to give a public servant information the law requires, and could reach the police report. It does not reach the failure to stop.",
+  "current": "unchanged since 2021. The Road Traffic Act section used for comparison is changed, but not on this point: Act 5 of 2026, s 75, in force since 14 April 2026, and Act 18 of 2026, s 22, in force since 1 December 2026, rewrite only its disqualification rules.",
+  "lean": "B22_06",
+  "theorems": [
+   "no_offence_when_nobody_hurt: if no person is hurt, breaking any of the six duties is no offence under s 23",
+   "property_report_never_enforced: failing to report property damage is never an offence under s 23, in any accident; other Acts are not modelled",
+   "example_cases: with a smashed window the duty to stop is owed but riding off is no offence under s 23; with a hurt child it is"
+  ],
+  "rechecked": "Corrected: the gap in s 23(3) is real, but Penal Code s 176 may punish a deliberate failure to report to the police, so 'no penalty' was removed from the title and the summary says so."
+ },
+ {
+  "id": "B22-07",
+  "title": "Knowingly endangering people: up to 10 years with a drone, 5 with a manned aircraft",
+  "kind": "penalty",
+  "summary": "Under section 39 of the Air Navigation Act 1966, operating any aircraft in a way you know could endanger someone's life can bring a fine of up to $100,000, up to 5 years' jail, or both. If the aircraft is unmanned and the act is knowing or reckless, the jail ceiling is 10 years. The pilot of a manned aircraft who does the same, equally knowingly, stays at 5 years under this section. Other laws can go higher: intentionally destroying an aircraft in service, for example, carries life imprisonment.",
+  "provisions": [
+   {
+    "act": "air-navigation-act",
+    "file": "section-039",
+    "label": "Air Navigation Act 1966, s 39(1)",
+    "quote": "in a manner that the person knows or ought reasonably to know … could endanger the life of another person"
+   },
+   {
+    "act": "air-navigation-act",
+    "file": "section-039",
+    "label": "Air Navigation Act 1966, s 39(4)",
+    "quote": "shall be liable on conviction to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 5 years or to both"
+   },
+   {
+    "act": "air-navigation-act",
+    "file": "section-039",
+    "label": "Air Navigation Act 1966, s 39(5)",
+    "quote": "involving an unmanned aircraft … to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 10 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Both people know the act could endanger life.",
+   "Only s 39 is compared. Hijacking, intentionally destroying an aircraft in service and violence on board are covered by the Hijacking of Aircraft and Protection of Aircraft and International Airports Act (life imprisonment, s 9), and the Penal Code may also apply."
+  ],
+  "example": "Pilot A knowingly flies a light aircraft with passengers dangerously low over a crowd: maximum 5 years. Operator B knowingly flies a small drone dangerously low over the same crowd: maximum 10 years. Same section, same knowledge, same $100,000 fine ceiling, double the jail for the machine with nobody on board.",
+  "innocent": "Pilots are licensed, traceable and risk their own lives, while drones are cheap and anonymous. The 2019 amendment may be a deliberate deterrent.",
+  "amended": "Act 31 of 2022, s 3 amends only s 9(1); Act 7 of 2025 only refers to the Act. Section 39 is unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 39(5) applies 'despite subsection (4)' and only to an unmanned aircraft, so a manned pilot with the same knowledge stays at 5 years. Caveat: other laws, such as the Hijacking of Aircraft and Protection of Aircraft and International Airports Act or the Penal Code, may add more in serious cases, and the 2019 change looks deliberate.",
+  "current": "unchanged since 2021",
+  "lean": "B22_07",
+  "theorems": [
+   "manned_never_above_5: for a manned aircraft no state of mind raises the ceiling above 5 years",
+   "drone_doubles_iff: the drone ceiling is double exactly when the danger was known or recklessly run",
+   "example_numbers: 5 years against 10 for the same knowing danger"
+  ],
+  "rechecked": "Confirmed s 39(1), (4) and (5); the title now gives both ceilings with 'up to', the summary names the section and the heavier hijacking law, and wow drops to 3."
+ },
+ {
+  "id": "B22-08",
+  "title": "As written, clothes, bedding and tools worth $1,001 lose protection given at $1,000",
+  "kind": "cliff",
+  "summary": "When goods are seized to enforce a court judgment, section 13(a) of the Supreme Court of Judicature Act 1969 protects a debtor's clothes, bedding and trade tools 'when the value … does not exceed $1,000'. It does not say the first $1,000 is protected. Read literally, one more dollar removes this protection from the whole set, though a court could read it more kindly. A bankrupt keeps necessary clothing and bedding with no dollar limit.",
+  "provisions": [
+   {
+    "act": "supreme-court-of-judicature-act",
+    "file": "section-013",
+    "label": "Supreme Court of Judicature Act 1969, s 13(a)",
+    "quote": "the wearing apparel and bedding of the judgment debtor or the judgment debtor’s family, and the tools and implements of the judgment debtor’s trade, when the value of such apparel, bedding, tools and implements does not exceed $1,000"
+   },
+   {
+    "act": "supreme-court-of-judicature-act",
+    "file": "section-013",
+    "label": "Supreme Court of Judicature Act 1969, s 13(b)",
+    "quote": "tools of artisans"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-329",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 329(2)(c)",
+    "quote": "such clothing, bedding, furniture, household equipment and provisions as are necessary for satisfying the basic domestic needs of the bankrupt and the bankrupt’s family"
+   },
+   {
+    "act": "2021/025-courts-civil-and-criminal-justice-reform-act",
+    "file": "section-054",
+    "label": "Courts (Civil and Criminal Justice) Reform Act 2021, s 54",
+    "quote": "substituting the words “an enforcement order for seizure and sale of property”"
+   }
+  ],
+  "assumptions": [
+   "The value is the total for clothes, bedding and trade tools together, for the debtor and family.",
+   "The debtor is not an artisan, whose tools paragraph (b) protects without a cap.",
+   "'When' sets a condition for the whole exemption, not an amount to be kept.",
+   "Rules of Court and bailiff practice are not considered."
+  ],
+  "example": "Family A owns clothes, bedding and tools worth $1,000: all $1,000 is protected. Family B owns the same plus a $1 scarf, total $1,001: the condition fails, so paragraph (a) protects $0 and all $1,001 may be seized. A $1 increase in wealth costs up to $1,001. If the debtor is made bankrupt instead, necessary clothing and bedding stay outside the estate whatever they are worth.",
+  "innocent": "A court could read it as protecting items up to $1,000 in value. The words support a cliff but the kinder reading is possible.",
+  "amended": "No Act of 2022 to 2026 changes s 13. Act 25 of 2021, s 54 (in force since 1 April 2022) changes the name from writ to \"enforcement order for seizure and sale of property\" and the heading only. The exceptions and the $1,000 are unchanged.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The words 'when the value … does not exceed $1,000' set a condition on the whole set, so the cliff follows. The reader missed Act 25 of 2021, s 54, which renames the writ an 'enforcement order for seizure and sale of property' but leaves the exceptions and the $1,000 alone. Caveat: a court could read it as protecting the first $1,000.",
+  "current": "changed since the 2020 edition, but not on this point: Act 25 of 2021, s 54, in force since 1 April 2022, renames the writ an 'enforcement order for seizure and sale of property'. The exceptions and the $1,000 are unchanged.",
+  "lean": "B22_08",
+  "theorems": [
+   "richer_keeps_less: every family above $1,000 keeps less under this paragraph than every family at or below it that owns anything",
+   "all_or_nothing: up to $1,000 nothing can be seized; above it, everything",
+   "example_numbers: one more dollar turns $0 seizable into $1,001"
+  ],
+  "rechecked": "Confirmed s 13(a), the bankruptcy comparison and the 2021 renaming; the title now says 'as written', the summary gives the kinder reading, and wow drops to 3."
+ },
+ {
+  "id": "B22-09",
+  "title": "On its words, stealing a government pen can mean caning; stealing a neighbour's ring cannot",
+  "kind": "oddity",
+  "summary": "A 2025 Act would rewrite this penalty, but we found no notice that this part has started, so this is the older wording. The definition of vandalism includes 'stealing' any public property, with no minimum value. In the 2020 edition that means 3 to 8 strokes of the cane for men who can lawfully be caned, even on a first conviction. Simple theft of private property under Penal Code s 379 carries jail or a fine but no caning. The 2025 Act would drop the 3-stroke minimum and still allow up to 8 strokes. Prosecutors could charge a stolen pen as ordinary theft, and a court could treat it as too trivial to be a crime.",
+  "provisions": [
+   {
+    "act": "vandalism-act",
+    "file": "section-002",
+    "label": "Vandalism Act 1966, s 2, “act of vandalism”, para (b)",
+    "quote": "stealing, destroying or damaging any public property"
+   },
+   {
+    "act": "vandalism-act",
+    "file": "section-003",
+    "label": "Vandalism Act 1966, s 3 (2020 edition)",
+    "quote": "be punished with caning with not less than 3 strokes and not more than 8 strokes"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-379",
+    "label": "Penal Code 1871, s 379",
+    "quote": "Whoever commits theft shall be punished with imprisonment for a term which may extend to 3 years, or with fine, or with both."
+   },
+   {
+    "act": "2025/021-criminal-law-miscellaneous-amendments-act",
+    "file": "section-073",
+    "label": "Vandalism Act 1966, new s 3(1), inserted by Act 21 of 2025, s 73",
+    "quote": "liable to caning with not more than 8 strokes"
+   }
+  ],
+  "assumptions": [
+   "The thief is a man aged 50 or below, since women and men over 50 cannot be caned (Criminal Procedure Code s 325(1)).",
+   "The pen belongs to the Government or a statutory body, so it is public property.",
+   "The ring is taken in a simple theft, not from a home or by a servant or with force, which are separate offences. The thief has no record that brings special sentences for repeat offenders.",
+   "The prosecution chooses the Vandalism Act for the pen; it could charge plain theft.",
+   "The general exception for very slight harm (Penal Code s 95) is not applied to the pen."
+  ],
+  "example": "Pen worth $1 taken from a statutory board counter. 2020 edition, charged as vandalism: fine up to $2,000 or jail up to 3 years, and 3 to 8 strokes. After the 2025 change: the same fine or jail, and 0 to 8 strokes. Ring worth $20,000 taken from a neighbour in a park: jail up to 3 years, or a fine, or both, and 0 strokes.",
+  "innocent": "The Act was written to protect public works and fittings, and a prosecutor would charge a stolen pen as ordinary theft or not at all.",
+  "amended": "Changed by Act 21 of 2025, ss 72 to 74 (no confirmed start date): new table of punishments, caning no longer has a minimum, but 'destructive vandalism' still covers all of paragraph (b), including stealing, on any conviction.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "'Stealing … any public property' has no minimum value, and the first-conviction exception does not cover paragraph (b). Section 379 has no caning. Caveats: it depends on the prosecutor choosing the Vandalism Act, and the start of ss 72 to 74 of the 2025 Act is not confirmed.",
+  "current": "s 3 of the Vandalism Act has a replacement waiting: Act 21 of 2025, ss 72 to 74, with no notice found that they have started (one later notice, S 628/2026, was not read). It would drop the 3-stroke minimum, but stealing public property could still bring up to 8 strokes on any conviction. Penal Code s 379 is unchanged.",
+  "lean": "B22_09",
+  "theorems": [
+   "value_is_irrelevant: whatever the two things are worth, the public theft can bring 8 strokes and the private theft none",
+   "floor_removed: the 2020 edition required at least 3 strokes; the 2025 text requires none",
+   "example_numbers: a $1 pen, 3 to 8 strokes (later 0 to 8); a $20,000 ring, none"
+  ],
+  "rechecked": "Confirmed against the full replacement table in Act 21 of 2025, row 6; the title says 'on its words', and the status now says that ss 72 to 74 are in neither start notice we could check."
+ },
+ {
+  "id": "B22-10",
+  "title": "A child's scooter becomes a regulated vehicle on the 12th birthday",
+  "kind": "cliff",
+  "summary": "A child's scooter, pedal car or tricycle is a 'wheeled toy' only while used by a child below 12, and someone on a wheeled toy counts as a pedestrian. At 12 the same scooter becomes a personal mobility device. Riding it on a pedestrian-only path is then an offence carrying up to $2,000, 3 months' jail, or both. A person of any age on inline skates remains a pedestrian. Ordinary footpaths are not affected.",
+  "provisions": [
+   {
+    "act": "active-mobility-act",
+    "file": "section-002",
+    "label": "Active Mobility Act 2017, s 2(1), “wheeled toy”",
+    "quote": "means a child’s pedal car, scooter or tricycle or a similar toy, but only when it is being used only by a child who is below 12 years of age"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-002",
+    "label": "Active Mobility Act 2017, s 2(1), “pedestrian”, para (d)",
+    "quote": "an individual travelling on inline skates, roller-skates or a wheeled toy"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-015",
+    "label": "Active Mobility Act 2017, s 15(1)",
+    "quote": "an individual must not ride a bicycle, a PAB or a personal mobility device"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-015",
+    "label": "Active Mobility Act 2017, s 15(4)(a)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The scooter is propelled by foot and transports people only, so it meets the definition of personal mobility device once it is not a wheeled toy.",
+   "The path is marked pedestrian-only, and the rider is neither crossing it nor avoiding an obstruction.",
+   "No order in the Gazette excludes kick scooters.",
+   "Youth court rules and the age of criminal responsibility are not considered."
+  ],
+  "example": "Same scooter, same pedestrian-only path. Day before the 12th birthday: wheeled toy, the child is a pedestrian, no offence. On the birthday: personal mobility device, maximum $2,000 and 3 months. An adult of 40 rolling past on inline skates is a pedestrian: no offence.",
+  "innocent": "Some age line is needed to separate toys from vehicles, and the offence covers only paths marked for walkers. On ordinary footpaths a non-motorised device is allowed.",
+  "amended": "Searched 2022 to 2026 Acts for 'Active Mobility Act 2017'. The two large amenders are Act 5 of 2026 and Act 26 of 2026, the first started in stages from 27 February 2026, the second has no start notice that we found. Act 5 of 2026, s 2 and Act 26 of 2026, s 3 amend s 2(1) but not 'wheeled toy' or the age of 12. Act 5 of 2026, s 4 changes only the mobility vehicle words in s 15(1). Act 26 of 2026, s 5 adds a heavier offence ($10,000 or 6 months) for riding a non-compliant device on such a path. The birthday line is unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The definition says 'only when it is being used only by a child who is below 12', and the definition of personal mobility device leaves out wheeled toys but not other scooters. Skaters are pedestrians at any age. An age line is needed somewhere, but the result is exact.",
+  "current": "changed since 2021, but not on this point: Act 5 of 2026, ss 2 and 4, in force in stages from 27 February to 4 May 2026, change other definitions and the mobility vehicle words in s 15(1). Act 26 of 2026, ss 3 and 5, which has no start notice that we found, would add a heavier offence for non-compliant devices. The age of 12 and the $2,000 maximum stay.",
+  "lean": "B22_10",
+  "theorems": [
+   "scooter_offence_iff_12: riding the scooter on a pedestrian-only path is an offence exactly from age 12",
+   "skater_never: on inline skates it is no offence at any age",
+   "example_numbers: $0 at 11, $2,000 at 12, $0 for a skater of 40"
+  ],
+  "rechecked": "Confirmed the definitions, the age line and the penalty, and read all 2026 edits to ss 2 and 15: none touches them."
+ },
+ {
+  "id": "B22-11",
+  "title": "Read literally, the law's electric bicycle must be 'propelled solely by human power'",
+  "kind": "contradiction",
+  "summary": "The Act says a bicycle is built to be propelled solely by human power. It then defines a power-assisted bicycle as 'a bicycle that' has an electric motor and may be propelled by it. Read literally together, no bicycle built with its motor can qualify; it would count as a personal mobility device instead. The section begins 'unless the context otherwise requires', so a court would almost certainly read it sensibly.",
+  "provisions": [
+   {
+    "act": "active-mobility-act",
+    "file": "section-002",
+    "label": "Active Mobility Act 2017, s 2(1), “bicycle”",
+    "quote": "is built to be propelled solely by human power"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-002",
+    "label": "Active Mobility Act 2017, s 2(1), “power-assisted bicycle”",
+    "quote": "means a bicycle that … is equipped with an electric motor … may be propelled by human power or by the electric motor with which it is equipped, or by both"
+   },
+   {
+    "act": "active-mobility-act",
+    "file": "section-002",
+    "label": "Active Mobility Act 2017, s 2(1), opening words",
+    "quote": "In this Act, unless the context otherwise requires"
+   }
+  ],
+  "assumptions": [
+   "The defined word 'bicycle' carries its defined meaning inside the other definition.",
+   "The vehicle was built with its motor. A human-powered bicycle fitted with a motor later could arguably still be one 'built' for human power.",
+   "The opening words 'unless the context otherwise requires' are not used to rescue the text."
+  ],
+  "example": "Take a factory-built electric bicycle. Step 1: to be a power-assisted bicycle it must be a bicycle. Step 2: a bicycle must be built to be propelled solely by human power. Step 3: this one is built to be propelled by its motor as well. So step 1 fails, and on the strict text no factory-built electric bicycle is a power-assisted bicycle.",
+  "innocent": "The section opens with 'unless the context otherwise requires', and the context plainly does. Any court would read 'bicycle' in its ordinary sense there. This is a drafting slip with no real effect.",
+  "amended": "Searched 2022 to 2026 Acts for 'Active Mobility Act 2017'. The two large amenders are Act 5 of 2026 and Act 26 of 2026, the first started in stages from 27 February 2026, the second has no start notice that we found. Their amendments to s 2(1) (Act 5 of 2026, s 2; Act 26 of 2026, s 3) do not replace either definition. Unchanged.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Both definitions are quoted correctly and neither is replaced by the 2026 Acts. On the strict text a factory-built electric bicycle is not a power-assisted bicycle and falls into the personal mobility device class. Caveat: the section opens 'unless the context otherwise requires', which would let any court repair it.",
+  "current": "changed since 2021, but not on this point: Act 5 of 2026, s 2, in force in stages from 27 February to 4 May 2026, changes other definitions in s 2(1), and only the wheelchair and mobility vehicle words in 'personal mobility device'. Act 26 of 2026, s 3, which has no start notice that we found, also changes only other definitions. 'Bicycle' and 'power-assisted bicycle' are the same.",
+  "lean": "B22_11",
+  "theorems": [
+   "no_factory_built_pab: no vehicle built with its driving motor meets the definition of power-assisted bicycle",
+   "factory_ebike_is_a_pmd: on the same strict reading it is a personal mobility device",
+   "only_converted_bikes_pass: only a pedal bicycle given a motor afterwards qualifies"
+  ],
+  "rechecked": "Confirmed neither definition is touched in 2026; the title now says 'read literally' and the summary carries the 'unless the context otherwise requires' caveat."
+ },
+ {
+  "id": "B22-12",
+  "title": "Rent on some old state land grants can rise at most 50% every 30 years",
+  "kind": "oddity",
+  "summary": "Under the State Lands Act 1920, rent under a grant issued under Part 1 was fixed until the end of 1914. It may be revised after 1 January 1915 and then every 30 years, and each new rent may not exceed the last by more than 50%. If all four revisions due so far were made in full, $1 of 1914 rent could now be at most about $5.06. We did not check how many such grants still pay rent.",
+  "provisions": [
+   {
+    "act": "state-lands-act",
+    "file": "section-016",
+    "label": "State Lands Act 1920, s 16(2)",
+    "quote": "As soon as may be after 1 January 1915 and thereafter as soon as may be at the end of every 30 years, the Minister may revise the rent"
+   },
+   {
+    "act": "state-lands-act",
+    "file": "section-016",
+    "label": "State Lands Act 1920, s 16(2)",
+    "quote": "does not exceed by more than 50% the rent which was payable in the immediately preceding term"
+   }
+  ],
+  "assumptions": [
+   "The grant was issued under Part 1 (or is treated as such), reserves a rent, and existed in 1914.",
+   "Revisions fell due in 1915, 1945, 1975 and 2005, and each was made at the full 50%.",
+   "The grant has no contrary terms. How many such grants still pay rent was not checked."
+  ],
+  "example": "Start at $100 a year in 1914. 1915: $150. 1945: $225. 1975: $337.50. 2005: $506.25, fixed until about 2035. If the 1945 revision had been skipped, the most payable now would be $337.50, because each cap depends only on the previous rent. A lost step is never recovered.",
+  "innocent": "Grants here are perpetual and the rent is a token sum, so a slow, predictable cap protects owners.",
+  "amended": "Act 42 of 2022, ss 2, 3 and 7 and Act 8 of 2026, s 13 only refer to the Act and do not amend s 16. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The rent section is still in the Act and the sums are right: 1.5 four times is 5.0625. Caveat: whether any 1914 grants still pay such a rent, and what revisions were actually made, could not be checked.",
+  "current": "unchanged since 2021",
+  "lean": "B22_12",
+  "theorems": [
+   "ceiling_after_n: after any number of lawful revisions n, the rent is at most 1.5 to the power n times the first",
+   "skipped_step_is_lost: miss one of the four revisions and the most is 3.375 times, not 5.0625",
+   "example_numbers: $100 to $150, $225, $337.50 and $506.25; one cent more is not allowed"
+  ],
+  "rechecked": "Confirmed s 16(1) and (2) and the arithmetic; the title now says 'some' grants and 'at most', and the summary says the number of live grants was not checked."
+ },
+ {
+  "id": "B22-13",
+  "title": "After 100 days, a first-time dumper's fine ceiling passes a repeat offender's",
+  "kind": "penalty",
+  "summary": "Leaving waste on State land carries up to $50,000, plus up to $500 for every day it continues after conviction. A repeat offender who uses a motor vehicle faces up to $100,000, but that subsection has no daily fine. After more than 100 days the first offender's fine ceiling is higher.",
+  "provisions": [
+   {
+    "act": "2022/042-state-lands-protection-act",
+    "file": "section-006",
+    "label": "State Lands Protection Act 2022, s 6(1)",
+    "quote": "Subject to subsection (2), a person who is guilty of an offence under section 5(1) shall be liable on conviction to a fine not exceeding $50,000"
+   },
+   {
+    "act": "2022/042-state-lands-protection-act",
+    "file": "section-006",
+    "label": "State Lands Protection Act 2022, s 6(1)",
+    "quote": "a further fine not exceeding $500 for every day or part of a day during which the offence continues after conviction"
+   },
+   {
+    "act": "2022/042-state-lands-protection-act",
+    "file": "section-006",
+    "label": "State Lands Protection Act 2022, s 6(2)",
+    "quote": "and the person is a repeat offender, the person shall be liable on conviction to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "2022/042-state-lands-protection-act",
+    "file": "section-005",
+    "label": "State Lands Protection Act 2022, s 5(1)(e)",
+    "quote": "deposit or leave on State land any waste, goods or any other thing"
+   }
+  ],
+  "assumptions": [
+   "Leaving waste in place is a continuing offence.",
+   "Because s 6(1) is 'subject to' s 6(2), a repeat offender gets only the s 6(2) penalty and no daily fine.",
+   "Fines only: the repeat offender's jail ceiling is always higher, 12 months against 6.",
+   "No new charge is brought for the later days."
+  ],
+  "example": "Waste stays 200 days after conviction. First offender: 50,000 + 200 x 500 = $150,000. Repeat offender with a lorry: $100,000. The two are equal at day 100 (50,000 + 50,000). On day 101 the first offender's ceiling is $100,500.",
+  "innocent": "The repeat offender can be charged again for leaving the waste, and the State can clear the land and claim costs. The jail ceiling also stays higher for repeat offenders.",
+  "amended": "Searched for 'State Lands Protection Act'. Act 38 of 2024, s 44 amends s 42 and Act 8 of 2026, s 26 changes wording in s 3(4)(b). Sections 5 and 6 are unchanged.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Killed as dull and strained. The sums are right, but the result compares fines only while the repeat offender's jail ceiling is double, assumes leaving waste is a continuing offence, and vanishes if the repeat offender is simply charged again.",
+  "current": "enacted in 2022, in force from 1 November 2024; sections 5 and 6 are unchanged since.",
+  "lean": "B22_13",
+  "theorems": [
+   "first_offender_overtakes_iff: the first offender's fine ceiling is higher exactly when more than 100 days have passed",
+   "first_offender_unbounded: the first offender's ceiling eventually passes any amount you name",
+   "example_numbers: equal at day 100, $100,500 at day 101, $150,000 against $100,000 at day 200"
+  ],
+  "rechecked": "Text and sums confirmed, but killed as dull: it needs four assumptions and a fresh charge against the repeat offender removes it."
+ },
+ {
+  "id": "B22-14",
+  "title": "As written, dropping a paper flower from a drone indoors is a crime without a permit",
+  "kind": "oddity",
+  "summary": "If a drone discharges anything other than its exhaust, solid, liquid or gas, its operator can face up to $50,000, 2 years' jail, or both, even indoors. The Act states that it is no defence that nobody was hurt, nothing was damaged and no hazard was caused. A discharge permit makes a deliberate drop lawful. The Minister can also grant exemptions by order, and we could not check whether any covers small drones.",
+  "provisions": [
+   {
+    "act": "air-navigation-act",
+    "file": "section-035",
+    "label": "Air Navigation Act 1966, s 35(1)",
+    "quote": "a person operates an unmanned aircraft to fly indoors or at any height over any area in Singapore … the unmanned aircraft when so flying discharges anything (whether gaseous, liquid or solid)"
+   },
+   {
+    "act": "air-navigation-act",
+    "file": "section-035",
+    "label": "Air Navigation Act 1966, s 35(2)(a)",
+    "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "air-navigation-act",
+    "file": "section-035",
+    "label": "Air Navigation Act 1966, s 35(5)",
+    "quote": "it is not a defence to a charge for an offence under subsection (1) if … no individual dies or is hurt"
+   },
+   {
+    "act": "air-navigation-act",
+    "file": "section-035",
+    "label": "Air Navigation Act 1966, s 35(8)",
+    "quote": "includes dropping from an unmanned aircraft"
+   }
+  ],
+  "assumptions": [
+   "The operator drops the item on purpose and has no discharge permit.",
+   "The toy drone is an unmanned aircraft: a machine supported by the air that may be flown with nobody on board.",
+   "No exemption made under s 88 or subsidiary legislation covers small or indoor drones. That could not be checked.",
+   "The Penal Code's general exception for very slight harm (s 95) is not applied; s 35(5) says harmlessness is no defence."
+  ],
+  "example": "At a wedding, a toy drone drops one paper flower onto a table inside the hall. Nobody is hurt and nothing is damaged. The offence is complete: maximum $50,000 and 2 years. If a guest throws the same flower by hand, this section does not apply: $0. With a discharge permit, and dropping as it allows, there is also no offence.",
+  "innocent": "A blanket rule with permits is easier to enforce than judging each payload, and it stops arguments about harmless-looking substances. Exemptions may exist in subsidiary legislation.",
+  "amended": "Searched for 'Air Navigation Act 1966'. Act 31 of 2022, s 3 amends only s 9(1); Act 7 of 2025 only refers to the Act. Section 35 is unchanged.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 35(1) covers flying indoors and discharging 'anything', s 35(8) includes dropping, and s 35(5) rules out harmlessness as a defence. Caveat: exemptions in subsidiary legislation could not be checked, and a permit makes it lawful.",
+  "current": "unchanged since 2021",
+  "lean": "B22_14",
+  "theorems": [
+   "harm_and_place_irrelevant: changing whether anyone was hurt, anything was damaged, any hazard arose or it was indoors never changes the penalty",
+   "only_a_permit_helps: for a deliberate drop from a drone, only a discharge permit removes the offence",
+   "example_numbers: a flower from a drone $50,000; by hand $0; from a drone with a permit $0"
+  ],
+  "rechecked": "Confirmed s 35 in full and that no Act since 2021 changes it; added 'as written', the exhaust exclusion and the Minister's exemption power in s 88."
+ },
+ {
+  "id": "B22-15",
+  "title": "On its words, the 2022 EV charger law never makes a repeat inspection late",
+  "kind": "gap",
+  "summary": "The Electric Vehicles Charging Act 2022 requires repeat inspections of a charger 'at intervals of not less than' a prescribed period. That sets the shortest gap allowed, not the longest, so on its words a re-check is never late. The first re-check, 'after the end of' a period, has no latest date either. The Act does say chargers must be 'periodically inspected', and we did not check the regulations. A 2026 Act replaces the rule with 'on or before the date of expiry', but as at 22 December 2026 we found no notice starting it.",
+  "provisions": [
+   {
+    "act": "2022/043-electric-vehicles-charging-act",
+    "file": "section-025",
+    "label": "Electric Vehicles Charging Act 2022, s 25(2)(b), as passed",
+    "quote": "thereafter, at intervals of not less than a prescribed period (in months) starting the date of the last certificate under this section"
+   },
+   {
+    "act": "2022/043-electric-vehicles-charging-act",
+    "file": "section-025",
+    "label": "Electric Vehicles Charging Act 2022, s 25(4), as passed",
+    "quote": "shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "2026/026-land-transport-and-related-matters-no-2-act",
+    "file": "section-037",
+    "label": "Electric Vehicles Charging Act 2022, new s 25(2), inserted by Act 26 of 2026, s 37",
+    "quote": "on or before the date of expiry of the prescribed period (in months)"
+   }
+  ],
+  "assumptions": [
+   "Regulations add no separate deadline. They were not available to check.",
+   "The prescribed period is taken as 12 months for illustration only.",
+   "Act 26 of 2026 starts by Gazette notice; none was found as at 22 December 2026, so the 2022 words are treated as still in force."
+  ],
+  "example": "Assume 12 months. 2022 text: a re-check at month 11 breaks the rule (11 is less than 12), while re-checks at month 13 and month 60 both satisfy 'not less than 12 months'. 2026 text, once started: month 11 is fine, and months 13 and 60 are both late, with a maximum of $10,000, 12 months' jail, or both.",
+  "innocent": "Everyone understands the rule as a regular inspection, and s 25(1) already requires the charger to be 'periodically inspected'. Parliament has since passed a correction.",
+  "amended": "Act 26 of 2026, s 37 replaces s 25. The new s 25(2) sets a latest date instead of a minimum gap. It starts by Gazette notice and none was found as at 22 December 2026.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Both texts are quoted correctly. The first re-check, under s 25(2)(a), is also only 'after the end of' a period, so it has no latest date either. Caveats: s 25(1) requires 'periodic' inspection, regulations were not available, and the 2026 replacement has no start notice that we could find.",
+  "current": "enacted in 2022, s 25 in force from 8 December 2023. Act 26 of 2026, s 37 replaces it with a real deadline, but no start notice was found as at 22 December 2026.",
+  "lean": "B22_15",
+  "theorems": [
+   "old_rule_never_late: name any deadline, and a later re-check still meets the 2022 words",
+   "early_check_flips: every early re-check fails the 2022 words and meets the 2026 ones",
+   "both_met_iff_exact: the two versions agree on a passing re-check only on the exact day",
+   "example_numbers: with 12 months, month 60 passes and month 11 fails; under the 2026 words, the reverse"
+  ],
+  "rechecked": "Title corrected: it said the rule had already been rewritten, but no start notice for the 2026 Act was found, so the 2022 words are now described as current."
+ }
+]

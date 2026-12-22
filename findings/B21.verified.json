@@ -1,0 +1,702 @@
+[
+ {
+  "id": "B21-01",
+  "title": "Dodging a haircut bill: up to 10 years. Simple theft of nuclear material: up to 5",
+  "kind": "penalty",
+  "summary": "Dishonestly getting a service while meaning not to pay can bring up to 10 years in jail, whatever its price. Simple theft carries up to 3 years, whatever the value, and knowingly stealing nuclear material raises that to 5. These are ceilings, and a nuclear thief could face heavier charges too: theft from a building carries up to 10 years, and misuse likely to cause death or serious damage up to life.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-420a",
+    "label": "Penal Code 1871, s 420A(2)",
+    "quote": "A person who is guilty of an offence under subsection (1) shall on conviction be liable to imprisonment for a term not exceeding 10 years, or to fine, or to both."
+   },
+   {
+    "act": "penal-code",
+    "file": "section-420a",
+    "label": "Penal Code 1871, s 420A(1)(c)(ii)",
+    "quote": "the person intends that payment will not be made or will not be made in full"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-379",
+    "label": "Penal Code 1871, s 379",
+    "quote": "Whoever commits theft shall be punished with imprisonment for a term which may extend to 3 years, or with fine, or with both."
+   },
+   {
+    "act": "radiation-protection-act",
+    "file": "section-030",
+    "label": "Radiation Protection Act 2007, s 30(1)",
+    "quote": "in lieu of the term of imprisonment prescribed in that section, the person shall be liable to the term of imprisonment set out in the second column of that Schedule"
+   },
+   {
+    "act": "radiation-protection-act",
+    "file": "schedule-02",
+    "label": "Radiation Protection Act 2007, Second Schedule, item 1",
+    "quote": "Section 379 (Theft) — Term which may extend to 5 years"
+   }
+  ],
+  "assumptions": [
+   "The theft is simple theft under s 379: not from a building, tent or vessel (s 380, up to 7 years, or 10 for nuclear material) and not by an employee.",
+   "The customer dishonestly meant from the start not to pay in full.",
+   "Only maximum jail terms are compared, for the Penal Code route; other nuclear or radioactive-material offences are left out."
+  ],
+  "example": "A gets a $30 haircut, never meaning to pay: s 420A, maximum 10 years. B quietly takes a $1,000,000 watch from a park bench beside its owner: s 379, maximum 3 years. C takes nuclear material from an open yard, knowing what it is: item 1 replaces 3 years with 5. So 10 > 5 > 3.",
+  "innocent": "These are ceilings, and a court would very likely fine the haircut dodger. Section 420A matches cheating under s 420, which also carries up to 10 years. Someone stealing nuclear material would probably face other, heavier charges too, such as s 29 of the Radiation Protection Act (up to life) if the act was likely to cause serious harm.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Sections 379 and 420A: unchanged. Radiation Protection Act: Act 17 of 2022 and Act 16 of 2026 mention it but do not change s 30 or item 1.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Every term checks out, and neither s 379 nor s 420A mentions value. The caveat: the comparison is with simple theft only. Stealing nuclear material from a building carries up to 10 years, and using or handling it so that death or serious damage is likely can bring life imprisonment (Radiation Protection Act, s 29). All of these are ceilings.",
+  "current": "unchanged since 2021",
+  "lean": "B21_01",
+  "theorems": [
+   "no_simple_theft_exceeds_five: simple theft never carries more than 5 years, whatever is stolen and whatever it is worth",
+   "any_dodged_bill_beats_any_simple_theft: any unpaid service bill covered by s 420A, however small, has a higher maximum than any simple theft",
+   "example_numbers: 10 years for a $30 haircut, 3 for a $1,000,000 watch, 5 for nuclear material"
+  ],
+  "rechecked": "Confirmed ss 379 and 420A and item 1 of the Second Schedule are unamended; put the numbers with 'up to' in the title and the heavier nuclear charges in the summary."
+ },
+ {
+  "id": "B21-02",
+  "title": "Visiting three voters' homes on polling day can make you a presumed illegal canvasser",
+  "kind": "cliff",
+  "summary": "On polling day or the day before, anyone who enters or is seen at more than 2 electors' homes or workplaces in one polling district is presumed to have been canvassing illegally, unless they prove otherwise. The offence carries a fine of up to $1,500, up to 12 months' jail, or both. The section has no exception for deliveries or family visits, though proof of the real reason would answer the charge.",
+  "provisions": [
+   {
+    "act": "parliamentary-elections-act",
+    "file": "section-080",
+    "label": "Parliamentary Elections Act 1954, s 80(5)",
+    "quote": "enters or is seen at more than 2 houses or places of work of electors in the same polling district other than his or her own home or place of work, is, unless the person proves the contrary, presumed to have committed an offence"
+   },
+   {
+    "act": "parliamentary-elections-act",
+    "file": "section-080",
+    "label": "Parliamentary Elections Act 1954, s 80(2)",
+    "quote": "shall be liable on conviction to a fine not exceeding $1,500 or to imprisonment for a term not exceeding 12 months or to both"
+   }
+  ],
+  "assumptions": [
+   "Each home or workplace belongs to an elector, and all are in the same polling district.",
+   "None is the visitor's own home or workplace.",
+   "'House' includes a flat."
+  ],
+  "example": "A food courier delivers to 2 electors' flats in one polling district on the eve of polling day: 2 is not more than 2, so no presumption. She delivers to a 3rd: 3 is more than 2, so s 80(5) presumes she tried to sway votes and made election visits, until she proves otherwise.",
+  "innocent": "It only shifts the burden of proof: a delivery record would rebut it at once, and nobody would prosecute. It exists because secret doorstep canvassing is hard to prove.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Section 80: unchanged. Act 8 of 2023 amended nearby sections 78C, 78E, 82 and 83, not s 80; Act 34 of 2024 did not touch it.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The words fit: the count is of electors' homes or workplaces where the person is seen, and the reason for the visits is not a condition of the presumption. No exception for deliveries or family visits was found in the section. The caveat is that it is only a presumption, which a delivery record would answer.",
+  "current": "unchanged since 2021",
+  "lean": "B21_02",
+  "theorems": [
+   "two_places_never_enough: being seen at two places or fewer never triggers the presumption",
+   "one_more_home_tips_it: with two electors' places counted, any third in the same district triggers it",
+   "example_courier: two deliveries are safe, three in one district are not, and three spread over two districts are"
+  ],
+  "rechecked": "Confirmed s 80(5) word for word and that no 2022 to 2026 Act amends it; the title now says 'can' and the summary says how the presumption is answered."
+ },
+ {
+  "id": "B21-03",
+  "title": "The Penal Code's own attempted-robbery example breaks its 2-year minimum",
+  "kind": "contradiction",
+  "summary": "The Penal Code's worked example says an attempted robber may get 6 months' jail and no caning. But that rule applies only where no penalty is set for the attempt, and the Code does set one for attempted robbery: at least 2 years' jail. A court would be expected to follow the section, not the example. In the 2020 edition the section also required at least 6 strokes.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-512",
+    "label": "Penal Code 1871, s 512(4), Illustration",
+    "quote": "A may be sentenced to 6 months imprisonment with no caning for attempted robbery"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-512",
+    "label": "Penal Code 1871, s 512(2)",
+    "quote": "where no express provision is made by this Code or by such other written law for the punishment of such attempt"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-393",
+    "label": "Penal Code 1871, s 393",
+    "quote": "Whoever attempts to commit robbery shall be punished with imprisonment for a term of not less than 2 years and not more than 7 years and shall also be punished with caning with not less than 6 strokes."
+   }
+  ],
+  "assumptions": [
+   "Section 393 is an 'express provision' for the punishment of attempted robbery.",
+   "The offender is sentenced to jail as an adult, with no probation or other special order."
+  ],
+  "example": "A tries to rob B and fails. Following the illustration to s 512(4): 6 months, no caning. Following s 393: at least 24 months. The example is 18 months below the floor, and also below the 6-stroke minimum in the 2020 edition.",
+  "innocent": "An illustration cannot override a section, so a court would apply s 393. The drafter in 2019 simply chose an unlucky example. The principle it teaches is right for attempts with no penalty of their own.",
+  "amended": "Act 21 of 2025 (Criminal Law (Miscellaneous Amendments) Act 2025), s 58 replaces the 6-stroke minimum in s 393 with 'liable to caning', from a date appointed by the Minister that the text does not give. The 2-year minimum stays and s 512 was not touched, so the clash over jail survives.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 512(2) and (3) apply only where the Code has no express penalty for the attempt, and s 393 is headed 'Attempt to commit robbery' and sets one. So the illustration's 6 months is below the 2-year minimum. A court would follow the section, but the Code's own example is wrong. The 2025 Act touched only the caning words in s 393.",
+  "current": "changed since 2021, but not on the jail term: Act 21 of 2025, s 58, replaces the 6-stroke minimum in s 393 with 'liable to caning'. The 2-year minimum and s 512 are untouched. Section 58 has been in force since 17 August 2026.",
+  "lean": "B21_03",
+  "theorems": [
+   "below_two_years_is_never_open: no jail term under 24 months is allowed for attempted robbery under s 393",
+   "illustration_only_works_without_section_393: the example's 6 months would be lawful only if s 393 did not exist",
+   "shortfall_is_18_months: every lawful jail term is at least 18 months longer than the example's"
+  ],
+  "rechecked": "Confirmed s 393, s 512(2) to (4) and the 2025 caning change; the title now states the exact clash and the summary says a court would be expected to follow the section. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B21-04",
+  "title": "One late election return: Parliament barred five years, presidency with no stated end date",
+  "kind": "contradiction",
+  "summary": "The Constitution ends the bar for a late election expenses return after 5 years. The Parliamentary Elections Act separately says a candidate who misses the 31-day deadline 'shall not be qualified to be elected as President', and states no end date. The same Act's bar for a bribery conviction lasts 7 years. A court might hold that an ordinary Act cannot add to the Constitution's own list, and a judge can excuse an honest slip.",
+  "provisions": [
+   {
+    "act": "parliamentary-elections-act",
+    "file": "section-074",
+    "label": "Parliamentary Elections Act 1954, s 74(3B)",
+    "quote": "the candidate or election agent shall not be qualified to be elected as President"
+   },
+   {
+    "act": "parliamentary-elections-act",
+    "file": "section-074",
+    "label": "Parliamentary Elections Act 1954, s 74(1)",
+    "quote": "Within 31 days after the date of publication of the result of an election in the Gazette"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-045",
+    "label": "Constitution, Art 45(2)",
+    "quote": "shall, if not so removed, cease at the end of 5 years beginning from the date on which the return mentioned in clause (1)(d) was required to be lodged"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-019",
+    "label": "Constitution, Art 19(2)(d)",
+    "quote": "is not subject to any of the disqualifications specified in Article 45"
+   },
+   {
+    "act": "parliamentary-elections-act",
+    "file": "section-061",
+    "label": "Parliamentary Elections Act 1954, s 61(2)",
+    "quote": "incapable for a period of 7 years from the date of his or her conviction"
+   }
+  ],
+  "assumptions": [
+   "The return and the statement were both late at a parliamentary election, and no judge allowed an excuse under s 88.",
+   "The President did not lift the Art 45 bar early.",
+   "The candidate was not convicted of the illegal practice of filing late, which would add a 3-year bar from conviction (s 79).",
+   "Section 74(3B) is read as written, with no implied time limit, and is not overridden by the Constitution."
+  ],
+  "example": "A candidate's return is due on 1 June 2030 and arrives late. For Parliament, the Art 45 bar ends on 1 June 2035. For the presidency, Art 45 also ends then, but s 74(3B) still applies in 2040, 2050 and after. A candidate convicted of bribery on 1 June 2030 is free of the s 61(2) bar on 1 June 2037.",
+  "innocent": "A court would probably read s 74(3B) together with Art 45(2), or hold that an ordinary Act cannot add to the Constitution's list. A judge can also excuse an honest slip under s 88, which wipes out the consequence.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Act 8 of 2023 amended s 74 only by adding (4A) and (4B), and added s 74A on corrections; s 74(3B) is unchanged. No later amendment to the 5-year rule in Art 45(2) was found.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 74(3B) has no end date and Art 45(2) ends the constitutional bar after 5 years, so the texts do differ. The caveat is strong: Art 19 says who qualifies 'in accordance with the provisions of this Constitution', so a court could refuse to let an ordinary Act add a permanent bar. A judge can also excuse an honest slip under s 88, and a conviction for the late return adds its own 3-year bar (s 79).",
+  "current": "changed since 2021, but not on this point: Act 8 of 2023 adds s 74(4A) and (4B) on guidelines, adds s 74A on corrections and changes which acts count as corrupt practices in s 61(1). Act 19 of 2022 changes the Art 45 bar for convictions. Section 74(3B), the 5 years and the 7 years are untouched. Those changes have been in force since 14 June 2024.",
+  "lean": "B21_04",
+  "theorems": [
+   "parliament_reopens_presidency_does_not: from year 5 on, the Parliament bar has ended and the presidency bar has not",
+   "presidency_never_reopens: there is no year in which s 74(3B) lets the candidate stand for President",
+   "briber_is_free_first: from year 7 a convicted briber is free of the s 61(2) bar, while the late filer is still barred"
+  ],
+  "rechecked": "Confirmed s 74(3B) has no end date and Art 45(2) has one; the title now says 'no stated end date' and the summary carries the constitutional objection. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B21-05",
+  "title": "Urge 10 people to smoke illegally: a fine. Urge 11: up to five years' jail",
+  "kind": "cliff",
+  "summary": "Encouraging more than 10 people to commit an offence carries up to 5 years' jail, a fine, or both, and on its words this covers any offence, however small. Smoking in a no-smoking place carries only a fine of up to $1,000. So the person who urges an 11th smoker is exposed to jail that no smoker can get. A court could still give a fine alone.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-117",
+    "label": "Penal Code 1871, s 117",
+    "quote": "Whoever abets the commission of an offence by the public generally, or by any number or class of persons exceeding 10, shall be punished with imprisonment for a term which may extend to 5 years, or with fine, or with both."
+   },
+   {
+    "act": "penal-code",
+    "file": "section-040",
+    "label": "Penal Code 1871, s 40(2)",
+    "quote": "“offence” denotes a thing punishable under this Code or under any other written law for the time being in force"
+   },
+   {
+    "act": "smoking-prohibition-in-certain-places-act",
+    "file": "section-003",
+    "label": "Smoking (Prohibition in Certain Places) Act 1992, s 3(2)",
+    "quote": "shall be liable on conviction to a fine not exceeding $1,000"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-109",
+    "label": "Penal Code 1871, s 109",
+    "quote": "be punished with the punishment provided for the offence"
+   }
+  ],
+  "assumptions": [
+   "The place is one where smoking is prohibited and no exception applies.",
+   "The speaker intentionally instigates each person, which is abetment under s 107.",
+   "The 10-person group is a fixed group, not 'the public generally'."
+  ],
+  "example": "A tells 10 friends in a no-smoking area to light up, and they do: s 117 does not apply, and under s 109 A faces the smokers' own penalty, a fine of up to $1,000. A says it to 11: s 117 applies, and the maximum becomes 5 years' jail or a fine or both. Each smoker still faces only $1,000.",
+  "innocent": "The section targets stirring up crowds, and its own example is workers urged to damage property. A fine is also available, and a prosecutor would not use it for smoking.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Section 117, s 109 and s 40(2): unchanged. Act 31 of 2022 changed s 4 of the Smoking Act and Act 9 of 2026 changed its definition of 'smoking'; the $1,000 fine in s 3(2) is unchanged.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 40(2) makes 'offence' in Chapter 5 cover every written law, so s 117 reaches smoking fines, and its trigger is a number 'exceeding 10'. The caveat: s 117 also allows a fine alone, and using it for smoking would be extraordinary.",
+  "current": "changed since 2021, but not on this point: ss 40, 109 and 117 of the Penal Code and s 3 of the Smoking Act are unchanged. Act 31 of 2022 changes s 4 of the Smoking Act and Act 9 of 2026 its definition of 'smoking'.",
+  "lean": "B21_05",
+  "theorems": [
+   "fine_only_offence_turns_jailable_exactly_at_11: for any offence with no jail, urging others becomes jailable exactly at the 11th person",
+   "eleventh_person_costs_more_for_every_minor_offence: for every offence with a maximum under 5 years, the 11th person raises the urger's maximum",
+   "example_smokers: 0 months for urging 10 smokers, 60 months for 11, and 0 for each smoker"
+  ],
+  "rechecked": "Confirmed that s 40(2) makes s 117 cover every written law and that ss 109 and 116 give no jail for a fine-only offence; the title now says 'up to' and that the smoking is illegal."
+ },
+ {
+  "id": "B21-06",
+  "title": "Making a bot to post harmless fibs is criminal; posting them by hand isn't",
+  "kind": "penalty",
+  "summary": "Under the online falsehoods law, a person who posts a false statement commits the main offence only if he knows or has reason to believe it is likely to cause one of six listed harms. Making a bot that is meant to post any false statement needs no harm at all. The bot maker faces up to $30,000, 3 years' jail, or both.",
+  "provisions": [
+   {
+    "act": "protection-from-online-falsehoods-and-manipulation-act",
+    "file": "section-008",
+    "label": "Protection from Online Falsehoods and Manipulation Act 2019, s 8(1)(a)",
+    "quote": "communicating, by means of the bot, a false statement of fact in Singapore"
+   },
+   {
+    "act": "protection-from-online-falsehoods-and-manipulation-act",
+    "file": "section-008",
+    "label": "Protection from Online Falsehoods and Manipulation Act 2019, s 8(2)(a)",
+    "quote": "to a fine not exceeding $30,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "protection-from-online-falsehoods-and-manipulation-act",
+    "file": "section-007",
+    "label": "Protection from Online Falsehoods and Manipulation Act 2019, s 7(1)(b)",
+    "quote": "the communication of the statement in Singapore is likely to"
+   },
+   {
+    "act": "protection-from-online-falsehoods-and-manipulation-act",
+    "file": "section-002",
+    "label": "Protection from Online Falsehoods and Manipulation Act 2019, s 2(1)",
+    "quote": "“bot” means a computer program made or altered for the purpose of running automated tasks"
+   }
+  ],
+  "assumptions": [
+   "The statement is one a reasonable person would take as fact, and is false or misleading (s 2(2)).",
+   "It is not likely to cause any of the six harms in s 7(1)(b).",
+   "No exemption order under s 61 applies, and no other law is considered."
+  ],
+  "example": "A types 'My cat turned 30 today' online, knowing it is false: no listed harm, so no s 7 offence. B writes a small program to post the same line each morning: a bot, made intending to communicate a false statement of fact. Section 8(1) is met, with up to $30,000 or 3 years or both.",
+  "innocent": "Bots spread falsehoods at scale, so Parliament chose to catch them early and set a lower penalty than s 7. Harmful content doubles the bot penalty under s 8(3), which shows the harmless case was covered on purpose.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and for 'Falsehoods': no amendment found. Unchanged.",
+  "wow": 1,
+  "confidence": 5,
+  "verdict": "killed",
+  "reason": "Killed as wrong: posting by hand is not free of punishment. Section 14D of the Miscellaneous Offences (Public Order and Nuisance) Act 1906 makes it an offence to transmit by telecommunications any message known to be false, with no need for harm and up to $10,000 or 3 years' jail. That is the same jail maximum as the bot. Finding B20-05 already covers s 14D.",
+  "current": "unchanged since 2021 (ss 7 and 8). Section 14D of the Miscellaneous Offences Act gained a legitimate-purpose defence by Act 16 of 2024, s 2; its start date is not in the text we hold.",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Killed: another Act, s 14D of the Miscellaneous Offences (Public Order and Nuisance) Act 1906, already punishes knowingly posting a harmless falsehood by hand with up to 3 years."
+ },
+ {
+  "id": "B21-07",
+  "title": "As written, pirates who endanger a life must get death; some murderers may be spared",
+  "kind": "penalty",
+  "summary": "Under the Penal Code, a pirate who does any act likely to endanger someone's life 'shall be punished with death', even if nobody is hurt. Three of the four kinds of murder allow life imprisonment instead; intentional killing does not. Trying to murder someone on land and hurting no one carries at most 15 years' jail.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-130b",
+    "label": "Penal Code 1871, s 130B(2)",
+    "quote": "does any act that is likely to endanger the life of another person he shall be punished with death"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-302",
+    "label": "Penal Code 1871, s 302(2)",
+    "quote": "shall be punished with death or imprisonment for life"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-307",
+    "label": "Penal Code 1871, s 307(1)",
+    "quote": "shall be punished with imprisonment for a term which may extend to 15 years"
+   }
+  ],
+  "assumptions": [
+   "The act is done while committing or attempting piracy under the law of nations.",
+   "The offender was at least 18 at the time and is not pregnant; the Criminal Procedure Code, ss 314 and 315, bars a death sentence otherwise.",
+   "The murder compared falls under s 300(b), (c) or (d), not intentional killing under s 300(a)."
+  ],
+  "example": "A pirate fires near a sailor and misses: likely to endanger life, so death is the only sentence. A robber on land stabs a victim, meaning to cause a wound that is enough to kill, and the victim dies: s 300(c), so the court may choose life imprisonment. The first case has no injury; the second has a death.",
+  "innocent": "Piracy law follows an old British statute that treated violent piracy as among the worst crimes. The heading of s 130B cites it. Prosecutors can choose lesser charges.",
+  "amended": "Act 21 of 2025 (Criminal Law (Miscellaneous Amendments) Act 2025), s 40 changes only the caning words in s 130B(2) (from at least 12 strokes to 'liable to caning'), from a date the Minister appoints. The mandatory death sentence is unchanged. Sections 302 and 307: unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 130B(2) gives one sentence, 'shall be punished with death', and one trigger is any act 'likely to endanger the life of another person'. Section 302(2) lets the court choose life imprisonment for three of the four kinds of murder. Intentional killing under s 300(a) is still death only. The 2025 Act changed only the caning words.",
+  "current": "changed since 2021, but not on this point: Act 21 of 2025, s 40, changes only the caning words in s 130B(2). The death sentence, and ss 302 and 307, are untouched. Section 40 has been in force since 17 August 2026.",
+  "lean": "B21_07",
+  "theorems": [
+   "endangering_pirate_must_die: once a pirate endangers a life, death is the only sentence the section allows",
+   "three_kinds_of_murder_may_be_spared: life imprisonment is open for exactly the murders in s 300(b), (c) and (d)",
+   "failed_murder_on_land_never_hangs: attempted murder with nobody hurt can only bring a jail term of up to 15 years"
+  ],
+  "rechecked": "Confirmed ss 130B, 302 and 307 and the 2025 caning change; added 'as written' to the title and the under-18 and pregnancy exceptions to the assumptions. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B21-08",
+  "title": "A public officer offered a bribe must arrest the briber or risk jail",
+  "kind": "oddity",
+  "summary": "A public officer who is corruptly offered a bribe must arrest the person and hand them over to the nearest police station. On the words, saying no is not enough. Failing to do so without a reasonable excuse carries up to $5,000, up to 6 months' jail, or both. An officer who could not safely detain anyone may well have such an excuse.",
+  "provisions": [
+   {
+    "act": "prevention-of-corruption-act",
+    "file": "section-032",
+    "label": "Prevention of Corruption Act 1960, s 32(2)",
+    "quote": "shall arrest the person who gives or offers the gratification to him and make over the person so arrested to the nearest police station"
+   },
+   {
+    "act": "prevention-of-corruption-act",
+    "file": "section-032",
+    "label": "Prevention of Corruption Act 1960, s 32(2)",
+    "quote": "liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The officer is a public officer and the offer is made corruptly.",
+   "He has no reasonable excuse, such as danger."
+  ],
+  "example": "A clerk at a government counter is offered $50 to jump a queue. She refuses and reports it to her boss next day. She did not arrest him or take him to the nearest police station, so on the text she faces up to $5,000 or 6 months, unless she shows a reasonable excuse.",
+  "innocent": "'Without reasonable excuse' covers clerks who cannot safely detain anyone, and prompt reporting would likely be accepted. The duty is old and signals zero tolerance.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Acts 17 of 2022, 19 of 2023, 42 of 2024 and 25 of 2025 mention the Act but do not amend s 32. Unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The section says the officer 'shall arrest' the person and hand him over, and makes failure an offence. The caveat is 'without reasonable excuse': an officer who could not safely detain the person, or who reported at once, may well have one. There is no calculation here, so no Lean proof is given.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Confirmed s 32(2) word for word and that no 2022 to 2026 Act amends it; the summary now explains the reasonable-excuse defence."
+ },
+ {
+  "id": "B21-09",
+  "title": "Molesting by force: at least 3 years' jail in a lift, 2 on the stairs",
+  "kind": "cliff",
+  "summary": "Molesting an adult (outraging modesty) by hurting, restraining or frightening them carries at least 2 years' jail. If it happens 'in a lift in any building', the minimum rises to 3 years. A staircase, corridor or locked room in the same building does not trigger the higher minimum. The maximum is 10 years everywhere, and if the victim is under 14 the minimum is 3 years everywhere.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-354a",
+    "label": "Penal Code 1871, s 354A(2)(a)",
+    "quote": "in a lift in any building"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-354a",
+    "label": "Penal Code 1871, s 354A(2)",
+    "quote": "shall be punished with imprisonment for a term of not less than 3 years and not more than 10 years and with caning"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-354a",
+    "label": "Penal Code 1871, s 354A(1)",
+    "quote": "shall be punished with imprisonment for a term of not less than 2 years and not more than 10 years and with caning"
+   }
+  ],
+  "assumptions": [
+   "The victim is 14 or older, so the other route to 3 years does not apply.",
+   "The facts are otherwise identical."
+  ],
+  "example": "An attacker restrains an adult victim in a lift: minimum 3 years. The same attacker does the same thing on the stairs beside the lift: minimum 2 years. Same act, same building, 1 year apart. The maximum is 10 years in both.",
+  "innocent": "A lift traps the victim out of sight, and lift attacks were a real worry in high-rise Singapore. A court can also go above 2 years for a stairwell or locked room.",
+  "amended": "Searched the 2022 to 2026 Acts for 's 354A': it appears only in offence lists (for example Act 5 of 2024, s 45). Act 21 of 2025 did not amend it. Unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The only place s 354A(2) names is a lift, so stairs and corridors stay at the 2-year minimum. For a victim under 14 the minimum is 3 years everywhere, and the lift makes no difference.",
+  "current": "unchanged since 2021",
+  "lean": "B21_09",
+  "theorems": [
+   "only_the_lift_adds_a_year: for a victim of 14 or older, the 3-year minimum applies in a lift and nowhere else",
+   "place_is_irrelevant_below_14: for a younger victim the minimum is the same in every place",
+   "example_adult: 3 years in the lift, 2 on the stairs or in a locked room"
+  ],
+  "rechecked": "Confirmed s 354A is unamended; put the two minimums in the title and the equal maximum and under-14 rule in the summary."
+ },
+ {
+  "id": "B21-10",
+  "title": "A careless fire that endangers lives can bring less jail than one scorching property",
+  "kind": "penalty",
+  "summary": "Under the Penal Code's section on careless fires, one that endangers human life but hurts nobody and damages nobody else's property carries up to 1 year's jail, a fine of up to $5,000, or both. One that damages someone else's property carries up to 18 months, and the section states no limit on the fine. If anyone is hurt, the maximum jumps to 3 years or more.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-285",
+    "label": "Penal Code 1871, s 285(2)(a)",
+    "quote": "with imprisonment for a term which may extend to one year, or with fine which may extend to $5,000, or with both"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-285",
+    "label": "Penal Code 1871, s 285(2)(b)",
+    "quote": "with imprisonment for a term which may extend to 18 months, or with fine, or with both"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-285",
+    "label": "Penal Code 1871, s 285(1)(b)",
+    "quote": "that fire endangers human life"
+   }
+  ],
+  "assumptions": [
+   "In the first case nobody is hurt and nobody else's property is damaged.",
+   "Only s 285 is charged."
+  ],
+  "example": "A carelessly starts a fire in his own home that nearly traps his 4 sleeping tenants. All escape unhurt and only his own things burn: s 285(1)(b), maximum 1 year or $5,000. B carelessly singes a neighbour's $20 doormat: s 285(1)(c), maximum 18 months and an unlimited fine.",
+  "innocent": "Paragraph (b) punishes risk and paragraph (c) punishes harm that actually happened, and any real injury jumps to 3 years or more. Most dangerous fires also damage property, so both apply.",
+  "amended": "Searched the 2022 to 2026 Acts for the Penal Code and s 285. Act 21 of 2025 did not amend it. Unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 285(2)(a) and (b) say exactly this. Other sections on careless danger to life do not fix it: s 284, which also covers fire, has the same 1 year and $5,000, and s 336 is lower still. If the dangerous fire also damages someone else's property, the 18-month maximum is open too.",
+  "current": "unchanged since 2021",
+  "lean": "B21_10",
+  "theorems": [
+   "without_injury_property_decides: if nobody is hurt, the 18-month maximum is open exactly when someone's property was damaged",
+   "danger_to_life_adds_nothing: once property is damaged, also endangering lives does not raise the maximum",
+   "example_tenants_and_doormat: 12 months and $5,000 for endangering tenants, 18 months and no stated fine limit for a doormat"
+  ],
+  "rechecked": "Confirmed every step of s 285(2) and that ss 284 and 336 do not raise the figure; the title now says 'can' and the summary says no one is hurt and nothing else is damaged."
+ },
+ {
+  "id": "B21-11",
+  "title": "A youth's clean-slate rule points to the wrong section",
+  "kind": "reference",
+  "summary": "The law says a young person's criminal record is spent once a Youth Court order ends. It identifies those orders as ones made under 'section 44(1)(e), (f), (g), (h), (i) or (j)' of the Children and Young Persons Act. In the 2020 edition, section 44 is about parents paying fines and has no such paragraphs; the orders are in section 49(1).",
+  "provisions": [
+   {
+    "act": "registration-of-criminals-act",
+    "file": "section-007da",
+    "label": "Registration of Criminals Act 1949, s 7DA(2)",
+    "quote": "is the subject of an order of a Youth Court mentioned in section 44(1)(e), (f), (g), (h), (i) or (j) of that Act because of a crime"
+   },
+   {
+    "act": "children-and-young-persons-act",
+    "file": "section-044",
+    "label": "Children and Young Persons Act 1993, s 44 (heading)",
+    "quote": "Power to order parent or guardian to pay fine, etc., instead of child or young person"
+   },
+   {
+    "act": "children-and-young-persons-act",
+    "file": "section-049",
+    "label": "Children and Young Persons Act 1993, s 49(1)(i)",
+    "quote": "to order the offender to be sent to a juvenile rehabilitation centre for a period of not more than 3 years"
+   }
+  ],
+  "assumptions": [
+   "The cross-reference is read literally against the 2020 Revised Edition."
+  ],
+  "example": "A 15-year-old is sent to a juvenile rehabilitation centre for 12 months under s 49(1)(i). Intended result: the record is spent when the 12 months end. Literal result: s 44(1) has no paragraph (i), so s 7DA(2) matches nothing, and the ordinary rule in s 7B needs at least 5 crime-free years.",
+  "innocent": "It is a renumbering slip: the orders were in s 44 before the 2020 edition. Section 20(1) of the Revised Edition of the Laws Act 1983 lets old references be read as the matching new section, so a court would fix it.",
+  "amended": "Added by Act 30 of 2019, s 73, when the orders were in s 44. Act 26 of 2022, s 16(e) changed 'crime' to 'registrable crime' in s 7DA(2) but left the section number. Act 21 of 2025, s 5 cites the orders as s 49(1). Still uncorrected in the Acts searched.",
+  "wow": 2,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Another law fixes it. The orders sat in section 44 when s 7DA(2) was written in 2019 and were renumbered as section 49 in the 2020 edition. Section 20(1) of the Revised Edition of the Laws Act 1983 says a reference to a provision affected by the revision is read, where necessary and practicable, as the corresponding provision in the revised edition. So the clean-slate rule still works, and only an untidy number is left.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": []
+ },
+ {
+  "id": "B21-12",
+  "title": "A fine one dollar higher can stop a criminal record clearing itself",
+  "kind": "cliff",
+  "summary": "A minor criminal record is normally spent automatically after 5 crime-free years. That does not happen if the fine was more than $2,000 or the jail term more than 3 months. It also does not happen if the person has two convictions on the register, even from the same incident. They can still ask the Commissioner of Police to treat the record as spent, and may be refused.",
+  "provisions": [
+   {
+    "act": "registration-of-criminals-act",
+    "file": "section-007c",
+    "label": "Registration of Criminals Act 1949, s 7C(b)(ii)",
+    "quote": "a fine exceeding $2,000"
+   },
+   {
+    "act": "registration-of-criminals-act",
+    "file": "section-007c",
+    "label": "Registration of Criminals Act 1949, s 7C(f)",
+    "quote": "he or she has records in the register of more than one conviction, whether or not those convictions arise from the same particular occasion"
+   },
+   {
+    "act": "registration-of-criminals-act",
+    "file": "section-007b",
+    "label": "Registration of Criminals Act 1949, s 7B(4)",
+    "quote": "a period of not less than 5 consecutive years starting from the relevant date applicable to a person"
+   },
+   {
+    "act": "registration-of-criminals-act",
+    "file": "section-007d",
+    "label": "Registration of Criminals Act 1949, s 7D(1)",
+    "quote": "apply to the Commissioner of Police to have the record treated as spent"
+   }
+  ],
+  "assumptions": [
+   "The offence is registrable, such as theft, and is not in the Third Schedule.",
+   "The offender is an adult, stays crime-free, and no other bar in s 7C applies."
+  ],
+  "example": "Two shoplifters are fined on the same day. One pays $2,000: spent automatically after 5 years. The other pays $2,001: never spent automatically; she must ask the Commissioner of Police, who may refuse. A third is fined $500 on each of 2 charges from one visit, $1,000 in all: also barred.",
+  "innocent": "Some line is needed, and s 7D lets a barred person apply at any time. Judges fine in round numbers, so $2,001 would not happen in practice.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Act 26 of 2022 changed 'person' to 'individual' and 'crime' to 'registrable crime' in these sections; the $2,000, 3-month and one-conviction limits are unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 7C(b)(ii) says 'exceeding $2,000', so $2,000 clears and $2,001 does not, and s 7C(f) bars two convictions even from one occasion. The person can still ask the Commissioner of Police under s 7D, who may say yes or no. The 2022 amending Act changed only wording and numbering around these limits.",
+  "current": "changed since 2021, but not on this point: Act 26 of 2022 changes 'person' to 'individual' and 'crime' to 'registrable crime' (offences in the First Schedule, which includes theft). The $2,000, 3-month and one-conviction limits are untouched. Act 26 of 2022 has been in force since 12 June 2023.",
+  "lean": "B21_12",
+  "theorems": [
+   "single_fine_clears_exactly_up_to_2000: after 5 crime-free years, a single fine clears by itself exactly when it is $2,000 or less",
+   "over_2000_never_clears: above $2,000, no number of crime-free years clears the record automatically",
+   "two_convictions_never_clear: with two or more convictions, no record clears automatically, however small the fines",
+   "example_shoplifters: $2,000 clears after 5 years; $2,001 has not after 50, nor have two $500 fines"
+  ],
+  "rechecked": "Confirmed the limits in s 7C and read all of Act 26 of 2022, which leaves them alone; the summary now mentions the application to the Commissioner. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B21-13",
+  "title": "Robbery at 7.01 p.m. doubles the minimum caning, whether or not it is dark",
+  "kind": "cliff",
+  "summary": "Robbery carries at least 2 years' jail and, for men who can be caned, at least 6 strokes. If it happens after 7 p.m. and before 7 a.m., the minimum becomes 3 years and 12 strokes, and the maximum jail term rises from 10 to 14 years. The test is the clock, not darkness. Attempted robbery has no night rule at all.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-392",
+    "label": "Penal Code 1871, s 392",
+    "quote": "if the robbery is committed after 7 p.m. and before 7 a.m. the offender shall be punished with imprisonment for a term of not less than 3 years and not more than 14 years"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-392",
+    "label": "Penal Code 1871, s 392",
+    "quote": "shall also be punished with caning with not less than 12 strokes"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-393",
+    "label": "Penal Code 1871, s 393",
+    "quote": "imprisonment for a term of not less than 2 years and not more than 7 years"
+   }
+  ],
+  "assumptions": [
+   "The offender is a man who can lawfully be caned.",
+   "The facts are otherwise identical."
+  ],
+  "example": "A robs a shop at 6.59 p.m.: at least 2 years and 6 strokes. B robs it at 7.01 p.m.: at least 3 years and 12 strokes. Two minutes add 1 year and 6 strokes to the floor. If B fails to get anything, s 393 applies the same range at any hour.",
+  "innocent": "The night uplift is deliberate, since people are more vulnerable at night, and a fixed time avoids arguments about when night fell.",
+  "amended": "Act 21 of 2025 (Criminal Law (Miscellaneous Amendments) Act 2025), s 58 removes the minimum caning for attempted robbery (s 393) but does not amend s 392, so the 7 p.m. step is unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The section fixes the night range by clock time, and nothing else in it asks whether it was dark. Exactly 7 p.m. and exactly 7 a.m. fall on the day side. The original title said 'broad daylight', which is not something the text shows, so it was reworded.",
+  "current": "changed since 2021, but not on this point: s 392 is unchanged. Act 21 of 2025, s 58 removes the 6-stroke minimum for attempted robbery (s 393) and leaves its jail range alone. Section 58 has been in force since 17 August 2026.",
+  "lean": "B21_13",
+  "theorems": [
+   "day_rate_runs_from_7am_to_7pm_inclusive: the lower range applies exactly from 7.00 a.m. to 7.00 p.m., both ends included",
+   "night_doubles_minimum_caning: any night robbery has twice the minimum strokes and one more year of minimum jail than any day robbery",
+   "example_two_minutes: 6.59 and 7.00 p.m. give 2 years and 6 strokes; 7.01 p.m. gives 3 years and 12"
+  ],
+  "rechecked": "Confirmed s 392 is unchanged and that the 2025 change touches only caning for attempts; the summary now limits the caning point to men who can be caned. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B21-14",
+  "title": "Refusing mobilised auxiliary police leave: up to 3 years' jail. Sacking them: up to 6 months",
+  "kind": "penalty",
+  "summary": "When auxiliary police are called up, an employer who sacks an officer solely or mainly because of the call-up faces a fine of up to $2,000, up to 6 months' jail, or both, and may have to pay up to 3 months' wages. An employer who refuses the officer leave during the call-up faces up to $5,000, up to 3 years, or both.",
+  "provisions": [
+   {
+    "act": "police-force-act",
+    "file": "section-097",
+    "label": "Police Force Act 2004, s 97(7)(a)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "police-force-act",
+    "file": "section-097",
+    "label": "Police Force Act 2004, s 97(7)(b)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "police-force-act",
+    "file": "section-097",
+    "label": "Police Force Act 2004, s 97(6)(b)",
+    "quote": "refuse to grant that person leave of absence during his or her period of mobilised service"
+   }
+  ],
+  "assumptions": [
+   "The officer has been mobilised under s 97(1).",
+   "The sacking is solely or mainly because of the call-up."
+  ],
+  "example": "Employer A sacks an officer for being called up: maximum 6 months, $2,000, plus up to 3 months' pay to the officer. Employer B keeps him on but refuses leave: maximum 36 months, $5,000. 36 / 6 = 6 times the jail.",
+  "innocent": "Refusing leave keeps the officer away from an emergency, while a sacked officer can still report for duty. The sacked officer also gets compensation.",
+  "amended": "Searched the 2022 to 2026 Acts for the Act name and read the amending sections. Acts 10, 16, 24 and 43 of 2024 and others amend the Police Force Act; none found amends s 97. Unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "The two penalties are as quoted, and s 97(7) assigns them clearly. The caveat: refusing leave keeps the officer from an emergency, and its penalty matches the one in s 97(4) for an officer who refuses to serve, so the higher figure may be deliberate. A sacked officer can also be awarded up to 3 months' pay.",
+  "current": "changed since 2021, but not on this point: later Acts edit other parts of the Police Force Act, not s 97.",
+  "lean": "B21_14",
+  "theorems": [
+   "total_for_sackings: the combined maximum for any number of sackings is 6 months each",
+   "one_refusal_outweighs_up_to_five_sackings: refusing leave to one officer carries more jail than sacking up to five, if the terms are added up",
+   "refusal_is_worse_on_both_scales: refusing leave has six times the maximum jail and a higher maximum fine"
+  ],
+  "rechecked": "Confirmed s 97(6) and (7) are untouched; replaced 'guard' with 'auxiliary police', put 'up to' and the compensation in, and lowered the score."
+ },
+ {
+  "id": "B21-15",
+  "title": "As written, throwing a ship's crate of beer overboard can bring up to 15 years and caning",
+  "kind": "penalty",
+  "summary": "Stealing 'anything' that is part of a Singapore ship's cargo, supplies or fittings, or damaging it or throwing it overboard without authority, is a 'piratical act' under the Penal Code. It carries up to 15 years' jail and possible caning, with no minimum value. The section sits in the piracy chapter, so a court might read it more narrowly. Simple theft on land carries up to 3 years and no caning.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-130c",
+    "label": "Penal Code 1871, s 130C(b)",
+    "quote": "steals or without lawful authority throws overboard, damages or destroys anything that is part of the cargo, supplies or fittings in a Singapore ship"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-130c",
+    "label": "Penal Code 1871, s 130C",
+    "quote": "shall be punished with imprisonment for a term not exceeding 15 years and shall be liable to caning"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-379",
+    "label": "Penal Code 1871, s 379",
+    "quote": "imprisonment for a term which may extend to 3 years, or with fine, or with both"
+   }
+  ],
+  "assumptions": [
+   "The vessel is a Singapore ship and the crate is part of its cargo or supplies.",
+   "The passenger acts deliberately and without lawful authority.",
+   "The loss is not so slight that the defence in s 95 applies."
+  ],
+  "example": "A passenger tips a $60 crate of the ship's beer off a Singapore ship for a laugh: supplies, thrown overboard, no authority. Maximum 15 years, and liable to caning. A person who takes a $1,000,000 watch from a park bench faces s 379: maximum 3 years. 15 / 3 = 5 times.",
+  "innocent": "The section sits in the piracy chapter and is aimed at raids on ships. It sets only a ceiling, and a prosecutor could choose a lesser charge such as mischief. Section 95 excuses harm too slight to complain of.",
+  "amended": "Searched the 2022 to 2026 Acts for s 130C: none found. Act 21 of 2025 (Criminal Law (Miscellaneous Amendments) Act 2025) amended s 130B but not s 130C. Unchanged.",
+  "wow": 4,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "A teaspoon would probably fall under the slight-harm defence in s 95, so the example is now a crate of beer from the ship's supplies. With that change the words fit: 'anything', 'throws overboard' and 'supplies' have no minimum value and no need for violence. The caveat is that the section sits in the piracy chapter and sets only a ceiling.",
+  "current": "unchanged since 2021",
+  "lean": "B21_15",
+  "theorems": [
+   "anything_overboard_counts: whatever the item is worth, stealing, dumping, damaging or destroying it without authority carries up to 15 years",
+   "five_times_any_simple_theft_on_land: that is five times the maximum for simple theft on land of any value",
+   "authority_excuses_dumping_but_not_stealing: permission takes dumping outside the section, but the words do not say so for stealing"
+  ],
+  "rechecked": "Confirmed s 130C is unamended and its words fit; the title now says 'as written' and 'can', and the piracy-chapter caveat is in the summary."
+ }
+]

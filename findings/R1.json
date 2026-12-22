@@ -1,0 +1,479 @@
+[
+ {
+  "id": "R1-01",
+  "title": "The Constitution relies on three Articles that are not in it",
+  "kind": "reference",
+  "summary": "The Constitution gives the President 30 days to decide on a Bill to which Article 5A, 5B or 5C applies. Those Articles, which would let the President block changes to his own office and powers, were passed in 2016 but left out when the rest of that Act started on 1 April 2017. The numbering goes straight from Article 5 to Article 6, while Articles 21A and 37IF still refer to the missing ones.",
+  "provisions": [
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-021a",
+    "label": "Constitution, Art 21A(2)(a)(i)",
+    "quote": "whether to concur with the introduction of a Bill to which Article 5A or 5B applies"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-021a",
+    "label": "Constitution, Art 21A(4)",
+    "quote": "For the purposes of Articles 5C(1) and 22H(1), if a reference is made under Article 5C(2) or 22H(2)"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-037if",
+    "label": "Constitution, Art 37IF(5)",
+    "quote": "This Article does not apply to the President’s discretionary powers under Articles 5A, 5B, 5C and 22H."
+   },
+   {
+    "act": "2016/028-constitution-of-the-republic-of-singapore-amendment-act",
+    "file": "article-003",
+    "label": "Constitution of the Republic of Singapore (Amendment) Act 2016, s 3",
+    "quote": "The Constitution is amended by inserting, immediately after Article 5, the following Articles"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "legislative-history",
+    "label": "Constitution, Legislative History, Act 28 of 2016",
+    "quote": "1 April 2017 (except sections 2(a), (c), (d) and (e), 3 and 30(b))"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-005",
+    "label": "Constitution, Art 5(2)",
+    "quote": "supported on Second and Third Readings by the votes of not less than two-thirds of the total number of Members of Parliament (excluding nominated Members)"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-022h",
+    "label": "Constitution, Art 22H(1)",
+    "quote": "withhold his assent to any Bill (other than a Bill seeking to amend this Constitution)"
+   }
+  ],
+  "assumptions": [
+   "Section 3 of the 2016 Act has not been started since the 2020 Revised Edition; the sources here contain no commencement notices after 31 December 2021."
+  ],
+  "example": "A Bill to amend Article 17A (named in the unstarted Article 5A(7)). Under the text as printed: Article 5 asks for two-thirds of MPs, and nothing in Article 5 asks for the President's concurrence. If Article 5A were running: the Bill could not even be introduced without the President's concurrence, a referendum, or a Council recommendation. Article 21A already sets the 30-day clock for that concurrence. The President's veto in Article 22H does not fill the hole, because it excludes Bills that amend the Constitution.",
+  "innocent": "Deliberate: Parliament passed the procedure in advance and the Government chose not to start it. The references are harmless until then. Only the procedure is missing; the two-thirds rule still applies.",
+  "amended": "Article 21A was amended twice without touching these references: clause (6) by the 2023 No. 3 amendment Act (2023/035, s 4) and clause (2)(a)(iv) by 2025/009, s 3. No 2022 to 2026 Constitution amendment Act mentions Article 5A, 5B or 5C.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "R1-02",
+  "title": "Condo budget rule covers spending items that the list does not contain",
+  "kind": "reference",
+  "summary": "A condo management corporation must put its spending under 'subsection (3)(d) and (e)' to a vote. Subsection (3) stops at (c). The missing items, social activities and legal services, were in section 27(e) of the 2017 amending Act, which was left out when the voting rule itself started on 1 February 2019.",
+  "provisions": [
+   {
+    "act": "building-maintenance-and-strata-management-act",
+    "file": "section-038",
+    "label": "Building Maintenance and Strata Management Act 2004, s 38(3A)",
+    "quote": "The estimated expenses for matters under subsection (3)(d) and (e) must be included in an annual budget"
+   },
+   {
+    "act": "building-maintenance-and-strata-management-act",
+    "file": "section-038",
+    "label": "Building Maintenance and Strata Management Act 2004, s 38(3)",
+    "quote": "A management corporation must not disburse any moneys from its management fund other than for the purpose of"
+   },
+   {
+    "act": "2017/035-building-maintenance-and-strata-management-amendment-act",
+    "file": "section-027",
+    "label": "Building Maintenance and Strata Management (Amendment) Act 2017, s 27(e)",
+    "quote": "organising any social, cultural, educational or sports activity"
+   },
+   {
+    "act": "building-maintenance-and-strata-management-act",
+    "file": "legislative-history",
+    "label": "Building Maintenance and Strata Management Act 2004, Legislative History, Act 35 of 2017",
+    "quote": "1 February 2019 (except sections 2(d) and (f), 15, 27(e), 53 and 58(a) and (c))"
+   }
+  ],
+  "assumptions": [
+   "Section 27(e) of the 2017 Act has not been started since the 2020 Revised Edition; later commencement notices are not in the sources."
+  ],
+  "example": "The council plans a residents' party and hires a lawyer. As drafted in 2017: both are listed purposes, (d) and (e), and both need a budget vote. As printed: (d) and (e) do not exist, so the vote rule in (3A) and (3B) has nothing to apply to, and the spending must be justified under (b), the corporation's general powers.",
+  "innocent": "Staged commencement: (3A) and (3B) are idle, not harmful, until (d) and (e) start. Legal fees and events may well be covered by (3)(b) already.",
+  "amended": "No 2022 to 2026 Act found amends section 38. The Act itself is amended by 2022/043, 2023/023, 2024/032 and 2025/005, none on this point, and later Acts call it the Building (Strata Management) Act 2004.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "R1-03",
+  "title": "Investment funds are wound up under company law that was repealed in 2020",
+  "kind": "oddity",
+  "summary": "Variable capital companies are wound up under Part 10 of the Companies Act, which was repealed on 30 July 2020. One sentence keeps this working by pointing to the old text as it stood before repeal. The liquidator must normally be an 'approved liquidator' under section 9 of the Companies Act, also repealed, while ordinary companies moved to licensed insolvency practitioners.",
+  "provisions": [
+   {
+    "act": "variable-capital-companies-act",
+    "file": "section-130",
+    "label": "Variable Capital Companies Act 2018, s 130(1)",
+    "quote": "Part 10 and section 389 (as it applies to the provisions in Part 10) of the Companies Act 1967 apply in relation to the winding up of a VCC"
+   },
+   {
+    "act": "variable-capital-companies-act",
+    "file": "section-129",
+    "label": "Variable Capital Companies Act 2018, s 129(6)(a)(ii)",
+    "quote": "the person has been approved under section 9(2) of the Companies Act 1967 as a liquidator and the approval has not been revoked"
+   },
+   {
+    "act": "variable-capital-companies-act",
+    "file": "section-002",
+    "label": "Variable Capital Companies Act 2018, s 2(3A)",
+    "quote": "is a reference to that provision as in force immediately before it is repealed"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-009",
+    "label": "Companies Act 1967, s 9",
+    "quote": "[Repealed by Act 40 of 2018]"
+   },
+   {
+    "act": "2019/028-variable-capital-companies-miscellaneous-amendments-act",
+    "file": "section-047",
+    "label": "Variable Capital Companies (Miscellaneous Amendments) Act 2019, s 47(a)",
+    "quote": "by deleting the words “an approved liquidator” in subsection (1)(a) and substituting the words “a licensed insolvency practitioner”"
+   },
+   {
+    "act": "variable-capital-companies-act",
+    "file": "legislative-history",
+    "label": "Variable Capital Companies Act 2018, Legislative History, Act 28 of 2019",
+    "quote": "15 January 2020 (except sections 17(b) to (i), 18 to 21, 25, 29, 30, 32 to 35, 40, 43 to 48"
+   }
+  ],
+  "assumptions": [
+   "The 2019 fix has not been started since 31 December 2021; the sources do not record later commencement notices.",
+   "The finding does not say that new liquidators cannot qualify: whether section 9, kept alive only by section 2(3A), still lets anyone be approved is a legal question left open."
+  ],
+  "example": "Court winding up. Ordinary company: governed by the Insolvency, Restructuring and Dissolution Act 2018. VCC: governed by repealed Part 10 as it stood just before 30 July 2020. A licensed insolvency practitioner who is not also an approved liquidator falls outside section 129(1)(a) and needs the Court's leave, unless the section 129(2) exception for voluntary windings up applies.",
+  "innocent": "The references are not broken: section 2(3A) saves them expressly. Members of a class declared under section 9(1) may still qualify, and the Court can give leave.",
+  "amended": "Section 47 of Act 28 of 2019 would switch section 129 to licensed insolvency practitioners but was not in force at the 2020 Revised Edition. The 2025 Corporate and Accounting Laws (Amendment) Act (2025/024, ss 129 to 131, 149 and 151) amends sections that the same 2019 Act inserts or re-enacts, so the 2019 package was still being prepared or had started by then.",
+  "wow": 4,
+  "confidence": 3
+ },
+ {
+  "id": "R1-04",
+  "title": "It is a crime to misuse a data right that has not started",
+  "kind": "reference",
+  "summary": "The Personal Data Protection Act makes it an offence, with up to $5,000 or 12 months in jail, to make a data porting request under section 26H for someone else without authority. There is no section 26H: the data portability Part was passed in 2020 but left out when the other changes started on 1 February 2021. The regulator can also review refusals of the same non-existent request.",
+  "provisions": [
+   {
+    "act": "personal-data-protection-act",
+    "file": "section-051",
+    "label": "Personal Data Protection Act 2012, s 51(1)(c)",
+    "quote": "gives a porting organisation a data porting request under section 26H(1) to transmit personal data about another individual to a receiving organisation without the authority of that other individual"
+   },
+   {
+    "act": "personal-data-protection-act",
+    "file": "section-048h",
+    "label": "Personal Data Protection Act 2012, s 48H(1)(c)",
+    "quote": "a refusal by a porting organisation to transmit any applicable data pursuant to a data porting request under section 26H"
+   },
+   {
+    "act": "2020/040-personal-data-protection-amendment-act",
+    "file": "section-014",
+    "label": "Personal Data Protection (Amendment) Act 2020, s 14",
+    "quote": "inserting, immediately after section 26E, the following Part"
+   },
+   {
+    "act": "personal-data-protection-act",
+    "file": "legislative-history",
+    "label": "Personal Data Protection Act 2012, Legislative History, Act 40 of 2020",
+    "quote": "1 February 2021 (except sections 14, 24, 39, 42, 44 and 45)"
+   }
+  ],
+  "assumptions": [
+   "Section 14 of the 2020 Act has not been started since the 2020 Revised Edition; later commencement notices are not in the sources."
+  ],
+  "example": "Asking for someone else's data under section 21(1) without authority: offence, up to $5,000 or 12 months or both. Asking a company to port someone else's data under section 26H(1): same penalty in the text, but no request can be made 'under section 26H(1)' because it is not there, so the offence cannot be committed.",
+  "innocent": "Staged commencement. The offence and review power were started early and wait for the Part they belong to.",
+  "amended": "No 2022 to 2026 Act mentions section 26H. 2025/019 (s 22) amends only the Second Schedule and 2026/002 (s 8) only section 48C.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "R1-05",
+  "title": "Port law cited a missing boat section, whose number a new law then took",
+  "kind": "reference",
+  "summary": "Three sections of the port authority Act speak of regulations under section 89C, and its definition of 'appointed officer' relies on section 89A. Neither was in force: the inland craft Part was passed in 2017 but not started. In 2024 another Act used the numbers 89A and 89C for special administration of transport firms, so a 2025 Act moves the boat rules to 89H to 89J and corrects the references.",
+  "provisions": [
+   {
+    "act": "maritime-and-port-authority-of-singapore-act",
+    "file": "section-102",
+    "label": "Maritime and Port Authority of Singapore Act 1996, s 102(2)",
+    "quote": "any offence under the regulations made under section 89C that is prescribed as a compoundable offence"
+   },
+   {
+    "act": "maritime-and-port-authority-of-singapore-act",
+    "file": "section-002",
+    "label": "Maritime and Port Authority of Singapore Act 1996, s 2",
+    "quote": "a person authorised or appointed as an appointed officer under section 89A(1)"
+   },
+   {
+    "act": "2017/040-maritime-and-port-authority-of-singapore-amendment-act",
+    "file": "section-009",
+    "label": "Maritime and Port Authority of Singapore (Amendment) Act 2017, s 9",
+    "quote": "REGULATION OF INLAND CRAFT"
+   },
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-040",
+    "label": "Transport Sector (Critical Firms) Act 2024, s 40",
+    "quote": "Any decision of the Minister under section 89A(1) is final."
+   },
+   {
+    "act": "2025/017-transport-sector-miscellaneous-amendments-act",
+    "file": "section-006",
+    "label": "Transport Sector (Miscellaneous Amendments) Act 2025, s 6(h)",
+    "quote": "in sections 97A(6), 102(2) and 111(2)(b), replace “section 89C” with “section 89J”"
+   }
+  ],
+  "assumptions": [
+   "Start dates of the 2024 and 2025 Acts are by Gazette notification and are not in the sources."
+  ],
+  "example": "At 31 December 2021: section 102(2) points to 89C, and the Act runs from section 89 to section 90. With only the 2024 Act started: 89C exists but is about special administration orders. With the 2025 Act started: the pointer reads 89J, the inland craft regulations.",
+  "innocent": "Staged commencement, noticed and repaired by Parliament. No boat owner could have been fined under regulations that did not exist.",
+  "amended": "Changed by Act 17 of 2025, s 6(a), (g) and (h), which inserts the Part as 89H to 89J and fixes sections 2, 97A(6), 102(2) and 111(2)(b). Its section 10 fixes the same pointer in the Public Utilities Act.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "R1-06",
+  "title": "The Penal Code defines words for a fraud section that is not there",
+  "kind": "reference",
+  "summary": "Section 424A(5) defines terms 'for the purposes of this section and section 424B'. The Code has no section 424B. The general fraud offence, carrying up to 20 years, was passed in 2019 but left out when the rest of the reforms started.",
+  "provisions": [
+   {
+    "act": "penal-code",
+    "file": "section-424a",
+    "label": "Penal Code 1871, s 424A(5)",
+    "quote": "For the purposes of this section and section 424B"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-424a",
+    "label": "Penal Code 1871, s 424A(4)",
+    "quote": "is directly connected with a written or oral contract for the supply of goods or services"
+   },
+   {
+    "act": "2019/015-criminal-law-reform-act",
+    "file": "section-139",
+    "label": "Criminal Law Reform Act 2019, s 139",
+    "quote": "Fraud by false representation, non-disclosure or abuse of position 424B"
+   },
+   {
+    "act": "penal-code",
+    "file": "legislative-history",
+    "label": "Penal Code 1871, Legislative History, Act 15 of 2019",
+    "quote": "1 January 2020 (Part 1 except sections 3, 8, 11, 14, 25, 26, 30 and 139)"
+   },
+   {
+    "act": "2025/001-protection-from-scams-act",
+    "file": "schedule",
+    "label": "Protection from Scams Act 2025, Schedule, para 1",
+    "quote": "424A or 424B of the Penal Code 1871"
+   }
+  ],
+  "assumptions": [
+   "Section 139 of the 2019 Act has not been started since the 2020 Revised Edition; later commencement notices are not in the sources."
+  ],
+  "example": "Lying to win a sale contract. Section 424A(4) takes fraud directly connected with a contract for goods or services out of section 424A. Section 424B was written as the wider offence, but it is not in the 2020 Revised Edition, so the case must be charged as something else, such as cheating.",
+  "innocent": "Deliberate hold-back of an overlapping offence; cheating and other offences still cover much of the ground.",
+  "amended": "Two newer Acts treat section 424B as an existing or future offence: the Protection from Scams Act 2025 (2025/001, Schedule) and the Scams (Countermeasures) and Other Matters Act 2026 (2026/021, s 12). Neither inserts it. The sources do not show whether section 139 of the 2019 Act has since been started.",
+  "wow": 3,
+  "confidence": 3
+ },
+ {
+  "id": "R1-07",
+  "title": "Bond issuers must put progress news in a report abolished in 2016",
+  "kind": "reference",
+  "summary": "A borrower that raised money for a named project must include its progress reports in the report required 'under section 268(1)'. Section 268(1), the regular report to the trustee, was deleted by a 2012 Act with effect from 19 August 2016. Section 270(2) was never updated.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-270",
+    "label": "Securities and Futures Act 2001, s 270(2)",
+    "quote": "Each such report must be included in the report required to be provided to the trustee for the holders of the debentures under section 268(1)."
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-268",
+    "label": "Securities and Futures Act 2001, s 268(1)",
+    "quote": "[Deleted by Act 34 of 2012]"
+   },
+   {
+    "act": "2012/034-securities-and-futures-amendment-act",
+    "file": "section-057",
+    "label": "Securities and Futures (Amendment) Act 2012, s 57(a)",
+    "quote": "by deleting subsections (1), (2) and (3)"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-268a",
+    "label": "Securities and Futures Act 2001, s 268A(1)",
+    "quote": "A borrowing entity that issues any debentures which are not listed on an approved exchange"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "legislative-history",
+    "label": "Securities and Futures Act 2001, Legislative History, Act 34 of 2012",
+    "quote": "19 August 2016 (sections 52 to 55, 57 to 66, 71, 73, 75, 76 and 77)"
+   }
+  ],
+  "assumptions": [
+   "The debentures have a trustee and the prospectus names a purpose or project."
+  ],
+  "example": "A company sells bonds 'to build a factory'. Section 270(1): it must report progress to the trustee from time to time. Section 270(2): the news must go inside the section 268(1) report. There is no such report, so subsection (2) cannot be obeyed as written.",
+  "innocent": "The duty to report progress in section 270(1) survives. For unlisted bonds of 12 months or longer, a court could read section 270(2) as meaning the new semi-annual report in section 268A.",
+  "amended": "No 2022 to 2026 Act found amends section 270 or restores section 268(1), including 2022/018 (s 209) and 2026/012. 2025/024 (s 155) adjusts only section 268(8).",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "R1-08",
+  "title": "Self-incrimination rule points to an offence number that does not exist",
+  "kind": "reference",
+  "summary": "A forced statement cannot be used against the person who gave it, except in a case for an offence 'under section 94(4)'. Section 94 has only three subsections. The Act as passed in 2019 said 94(3), the real offence of giving false information; the 2020 Revised Edition prints 94(4).",
+  "provisions": [
+   {
+    "act": "payment-services-act",
+    "file": "section-075",
+    "label": "Payment Services Act 2019, s 75(2)",
+    "quote": "not admissible in evidence against the person in criminal proceedings other than proceedings for an offence under section 94(4)"
+   },
+   {
+    "act": "payment-services-act",
+    "file": "section-094",
+    "label": "Payment Services Act 2019, s 94(3)",
+    "quote": "An individual who contravenes subsection (1) or (2) shall be guilty of an offence"
+   },
+   {
+    "act": "2019/002-payment-services-act",
+    "file": "section-075",
+    "label": "Payment Services Act 2019 (as passed), s 75(2)",
+    "quote": "other than proceedings for an offence under section 94(3)"
+   }
+  ],
+  "assumptions": [
+   "The printed 94(4) is in the official Revised Edition and is not an error of the text copy used here; this could not be checked against the official PDF."
+  ],
+  "example": "A person claims the protection and then gives false information. As passed: the statement can be used in the section 94(3) prosecution. As printed in 2020: the exception names section 94(4), which is empty, so on the literal words the statement cannot be used even to prove that it was false.",
+  "innocent": "An obvious printing slip that a court would read as 94(3).",
+  "amended": "Act 1 of 2021 (s 5) and 2024/012 (s 32) amend section 94 but add only a subsection (1A) and replace (3), so there is still no subsection (4). Neither amends section 75.",
+  "wow": 3,
+  "confidence": 3
+ },
+ {
+  "id": "R1-09",
+  "title": "Aviation security inspectors are defined by a section number that has gone",
+  "kind": "reference",
+  "summary": "The Act defines an aviation security inspector as someone 'appointed under section 17A(8)'. There is no section 17A in the 2020 Revised Edition: it was renumbered as section 64, and the power to appoint is now in section 64(8). The definition kept the old number.",
+  "provisions": [
+   {
+    "act": "air-navigation-act",
+    "file": "section-002",
+    "label": "Air Navigation Act 1966, s 2",
+    "quote": "is appointed under section 17A(8) as an aviation security inspector, and includes the NCASA"
+   },
+   {
+    "act": "air-navigation-act",
+    "file": "section-064",
+    "label": "Air Navigation Act 1966, s 64(8)",
+    "quote": "The National Civil Aviation Security Authority must appoint in writing"
+   },
+   {
+    "act": "2014/010-air-navigation-amendment-act",
+    "file": "section-015",
+    "label": "Air Navigation (Amendment) Act 2014, s 15",
+    "quote": "National Civil Aviation Security Authority 17A"
+   }
+  ],
+  "assumptions": [
+   "The text copy matches the official Revised Edition; this could not be checked against the official PDF."
+  ],
+  "example": "An officer is appointed under section 64(8). The definition asks for appointment under section 17A(8). Read literally, an officer appointed in 2022 under section 64(8) does not meet the definition.",
+  "innocent": "A pure renumbering slip. Section 64(8) itself appoints them 'to be aviation security inspectors', and a court would read the two together.",
+  "amended": "2022/031 (s 3) amends only section 9(1). No 2022 to 2026 Act found corrects the definition.",
+  "wow": 2,
+  "confidence": 4
+ },
+ {
+  "id": "R1-10",
+  "title": "Harassment orders may be served under family court rules nobody may yet make",
+  "kind": "reference",
+  "summary": "Orders under the Protection from Harassment Act may be served as the Family Justice Rules 'made under section 19A' say, and those rules must be shown to Parliament. The Act has no section 19A. It was passed in 2019 but is missing from every start date listed.",
+  "provisions": [
+   {
+    "act": "protection-from-harassment-act",
+    "file": "section-016cb",
+    "label": "Protection from Harassment Act 2014, s 16CB",
+    "quote": "where applicable, the Family Justice Rules made under section 19A"
+   },
+   {
+    "act": "protection-from-harassment-act",
+    "file": "section-020a",
+    "label": "Protection from Harassment Act 2014, s 20A",
+    "quote": "Family Justice Rules made under section 19A and regulations made under section 20 must be presented to Parliament"
+   },
+   {
+    "act": "2019/017-protection-from-harassment-amendment-act",
+    "file": "section-025",
+    "label": "Protection from Harassment (Amendment) Act 2019, s 25",
+    "quote": "The principal Act is amended by inserting, immediately after section 19, the following section"
+   }
+  ],
+  "assumptions": [
+   "Section 25 of the 2019 Act has not been started since the 2020 Revised Edition; later commencement notices are not in the sources."
+  ],
+  "example": "An order made in the ordinary courts: served as Rules of Court under section 19 prescribe. An order in a family court: section 16CB sends the reader to rules under section 19A, which is not in the Act.",
+  "innocent": "The words 'where applicable' make the reference harmless, and family courts may have rule-making powers under their own Act.",
+  "amended": "2022/031 (s 16), 2025/021 (s 68) and the Schedule to 2025/023 amend the Act but none mentions section 19A.",
+  "wow": 2,
+  "confidence": 4
+ },
+ {
+  "id": "R1-11",
+  "title": "Property tax law still mentions claims under a section now left blank",
+  "kind": "reference",
+  "summary": "You must pay property tax even if 'a claim has been submitted under section 8(3)'. Section 8, the old refund rule, now reads only 'Omitted as spent': refunds stopped for periods after 31 December 2013. The next line mentions a 'claim for reduction' under section 9, which now only sets tax rates.",
+  "provisions": [
+   {
+    "act": "property-tax-act",
+    "file": "section-035a",
+    "label": "Property Tax Act 1960, s 35A(1)(b)",
+    "quote": "a claim has been submitted under section 8(3)"
+   },
+   {
+    "act": "property-tax-act",
+    "file": "section-035a",
+    "label": "Property Tax Act 1960, s 35A(1)(c)",
+    "quote": "a claim for reduction has been made under section 9"
+   },
+   {
+    "act": "property-tax-act",
+    "file": "section-008",
+    "label": "Property Tax Act 1960, s 8",
+    "quote": "[Omitted as spent]"
+   },
+   {
+    "act": "property-tax-act",
+    "file": "section-009",
+    "label": "Property Tax Act 1960, s 9(1)",
+    "quote": "The tax payable in respect of each year is at the rate of 36% upon the annual value of every property"
+   },
+   {
+    "act": "2013/018-property-tax-amendment-act",
+    "file": "section-003",
+    "label": "Property Tax (Amendment) Act 2013, s 3",
+    "quote": "shall submit his claim in writing to the Comptroller not later than 31st March 2014"
+   }
+  ],
+  "assumptions": [
+   "No refund claim from before the 31 March 2014 deadline is still open."
+  ],
+  "example": "Owner of a flat that stood empty in January 2013: could claim a refund until 31 March 2014. Owner of a flat empty in January 2014: no refund. Today nobody can make a new section 8 claim, yet section 35A(1)(b) still provides for one.",
+  "innocent": "A harmless leftover. It takes nothing away: tax is payable during a dispute either way.",
+  "amended": "2022/031, 2022/033, 2023/030, 2024/003 and 2026/023 amend the Property Tax Act; none was found to touch section 35A.",
+  "wow": 1,
+  "confidence": 4
+ }
+]

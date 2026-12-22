@@ -1,0 +1,575 @@
+[
+ {
+  "id": "B28-01",
+  "title": "Over-height lorry: a year's jail. Careless driving that kills: maybe a fine",
+  "kind": "penalty",
+  "summary": "Driving a heavy vehicle over 4.5 metres high without a police escort carries a presumptive minimum of one year in jail for a first offence, even if nothing is hit. Careless driving that kills someone has no minimum for a sober first offender, who can be sentenced to a fine alone of up to $10,000.",
+  "provisions": [
+   {
+    "act": "road-traffic-act",
+    "file": "section-079",
+    "label": "Road Traffic Act 1961, s 79(1)",
+    "quote": "Any person who drives or causes to be driven on any road a heavy motor vehicle the overall height of which exceeds 4.5 metres without being escorted by a police officer"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-079",
+    "label": "Road Traffic Act 1961, s 79(2)(a)",
+    "quote": "imprisonment for a presumptive minimum term of not less than one year and not more than 3 years"
+   },
+   {
+    "act": "2025/002-road-traffic-miscellaneous-amendments-act",
+    "file": "section-005",
+    "label": "Road Traffic Act 1961, s 65(6)(a), as replaced in 2025",
+    "quote": "be liable to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Both drivers are first offenders and sober",
+   "The vehicle is a 'heavy motor vehicle' under s 79(6) and no exemption applies",
+   "No exceptional circumstances let the court go below the presumptive minimum",
+   "The comparison is of the lowest sentence open to the court, not of typical sentences"
+  ],
+  "example": "Driver A: lorry and load 4.51 m, no escort, nothing hit. Section 79(2)(a): at least 12 months' jail, up to 3 years, plus up to $2,000. At exactly 4.50 m: no offence under s 79. Driver B: careless driving, one death. Section 65(6)(a): up to $10,000 or up to 3 years or both, so $0 of jail time is legally open. Minimum jail: A 12 months, B 0. The maximum jail term is 3 years for both.",
+  "innocent": "Over-height lorries can bring down bridges, so Parliament wanted a strong deterrent. A presumptive minimum can be lowered in exceptional circumstances, and courts do jail careless drivers who kill.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. Section 79: penalties in s 79(2) unchanged; Act 5 of 2026 s 73 and Act 18 of 2026 s 20 only touch disqualification in s 79(4) and (5). Section 65 was replaced by Act 2 of 2025 s 5, keeping the same first-offender maximum for death; Act 18 of 2026 s 8 changes only s 65(7) and wording.",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B28-02",
+  "title": "Illegal exhaust: up to two years' jail. Taking someone's car: three months",
+  "kind": "penalty",
+  "summary": "From a 2026 amendment, altering or using any vehicle that breaks the construction rules carries up to $20,000 or 2 years' jail or both. Driving off in someone else's car without consent carries up to $1,000 or 3 months. The fine is 20 times higher and the jail term 8 times longer for modifying your own car.",
+  "provisions": [
+   {
+    "act": "2026/005-land-transport-and-related-matters-act",
+    "file": "section-052",
+    "label": "Road Traffic Act 1961, s 5(7)(a), as replaced in 2026",
+    "quote": "to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-005",
+    "label": "Road Traffic Act 1961, s 5(5)",
+    "quote": "A person who alters (whether in the course of repair or otherwise) a vehicle or trailer so as to render its condition such that the use of the vehicle or trailer in that condition would be unlawful"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-096",
+    "label": "Road Traffic Act 1961, s 96(1)",
+    "quote": "to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months"
+   }
+  ],
+  "assumptions": [
+   "Both are individuals and first offenders",
+   "The exhaust in the example breaks the construction, weight and equipment rules made under the Act",
+   "The taker is charged under s 96, not with theft under the Penal Code",
+   "Section 52 of Act 5 of 2026 is in force (it starts on a date notified in the Gazette)"
+  ],
+  "example": "A fits a non-compliant exhaust to his own car: maximum $20,000 and 24 months. B drives away C's car without consent for a joyride: maximum $1,000 or 3 months. Ratio: 20 times the fine, 8 times the jail.",
+  "innocent": "Section 96 is for borrowing without permission; a real thief faces the Penal Code. Modified vehicles endanger everyone on the road, and workshops do it for profit.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. Section 5(7) changed by Act 5 of 2026 s 52, which raised it from $5,000 or 3 months to $20,000 or 2 years. No amendment to s 96 found.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B28-03",
+  "title": "Proving you meant to dodge road tax can shrink the maximum fine",
+  "kind": "penalty",
+  "summary": "Using or keeping a vehicle on the road without a licence risks a fine of up to $2,000. If the court finds you intended to evade the tax, the fine is instead fixed at exactly 3 times the tax payable. Whenever that tax is under $666.67, the proven evader's fine is below the $2,000 an innocent forgetter can face.",
+  "provisions": [
+   {
+    "act": "road-traffic-act",
+    "file": "section-015",
+    "label": "Road Traffic Act 1961, s 15(a)",
+    "quote": "shall be liable on conviction to a fine not exceeding $2,000"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-015",
+    "label": "Road Traffic Act 1961, s 15(b)",
+    "quote": "had the intention to evade payment of any tax chargeable under this Act, shall be punished on conviction with a fine of an amount equal to 3 times the tax payable"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-017",
+    "label": "Road Traffic Act 1961, s 17(2)(c)",
+    "quote": "for any period by reference to which there was calculated an amount ordered to be paid by the person as a fine pursuant to section 15(b)"
+   }
+  ],
+  "assumptions": [
+   "The tax payable for the s 15(b) period is below $666.67",
+   "The two limbs are alternatives, as the word 'or' says",
+   "The prosecution proceeds under s 15 only, not under s 29(1) or s 11(9)",
+   "The tax figure in the example is illustrative, not a prescribed rate"
+  ],
+  "example": "Tax payable for the period: $100. Intent proved: fine = 3 x $100 = $300, and s 17(2)(c) removes the ordinary liability for that tax. No intent proved: fine anywhere up to $2,000. Break-even: 3 x tax = $2,000, so tax = $666.67. At tax of $1,000 the evader pays $3,000 and the order is normal again.",
+  "innocent": "$2,000 is only a ceiling and a forgetful owner would usually get much less. The prosecution can choose not to prove intent, or charge s 29(1), whose maximum is also $2,000.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. No amendment to s 15 found. Act 26 of 2026 ss 65 to 73 change nearby sections (16, 22, 23, 25 to 27, 29, 30) but not s 15, and s 29(1) keeps its $2,000 maximum.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B28-04",
+  "title": "The phone-in-hand offence stops when the car stops",
+  "kind": "gap",
+  "summary": "The phone offence applies only while the vehicle is in motion. Holding a phone at 1 km/h is punishable by up to $1,000 or 6 months; writing a long message at a red light is outside this section. The 2026 rewrite made merely holding the phone enough, but kept the words about motion.",
+  "provisions": [
+   {
+    "act": "road-traffic-act",
+    "file": "section-065b",
+    "label": "Road Traffic Act 1961, s 65B(1)",
+    "quote": "while the vehicle is in motion on a road or in a public place is guilty of an offence"
+   },
+   {
+    "act": "2026/018-road-traffic-miscellaneous-amendments-act",
+    "file": "section-010",
+    "label": "Road Traffic (Miscellaneous Amendments) Act 2026, s 10(b)",
+    "quote": "delete “and operates any of its communicative or other functions,”"
+   }
+  ],
+  "assumptions": [
+   "The vehicle is fully stationary for the whole time the phone is held",
+   "Only s 65B is considered; careless driving and the subsidiary Road Traffic Rules were not checked"
+  ],
+  "example": "Driver A creeps forward at 1 km/h holding a phone that is switched off: under the 2026 text, an offence, up to $1,000 or 6 months or both. Driver B stands at a red light for 90 seconds and types a message, putting the phone down before moving: no offence under s 65B. One metre of rolling separates them.",
+  "innocent": "This is deliberate: a stationary car is much less dangerous, and the clear line helps drivers. A driver who misses the green light or causes danger may be caught by other offences.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. Section 65B changed by Act 18 of 2026 s 10: 'Use of' became 'Holding', and operating the phone is no longer needed. The words 'while the vehicle is in motion' were not changed.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B28-05",
+  "title": "Lorry hits a bus shelter: two years. Carelessly injures a person: one",
+  "kind": "penalty",
+  "summary": "A lorry or bus driver who causes the vehicle to collide with a building or structure, including a bus shelter or pillar, faces up to $5,000 or 2 years. Careless driving that hurts a person has half of both: up to $2,500 or 12 months. The structure offence does not mention carelessness or any minimum damage.",
+  "provisions": [
+   {
+    "act": "road-traffic-act",
+    "file": "section-065a",
+    "label": "Road Traffic Act 1961, s 65A(1)",
+    "quote": "causes the heavy motor vehicle or public service vehicle to collide with any building or structure shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-065a",
+    "label": "Road Traffic Act 1961, s 65A(2)",
+    "quote": "“structure” includes any bus shelter, gantry post, overhead bridge and pillar"
+   },
+   {
+    "act": "2025/002-road-traffic-miscellaneous-amendments-act",
+    "file": "section-005",
+    "label": "Road Traffic Act 1961, s 65(8)(a), as replaced in 2025",
+    "quote": "be liable to a fine not exceeding $2,500 or to imprisonment for a term not exceeding 12 months or to both"
+   }
+  ],
+  "assumptions": [
+   "First offences by a sober driver",
+   "The person suffers hurt but not grievous hurt",
+   "The driver of the heavy vehicle is charged under s 65A in the first case and s 65 in the second"
+  ],
+  "example": "The same lorry, two outcomes. It taps a bus shelter pillar: maximum $5,000 and 24 months. It carelessly knocks down a pedestrian, who is bruised: maximum $2,500 and 12 months. For repeat offenders: s 65A allows 5 years, more than the 4 years for careless driving causing grievous hurt.",
+  "innocent": "Section 65A is aimed at tall vehicles striking bridges, where a collapse could kill many. Courts can set a small fine for a scratched pillar.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. No amendment to s 65A found. Section 65 was replaced by Act 2 of 2025 s 5; the $2,500 and 12 months for hurt stayed, and Act 18 of 2026 s 8 does not change them.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B28-06",
+  "title": "Breaking a small water main: three months. Breaking a Board fence: three years",
+  "kind": "contradiction",
+  "summary": "Damaging a water main under 300 mm wide has a maximum of 3 months' jail. Damaging any other property of the Public Utilities Board has a maximum of 3 years, and so does digging with a machine without first checking the Board's plans, even if nothing is hit. A small main is also Board property, so both damage sections cover the same act.",
+  "provisions": [
+   {
+    "act": "public-utilities-act",
+    "file": "section-047a",
+    "label": "Public Utilities Act 2001, s 47A(1)(a)",
+    "quote": "to a fine not exceeding $40,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-047a",
+    "label": "Public Utilities Act 2001, s 47A(1)(b)",
+    "quote": "if the water main or connecting pipe is 300 mm or more in diameter, to a fine not exceeding $200,000 or to imprisonment for a term not exceeding 3 years"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-047",
+    "label": "Public Utilities Act 2001, s 47(1)",
+    "quote": "removes, destroys or damages any property belonging to or under the management or control of the Board"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-047",
+    "label": "Public Utilities Act 2001, s 47(1)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-057",
+    "label": "Public Utilities Act 2001, s 57(1)",
+    "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The fence and the main both belong to the Board",
+   "The defence of reasonable precautions is not made out",
+   "Comparison is of maximum sentences under each section"
+  ],
+  "example": "Fence: s 47, up to $10,000 and 36 months. 299 mm main: s 47A(1)(a), up to $40,000 and 3 months. 300 mm main: s 47A(1)(b), up to $200,000 and 36 months. Digging with a machine without checking plans and hitting nothing: s 57, up to $50,000 and 36 months. So jail exposure under s 47A jumps 12 times for 1 mm, and the smaller main is the only one of the four with a 3-month cap.",
+  "innocent": "The fine for a small main is four times the s 47 fine, and contractors are usually companies, for which only the fine matters. Prosecutors can also use s 47 or s 57 for the same incident.",
+  "amended": "Searched 2022 to 2026 Acts for 'Public Utilities Act 2001'. Act 27 of 2023 ss 13 and 14 add cost rules to ss 47 and 47A but leave the penalties. Act 38 of 2024 s 43(g) rewrites the checks required by s 57(1)(a) and (b), not the penalty. Act 8 of 2026: no change to these penalties found.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B28-07",
+  "title": "The State takes your van; the law sends the receipt to the State",
+  "kind": "reference",
+  "summary": "After property is requisitioned, a receipt offering compensation must go 'to the person by whom it was requisitioned'. Read literally, that is the authority that took it, not the owner. The Act then makes whoever gets the receipt the 'claimant', with 4 weeks to ask for more.",
+  "provisions": [
+   {
+    "act": "requisition-of-resources-act",
+    "file": "section-028",
+    "label": "Requisition of Resources Act 1985, s 28(1)",
+    "quote": "there must be given or sent to the person by whom it was requisitioned or acquired"
+   },
+   {
+    "act": "requisition-of-resources-act",
+    "file": "section-028",
+    "label": "Requisition of Resources Act 1985, s 28(3)",
+    "quote": "A person to whom a receipt or notice under this section has been given or sent (called in this Act the claimant) is deemed to have accepted the offer contained therein unless, within 4 weeks"
+   },
+   {
+    "act": "requisition-of-resources-act",
+    "file": "section-012",
+    "label": "Requisition of Resources Act 1985, s 12(1)",
+    "quote": "a competent authority may, if it appears to the competent authority to be necessary or expedient"
+   },
+   {
+    "act": "requisition-of-resources-act",
+    "file": "section-021",
+    "label": "Requisition of Resources Act 1985, s 21(4)",
+    "quote": "must be paid to the person who, at the time when the compensation accrues due, is the owner of the vehicle, vessel or aircraft"
+   }
+  ],
+  "assumptions": [
+   "'By whom' is read in its ordinary grammatical sense: the person who did the requisitioning",
+   "The property was requisitioned by a competent authority under s 12"
+  ],
+  "example": "An authority requisitions Mr Tan's van. Who requisitioned it? The authority. Section 28(1) literally sends the receipt to the authority, and s 28(3) makes the recipient the claimant. Mr Tan, the owner who must be paid under s 21(4), is not named in s 28. Changing 'by whom' to 'from whom' fixes it. Section 28(2) repeats the same words for the damage notice.",
+  "innocent": "A court would read this as a drafting slip and send the receipt to the owner, because the rest of the Act pays the owner. No one is likely to lose money.",
+  "amended": "Searched 2022 to 2026 Acts for 'Requisition of Resources Act'. Act 10 of 2024 ss 14 and 15, Act 13 of 2024, Act 30 of 2024 s 118 and Act 5 of 2025 s 4(49) amend other provisions; no amendment to s 28 found.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B28-08",
+  "title": "Once interest tops $5 billion, even a cheaper refinancing loan is banned",
+  "kind": "order",
+  "summary": "The Minister may not raise a loan under this Act if last year's interest on its securities was more than $5 billion. Refinancing is excused from the $90 billion borrowing cap, but not from the interest cap. So a new loan that would lower the interest bill is blocked exactly when the bill is too high.",
+  "provisions": [
+   {
+    "act": "significant-infrastructure-government-loan-act",
+    "file": "section-005",
+    "label": "Significant Infrastructure Government Loan Act 2021, s 5(1)",
+    "quote": "the Minister must not raise a loan under this Act if either condition in paragraph (a) or (b) is satisfied"
+   },
+   {
+    "act": "significant-infrastructure-government-loan-act",
+    "file": "section-005",
+    "label": "Significant Infrastructure Government Loan Act 2021, s 5(1)(b)",
+    "quote": "is more than the interest threshold amount of $5,000,000,000"
+   },
+   {
+    "act": "significant-infrastructure-government-loan-act",
+    "file": "section-005",
+    "label": "Significant Infrastructure Government Loan Act 2021, s 5(2)",
+    "quote": "Subsection (1)(a) does not apply to any of the following"
+   },
+   {
+    "act": "significant-infrastructure-government-loan-act",
+    "file": "section-005",
+    "label": "Significant Infrastructure Government Loan Act 2021, s 5(4)",
+    "quote": "the financial year immediately before the financial year in which the proposed loan to be raised under this Act is raised"
+   }
+  ],
+  "assumptions": [
+   "The refinancing would be a loan raised under this Act, not under another borrowing law",
+   "Effective interest is yield times face value, as s 5(3) says",
+   "The figures are invented; Singapore is not said to be near the limit"
+  ],
+  "example": "Outstanding: $80 billion at 6.5%, so effective interest last year = $5.2 billion, above $5 billion. This year $10 billion falls due. Replacing it with a $9.9 billion loan at 2% would cut annual interest from $650 million to $198 million on that slice. Section 5(2) lifts the $90 billion test for this loan, but s 5(1)(b) still says 'must not'. Had last year's interest been exactly $5 billion, the loan would be allowed.",
+  "innocent": "It may be a deliberate hard brake: at that point the State should repay from other funds. Other laws may allow borrowing, and Parliament can amend the limit.",
+  "amended": "Searched 2022 to 2026 Acts for 'Significant Infrastructure Government Loan Act'. Only Act 8 of 2026 s 25 was found; it changes one example of infrastructure in s 2. Section 5 unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B28-09",
+  "title": "An unaware controller's 14 days to confess start before he knows",
+  "kind": "gap",
+  "summary": "Someone who unknowingly becomes a 12% controller of a designated water company has a defence if he reports within 14 days after becoming aware. Someone who unknowingly becomes an indirect controller must report within 14 days after the breach itself. If he finds out on day 15, his ignorance defence has already expired.",
+  "provisions": [
+   {
+    "act": "public-utilities-act",
+    "file": "section-044f",
+    "label": "Public Utilities Act 2001, s 44F(11)(b)",
+    "quote": "the accused notified the Board of the contravention within a period of 14 days after becoming aware of the contravention"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-044f",
+    "label": "Public Utilities Act 2001, s 44F(13)(b)",
+    "quote": "the accused notified the Board of the contravention within a period of 14 days after the contravention"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-044f",
+    "label": "Public Utilities Act 2001, s 44F(14)",
+    "quote": "it is not a defence in any proceedings for an offence in relation to a contravention of subsection (1) or (3) to prove that the accused did not intend to or did not knowingly contravene"
+   },
+   {
+    "act": "public-utilities-act",
+    "file": "section-044j",
+    "label": "Public Utilities Act 2001, s 44J(a)",
+    "quote": "to a fine not exceeding $500,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Both people were truly unaware when the breach happened",
+   "The Board gave no direction under s 44G, or it was obeyed",
+   "Neither had prior approval from the Board"
+  ],
+  "example": "Breach on 1 March, discovered on 16 March (day 15), reported the same day. 12% controller: 0 days after becoming aware, so the defence is open. Indirect controller: 15 days after the breach, one day late, so the defence is closed, with exposure up to $500,000 or 3 years.",
+  "innocent": "An indirect controller is someone whose directions the company follows, so he can hardly be unaware. The Maritime and Port Authority of Singapore Act s 86F uses the same two wordings, so it may be a deliberate policy.",
+  "amended": "Searched 2022 to 2026 Acts for 'Public Utilities Act 2001' and '44F'. No amendment to s 44F or s 44J of this Act found.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B28-10",
+  "title": "Weapon in an emergency zone: the more sinister version carries less jail",
+  "kind": "penalty",
+  "summary": "Carrying an offensive weapon in a target area 'other than for a lawful purpose' carries up to 5 years. Carrying one in circumstances suggesting it is meant to be used against public order carries up to 3 years. The version that sounds more dangerous has the lower maximum.",
+  "provisions": [
+   {
+    "act": "public-order-and-safety-special-powers-act",
+    "file": "section-041",
+    "label": "Public Order and Safety (Special Powers) Act 2018, s 41(1)(a)",
+    "quote": "is carrying or has in the person’s possession or under the person’s control any offensive weapon, other than for a lawful purpose"
+   },
+   {
+    "act": "public-order-and-safety-special-powers-act",
+    "file": "section-041",
+    "label": "Public Order and Safety (Special Powers) Act 2018, s 41(2)",
+    "quote": "imprisonment for a term not exceeding 5 years and shall also be liable to caning"
+   },
+   {
+    "act": "public-order-and-safety-special-powers-act",
+    "file": "section-041",
+    "label": "Public Order and Safety (Special Powers) Act 2018, s 41(3)(b)",
+    "quote": "in circumstances which raise a reasonable presumption that the offensive weapon is intended to be used for a purpose prejudicial to controlling public disorder"
+   },
+   {
+    "act": "public-order-and-safety-special-powers-act",
+    "file": "section-041",
+    "label": "Public Order and Safety (Special Powers) Act 2018, s 41(4)",
+    "quote": "imprisonment for a term not exceeding 3 years and shall also be liable to caning"
+   }
+  ],
+  "assumptions": [
+   "A special authorisation is in force and both people are inside its target area",
+   "Each person is charged under only one of the two subsections"
+  ],
+  "example": "A holds a sword in the target area and cannot give a lawful purpose: s 41(1), up to 5 years and caning. B holds the same sword hidden among a crowd, in circumstances pointing to use against public order: s 41(3), up to 3 years and caning. B could also be charged under s 41(1).",
+  "innocent": "The best reason is proof. Under s 41(3) the law presumes the bad purpose and the accused must disprove it, so a lower maximum is fair. Under s 41(1) the prosecution may have to prove the lack of a lawful purpose.",
+  "amended": "Searched 2022 to 2026 Acts for 'Public Order and Safety (Special Powers) Act'. Only Act 24 of 2023 mentions it, in a list of offences. Section 41 unchanged.",
+  "wow": 3,
+  "confidence": 3
+ },
+ {
+  "id": "B28-11",
+  "title": "Jumping off a moving train: $20. Making your ticket unreadable: $100",
+  "kind": "oddity",
+  "summary": "Under the Railways Act 1905, getting on or off a moving carriage costs at most $20, while defacing your ticket costs up to $100. The same Act caps liability for a lost horse at $350 but for a lost motor car at $200, unless a higher value is declared.",
+  "provisions": [
+   {
+    "act": "railways-act",
+    "file": "section-065",
+    "label": "Railways Act 1905, s 65",
+    "quote": "while that carriage is in motion"
+   },
+   {
+    "act": "railways-act",
+    "file": "section-065",
+    "label": "Railways Act 1905, s 65",
+    "quote": "a fine not exceeding $20 for each offence"
+   },
+   {
+    "act": "railways-act",
+    "file": "section-079",
+    "label": "Railways Act 1905, s 79",
+    "quote": "Any person who wilfully alters or defaces his pass or ticket so as to render the date, number, or any material portion thereof illegible"
+   },
+   {
+    "act": "railways-act",
+    "file": "section-037",
+    "label": "Railways Act 1905, s 37(1)",
+    "quote": "in the case of horses, $350 a head"
+   },
+   {
+    "act": "railways-act",
+    "file": "section-038",
+    "label": "Railways Act 1905, s 38(2)(a)",
+    "quote": "in the case of a traction engine or motor car of a kind not herein otherwise specifically referred to — $200"
+   }
+  ],
+  "assumptions": [
+   "The railway is one the 1905 Act covers; s 1 excludes the MRT-type rapid transit systems and cross-border railways under their own Acts",
+   "No higher value was declared for the horse or the car"
+  ],
+  "example": "Leap from a moving train: maximum $20. Make the date on your ticket unreadable: maximum $100, five times more. Railway loses one horse: up to $350. Railway loses one car: up to $200, so the horse is worth $150 more.",
+  "innocent": "These are old amounts nobody updated, and the Act covers little today because modern lines have their own Acts. Ticket fraud also cost the railway money, while a jumper mostly risks himself.",
+  "amended": "Searched 2022 to 2026 Acts for 'Railways Act 1905'. Act 21 of 2025 ss 69 and 70 removed caning from ss 86 and 87, so Parliament touched the Act recently, but ss 37, 38, 65 and 79 are unchanged.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B28-12",
+  "title": "Taxi owners get two deadlines and two penalties for the same question",
+  "kind": "contradiction",
+  "summary": "When a taxi driver is suspected of a traffic offence, one section gives the owner 14 days to name the driver, with up to $1,000 or 3 months for silence. Another section gives 7 days, with a maximum fine of $100. The faster deadline has the much smaller penalty.",
+  "provisions": [
+   {
+    "act": "road-traffic-act",
+    "file": "section-107",
+    "label": "Road Traffic Act 1961, s 107(3)",
+    "quote": "within 7 days of the date on which the information was required of that person under subsection (2)"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-107",
+    "label": "Road Traffic Act 1961, s 107(3)",
+    "quote": "shall be liable on conviction to a fine not exceeding $100"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-081",
+    "label": "Road Traffic Act 1961, s 81(1)",
+    "quote": "within 14 days after being so required, such information as to"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-081",
+    "label": "Road Traffic Act 1961, s 81(7)(a)",
+    "quote": "to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 3 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The vehicle is a public service vehicle and also a motor vehicle, such as a taxi",
+   "The officer may ask under either section",
+   "The owner knows, or could find out, who was driving"
+  ],
+  "example": "A police officer asks a taxi owner on 1 June who was driving. Under s 107 the answer is due by 8 June; silence costs at most $100. Under s 81 it is due by 15 June; silence costs up to $1,000 or 3 months. An owner who answers on 10 June breaks s 107 but obeys s 81. A private car owner faces only s 81.",
+  "innocent": "Section 107 is an older rule for public service vehicles that also lets the Registrar ask. Police can simply use s 81, so the overlap does little harm.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. Section 81 was amended by Act 5 of 2026 s 74 and Act 26 of 2026 s 79, and is replaced by Act 18 of 2026 s 21 (new ss 81 to 81C), keeping 14 days and $1,000 or 3 months. No amendment to s 107 found.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B28-13",
+  "title": "The fine for hiding a car defect stops growing at 25 cars",
+  "kind": "cliff",
+  "summary": "A car maker or dealer who fails to give notice of a dangerous defect can be fined up to $2,000 per vehicle, but never more than $50,000. The cap is reached at 25 vehicles. Hiding the defect in 10,000 cars has the same maximum, which works out at $5 a car.",
+  "provisions": [
+   {
+    "act": "road-traffic-act",
+    "file": "section-023a",
+    "label": "Road Traffic Act 1961, s 23A(5)(c)",
+    "quote": "to a fine not exceeding $2,000 for each vehicle in respect of which the offence is committed, subject to a maximum fine of $50,000"
+   },
+   {
+    "act": "road-traffic-act",
+    "file": "section-023a",
+    "label": "Road Traffic Act 1961, s 23A(9)",
+    "quote": "a feature of the design or construction of the vehicle that is liable to cause significant risk of personal injury or death"
+   }
+  ],
+  "assumptions": [
+   "All vehicles are covered by one conviction",
+   "The extra daily fine of up to $500 after conviction is left out",
+   "Only the criminal fine in s 23A is counted, not civil claims"
+  ],
+  "example": "25 cars: 25 x $2,000 = $50,000. 26 cars: $52,000 is capped to $50,000. 10,000 cars: $20 million is capped to $50,000, or $5 per car. After the 25th car, each extra silent car adds $0 to the maximum fine.",
+  "innocent": "Caps on per-item fines are common. A daily fine continues after conviction, and lawsuits and lost reputation cost a car maker far more.",
+  "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. No amendment to s 23A found in Act 2 of 2025 or Acts 5, 18 and 26 of 2026.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B28-14",
+  "title": "Parts of Malaysia's Constitution are still law in Singapore",
+  "kind": "oddity",
+  "summary": "The 1965 independence law did not drop the Constitution of Malaysia. It says that its provisions, apart from a list of removed ones, 'shall continue in force in Singapore'. Powers of Malaysia's king under them are used by Singapore's President.",
+  "provisions": [
+   {
+    "act": "republic-of-singapore-independence-act",
+    "file": "section-006",
+    "label": "Republic of Singapore Independence Act 1965, s 6(1)",
+    "quote": "The provisions of the Constitution of Malaysia, other than those set out in subsection (3), shall continue in force in Singapore"
+   },
+   {
+    "act": "republic-of-singapore-independence-act",
+    "file": "section-006",
+    "label": "Republic of Singapore Independence Act 1965, s 6(4)(a)",
+    "quote": "the powers of the Yang di-Pertuan Agong shall be exercised by the President"
+   }
+  ],
+  "assumptions": [
+   "Section 6 is read as it stands in the current text",
+   "No claim is made about which Malaysian provisions still matter in practice"
+  ],
+  "example": "Section 6(1): start with the whole Constitution of Malaysia. Section 6(3): remove listed parts, for example Article 13 and Articles 14 to 18. What is left continues, adjusted for independence. Section 6(4) then swaps the office-holders: king to President, Malaysian Prime Minister to Singapore's Prime Minister.",
+  "innocent": "This was a sensible bridge when independence came overnight in August 1965. Singapore's own Constitution now contains the rules that matter, so this is history more than a problem.",
+  "amended": "Searched 2022 to 2026 Acts for 'Republic of Singapore Independence Act': no mention. Section 6 unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B28-15",
+  "title": "Running an illegal quarry: no jail. Moving its survey mark: a year",
+  "kind": "penalty",
+  "summary": "Using land as a sand or granite quarry without a licence is punished only by a fine, up to $5,000. Removing a mark that shows a level or direction for authorised works carries up to $1,000 or one year in jail.",
+  "provisions": [
+   {
+    "act": "sand-and-granite-quarries-act",
+    "file": "section-004",
+    "label": "Sand and Granite Quarries Act 1970, s 4(2)",
+    "quote": "shall be liable on conviction to a fine not exceeding $5,000 and, in the case of a continuing offence, to a fine not exceeding $100 for every day"
+   },
+   {
+    "act": "sand-and-granite-quarries-act",
+    "file": "section-016",
+    "label": "Sand and Granite Quarries Act 1970, s 16",
+    "quote": "removes any mark set up for the purpose of indicating any level or direction necessary to the execution of works authorised by this Act"
+   },
+   {
+    "act": "sand-and-granite-quarries-act",
+    "file": "section-016",
+    "label": "Sand and Granite Quarries Act 1970, s 16",
+    "quote": "to a fine not exceeding $1,000 or to imprisonment for a term not exceeding one year"
+   }
+  ],
+  "assumptions": [
+   "Only this Act is considered, not planning, land or theft laws",
+   "The mark was set up for works authorised by the Act"
+  ],
+  "example": "A digs an unlicensed quarry: maximum $5,000 plus $100 a day after conviction, 0 days' jail under this Act. B pulls out a marker peg at a lawful site: maximum $1,000 or 12 months' jail.",
+  "innocent": "The jail term is mainly for people who obstruct or attack officers, and removing marks shares the same sentence. Illegal quarrying would also break planning and land laws.",
+  "amended": "Searched 2022 to 2026 Acts for 'Sand and Granite'. Only Act 5 of 2025 s 4(51) was found, about Gazette notices and s 3. Sections 4 and 16 unchanged.",
+  "wow": 2,
+  "confidence": 4
+ }
+]

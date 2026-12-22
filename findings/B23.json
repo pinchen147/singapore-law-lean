@@ -1,0 +1,529 @@
+[
+ {
+  "id": "B23-01",
+  "title": "A meeting's quorum is half of whoever turned up, so it never fails",
+  "kind": "oddity",
+  "summary": "The Gurdwara Board cannot do business without a quorum. The quorum is 50% of the members present, not 50% of all members. Half of the people in the room are always in the room, so the test is always passed, even by one person.",
+  "provisions": [
+   {
+    "act": "central-sikh-gurdwara-board-act",
+    "file": "section-007",
+    "label": "Central Sikh Gurdwara Board Act 1981, s 7(1)",
+    "quote": "At any such meeting 50% of the members present shall form a quorum. No business shall be transacted unless a quorum is present."
+   },
+   {
+    "act": "central-sikh-gurdwara-board-act",
+    "file": "section-008",
+    "label": "Central Sikh Gurdwara Board Act 1981, s 8(2)",
+    "quote": "Resolutions of the Board shall be in accordance with the votes of the majority of the members present."
+   }
+  ],
+  "assumptions": [
+   "At least one member attends.",
+   "“Members present” means those attending that meeting, as in s 8(2).",
+   "No other rule on proceedings sets a separate minimum."
+  ],
+  "example": "If p members are present, the quorum needed is p/2. Ten present: need 5, have 10. Two present: need 1, have 2. One present: need 0.5, have 1. So p is at least p/2 every time and the bar on business never applies. If the rule had said half of a Board of n members, one person out of ten would fail (1 is less than 5).",
+  "innocent": "Almost certainly a slip for “50% of the members”, and a court could read it that way. The Board may also make rules on its proceedings, and one person may not count as a “meeting” at common law. General meetings can override the Board under s 7(2).",
+  "amended": "unchanged: no 2022–2026 Act in the folder mentions the Central Sikh Gurdwara Board Act",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B23-02",
+  "title": "Airport sells your unclaimed car and keeps everything left over",
+  "kind": "oddity",
+  "summary": "A vehicle moved to an airport holding area can be sold once it is unclaimed. After sale costs, storage and parking fees, the whole balance goes to the airport operator, not the owner. When the building regulator sells seized property, the owner can demand the proceeds for 2 years.",
+  "provisions": [
+   {
+    "act": "civil-aviation-authority-of-singapore-act",
+    "file": "section-069a",
+    "label": "Civil Aviation Authority of Singapore Act 2009, s 69A(6)(d)",
+    "quote": "lastly, by payment of the balance to the airport licensee or exempt airport operator, as the case may be"
+   },
+   {
+    "act": "civil-aviation-authority-of-singapore-act",
+    "file": "section-069a",
+    "label": "Civil Aviation Authority of Singapore Act 2009, s 69A(2)(b)(ii)",
+    "quote": "has not exercised the person’s right to recover the aircraft, vehicle, article or thing by a claim"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-041",
+    "label": "Building Control Act 1989, s 41(2) (contrast)",
+    "quote": "must pay on demand the proceeds of the sale to the owner to whom the property or materials belonged after deducting the amount of any expenses"
+   }
+  ],
+  "assumptions": [
+   "The car was moved under the airport by-laws made under s 68.",
+   "The prescribed period passed with no claim and the Gazette notice was given.",
+   "No claim outside this Act changes the result."
+  ],
+  "example": "Car sold for $50,000. Sale costs $1,000, storage $1,500, parking $500: total $3,000. Balance = $50,000 - $3,000 = $47,000, and s 69A(6)(d) pays it to the airport. The owner gets $0. Under the Building Control Act pattern the owner could demand $47,000. The order for aircraft in s 69A(5) ends the same way.",
+  "innocent": "The owner had the prescribed period to claim plus at least one month of Gazette notice. Giving the surplus to the airport may be a deliberate price for dumping. The airport also bears the loss when the vehicle is worth less than the costs.",
+  "amended": "Read the section list of the CAAS (Amendment) Act 2025 (Act 16 of 2025, mainly fuel levy; amends ss 2, 7, 86, 87, 87A, 102), Transport Sector (Critical Firms) Act 2024 (Act 20 of 2024; deletes s 46 and replaces the control Part) and Act 31 of 2022 (ss 63, 73). None amends s 69A: unchanged",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B23-03",
+  "title": "Hire a licensed builder and you become an unlicensed one yourself",
+  "kind": "contradiction",
+  "summary": "The Act says causing works to be carried out counts as carrying them out. It then says anyone carrying out works on a building for himself is deemed to carry on a builder’s business. That business needs a builder’s licence, with up to $20,000 or 12 months’ jail for having none. Yet s 8 orders every owner to appoint a builder.",
+  "provisions": [
+   {
+    "act": "building-control-act",
+    "file": "section-029a",
+    "label": "Building Control Act 1989, s 29A(2)(c)",
+    "quote": "a person carries out general building works or specialist building works whether that person carries it out personally, or directly or indirectly causes it to be carried out"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-029a",
+    "label": "Building Control Act 1989, s 29A(2)(d)",
+    "quote": "a person is deemed to carry on the business of a general builder or specialist builder if the person carries out general building works or specialist building works (as the case may be) on or in respect of a building for himself, herself or itself"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-029b",
+    "label": "Building Control Act 1989, s 29B(2)(a)",
+    "quote": "carry on the business of a general builder in Singapore unless the person is in possession of a general builder’s licence"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-008",
+    "label": "Building Control Act 1989, s 8(1)(c)",
+    "quote": "a builder to carry out those building works"
+   }
+  ],
+  "assumptions": [
+   "The works are building works to which Part 2 applies: not temporary, insignificant or exempt.",
+   "The owner holds no builder’s licence and no exemption under s 30.",
+   "The deeming words are applied one after the other, as written."
+  ],
+  "example": "Mr Tan hires a licensed builder to add a storey to his own house. Step 1, s 8(1)(c): he must appoint a builder. Step 2, s 29A(2)(c): he causes the works, so he carries them out. Step 3, s 29A(2)(d): they are on a building for himself, so he is deemed in the business. Step 4, s 29B(2)(a): he has no licence, so the offence is made out. If the builder extends a client’s house, the builder’s licence covers the builder; nothing in this Part covers Mr Tan.",
+  "innocent": "The deeming rule is aimed at developers who build with their own workers, and a court would read it so that hiring a licensed builder is fine, because s 8 requires it. Section 29B is “subject to the provisions of this Act”, which lets s 8 prevail. The Minister can also exempt people under s 30.",
+  "amended": "Searched every 2022–2026 Act naming the Building Control Act: Acts 23, 27 and 31 of 2023, 28 of 2024, 5 of 2025, 15 and 19 of 2026. Act 23 of 2023 amends ss 2, 5A, 9, 11, 20, 22, 43A and 49 and adds ss 5AA, 5AB and 42AA. Act 15 of 2026 s 20 makes wording updates only. None touches s 29A(2) or s 29B: unchanged",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B23-04",
+  "title": "One extra tonne of carbon turns a $0 tax bill into $1,125,000",
+  "kind": "cliff",
+  "summary": "Carbon tax is charged on all of a facility’s reckonable emissions, but only if they reach 25,000 tonnes in the year. There is no tax-free slice. At the 2026 rate of $45 a tonne, 24,999 tonnes costs nothing and 25,000 tonnes costs $1,125,000.",
+  "provisions": [
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-016",
+    "label": "Carbon Pricing Act 2018, s 16(1)",
+    "quote": "is charged on the total amount of reckonable GHG emissions of a taxable facility"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-016",
+    "label": "Carbon Pricing Act 2018, s 16(2)",
+    "quote": "does not apply if the total amount of the reckonable GHG emissions in that reporting period does not attain the second emissions threshold"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "schedule-02",
+    "label": "Carbon Pricing Act 2018, Second Schedule, Part 1",
+    "quote": "The second emissions threshold is 25,000 tCO2e"
+   },
+   {
+    "act": "2022/037-carbon-pricing-amendment-act",
+    "file": "section-041",
+    "label": "Carbon Pricing (Amendment) Act 2022, s 41",
+    "quote": "for carbon tax for GHG emissions in 2026 or any later emissions year — $45/tCO2e"
+   }
+  ],
+  "assumptions": [
+   "The facility is registered as a taxable facility.",
+   "All emissions counted are reckonable.",
+   "The Minister has awarded the facility no allowance under s 20E."
+  ],
+  "example": "2026 emissions of 24,999 tonnes: below 25,000, so s 16(2) switches the tax off: $0. Emissions of 25,000 tonnes: tax = 25,000 x $45 = $1,125,000. The last tonne costs $1,125,000 instead of $45. The same step was 25,000 x $5 = $125,000 up to 2023 and 25,000 x $25 = $625,000 in 2024 and 2025.",
+  "innocent": "The threshold keeps small emitters out of a costly system and is a deliberate policy choice. Since 2024 the Minister may award allowances to eligible facilities (new ss 20C to 20E), which can soften the bill.",
+  "amended": "changed by Act 37 of 2022: s 9 rewords s 16(1) and (2) from “reporting period” to “emissions year”, and s 41 raises the rate to $25 (2024–2025) and $45 (2026 on). Section 40 amends only Part 2 of the Second Schedule, so the 25,000 threshold stands and the cliff grew ninefold. Section 13 adds allowances for eligible facilities, awarded by the Minister. No later Act in the folder amends these provisions",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B23-05",
+  "title": "Software architects break the law by using their own job title",
+  "kind": "oddity",
+  "summary": "Nobody may use the word “architect” in a business designation unless he is a registered architect with a practising certificate. The Act lets off naval architects and landscape architects by name. It lets off no software, network or solutions architects. A first offence is a fine of up to $5,000.",
+  "provisions": [
+   {
+    "act": "architects-act",
+    "file": "section-010",
+    "label": "Architects Act 1991, s 10(3)(a)",
+    "quote": "use verbally or otherwise the word “architect” or any of its derivatives in connection with the person’s business designation"
+   },
+   {
+    "act": "architects-act",
+    "file": "section-003",
+    "label": "Architects Act 1991, s 3(2)",
+    "quote": "This Act does not apply to naval architects and landscape architects."
+   },
+   {
+    "act": "architects-act",
+    "file": "section-010",
+    "label": "Architects Act 1991, s 10(6)(a)",
+    "quote": "to a fine not exceeding $5,000"
+   }
+  ],
+  "assumptions": [
+   "A job title on a business card is a “business designation”.",
+   "No exemption order under s 36 covers the person."
+  ],
+  "example": "Card says “Naval architect”: s 3(2) takes the person out of the Act, $0. Card says “Software architect”: s 3(2) does not mention it, the word is used in a business designation and the person is not registered, so s 10(3)(a) applies: up to $5,000, and up to $10,000 or 6 months’ jail for a repeat.",
+  "innocent": "The rest of the paragraph, “or any other words … that will lead to the belief that the person is an architect”, suggests only misleading uses are caught. No one is likely to be prosecuted, and an exemption order under s 36 may exist outside these texts.",
+  "amended": "Searched Acts 25 and 38 of 2024 and Act 15 of 2026, which name the Architects Act. They change two definitions in s 2 and the experience rules in s 15. Sections 3 and 10 are unchanged",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B23-06",
+  "title": "Hiring a licensed architecture company is an offence for the client",
+  "kind": "contradiction",
+  "summary": "The Architects Act licenses companies to supply architectural services. But a client may engage those services only from “a registered architect”, which means a person on the register. A company is licensed, not registered. So the company may lawfully sell and the client may not lawfully buy.",
+  "provisions": [
+   {
+    "act": "architects-act",
+    "file": "section-010",
+    "label": "Architects Act 1991, s 10(5)(a)(iii)",
+    "quote": "a licensed corporation or licensed limited liability partnership"
+   },
+   {
+    "act": "architects-act",
+    "file": "section-012",
+    "label": "Architects Act 1991, s 12(1A)",
+    "quote": "a person must not engage the architectural services of any other person in relation to any building works unless the other person"
+   },
+   {
+    "act": "architects-act",
+    "file": "section-012",
+    "label": "Architects Act 1991, s 12(1A)(a)",
+    "quote": "is a registered architect who has in force a practising certificate"
+   },
+   {
+    "act": "architects-act",
+    "file": "section-002",
+    "label": "Architects Act 1991, s 2",
+    "quote": "“registered architect” means a person registered as an architect under section 15(1) or (2A)"
+   }
+  ],
+  "assumptions": [
+   "The client signs with the company, not with an individual architect.",
+   "“Person” includes a company, as in the Interpretation Act 1965, s 2.",
+   "No exemption order under s 36 applies."
+  ],
+  "example": "Client engages Ms Lim, a registered architect with a certificate: allowed. Client engages Lim Architects Pte Ltd, licensed under s 20: supply is lawful under s 10(5)(a)(iii), but the “other person” engaged is the company, which is not registered under s 15. The client faces up to $2,000, then up to $5,000 for a repeat.",
+  "innocent": "Section 12(1A) is “subject to the provisions of this Act”, so the licensing sections may override it. A court would say the client is engaging the registered architects through the company. It looks like a drafting gap from the 2017 amendment.",
+  "amended": "Searched Acts 25 and 38 of 2024 and Act 15 of 2026, which name the Architects Act. None amends ss 10, 12 or 20: unchanged",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B23-07",
+  "title": "Ignore a survey order for years and pay nothing until convicted",
+  "kind": "gap",
+  "summary": "Disobeying an order under the Boundaries and Survey Maps Act carries one penalty: up to $100 a day for days the refusal continues after conviction. There is no fine for any day before conviction. Someone who defies an order for three years and complies on conviction day owes $0.",
+  "provisions": [
+   {
+    "act": "boundaries-and-survey-maps-act",
+    "file": "section-020",
+    "label": "Boundaries and Survey Maps Act 1998, s 20",
+    "quote": "to a fine not exceeding $100 for every day or part of every day during which the refusal or neglect continues after conviction"
+   }
+  ],
+  "assumptions": [
+   "No other offence covers the same refusal.",
+   "The person complies before any day after conviction begins."
+  ],
+  "example": "Order made 1 January 2023, refused until conviction on 1 January 2026. Days before conviction: about 1,096, fine for them $0. Complies at once: 0 days x $100 = $0. If the refusal goes on 10 more days: 10 x $100 = $1,000. Most Acts set a base fine first and add the daily fine on top.",
+  "innocent": "Section 19 lets the officer do the work and charge the person, so defiance is not truly free. A court might read the section as allowing one day’s fine for the day of conviction. The design may be meant to push for compliance rather than to punish.",
+  "amended": "Act 25 of 2024 (Land Surveyors (Amendment) Act), s 17(2), changes only two definitions in s 2(1). No other 2022–2026 Act names this Act: s 20 unchanged",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B23-08",
+  "title": "Vandal escapes, so the neighbours can be ordered to pay",
+  "kind": "oddity",
+  "summary": "Wilfully destroying a boundary mark is an offence for the person who did it. If that person cannot be found, the Chief Surveyor may order the owners of the adjacent land to pay for the replacement. The section asks for no fault by the owners.",
+  "provisions": [
+   {
+    "act": "boundaries-and-survey-maps-act",
+    "file": "section-011",
+    "label": "Boundaries and Survey Maps Act 1998, s 11(3)",
+    "quote": "may order the cost of the replacement or repair to be paid by the owners of the adjacent lands in any proportion that appears to the Chief Surveyor to be proper"
+   },
+   {
+    "act": "boundaries-and-survey-maps-act",
+    "file": "section-011",
+    "label": "Boundaries and Survey Maps Act 1998, s 11(1)",
+    "quote": "to pay 3 times the cost of replacing and repairing the boundary mark"
+   }
+  ],
+  "assumptions": [
+   "The mark was put up by or under the direction of the Chief Surveyor.",
+   "The Chief Surveyor uses the power."
+  ],
+  "example": "Replacing the mark costs $2,000. Vandal caught: fine up to $1,000 plus up to 3 x $2,000 = $6,000; owners pay $0 under s 11. Vandal not found: the two adjacent owners can be ordered to pay the $2,000, for example $1,000 each, though both are victims.",
+  "innocent": "Boundary marks serve the owners, who must preserve them and already share repair costs under s 10. The power is discretionary, and someone has to pay.",
+  "amended": "Act 25 of 2024, s 17(2), changes only two definitions in s 2(1). No other 2022–2026 Act names this Act: s 11 unchanged",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B23-09",
+  "title": "Filing a flawed carbon plan: $50,000. Filing no plan: $1,000",
+  "kind": "penalty",
+  "summary": "A taxable facility must give the regulator a plan for measuring its emissions. Not filing one costs up to $1,000. Filing one that turns out inaccurate costs up to $50,000, fifty times more. The regulator’s own approval of the plan is no defence.",
+  "provisions": [
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-057",
+    "label": "Carbon Pricing Act 2018, s 57(1)",
+    "quote": "A person that fails to submit a monitoring plan in accordance with section 13 shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1,000."
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-057",
+    "label": "Carbon Pricing Act 2018, s 57(2)",
+    "quote": "a person that submits a monitoring plan that is inaccurate shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-057",
+    "label": "Carbon Pricing Act 2018, s 57(4)",
+    "quote": "it is not a defence for a defendant to prove that the monitoring plan was approved by the Agency"
+   }
+  ],
+  "assumptions": [
+   "The company did not notify the error itself under s 15(1).",
+   "Maximum fines are compared.",
+   "Only s 57 is compared, not the knock-on failure to file a valid emissions report."
+  ],
+  "example": "Company A files nothing: maximum $1,000. Company B files on time, the Agency approves the plan, and an error is found later: maximum $50,000. B tried to comply and faces 50 times A’s maximum.",
+  "innocent": "A wrong plan can hide emissions and tax, while a missing plan is obvious at once. Self-reporting under s 15(1) wipes out the offence. Without a plan the company also cannot file a proper verified report, which leads to a separate offence and a tax estimate by the Agency.",
+  "amended": "Read the section list of the Carbon Pricing (Amendment) Act 2022 (Act 37 of 2022). It amends s 56 but not s 57. No later Act in the folder amends the Act: unchanged",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B23-10",
+  "title": "Refusing to answer carbon inspectors is punished twice as hard as lying",
+  "kind": "penalty",
+  "summary": "If an officer sends a written notice asking for information, ignoring it carries up to $10,000 or 12 months’ jail. Answering with a known lie carries up to $5,000 or 6 months. On these sections, a liar faces half the maximum of someone who stays silent.",
+  "provisions": [
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-049",
+    "label": "Carbon Pricing Act 2018, s 49(4)",
+    "quote": "fails, neglects or refuses to comply with a notice of an authorised officer under this section shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-053",
+    "label": "Carbon Pricing Act 2018, s 53(b)",
+    "quote": "in response to any requirement or notice of an authorised officer under this Part, provides any information, document or statement that the person knows is false or misleading in any material particular"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-053",
+    "label": "Carbon Pricing Act 2018, s 53",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The silent person has no reasonable excuse.",
+   "The lie does not cause tax to be undercharged, so s 56 is not used.",
+   "General offences in other Acts are left out."
+  ],
+  "example": "The notice asks how much fuel was burned. Manager A does not reply: maximum $10,000 and 12 months. Manager B replies with a figure he knows is false: maximum $5,000 and 6 months. Ratio 2 to 1 against silence.",
+  "innocent": "A lie may also count as failing to comply with the notice, which brings back the higher maximum. The Penal Code punishes false information to public servants, and s 56 hits lies that reduce tax much harder.",
+  "amended": "Act 37 of 2022 amends ss 42, 44 and 56 but not ss 49 or 53. No later Act in the folder amends them: unchanged",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B23-11",
+  "title": "Same honest carbon mistake: no fine for taxpayers, $10,000 for the rest",
+  "kind": "penalty",
+  "summary": "A big emitter that files an inaccurate verified report is fined exactly the tax it underpaid. If the mistake overstated emissions, that is $0. A smaller emitter that pays no carbon tax faces up to $10,000 for any inaccuracy, in either direction, and up to $20,000 the second time.",
+  "provisions": [
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-056",
+    "label": "Carbon Pricing Act 2018, s 56(2)",
+    "quote": "to a fine that is equal to the tax undercharged as a result of the inaccurate verified emissions report or incorrect information"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-055",
+    "label": "Carbon Pricing Act 2018, s 55(2)",
+    "quote": "a person that submits an emissions report, not being a verified emissions report, that is inaccurate shall be guilty of an offence"
+   },
+   {
+    "act": "carbon-pricing-act",
+    "file": "section-055",
+    "label": "Carbon Pricing Act 2018, s 55(2)(a)",
+    "quote": "a fine not exceeding $10,000"
+   }
+  ],
+  "assumptions": [
+   "Both mistakes overstate emissions by 100 tonnes.",
+   "The large facility had a reasonable excuse and was not negligent.",
+   "Neither company reported the mistake itself under s 15(1)."
+  ],
+  "example": "Facility A emits 40,000 tonnes and reports 40,100. Tax undercharged is $0, so the s 56(2) fine is $0. Facility B emits 10,000 tonnes and reports 10,100. No tax is at stake, but s 55(2) allows up to $10,000. Even if A was negligent, s 56(3) adds only up to $5,000 on top of double nothing, though jail also becomes possible.",
+  "innocent": "Verified reports have already been checked by an outside auditor, and A has overpaid tax. For under-reporting, A’s fine can be far larger than B’s. Courts would fine B little for a harmless slip.",
+  "amended": "Act 37 of 2022, s 35, rewrites the penalties in s 56(3) to (5) (for negligence: double the tax, and up to a further $5,000 or 3 years’ jail). Sections 55 and 56(2) are unchanged",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B23-12",
+  "title": "Late charity paperwork can mean three years’ jail, the same as lying",
+  "kind": "penalty",
+  "summary": "Sending a charity’s annual report late without reasonable excuse carries up to $10,000 or 3 years’ jail. Knowingly giving the Commissioner false information carries exactly the same maximum. The late filer can also be fined $100 a day after conviction, so lateness can cost more than lying.",
+  "provisions": [
+   {
+    "act": "charities-act",
+    "file": "section-016",
+    "label": "Charities Act 1994, s 16",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both and, in the case of a continuing offence, to a further fine not exceeding $100 for every day"
+   },
+   {
+    "act": "charities-act",
+    "file": "section-014",
+    "label": "Charities Act 1994, s 14(2)(a)",
+    "quote": "within 6 months from the end of that year"
+   },
+   {
+    "act": "charities-act",
+    "file": "section-045",
+    "label": "Charities Act 1994, s 45(3)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The Commissioner gave no extension.",
+   "The board member has no reasonable excuse.",
+   "Maximum penalties are compared."
+  ],
+  "example": "Year ends 31 December, so the report is due by 30 June. Board member A sends it on 1 July without an excuse: maximum $10,000 and 3 years. Board member B sends it on time with figures she knows are false: maximum $10,000 and 3 years. If A still has not filed 50 days after conviction: add up to 50 x $100 = $5,000.",
+  "innocent": "Maximums are for the worst cases, such as hiding missing donations by never filing. The defence of reasonable excuse and the power to extend time protect ordinary volunteers.",
+  "amended": "Acts 36 of 2022, 26 of 2024 and 35 of 2024 name the Charities Act. Only Act 36 of 2022 amends it (s 12(1), a committee’s name). Sections 14, 16 and 45 are unchanged",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B23-13",
+  "title": "Nine illegal bus routes: fine only. One illegal bus depot: jail",
+  "kind": "cliff",
+  "summary": "Running bus services without a licence is punished by a fine of up to $10,000 until there are 10 regular routes. At 10 routes the maximum jumps to $50,000 and 6 months’ jail. Yet running a single bus depot without a licence already carries 6 months’ jail.",
+  "provisions": [
+   {
+    "act": "bus-services-industry-act",
+    "file": "section-011",
+    "label": "Bus Services Industry Act 2015, s 11(2)(a)",
+    "quote": "where the number of bus services operated in contravention is 10 or more regular route services — to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "bus-services-industry-act",
+    "file": "section-011",
+    "label": "Bus Services Industry Act 2015, s 11(2)(b)",
+    "quote": "in any other case — to a fine not exceeding $10,000"
+   },
+   {
+    "act": "bus-services-industry-act",
+    "file": "section-022",
+    "label": "Bus Services Industry Act 2015, s 22(2)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "All routes are regular route services charged as one contravention.",
+   "No licence, exemption or subcontract applies."
+  ],
+  "example": "9 unlicensed routes: maximum $10,000, no jail. 10 unlicensed routes: maximum $50,000 and 6 months. One more route adds $40,000 and jail. One unlicensed depot and no routes: maximum $10,000 and 6 months. So the depot can jail you and the nine routes cannot.",
+  "innocent": "Ten routes is the line between Class 1 and other licences, so the step follows the licensing scheme. Prosecutors could charge each route separately. A bus depot is a large facility that many services depend on.",
+  "amended": "Read the parts on this Act in Act 31 of 2022 (s 33 only), Act 20 of 2024 (ss 2, 3, 5, 19, 21, 39, 41, 42, 46 and new Parts) and Act 17 of 2025, s 2. None amends s 11 or s 22; Act 17 of 2025 only updates the definition of “bus depot”",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B23-14",
+  "title": "Pay the penalty and your illegal building works were never illegal",
+  "kind": "oddity",
+  "summary": "Building without approved plans carries up to $200,000 or 2 years’ jail. But the regulator may ask for a sum of up to 10 times the plan fees instead, even after charges are filed. Once it accepts the money, the works are deemed to have been carried out without breaking the law.",
+  "provisions": [
+   {
+    "act": "building-control-act",
+    "file": "section-021",
+    "label": "Building Control Act 1989, s 21(5)",
+    "quote": "the unauthorised building works in respect of which the penalty is paid are deemed to have been carried out without contravening section 20"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-021",
+    "label": "Building Control Act 1989, s 21(1)",
+    "quote": "Whether or not proceedings have been instituted against any person for an offence under section 20"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-020",
+    "label": "Building Control Act 1989, s 20(1)(c)",
+    "quote": "to a fine not exceeding $200,000 or to imprisonment for a term not exceeding 2 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The Commissioner chooses to require the penalty and accepts it.",
+   "No conviction has been entered yet."
+  ],
+  "example": "Plan fees would have been $1,000. The Commissioner requires 10 x $1,000 = $10,000. Before payment: exposure under s 20 is up to $200,000 and 2 years. After acceptance: the works are deemed not to contravene s 20, so nothing is left to prosecute under it, for anyone who took part in those works.",
+  "innocent": "This works like an ordinary settlement of an offence. The regulator controls whether to offer it. Planning law, dangerous-building orders and other building offences still apply.",
+  "amended": "Searched every 2022–2026 Act naming the Building Control Act: Acts 23, 27 and 31 of 2023, 28 of 2024, 5 of 2025, 15 and 19 of 2026. Act 23 of 2023, s 8, extends s 20 to plans “deemed approved” but leaves the penalties. None amends s 21: unchanged",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B23-15",
+  "title": "Building appeal rule names the wrong section, so it covers nothing",
+  "kind": "reference",
+  "summary": "A person refused a waiver of building tests should be able to appeal to the Minister. The appeal rule describes a waiver of section 7(1), which is about supervision. The waiver power in section 7A(3) covers only section 7A(1), the tests. No application can match the appeal rule’s words.",
+  "provisions": [
+   {
+    "act": "building-control-act",
+    "file": "section-022",
+    "label": "Building Control Act 1989, s 22(1)(d)",
+    "quote": "section 7A(3) for a waiver of the operation of section 7(1) in relation to any building works"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-007a",
+    "label": "Building Control Act 1989, s 7A(3)",
+    "quote": "give a direction waiving the operation of subsection (1) in relation to those building works"
+   },
+   {
+    "act": "building-control-act",
+    "file": "section-007",
+    "label": "Building Control Act 1989, s 7(1)(a)",
+    "quote": "all building works must be carried out under the supervision of an appropriate qualified person"
+   }
+  ],
+  "assumptions": [
+   "References are followed exactly as printed."
+  ],
+  "example": "Engineer applies under s 7A(3) to skip a test required by s 7A(1) and is refused. Section 22(1)(d) gives an appeal only for a waiver of s 7(1). His application was for a waiver of s 7A(1), so on the words there is no appeal. An application to waive s 7(1) cannot be made under s 7A(3) at all.",
+  "innocent": "An obvious slip. A court would read “section 7(1)” as “section 7A(1)”, because the paragraph names s 7A(3) correctly.",
+  "amended": "Searched every 2022–2026 Act naming the Building Control Act: Acts 23, 27 and 31 of 2023, 28 of 2024, 5 of 2025, 15 and 19 of 2026. Act 23 of 2023, s 9, adds s 22(1A); Act 28 of 2024, s 2, corrects references in s 22(1)(f) and (2A) but leaves paragraph (d). Act 15 of 2026, s 20, also leaves it: still wrong",
+  "wow": 2,
+  "confidence": 5
+ }
+]

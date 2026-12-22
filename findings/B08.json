@@ -1,0 +1,495 @@
+[
+ {
+  "id": "B08-01",
+  "title": "The formula for sharing out insider-trading compensation hands out twice the pot",
+  "kind": "contradiction",
+  "summary": "After a market-misconduct conviction, victims share compensation capped at the wrongdoer's profit. Each share is worked out by comparing the victim's claim with the total of all OTHER claims, not all claims. With two equal claims, each victim gets the whole pot, so the wrongdoer pays 200% of the cap; with three equal claims, 150%; with one claim, the formula divides by zero.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-236",
+    "label": "Securities and Futures Act 2001, s 236(3A)(b)",
+    "quote": "the pro-rated portion of the maximum recoverable amount, calculated according to the relationship which the amount referred to in paragraph (a) bears to the total amount of all other claims"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-236",
+    "label": "Securities and Futures Act 2001, s 236(3A)",
+    "quote": "is equal to the lesser of the following amounts"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-234",
+    "label": "Securities and Futures Act 2001, s 234(6)",
+    "quote": "the amount of the profit that the contravening person gained"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-236l",
+    "label": "Securities and Futures Act 2001, s 236L(7)(b), the sister rule for disgorgement",
+    "quote": "bears to all amounts proved to the court, whichever is the lesser"
+   }
+  ],
+  "assumptions": [
+   "\"All other claims\" means the claims of everyone except the claimant whose share is being worked out.",
+   "\"The relationship A bears to B\" means the ratio A divided by B.",
+   "All claims are of the capped kind (s 234(2) or (2A)(a)(i)) and are dealt with in one order, so no earlier order reduces the cap.",
+   "The proven amounts in paragraph (a) are each at most the cap."
+  ],
+  "example": "Profit (cap) = $100,000. Victims A and B each prove $100,000. A's share: lesser of $100,000 and $100,000 x (100,000 / 100,000) = $100,000. B's share is the same. Total $200,000 against a $100,000 cap. Under the sister rule in s 236L (claim divided by ALL amounts proved) each gets $100,000 x 100,000/200,000 = $50,000, total $100,000.",
+  "innocent": "Probably a drafting slip. \"Pro-rated portion\" signals that shares should add up to the pot, so a court may well read \"all other claims\" as \"all claims\", or as all claims of the capped kind as distinct from uncapped ones. The s 234(6) cap also falls as orders are made, so orders made one after another could correct it. The order itself is discretionary (\"may\").",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): s 236 is unchanged. Act 12 of 2026 only lets regulations modify it for dual-listing boards.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B08-02",
+  "title": "A company convicted of insider trading can pay less than one never convicted",
+  "kind": "penalty",
+  "summary": "A criminal conviction for insider trading costs a company at most $500,000 per offence. A civil penalty for the same conduct, proved only on a balance of probabilities, can reach three times the profit or $2 million, whichever is more. Once the company has been convicted, the civil action can no longer be started.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-221",
+    "label": "Securities and Futures Act 2001, s 221(1)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $250,000 or to imprisonment for a term not exceeding 7 years or to both"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-333",
+    "label": "Securities and Futures Act 2001, s 333(1)",
+    "quote": "a fine not exceeding 2 times the maximum amount that, but for this subsection, the court could impose as a fine for that offence"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-232",
+    "label": "Securities and Futures Act 2001, s 232(2)",
+    "quote": "If the court is satisfied on a balance of probabilities … a civil penalty of a sum not exceeding the greater of the following … $2 million"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-233",
+    "label": "Securities and Futures Act 2001, s 233(2)",
+    "quote": "An action under section 232 must not be commenced if the person has been convicted or acquitted in criminal proceedings for the contravention"
+   }
+  ],
+  "assumptions": [
+   "The offender is a corporation, which cannot be imprisoned.",
+   "One contravention, one charge.",
+   "Only the fine or civil penalty is compared; victims' compensation, confiscation of benefits, licence action and officers' liability are left out."
+  ],
+  "example": "A company makes $10,000,000 from one insider trade. Convicted: maximum fine 2 x $250,000 = $500,000, and s 233(2) then bars a civil penalty action. Not convicted, civil action instead: maximum 3 x $10,000,000 = $30,000,000. The civil ceiling is 60 times the criminal one.",
+  "innocent": "The two tracks are deliberate alternatives and the Public Prosecutor's consent controls which is used. Prison is the real criminal sanction and the individuals behind the company face it. A convicted company still faces compensation claims under ss 234 and 236 and possible confiscation, and each trade can be a separate charge.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): ss 221, 232 and 233 are unchanged. Act 12 of 2024 edited only the exclusion list in s 333(2), and neither the old nor the new list includes s 221.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B08-03",
+  "title": "Your brother buys shares, and you commit the offence",
+  "kind": "oddity",
+  "summary": "Nobody may become a 20% controller of a Singapore trust company without prior approval, and your relatives' shares count as yours. If you hold 15% and your brother buys 5%, you have contravened the rule without doing anything, and it is no defence that you did not intend it. If you know about it, you escape a fine of up to $50,000 only by having no arrangement with him, reporting within 14 days of his purchase, and obeying the regulator's directions.",
+  "provisions": [
+   {
+    "act": "trust-companies-act",
+    "file": "section-016",
+    "label": "Trust Companies Act 2005, s 16(3)",
+    "quote": "means a person who, alone or together with the person’s associates"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-016",
+    "label": "Trust Companies Act 2005, s 16(4)(c)(i)",
+    "quote": "a son, daughter, remoter issue, stepson or stepdaughter or a brother or sister, of B"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-020",
+    "label": "Trust Companies Act 2005, s 20(1)",
+    "quote": "shall be liable on conviction to a fine not exceeding $50,000"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-020",
+    "label": "Trust Companies Act 2005, s 20(3)",
+    "quote": "the contravention occurred as a result of an increase in the shareholding … within 14 days of the date of the contravention, notified the Authority"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-020",
+    "label": "Trust Companies Act 2005, s 20(4)",
+    "quote": "it is not a defence for a person charged with an offence in respect of a contravention of section 16(1) to prove that the person did not intend to or did not knowingly contravene that provision"
+   }
+  ],
+  "assumptions": [
+   "The trust company is incorporated in Singapore and no approval or exemption was given.",
+   "\"Become\" a 20% controller covers crossing the line passively, as s 20(3) itself presupposes.",
+   "You are not a director or other approved case that takes you outside the rule."
+  ],
+  "example": "Before: you hold 15%, brother 4.9%, together 19.9%, so nothing is needed. After: brother buys 0.1%, together 20.0%. You are now a 20% controller without prior approval: offence, fine up to $50,000. He rings you the same day: you have 14 days from his purchase to report. He tells you nothing: you have 14 days from when you find out (s 20(2)).",
+  "innocent": "Counting family holdings is ordinary anti-avoidance design, and Parliament foresaw this case by writing the defences in s 20(2) and (3). Your brother, whose associate you are, also crosses the line and is the more likely target.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Trust Companies Act (Acts 18 of 2022, 5, 12 and 42 of 2024, 24 of 2026): ss 16 and 20 are unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B08-04",
+  "title": "Break a terrorist-asset freeze: $50,000. Fail to report the asset: $20 million",
+  "kind": "penalty",
+  "summary": "A company that disobeys a court order freezing suspected terrorist property faces a fine of up to $50,000 under the section on breaching such orders. A company that merely fails to tell the police it holds a terrorist's property faces up to $1 million or twice the property's value, whichever is higher. For $10 million of property the silence is 400 times dearer.",
+  "provisions": [
+   {
+    "act": "terrorism-suppression-of-financing-act",
+    "file": "section-014",
+    "label": "Terrorism (Suppression of Financing) Act 2002, s 14",
+    "quote": "while the order is in force, contravenes the order shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000"
+   },
+   {
+    "act": "terrorism-suppression-of-financing-act",
+    "file": "section-008",
+    "label": "Terrorism (Suppression of Financing) Act 2002, s 8(3)(c)",
+    "quote": "if the person is not an individual, to a fine not exceeding … twice the value of the property mentioned in subsection (1)(a) or (b)"
+   },
+   {
+    "act": "terrorism-suppression-of-financing-act",
+    "file": "section-011",
+    "label": "Terrorism (Suppression of Financing) Act 2002, s 11(1)(b)",
+    "quote": "a restraint order prohibiting any person from disposing of, or otherwise dealing with any interest in, that property"
+   },
+   {
+    "act": "terrorism-suppression-of-financing-act",
+    "file": "section-006a",
+    "label": "Terrorism (Suppression of Financing) Act 2002, s 6A(b), the separate dealing offence",
+    "quote": "twice the value of the property"
+   }
+  ],
+  "assumptions": [
+   "The offender is a company, so prison is not available.",
+   "Only the s 14 offence is charged for breaking the order. Knowingly dealing in a terrorist's property is also an offence under s 6, punished under s 6A at the higher level.",
+   "The property is worth $10 million and belongs to a terrorist or terrorist entity."
+  ],
+  "example": "Company A holds $10,000,000 for a terrorist entity and says nothing: s 8(3)(c) maximum = greater of $1,000,000 and 2 x $10,000,000 = $20,000,000. Company B is served with a restraint order over the same $10,000,000 and pays it out: s 14 maximum = $50,000. If B also knew or had reason to believe whose money it was, s 6 brings it back to $20,000,000.",
+  "innocent": "The heavier fines for companies came in with a 2018 amendment that left s 14 alone, probably because the dealing offence in s 6 already covers serious breaches at the higher level. Contempt powers may also apply. The gap is only real where knowledge of the terrorist link cannot be proved, or where only s 14 is charged.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Act: only the extradition section (s 33) was amended, by the Extradition (Amendment) Act 2022. Sections 6A, 8, 11 and 14 are unchanged.",
+  "wow": 4,
+  "confidence": 3
+ },
+ {
+  "id": "B08-05",
+  "title": "The law presumes something \"conclusively\", unless you prove otherwise",
+  "kind": "contradiction",
+  "summary": "A person is \"conclusively presumed\" to know what their employee knew, but only \"in the absence of proof to the contrary\". A conclusive presumption is one that proof cannot rebut, so the two phrases cancel out. The same Act uses \"conclusively presumed\" without the exception in s 130(6).",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-341",
+    "label": "Securities and Futures Act 2001, s 341(5)",
+    "quote": "a person is, in the absence of proof to the contrary, conclusively presumed to have been aware of a fact or occurrence at a particular time"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-130",
+    "label": "Securities and Futures Act 2001, s 130(6), without the exception",
+    "quote": "a person is conclusively presumed to have been aware of a fact or occurrence at a particular time"
+   }
+  ],
+  "assumptions": [
+   "\"Conclusively presumed\" has its usual legal meaning: evidence to the contrary is not allowed.",
+   "The words \"in the absence of proof to the contrary\" have their usual meaning: evidence to the contrary is allowed."
+  ],
+  "example": "Your employee knew on 1 March about a holding you had to record; you can prove you learned of it on 20 March. Read \"conclusively\": you knew on 1 March, and your proof is useless. Read \"in the absence of proof to the contrary\": your proof stands, and you knew on 20 March. The defence in s 341(4) turns on which one wins.",
+  "innocent": "A court would give effect to the exception, treating it as an ordinary rebuttable presumption, so \"conclusively\" is just a surplus word. It affects only regulations about registers of interests kept by licence holders and their representatives.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): s 341(5) and s 130(6) are unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B08-06",
+  "title": "Advertising a product as \"not capital protected\" uses a banned phrase",
+  "kind": "oddity",
+  "summary": "It is an offence to use the term \"capital protected\" or \"principal protected\", in any language, in describing an investment product on offer or anywhere in its prospectus. The ban has no exception for a product that truly is protected, or for a warning that it is not. The fine is up to $50,000, doubled for a company, plus a daily fine if the offence continues after conviction.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-309c",
+    "label": "Securities and Futures Act 2001, s 309C(1)(a)",
+    "quote": "use the term “capital protected” or any of its derivatives in any language in the name or description or any representation of those capital markets products, or within any prospectus relating to those capital markets products"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-309c",
+    "label": "Securities and Futures Act 2001, s 309C(2)",
+    "quote": "shall be liable on conviction to a fine not exceeding $50,000"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-333",
+    "label": "Securities and Futures Act 2001, s 333(1)",
+    "quote": "a fine not exceeding 2 times the maximum amount"
+   }
+  ],
+  "assumptions": [
+   "\"Use the term\" includes using it in a negative sentence.",
+   "No exemption has been given under s 337.",
+   "The product is a capital markets product that is, will be or has been offered."
+  ],
+  "example": "Prospectus A says \"You may lose all your money\": no offence under s 309C. Prospectus B says \"This fund is NOT capital protected\": the term appears within a prospectus, so a company faces up to $100,000. Prospectus C truthfully calls a product backed by a full government guarantee \"capital protected\": same offence.",
+  "innocent": "The blanket ban on a misleading label is deliberate, and it is easy to say the same thing in other words. A court might read \"use the term\" as applying it to the product as a label, and prosecuting an honest warning is unlikely. The regulator can grant exemptions.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): s 309C is unchanged. Act 12 of 2024 (s 91) widened the power to exempt individual applicants under s 337(3).",
+  "wow": 4,
+  "confidence": 3
+ },
+ {
+  "id": "B08-07",
+  "title": "The civil penalty starts at twice the maximum criminal fine",
+  "kind": "penalty",
+  "summary": "A company director who deliberately hides shareholdings in a related company cannot be prosecuted under the serious offence, which covers only interests in the director's own corporation. The ordinary offence applies, with a fine of up to $25,000. The civil penalty for the same deliberate silence is at least $50,000 and can reach $2 million.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-133",
+    "label": "Securities and Futures Act 2001, s 133(1)(a)",
+    "quote": "a related corporation of the corporation, which he or she holds"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-134",
+    "label": "Securities and Futures Act 2001, s 134(1)(a)",
+    "quote": "intentionally or recklessly contravenes section 133(1)(a)(i), (b)(i), (c)(i), (d)(i) or (f)"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-134",
+    "label": "Securities and Futures Act 2001, s 134(2)",
+    "quote": "in circumstances other than as set out in subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $25,000"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-137zd",
+    "label": "Securities and Futures Act 2001, s 137ZD(1)(a)(i)",
+    "quote": "section 133(1) or (3), 135, 136(1) or (2)"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-137zd",
+    "label": "Securities and Futures Act 2001, s 137ZD(2)",
+    "quote": "a civil penalty of a sum not less than $50,000 and not more than $2 million"
+   }
+  ],
+  "assumptions": [
+   "The corporation is a company and the person is a director, as s 133(2) requires for related-company interests.",
+   "The silence is intentional or reckless.",
+   "The daily fine for continuing after conviction ($2,500 a day) is left out.",
+   "The civil order is not made by consent under s 137ZD(3), where other terms can be agreed."
+  ],
+  "example": "A director deliberately does not report shares in the parent company, a related corporation. Criminal court: s 134(1) lists only the (i) items, so s 134(2) applies, maximum $25,000. Civil court, lower standard of proof: minimum $50,000, maximum $2,000,000. If the hidden shares were in the director's own company, the criminal maximum would be $250,000 and 2 years' jail.",
+  "innocent": "The criminal limits were set lower on purpose because related-company holdings matter less to the market, and a conviction carries its own stigma. The regulator chooses the track with the Public Prosecutor's consent, and the civil route is optional.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): ss 133, 134 and 137ZD are unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B08-08",
+  "title": "A careless officer faces double the fine of a deliberate liar",
+  "kind": "penalty",
+  "summary": "Lying to the stock exchange with intent to deceive carries a fine of up to $50,000. An officer of a licensed firm who merely fails to take all reasonable steps to keep submitted statements accurate faces up to $100,000. Both carry up to two years in prison, though the careless officer can be jailed only if the failure was wilful.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-330",
+    "label": "Securities and Futures Act 2001, s 330(1)",
+    "quote": "Any person who, with intent to deceive, makes or provides"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-330",
+    "label": "Securities and Futures Act 2001, s 330(1)",
+    "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-332",
+    "label": "Securities and Futures Act 2001, s 332(1)(b)",
+    "quote": "the accuracy and correctness of any statement submitted under this Act, shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-332",
+    "label": "Securities and Futures Act 2001, s 332(3)",
+    "quote": "An officer shall not be sentenced to imprisonment for any offence under subsection (1) unless, in the opinion of the court, he or she committed the offence wilfully"
+   }
+  ],
+  "assumptions": [
+   "Both offenders are individuals.",
+   "The liar is not also an officer charged under s 332, and no other offence is charged.",
+   "The comparison is of the maximum fine only, not prison."
+  ],
+  "example": "Trader L sends the exchange a report he knows is false, to deceive it: maximum fine $50,000 (and up to 2 years). Officer C of a licensed firm did not check a statement the firm submitted under the Act, and it was wrong: maximum fine $100,000 (no prison unless wilful).",
+  "innocent": "Prison is the sharper sanction, and the liar can always face it while the careless officer usually cannot. Senior officers are held to a higher duty, and the statements covered differ: s 332 concerns those submitted under the Act. A serious liar would probably be charged with a heavier market-conduct or Penal Code offence.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): ss 330 and 332 are unchanged. Act 12 of 2024 replaced the neighbouring s 329 (careless information to the Authority), still at $50,000 for individuals.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B08-09",
+  "title": "Progress reports must be included in a report that no longer exists",
+  "kind": "reference",
+  "summary": "A company that raises money for a stated project must report its progress to the bondholders' trustee, and each progress report \"must be included in\" the report required by s 268(1). Section 268(1) was deleted in 2012. The duty survives but the document it must go into does not.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-270",
+    "label": "Securities and Futures Act 2001, s 270(2)",
+    "quote": "Each such report must be included in the report required to be provided to the trustee for the holders of the debentures under section 268(1)"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-268",
+    "label": "Securities and Futures Act 2001, s 268(1)",
+    "quote": "[Deleted by Act 34 of 2012]"
+   }
+  ],
+  "assumptions": [
+   "No other provision or regulation re-creates the s 268(1) report.",
+   "The borrower is not a prescribed entity exempted from ss 268 to 270 by s 261(1A)."
+  ],
+  "example": "A borrower raises $50 million to build a factory. Section 270(1): it must report progress to the trustee. Section 270(2): that report must be inside the s 268(1) report. Section 268(1): deleted. Sending a stand-alone report meets (1) but cannot meet (2); sending nothing meets neither.",
+  "innocent": "A harmless leftover. A court would ask only for the progress report itself, since the law does not compel the impossible, and trust deeds normally set their own reporting terms.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): s 270 is unchanged. Act 24 of 2025 (s 155) edited s 268(8), in the same section, but left this dead cross-reference in place.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B08-10",
+  "title": "Selling a privately placed share: one subsection says yes, another says no",
+  "kind": "contradiction",
+  "summary": "Shares bought in a private offer cannot be resold to the public without a prospectus for 6 months. Subsection (1) counts the 6 months from the day the shares were acquired; subsection (6), written \"to avoid doubt\", counts from the day of the offer. In between, one subsection permits a prospectus-free sale and the other forbids it.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-276",
+    "label": "Securities and Futures Act 2001, s 276(1)",
+    "quote": "are sold within the period of 6 months from the date of the initial acquisition to any person other than"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-276",
+    "label": "Securities and Futures Act 2001, s 276(6)",
+    "quote": "may be made in reliance on an exemption under section 273(1)(d) or (e) after 6 months have elapsed from the date of the firstmentioned offer"
+   }
+  ],
+  "assumptions": [
+   "The offer date is earlier than the acquisition date.",
+   "The buyer is an ordinary investor, not an institutional investor or other relevant person.",
+   "The s 276(7) exception for shares of a class already listed with a disclosure document does not apply.",
+   "\"The firstmentioned offer\" is the original private offer."
+  ],
+  "example": "Offer made 1 January; shares acquired 1 March; resale to the public 15 July. From the offer: over 6 months, so s 276(6) allows reliance on the s 273(1)(d) or (e) exemption. From the acquisition: under 6 months (ends 1 September), so s 276(1) applies the prospectus rules \"despite\" that same exemption.",
+  "innocent": "Offer and acquisition are often close together, so the window is short. Subsection (6) can be read as subject to (1), or as covering only the offer to sell while (1) covers the completed sale; a careful seller waits for the later date.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): Act 12 of 2024 (s 74) and Act 12 of 2026 (s 5) amended both subsections by adding exemptions to the lists, but left both starting dates as they were.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B08-11",
+  "title": "Rise from 6.00% to 6.99% silently; rise from 6.99% to 7.00% and report",
+  "kind": "cliff",
+  "summary": "A substantial shareholder must report a change in \"percentage level\" within 2 business days, but the level is rounded down to a whole number. Moving by 0.99 of a percentage point inside one band needs no notice. Moving by 0.01 across a whole number does.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-136",
+    "label": "Securities and Futures Act 2001, s 136(1)",
+    "quote": "the substantial shareholder must give written notice to the corporation within 2 business days after the substantial shareholder becomes aware of the change"
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-136",
+    "label": "Securities and Futures Act 2001, s 136(3)",
+    "quote": "if it is not a whole number, rounding that figure down to the next whole number"
+   }
+  ],
+  "assumptions": [
+   "The person is already a substantial shareholder and stays one.",
+   "One class of voting shares; no treasury shares.",
+   "Takeover rules and exchange listing rules are left out."
+  ],
+  "example": "Company with 1,000,000 votes. Holder X goes from 60,000 (6.00%) to 69,900 votes (6.99%): level 6 before and after, no notice under s 136 for 9,900 votes. Holder Y goes from 69,900 (6.99%) to 70,000 (7.00%): level 6 to 7, notice within 2 business days for 100 votes.",
+  "innocent": "Deliberate: a bright-line whole-number test avoids a notice for every small trade, and the market never knows a holding less precisely than one point.",
+  "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): s 136 is unchanged.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B08-12",
+  "title": "Marry before 21 and your trust savings become yours early",
+  "kind": "cliff",
+  "summary": "When a trust saves up a young person's unspent income, the savings become theirs outright at 21, or on marriage before 21. An unmarried 20-year-old must wait. If they die first, the savings are added to the trust's capital, even though the income had been theirs all along.",
+  "provisions": [
+   {
+    "act": "trustees-act",
+    "file": "section-033",
+    "label": "Trustees Act 1967, s 33(3)(a)(i)",
+    "quote": "attains 21 years of age, or marries under that age, and his or her interest in the income during his or her infancy or until marriage is a vested interest"
+   },
+   {
+    "act": "trustees-act",
+    "file": "section-033",
+    "label": "Trustees Act 1967, s 33(3)(b)",
+    "quote": "in any other case the trustees must, even though the person had a vested interest in the income, hold the accumulations as an accretion to the capital"
+   }
+  ],
+  "assumptions": [
+   "The trust deed does not say otherwise (s 2(2)).",
+   "\"Infancy\" lasts until 21 for this Act; the text read does not define it.",
+   "The young person has a vested interest in the income only, and the capital goes to someone else.",
+   "The marriage is valid under marriage law, which was not checked here."
+  ],
+  "example": "Twins A and B each have a vested life interest in the income of a trust, with capital to a cousin afterwards. Each has $80,000 of accumulated income at age 20. A marries: the $80,000 is A's outright, and A's receipt is valid though still an infant. B does not marry and dies at 20: B's $80,000 joins the capital and goes to the cousin.",
+  "innocent": "An old English rule that treated marriage as the start of adult responsibilities. Trustees can still spend the savings on the young person at any time during infancy, and modern trust deeds usually exclude or vary this rule.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Trustees Act 1967 (Acts 30 of 2022, 42 of 2024, 13 of 2026): s 33 is not mentioned in any amendment found, so unchanged.",
+  "wow": 3,
+  "confidence": 3
+ },
+ {
+  "id": "B08-13",
+  "title": "Destroy a book to block an audit: half the fine for ordinary falsification",
+  "kind": "penalty",
+  "summary": "Destroying a trust company's books in order to obstruct an audit carries a fine of up to $50,000. An employee who wilfully destroys an entry in those books, with no audit in sight, faces up to $100,000. The maximum prison term is 2 years for both.",
+  "provisions": [
+   {
+    "act": "trust-companies-act",
+    "file": "section-033",
+    "label": "Trust Companies Act 2005, s 33(1)",
+    "quote": "with intent to prevent, delay or obstruct the carrying out of any audit under this Part"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-033",
+    "label": "Trust Companies Act 2005, s 33(1)",
+    "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-061",
+    "label": "Trust Companies Act 2005, s 61(c)",
+    "quote": "wilfully alters, extracts, conceals or destroys, or causes to be altered, extracted, concealed or destroyed, an entry in any such book"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-061",
+    "label": "Trust Companies Act 2005, s 61",
+    "quote": "shall be liable on conviction to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 2 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Both offenders are individual employees of the company.",
+   "Each is charged only under the section named; the audit-blocker could also be charged under s 61."
+  ],
+  "example": "Employee A burns a ledger the night before the auditors arrive: s 33 maximum fine $50,000. Employee B deletes one ledger entry with no audit under way: s 61 maximum fine $100,000.",
+  "innocent": "Section 33 reaches outsiders whom s 61 does not, and shifts the burden of proving intent to the accused, so it is easier to prove. Prosecutors can charge an insider under s 61 for the same act.",
+  "amended": "Searched all 2022 to 2026 Acts naming the Trust Companies Act: Act 12 of 2024 replaced s 62 next door but left ss 33 and 61 unchanged.",
+  "wow": 3,
+  "confidence": 4
+ }
+]

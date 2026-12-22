@@ -1,0 +1,552 @@
+[
+ {
+  "id": "B25-01",
+  "title": "A careless throw can cost your HDB flat; throwing to kill isn't on the list",
+  "kind": "penalty",
+  "summary": "HDB can take back a flat, with compensation, when someone in the household is convicted over a thing thrown from an HDB property. That ground lists only four crimes, all about rash or negligent acts. Deliberately throwing something to hurt or kill is a different, heavier crime, and it is not on the list. HDB may have other routes, and prosecutors could add a listed charge.",
+  "provisions": [
+   {
+    "act": "housing-and-development-act",
+    "file": "section-063",
+    "label": "Housing and Development Act 1959, s 63(1)(m)",
+    "quote": "been convicted of an offence under section 304A, 336, 337 or 338 of the Penal Code 1871 in connection with the throwing of any matter or thing"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-336",
+    "label": "Penal Code 1871, s 336(b)",
+    "quote": "in the case of a negligent act, with imprisonment for a term which may extend to 3 months"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-323",
+    "label": "Penal Code 1871, s 323",
+    "quote": "voluntarily causes hurt, shall be punished with imprisonment for a term which may extend to 3 years"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-302",
+    "label": "Penal Code 1871, s 302(1)",
+    "quote": "Whoever commits murder within the meaning of section 300(a) shall be punished with death"
+   }
+  ],
+  "assumptions": [
+   "The deliberate thrower is convicted only of the intentional offence, not also of a listed one.",
+   "No other ground in s 63(1) or s 62 applies.",
+   "The conviction is of the owner, the spouse or an authorised occupier over 14."
+  ],
+  "example": "Ana negligently lets a bottle fly from her HDB window and hurts nobody: s 336(b), at most 3 months or $1,500, and s 63(1)(m) lets HDB acquire the flat. Ben aims the bottle at a neighbour and hits him: s 323, up to 3 years or $5,000, and s 63(1)(m) does not apply. If Ben meant to kill and did, the penalty is death, and the ground still does not apply.",
+  "innocent": "The list was probably written around the charges usually brought for killer litter. HDB may have other routes, such as breach of a lease condition under s 63(1)(e) or s 62, and prosecutors could add a s 336 charge. Acquisition is discretionary and compensation is paid.",
+  "amended": "Searched 2022-2026 Acts for the Housing and Development Act. Acts 2 of 2023, 43 of 2024, 5, 19 and 20 of 2025 and 15 of 2026 amend it. Act 43 of 2024 s 36 added a new ground (o) for repeat neighbour-dispute offences and left the list in (m) alone. No 2022-2026 Act was found amending Penal Code ss 302, 304A, 323 or 336-338. Unchanged. Act 15 of 2026 s 18(e) also adds s 63(7A), letting HDB charge administrative fees for an acquisition.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The list in s 63(1)(m) is closed: 304A, 336, 337 and 338, all rash or negligent. No other ground in s 63(1) names a violent offence. Caveats: HDB has other routes (a lease breach under s 63(1)(e) or s 62, or ground (a) if the owner and spouse have, in HDB's opinion, stopped living there, for example because of prison), and a prosecutor could add a s 336 charge. A bottle aimed at someone might be charged under s 324 instead of s 323, which is heavier and also unlisted.",
+  "current": "changed since 2021, but not on this point: Act 43 of 2024, s 36 adds ground (o) for repeat neighbour-dispute offences, and Act 15 of 2026, s 18(e) adds s 63(7A) on fees. The list in s 63(1)(m) is untouched. Ground (o) has been in force since 24 March 2025; no start date was found for s 18(e).",
+  "lean": "B25_01",
+  "theorems": [
+   "ground_iff_not_deliberate: among the offences compared, a throw from HDB property meets this ground exactly when the offence is not deliberate",
+   "murder_heavier_than_every_listed: murder is punished more heavily than every offence on the list",
+   "careless_listed_deliberate_not: a careless throw that hurts nobody is listed; a deliberate hit with a heavier maximum is not"
+  ],
+  "rechecked": "Confirmed the closed list in s 63(1)(m) and read the new ground (o), which does not cover violence; the title was made clearer and the summary states HDB's other routes. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B25-02",
+  "title": "Hotel refuses your $5,000 watch: it can owe $5,000. A $5,001 watch: $500",
+  "kind": "cliff",
+  "summary": "A hotel's liability for a guest's lost goods is normally capped at $500 if it was not at fault. If it refuses to put goods declared at up to $5,000 in safe custody, it loses the cap. It may lawfully refuse goods declared above $5,000, and then the $500 cap stays. If the refused item is later lost, one extra declared dollar can cut the claim by $4,500.",
+  "provisions": [
+   {
+    "act": "innkeepers-act",
+    "file": "section-003",
+    "label": "Innkeepers Act 1970, s 3(1)",
+    "quote": "to a greater amount than the sum of $500"
+   },
+   {
+    "act": "innkeepers-act",
+    "file": "section-003",
+    "label": "Innkeepers Act 1970, s 3(3)",
+    "quote": "may refuse to receive for safe custody under this section goods or property of any one guest the declared value of which exceeds $5,000"
+   },
+   {
+    "act": "innkeepers-act",
+    "file": "section-004",
+    "label": "Innkeepers Act 1970, s 4",
+    "quote": "the declared value of which does not exceed $5,000 … the innkeeper shall not be entitled to the benefit of this Part"
+   }
+  ],
+  "assumptions": [
+   "The hotel refuses the deposit both times and the item is then lost from the room.",
+   "The hotel is liable at common law for guests' goods, as the definition of 'inn' assumes.",
+   "No wilful act, default or neglect by the hotel or its staff, and the s 5 notice is on display."
+  ],
+  "example": "A watch declared at $5,000 is refused and later lost: s 4 removes the cap, so the claim is up to $5,000. A watch declared at $5,001 is refused and lost: refusal was allowed by s 3(3), so the s 3(1) cap applies and the claim is $500.",
+  "innocent": "The law wants hotels to accept modest valuables but not to be forced to guard fortunes. Some line is needed; the surprise is that crossing it drops the guest to $500 instead of to $5,000. If the hotel was negligent there is no cap at all.",
+  "amended": "Searched 2022-2026 Acts for the Innkeepers Act: no mention found. Unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Sections 3(1), 3(3) and 4 fit together exactly this way: s 4 removes the cap only where the refused goods were declared at $5,000 or less. It needs a loss without fault by the hotel; if the hotel or its staff were at fault there is no cap on either side. A shrewd guest could declare exactly $5,000 for a dearer item, but that is a way round the cliff, not a cure.",
+  "current": "unchanged since 2021",
+  "lean": "B25_02",
+  "theorems": [
+   "full_value_up_to_5000: refused goods worth up to $5,000 can be claimed in full",
+   "only_500_above_5000: refused goods worth more than $5,000 bring $500, whatever they are worth",
+   "cheaper_item_claims_more: anything worth $501 to $5,000 brings a bigger claim than anything worth more than $5,000",
+   "one_dollar_costs_4500: going from $5,000 to $5,001 cuts the claim by $4,500"
+  ],
+  "rechecked": "Confirmed ss 2 to 5, unchanged; retitled because the gap arises only when the hotel refuses the deposit, and put the no-fault condition in the summary."
+ },
+ {
+  "id": "B25-03",
+  "title": "Under a 1947 Act, hiding a deadly fumigation accident costs at most $200",
+  "kind": "penalty",
+  "summary": "Someone whose cyanide fumigation kills a person must tell the Minister at once. Under this Act, not doing so carries a fine of up to $200, however many people died. If an investigation is held, failing to hand over a document can cost up to $100 a day, which is more by day three. Other laws also apply: not reporting an accidental death to the police carries up to $1,500, a month in jail, or both.",
+  "provisions": [
+   {
+    "act": "hydrogen-cyanide-fumigation-act",
+    "file": "section-003",
+    "label": "Hydrogen Cyanide (Fumigation) Act 1947, s 3(1)",
+    "quote": "Whenever any accident which occasions loss of human life or personal injury occurs as the result of the fumigation"
+   },
+   {
+    "act": "hydrogen-cyanide-fumigation-act",
+    "file": "section-003",
+    "label": "Hydrogen Cyanide (Fumigation) Act 1947, s 3(2)",
+    "quote": "shall be liable on conviction to a fine not exceeding $200"
+   },
+   {
+    "act": "hydrogen-cyanide-fumigation-act",
+    "file": "section-004",
+    "label": "Hydrogen Cyanide (Fumigation) Act 1947, s 4(e)",
+    "quote": "to a fine not exceeding $100 for every day on which the failure occurs or continues"
+   },
+   {
+    "act": "hydrogen-cyanide-fumigation-act",
+    "file": "section-002",
+    "label": "Hydrogen Cyanide (Fumigation) Act 1947, s 2(4)",
+    "quote": "in respect of each offence to a fine not exceeding $500"
+   },
+   {
+    "act": "coroners-act",
+    "file": "section-005",
+    "label": "Coroners Act 2010, s 5(2)",
+    "quote": "to a fine not exceeding $1,500 or to imprisonment for a term not exceeding one month or to both"
+   }
+  ],
+  "assumptions": [
+   "Only the 1947 Act is applied to the $200 and $100 figures; the $1,500 is under the Coroners Act 2010.",
+   "The fumigation was not in the open air for the $500 figure, since regulations do not cover that.",
+   "The document was required by the court holding the formal investigation, any witness expenses were tendered, and there was no reasonable excuse."
+  ],
+  "example": "A fumigation kills three people and the operator tells nobody: maximum $200 under this Act, plus up to $1,500 or a month in jail for not telling the police. An operator who reports it, but then withholds a document from the investigation for 3 days, faces up to $300; for 30 days, up to $3,000. Breaking a safety regulation is up to $500.",
+  "innocent": "The figures come from an old Act. Failing to report the death to the police is a separate offence, the killing itself and workplace accidents are punished under other laws with larger penalties, and daily fines are a normal way to force someone to produce documents.",
+  "amended": "Searched 2022-2026 Acts for the Hydrogen Cyanide (Fumigation) Act: no amendment of ss 2, 3 or 4 found. Unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "The figures are as printed and s 3(2) makes no distinction by number of deaths. Caveat: the comparison is inside this one Act. Coroners Act 2010 s 5 separately requires anyone aware of an accidental death to report it to the police, with up to $1,500, one month in prison, or both. The deaths themselves, and workplace accidents, can fall under other laws. The daily fine is up to $100 and starts only once a court of investigation has demanded the document.",
+  "current": "unchanged since 2021",
+  "lean": "B25_03",
+  "theorems": [
+   "deaths_do_not_matter: the maximum for hiding the accident is the same for any number of deaths as for one injury",
+   "document_worse_from_day_three: withholding a document has the higher maximum exactly from day three",
+   "police_duty_heavier: the separate duty to tell the police of a death always carries a higher maximum fine",
+   "example_figures: $200, $300 after 3 days, $3,000 after 30 days, and $500 for breaking a regulation"
+  ],
+  "rechecked": "Corrected: Coroners Act 2010 s 5 also punishes hiding an accidental death, up to $1,500 or a month in jail, so the title is limited to the 1947 Act and the summary, sources and proof now include it."
+ },
+ {
+  "id": "B25-04",
+  "title": "Inherit a share of any land and HDB may take your flat",
+  "kind": "oddity",
+  "summary": "On its words, HDB may compulsorily acquire a flat if the owner, the spouse or any authorised occupier has at any time gained any interest in any other home, building or land. It counts even when it came 'by operation of law', which covers interests nobody chose. The paragraph sets no minimum size and no time limit. It is a power and not automatic: HDB pays compensation and the Minister can direct exemptions.",
+  "provisions": [
+   {
+    "act": "housing-and-development-act",
+    "file": "section-063",
+    "label": "Housing and Development Act 1959, s 63(1)(b)",
+    "quote": "acquired whether by operation of law or otherwise any title to or an estate or interest in any other flat, house or building or land"
+   },
+   {
+    "act": "housing-and-development-act",
+    "file": "section-063",
+    "label": "Housing and Development Act 1959, s 63(2)",
+    "quote": "has purchased or acquired, with the prior written consent of the Board, any commercial property not exceeding in value $250,000"
+   }
+  ],
+  "assumptions": [
+   "Property passing on a death without a will is acquired 'by operation of law' or 'otherwise'.",
+   "No ministerial exemption under s 63(10) applies."
+  ],
+  "example": "Cara lives in her parents' HDB flat as an authorised occupier. Her grandmother dies and she inherits a one-twentieth share of a farm plot. Ground (b) is met for her parents' flat. Had she inherited $1 million in cash instead, ground (b) would not be met.",
+  "innocent": "This is a power, not an automatic loss. HDB can choose not to act, the Minister can exempt classes of people, and compensation is paid. HDB's published policy may be far more generous; that was not checked here. The breadth stops people using relatives to get round ownership limits.",
+  "amended": "Searched 2022-2026 Acts for the Housing and Development Act. Acts 2 of 2023, 43 of 2024, 5, 19 and 20 of 2025 and 15 of 2026 amend it. None changes s 63(1)(b) or (2). Unchanged. Act 15 of 2026 s 18(e) also adds s 63(7A), letting HDB charge administrative fees for an acquisition.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 63(1)(b) covers any interest in any other home, building or land, 'by operation of law or otherwise', with no minimum. The only exception in the section is commercial property up to $250,000 acquired with prior consent for business. Caveats: this is only a power, HDB pays compensation, there is an appeal, and the Minister can direct exemptions. An heir may hold no interest until the estate has been dealt with. HDB's actual policy was not checked.",
+  "current": "changed since 2021, but not on this point: Act 43 of 2024, s 36 adds ground (o) for repeat neighbour-dispute offences, and Act 15 of 2026, s 18(e) adds s 63(7A) on fees. Section 63(1)(b) and (2) are untouched. Ground (o) has been in force since 24 March 2025; no start date was found for s 18(e).",
+  "lean": "B25_04",
+  "theorems": [
+   "any_share_without_consent: any gain of property without HDB's consent meets the ground, whatever its value or share",
+   "consent_no_exemption_for_land: for land or a home, even consent does not bring the s 63(2) exemption",
+   "cash_never: inherited money never meets this ground",
+   "plot_versus_million: one-twentieth of a $20,000 plot meets it; $1 million in cash does not"
+  ],
+  "rechecked": "Confirmed s 63(1)(b), (2), (9) and (10); the summary now says this is a power, that compensation is paid and that exemptions exist. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B25-05",
+  "title": "A hotel's $500 cap on lost property covers laptops but not horses",
+  "kind": "oddity",
+  "summary": "When a hotel or restaurant is liable for a guest's lost property but was not at fault, the Innkeepers Act caps what it owes at $500. The cap does not cover horses, other live animals, their gear, cars or carriages. So on its words the Act caps a $3,000 laptop at $500 but not a $3,000 saddle. The hotel must still be liable under the general law, which the Act does not spell out.",
+  "provisions": [
+   {
+    "act": "innkeepers-act",
+    "file": "section-003",
+    "label": "Innkeepers Act 1970, s 3(1)",
+    "quote": "not being a horse or other live animal, or any gear appertaining thereto or any car or carriage, to a greater amount than the sum of $500"
+   },
+   {
+    "act": "innkeepers-act",
+    "file": "section-002",
+    "label": "Innkeepers Act 1970, s 2",
+    "quote": "any hotel, tavern, public house, restaurant or other place of refreshment"
+   }
+  ],
+  "assumptions": [
+   "The hotel is otherwise liable at common law for the lost item.",
+   "No neglect by the hotel, no safe-custody deposit, and the s 5 notice is on display."
+  ],
+  "example": "A guest's $3,000 laptop vanishes without the hotel's fault: at most $500. A guest's $3,000 saddle vanishes in the same way: the cap does not apply, so the claim is up to $3,000.",
+  "innocent": "In the age of coaches, a guest had to leave the horse with the inn and could not lock it in a safe, so exempting it from the cap made sense. The words may also be read as taking animals and cars out of innkeeper liability altogether, though the text only takes them out of the cap.",
+  "amended": "Searched 2022-2026 Acts for the Innkeepers Act: no mention found. Unchanged.",
+  "wow": 4,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The words 'not being a horse or other live animal, or any gear appertaining thereto or any car or carriage' take those things out of the $500 cap and nothing else in the Act limits them. Caveat: the Act only removes the cap. The hotel must still be liable at common law for the animal or car, which the Act assumes but does not state. If the hotel was at fault the cap goes for laptops too.",
+  "current": "unchanged since 2021",
+  "lean": "B25_05",
+  "theorems": [
+   "goods_at_most_500: ordinary goods never bring more than $500",
+   "excluded_beats_goods_iff: for equal value, an animal, its gear or a car brings more than ordinary goods exactly when the value is above $500",
+   "laptop_versus_saddle: a $3,000 laptop brings $500, a $3,000 saddle $3,000"
+  ],
+  "rechecked": "Confirmed ss 2 and 3, unchanged; retitled in terms of the cap and put the no-fault and general-liability caveats in the summary."
+ },
+ {
+  "id": "B25-06",
+  "title": "Prisoners of war can be punished for failed escapes, but not successful ones",
+  "kind": "oddity",
+  "summary": "Under the Geneva Convention printed in Singapore's Act, a prisoner of war who makes good an escape and is later captured again cannot be punished for it. One caught before that can be given disciplinary punishment, such as confinement, for up to 30 days. This is a deliberate rule in a worldwide treaty, not a Singapore invention.",
+  "provisions": [
+   {
+    "act": "geneva-conventions-act",
+    "file": "schedule-03",
+    "label": "Geneva Conventions Act 1973, Third Schedule, Art 91",
+    "quote": "Prisoners of war who have made good their escape in the sense of this Article and who are recaptured, shall not be liable to any punishment in respect of their previous escape"
+   },
+   {
+    "act": "geneva-conventions-act",
+    "file": "schedule-03",
+    "label": "Geneva Conventions Act 1973, Third Schedule, Art 92",
+    "quote": "shall be liable only to a disciplinary punishment in respect of this act, even if it is a repeated offence"
+   },
+   {
+    "act": "geneva-conventions-act",
+    "file": "schedule-03",
+    "label": "Geneva Conventions Act 1973, Third Schedule, Art 90",
+    "quote": "The duration of any single punishment shall in no case exceed thirty days"
+   }
+  ],
+  "assumptions": [
+   "The prisoner committed no other offence while escaping.",
+   "The treaty text in the Schedule is applied as a rule; the Act itself mainly makes grave breaches crimes."
+  ],
+  "example": "Two prisoners go over the wire. One is caught at the border fence: up to 30 days of disciplinary punishment. The other crosses out of the captor's territory, rejoins his army and is captured a month later: zero days for the escape.",
+  "innocent": "This is deliberate and old. Escaping is seen as a soldier's duty, and one who rejoined his army is a fresh captive. The mild penalty for failure only keeps order in the camp.",
+  "amended": "Searched 2022-2026 Acts for the Geneva Conventions Act. Act 22 of 2026 changes s 10A and adds s 10B on inspectors; the Schedules are untouched. Unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Articles 90 to 92 say exactly this. Caveats: it is deliberate, a long-standing rule in a worldwide treaty and not a Singapore quirk. The Act prints the treaty but creates offences only for grave breaches, so the rule binds as treaty text. Success means rejoining own or allied forces, leaving enemy-controlled territory, or reaching a friendly ship.",
+  "current": "changed since 2021, but not on this point: Act 22 of 2026 s 46 changes s 10A and adds s 10B on inspectors; the Third Schedule is the same. We could not confirm a start date for s 46; other parts of the Act started on 1 November 2026.",
+  "lean": "B25_06",
+  "theorems": [
+   "punishable_iff_failed: a recaptured prisoner can be punished for the escape exactly when it failed",
+   "success_always_better: every successful escaper faces less than every failed one",
+   "repeats_do_not_matter: earlier attempts never raise the maximum",
+   "fence_versus_home: caught at the fence on a tenth try, up to 30 days; caught after getting home, 0"
+  ],
+  "rechecked": "Confirmed Arts 89 to 93 in the Third Schedule and that the 2026 Act leaves it alone; retitled to say prisoners of war and put the deliberate treaty origin in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B25-07",
+  "title": "As written, a 23-month union deal is a crime for both sides",
+  "kind": "cliff",
+  "summary": "A collective agreement between an employer and a union must run for between 2 and 3 years. On its words, the Industrial Relations Act does not just refuse one stated to last a shorter or longer time: entering into it is an offence for both sides, with up to $5,000, 6 months in prison, or both. A union, not being a person who can be jailed, can only be fined.",
+  "provisions": [
+   {
+    "act": "industrial-relations-act",
+    "file": "section-025",
+    "label": "Industrial Relations Act 1960, s 25(5)(a)",
+    "quote": "which period shall be not less than 2 years or more than 3 years from the date on which it is expressed to commence"
+   },
+   {
+    "act": "industrial-relations-act",
+    "file": "section-025",
+    "label": "Industrial Relations Act 1960, s 25(9)(a)",
+    "quote": "enters into a collective agreement which is specified to continue in force for less than 2 years or more than 3 years"
+   },
+   {
+    "act": "industrial-relations-act",
+    "file": "section-085",
+    "label": "Industrial Relations Act 1960, s 85",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The document is a 'collective agreement' as defined in the Act.",
+   "No express penalty is given in s 25, so s 85 applies."
+  ],
+  "example": "An employer and a union happily sign a deal for 24 months: lawful. The same deal for 23 months, or for 37 months: both have committed an offence, even though both wanted it.",
+  "innocent": "Fixed terms keep pay talks regular and prevent both constant bargaining and very long lock-ins. In practice the court would refuse to certify the agreement and the parties would fix the date.",
+  "amended": "Searched 2022-2026 Acts for the Industrial Relations Act. Act 30 of 2024 (Sixth Schedule para 6) adds platform work associations to s 25(9), widening who can commit the offence; that is the only change. The 2 and 3 year limits and s 85 are unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Section 25(9)(a) makes entering such an agreement an offence for any person or trade union, and s 85 supplies the penalty because s 25 states none. Exactly 2 and exactly 3 years are lawful. The 18-month rule in s 25(6) concerns business transfers and does not help a new agreement. The court must also refuse to certify the deal, but that does not remove the offence.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2024 (Sixth Schedule) adds platform work associations to s 25(9) and widens some definitions; the 2 and 3 year limits and s 85 are the same. Act 30 of 2024 has been in force since 1 January 2025.",
+  "lean": "B25_07",
+  "theorems": [
+   "lawful_iff: the only lawful lengths are 24 to 36 months",
+   "thirteen_lawful_lengths: counting whole months over a century, just 13 lengths are lawful",
+   "one_month_either_way: at 23 or 37 months each side's offence carries up to $5,000 and 6 months (a union can only be fined); at 24 or 36, nothing"
+  ],
+  "rechecked": "Confirmed ss 2, 25 and 85 and the 2024 and 2025 edits; the title now says 'as written' and the summary says a union can only be fined. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B25-08",
+  "title": "Under one Act, signing a below-award wage can mean jail; paying one cannot",
+  "kind": "penalty",
+  "summary": "Where a labour award sets terms, an employer who signs an employment contract below them faces up to $5,000, 12 months in prison, or both. An employer who signs a proper contract and then breaks the award by paying less faces only a fine of up to $5,000 for that breach under the same Act. But the Employment Act separately punishes unpaid salary, with up to 6 months in prison for a first offence.",
+  "provisions": [
+   {
+    "act": "industrial-relations-act",
+    "file": "section-051",
+    "label": "Industrial Relations Act 1960, s 51",
+    "quote": "on terms and conditions less favourable to the employee than the terms and conditions of an award"
+   },
+   {
+    "act": "industrial-relations-act",
+    "file": "section-051",
+    "label": "Industrial Relations Act 1960, s 51",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "industrial-relations-act",
+    "file": "section-052",
+    "label": "Industrial Relations Act 1960, s 52(1)",
+    "quote": "any breach or non-observance of any term of an award shall be guilty of an offence"
+   },
+   {
+    "act": "industrial-relations-act",
+    "file": "section-052",
+    "label": "Industrial Relations Act 1960, s 52(1)(a)",
+    "quote": "in the case of a trade union or an employer, $5,000"
+   }
+  ],
+  "assumptions": [
+   "An award, or a certified agreement treated as one, binds the employer and fixes the wage.",
+   "Only the Industrial Relations Act is applied."
+  ],
+  "example": "The award says $2,000 a month. Boss A signs a contract for $1,800 but pays the full $2,000: up to 12 months in prison. Boss B signs for $2,000 but pays $1,800: a fine of up to $5,000 under this Act, and the court can order the missing $200 to be paid.",
+  "innocent": "A contract below the award hides the breach and misleads the worker. The underpaid worker gets the money back under s 52(2) or s 53, and Employment Act s 34 punishes unpaid salary with $3,000 to $15,000, up to 6 months in prison, or both for a first offence.",
+  "amended": "Searched 2022-2026 Acts for the Industrial Relations Act. Act 30 of 2024 (Sixth Schedule para 10) replaces s 53 to add platform workers; ss 51 and 52 are not amended by it or by Acts 5 or 22 of 2025. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 51 carries up to 12 months in prison; s 52(1)(a) carries only a fine. Even a boss who signs low but pays the full award is caught by s 51, while one who signs properly and pays nothing faces no prison under this Act. Caveat, now in the title: Employment Act 1968 s 34 separately punishes unpaid salary with $3,000 to $15,000, up to 6 months, or both, and up to 12 months for a repeat offender.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2024 (Sixth Schedule) replaces s 53 on recovering wages to add platform workers; ss 51 and 52 are the same. Act 30 of 2024 has been in force since 1 January 2025.",
+  "lean": "B25_08",
+  "theorems": [
+   "prison_iff_bad_contract: under this Act prison is possible exactly when the contract is below the award; what was paid does not matter",
+   "paper_worse_than_pay: signing low but paying in full risks prison, signing properly and paying less does not",
+   "example_2000: award $2,000: sign for $1,800 and pay $2,000, up to 12 months; sign for $2,000 and pay $0, none"
+  ],
+  "rechecked": "Confirmed ss 51 and 52 and Employment Act s 34, all unchanged; the old title was false once the Employment Act is counted, so it now says 'under one Act'. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B25-09",
+  "title": "A war-crime killing carries up to life in prison; intentional murder carries death",
+  "kind": "penalty",
+  "summary": "Wilfully killing a prisoner of war or other protected person is a grave breach of the Geneva Conventions, and Singapore's Act punishes it with up to life in prison. Murder with intent to kill carries death under the Penal Code. The prosecutor may choose the murder charge for the same killing where the Penal Code applies, so nobody is guaranteed the lighter sentence.",
+  "provisions": [
+   {
+    "act": "geneva-conventions-act",
+    "file": "section-003",
+    "label": "Geneva Conventions Act 1973, s 3(1)(e)",
+    "quote": "in the case of such a grave breach involving the wilful killing of a person protected by the Convention in question, to imprisonment for life"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-302",
+    "label": "Penal Code 1871, s 302(1)",
+    "quote": "Whoever commits murder within the meaning of section 300(a) shall be punished with death"
+   }
+  ],
+  "assumptions": [
+   "The killing is intentional, and done by a person tried in the ordinary courts.",
+   "The prosecutor charges under the Geneva Conventions Act and not under the Penal Code.",
+   "The offender is not under 18 or pregnant; the Criminal Procedure Code replaces death with life imprisonment for them (ss 314 and 315)."
+  ],
+  "example": "A guard intentionally kills a neighbour: s 302(1), death. The same guard intentionally kills a protected prisoner of war and is charged with the grave breach: s 3(1)(e), up to imprisonment for life.",
+  "innocent": "Both offences can fit the same killing in Singapore, and the prosecutor may choose murder. The Geneva offence also reaches killings anywhere in the world by anyone, where life imprisonment is easier to square with other countries.",
+  "amended": "Act 22 of 2026 s 46 amends only s 10A and adds s 10B of the Geneva Conventions Act. No 2022-2026 change to Penal Code s 302 found. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 3(1)(e) gives imprisonment for life; Penal Code s 302(1) says intentional murder 'shall be punished with death'. Caveats: the prosecutor may choose the murder charge for the same killing (Interpretation Act 1965 s 40), so nobody is guaranteed the lighter sentence. Killing as part of genocide is punished with death (Penal Code s 130E). The Geneva offence also covers killings abroad by foreigners.",
+  "current": "changed since 2021, but not on this point: Act 22 of 2026 s 46 changes s 10A and adds s 10B of the Geneva Conventions Act, on inspectors; s 3 of that Act and Penal Code s 302 are the same. We could not confirm a start date for s 46; other parts of the Act started on 1 November 2026.",
+  "lean": "B25_09",
+  "theorems": [
+   "geneva_always_lighter: the war-crime charge never reaches the penalty for ordinary intentional murder",
+   "death_iff_ordinary_charge: death is possible exactly when the charge is murder",
+   "same_killing_two_answers: the same protected prisoner killed: up to life on one charge, death on the other"
+  ],
+  "rechecked": "Confirmed s 3(1)(e) and Penal Code s 302(1); the title and summary now say 'up to life', since Interpretation Act s 41 makes stated penalties maximums, and mention the prosecutor's choice. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B25-10",
+  "title": "Copying the taxman's logo costs a fifth of copying the IP office's",
+  "kind": "penalty",
+  "summary": "Many public bodies have the same offence, in nearly the same words, for using their logo or a confusing lookalike. The maximum fine differs. It is $2,000 for the tax authority and for HDB, and $10,000 for the Intellectual Property Office. The maximum prison term is 6 months for all three.",
+  "provisions": [
+   {
+    "act": "inland-revenue-authority-of-singapore-act",
+    "file": "section-028",
+    "label": "Inland Revenue Authority of Singapore Act 1992, s 28(2)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "housing-and-development-act",
+    "file": "section-013",
+    "label": "Housing and Development Act 1959, s 13(2)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "intellectual-property-office-of-singapore-act",
+    "file": "section-029",
+    "label": "Intellectual Property Office of Singapore Act 2001, s 29(2)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The same conduct: using a lookalike logo, with no fraud charge added."
+  ],
+  "example": "A fake letterhead with a lookalike tax authority logo: fine of up to $2,000. The same letterhead with a lookalike IP office logo: up to $10,000.",
+  "innocent": "The Acts were passed in different years and the newer ones use larger fines. Anyone using a fake tax logo to cheat people would face the much heavier cheating and forgery offences.",
+  "amended": "Searched 2022-2026 Acts. Act 11 of 2024 amends the tax authority's Act but only adds text after s 28. No change found to HDB Act s 13 or to s 29 of the IP office's Act. Unchanged.",
+  "wow": 1,
+  "confidence": 4,
+  "verdict": "killed",
+  "reason": "Killed as dull: the figures are right, but different maximum fines in Acts passed at different times are an ordinary patchwork. The prison maximum is the same for all three bodies, and serious misuse can be charged as cheating or forgery. Nobody would be surprised by it.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Killed: the figures in ss 28, 13 and 29 are right, but it is an ordinary difference between Acts of different dates and not a surprising result."
+ },
+ {
+  "id": "B25-11",
+  "title": "The Hindu Endowments Act has a quorum rule whose second half never applies",
+  "kind": "oddity",
+  "summary": "The Hindu Endowments Board needs 7 members or one-third of its members at a meeting, whichever is greater. But the Act allows only 11 to 15 members, so one-third is never more than 5. The same Act sets no minimum of 6 for a temple's management committee, yet requires 6 to be present at its monthly meetings. Both are harmless if enough people are appointed.",
+  "provisions": [
+   {
+    "act": "hindu-endowments-act",
+    "file": "section-012",
+    "label": "Hindu Endowments Act 1968, s 12(1)",
+    "quote": "unless at least 7 members or one-third of the members, whichever is the greater, are present at the meeting"
+   },
+   {
+    "act": "hindu-endowments-act",
+    "file": "section-005",
+    "label": "Hindu Endowments Act 1968, s 5(1)(d)",
+    "quote": "not less than 8 and not more than 12 other members"
+   },
+   {
+    "act": "hindu-endowments-act",
+    "file": "section-020",
+    "label": "Hindu Endowments Act 1968, s 20(2)",
+    "quote": "Every such committee shall consist of at least one member of the Board, and of not more than 11 other persons"
+   },
+   {
+    "act": "hindu-endowments-act",
+    "file": "section-020",
+    "label": "Hindu Endowments Act 1968, s 20(3)",
+    "quote": "shall meet at least once a month and the quorum at all meetings of the committee shall be 6 members present"
+   }
+  ],
+  "assumptions": [
+   "The Board is within the size set by s 5(1): 3 office holders plus 8 to 12 others."
+  ],
+  "example": "Largest Board: 15 members, one-third is 5, so 7 wins. The one-third limb would need more than 21 members to matter. A committee of 1 Board member and 4 others is allowed by s 20(2), must meet monthly, and can never reach 6.",
+  "innocent": "The one-third limb is harmless and would matter if Parliament enlarged the Board. The Board would sensibly appoint at least 6 people to a committee.",
+  "amended": "Searched 2022-2026 Acts for the Hindu Endowments Act: no mention found. Unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The arithmetic is right: s 5(1) allows 11 to 15 members, so one-third is at most 5 and the quorum is always 7. Section 20 sets no minimum committee size beyond one Board member and other persons, yet fixes the quorum at 6. Both are harmless in practice, since the Board would appoint enough people. The general quorum rule in Interpretation Act 1965 s 32A is taken to give way to the Act's own specific rule.",
+  "current": "unchanged since 2021",
+  "lean": "B25_11",
+  "theorems": [
+   "one_third_never_matters: for every lawful Board the quorum is simply 7",
+   "first_matters_at_22: the one-third half would first matter at 22 members",
+   "can_meet_iff: a committee can hold a valid meeting only with 6 or more members",
+   "lawful_committee_cannot_meet: a committee of 1 Board member and 4 others is allowed but can never meet validly"
+  ],
+  "rechecked": "Confirmed ss 5, 12 and 20, unchanged; the title now names the Act and the summary says the gaps are harmless in practice."
+ },
+ {
+  "id": "B25-12",
+  "title": "Lie to HDB: court fine tops out at $5,000, office penalty at $50,000",
+  "kind": "penalty",
+  "summary": "Knowingly lying to HDB when buying a flat is a crime with a fine of up to $5,000 or 6 months in prison, or both. Yet rules may let HDB itself charge the owner up to $50,000 instead of taking the flat, and that covers even an innocent misstatement.",
+  "provisions": [
+   {
+    "act": "housing-and-development-act",
+    "file": "section-070",
+    "label": "Housing and Development Act 1959, s 70",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "housing-and-development-act",
+    "file": "section-063",
+    "label": "Housing and Development Act 1959, s 63(1)(g)",
+    "quote": "has made a misrepresentation of a material fact, whether innocently or otherwise"
+   },
+   {
+    "act": "housing-and-development-act",
+    "file": "section-074",
+    "label": "Housing and Development Act 1959, s 74(1)(k)",
+    "quote": "instead of acquiring any flat, house or other living accommodation on any ground under section 63(1), impose a financial penalty not exceeding $50,000"
+   }
+  ],
+  "assumptions": [
+   "Rules under s 74(1)(k) are in force and use the full maximum; the rules were not in the material read.",
+   "The misstatement counts as a breach for the purposes of s 74(1)(k)."
+  ],
+  "example": "Dev honestly misstates a material fact in his purchase: no crime, but HDB may acquire the flat or, under rules, charge up to $50,000. Eve lies on purpose: the court's largest fine is $5,000, though prison is possible and HDB's penalty can be added.",
+  "innocent": "The $50,000 replaces losing a flat worth far more, so it is a softer option. Only the court can send someone to prison, and the liar faces both routes.",
+  "amended": "Searched 2022-2026 Acts for the Housing and Development Act. Acts 2 of 2023, 43 of 2024, 5, 19 and 20 of 2025 and 15 of 2026 amend it. None found changes ss 63(1)(g), 70 or 74(1)(k). Unchanged.",
+  "wow": 1,
+  "confidence": 3,
+  "verdict": "killed",
+  "reason": "Section 74(1)(k) only lets the Minister make rules; the finding depends on rules that were not read, so no $50,000 penalty was shown to exist. The text also limits it to 'a breach of any restriction, condition or requirement of section 63', and an innocent misstatement may not be one. The comparison is not upside down: the penalty replaces losing the flat, and a deliberate liar faces both that and the criminal court.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": []
+ }
+]

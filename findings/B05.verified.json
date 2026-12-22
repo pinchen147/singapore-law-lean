@@ -1,0 +1,704 @@
+[
+ {
+  "id": "B05-01",
+  "title": "Shred a commodity broker's records and the law presumes you meant no obstruction",
+  "kind": "contradiction",
+  "summary": "Destroying a commodity broker's records to obstruct an audit is a crime (up to $20,000, 2 years or both). But on its words, once the prosecution proves the shredding, s 25(2) presumes the shredder did NOT intend to obstruct. The matching rule for securities firms says the opposite: there the shredder must prove innocence. It is probably a drafting slip, and a court may read it that way.",
+  "provisions": [
+   {
+    "act": "commodity-trading-act",
+    "file": "section-025",
+    "label": "Commodity Trading Act 1992, s 25(1)",
+    "quote": "A person who, with intent to prevent, delay or obstruct the carrying out of any examination and audit under this Part"
+   },
+   {
+    "act": "commodity-trading-act",
+    "file": "section-025",
+    "label": "Commodity Trading Act 1992, s 25(2)",
+    "quote": "the person is presumed until the contrary is proved, that in so doing the person did not act with intent to prevent, delay or obstruct the carrying out of an examination and audit under this Part."
+   },
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-111",
+    "label": "Securities and Futures Act 2001, s 111(2)",
+    "quote": "the onus of proving that, in so doing, the person did not act with intent to prevent, delay or obstruct the carrying out of an examination and audit under this Division lies on that person."
+   }
+  ],
+  "assumptions": [
+   "The only fact proved is the destruction itself; there is no other evidence of intent.",
+   "The presumption is applied as printed."
+  ],
+  "example": "Two employees each shred the audit file, and nothing else is proved. Securities firm: the burden of disproving intent is on the employee, who says nothing and can be convicted. Commodity broker: the employee is presumed to have had no such intent, so without further evidence he is acquitted. Proving the shredding adds a presumption in his favour.",
+  "innocent": "Almost certainly a drafting slip: 'not' was meant to describe what the accused must prove. A court might read it that way. Read literally it also only restates the ordinary burden of proof, so nobody is worse off than under the general criminal law.",
+  "amended": "Searched 2021 to 2026 Acts for 'Commodity Trading' and 'commodity broker': only Act 25 of 2021, s 97 (court terminology), so s 25 is unchanged. No amendment to Securities and Futures Act s 111 found.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "The words really do presume the accused had no intent to obstruct. Five other Acts use near-identical sections (Financial Advisers, Trust Companies, Moneylenders, Credit Bureau, Payment Services) and, like the Securities and Futures Act, all put the burden on the accused, which points to a drafting slip. Caveats: a court may read the slip away, and the literal text leaves the shredder no better off than the ordinary rule that the prosecution proves intent. The presumption is simply useless to the prosecution.",
+  "current": "unchanged since 2021",
+  "lean": "B05_01",
+  "theorems": [
+   "acts_disagree_iff: the two Acts give opposite verdicts exactly when the shredding is proved and nothing settles intent",
+   "presumption_never_helps_prosecution: in every case the commodity presumption leaves the prosecution where the ordinary burden of proof would",
+   "same_shredding_opposite_verdicts: with only the shredding proved, conviction under the securities law and acquittal under the commodity law"
+  ],
+  "rechecked": "Text and the opposite rule in the Securities and Futures, Financial Advisers, Trust Companies, Credit Bureau, Moneylenders and Payment Services Acts confirmed; no later amendment; slip caveat moved into the summary, title clarified, wow lowered."
+ },
+ {
+  "id": "B05-02",
+  "title": "Over $10,000, a company's scheming Medisave lie is capped lower than its plain lie",
+  "kind": "penalty",
+  "summary": "A company that knowingly files a false Medisave withdrawal application faces a penalty of up to 5 times the amount. If it also intended to get a withdrawal that would be refused, the multiplier falls to 4 times, plus a fine of up to $10,000. Above $10,000 the worse offence has the lower maximum. The same numbers appear in the MediShield Life and CareShield Life Acts. Prosecutors can still choose the lesser charge.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-058b",
+    "label": "Central Provident Fund Act 1953, s 58B(2)(b)",
+    "quote": "in any other case — to a penalty equal to 5 times the relevant amount."
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-058b",
+    "label": "Central Provident Fund Act 1953, s 58B(3)",
+    "quote": "A person who commits an offence under subsection (1), with the intention of causing the Board to permit a withdrawal under section 16B or 16C which the Board would otherwise not permit"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-058b",
+    "label": "Central Provident Fund Act 1953, s 58B(3)(b)",
+    "quote": "to a fine not exceeding $10,000; and … in addition, to a penalty equal to 4 times the relevant amount."
+   },
+   {
+    "act": "medishield-life-scheme-act",
+    "file": "section-019",
+    "label": "MediShield Life Scheme Act 2015, s 19(2)(b) and (3)(b)",
+    "quote": "in any other case, to a penalty equal to 5 times the relevant amount. … in addition, to a penalty equal to 4 times the relevant amount."
+   },
+   {
+    "act": "careshield-life-and-long-term-care-act",
+    "file": "section-048",
+    "label": "CareShield Life and Long-Term Care Act 2019, s 48(2)(b) and (3)(b)",
+    "quote": "in any other case — to a penalty equal to 5 times the relevant amount. … in addition, to a penalty equal to 4 times the relevant amount."
+   }
+  ],
+  "assumptions": [
+   "The offender is not an individual, for example a clinic company.",
+   "It is sentenced under subsection (2) or subsection (3), not both.",
+   "Both offences need knowledge of falsity; only the second needs the extra intention."
+  ],
+  "example": "Relevant amount $50,000. Basic offence: up to 5 x $50,000 = $250,000. Aggravated offence: up to $10,000 + 4 x $50,000 = $210,000. The extra guilty intention lowers the maximum by $40,000. Break-even: 5R = $10,000 + 4R, so R = $10,000. Individuals go the right way: up to 1 times, then up to 2 times plus up to $5,000 or 12 months.",
+  "innocent": "The aggravated offence carries a heavier stigma and a criminal fine, and the prosecutor can charge the basic offence instead. The 5 may be a copied slip, but it recurs in three Acts.",
+  "amended": "Checked again: CPF (Amendment) Acts 39 of 2021, 36 of 2023, 33 of 2024 and 14 of 2026, the Platform Workers Act 2024 Fourth Schedule, and every other 2021 to 2026 Act naming the CPF Act. Section 58B: unchanged. MediShield Life s 19 was widened by Act 40 of 2024, s 6 (on a date to be appointed), but the 5 and 4 multipliers were left alone. The CareShield amendments in Acts 18 and 19 of 2025 and Act 22 of 2026 do not touch s 48.",
+  "wow": 5,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "Read all three sections and redid the sums. For a company, subsection (2) allows 5 times the amount; subsection (3) needs the same offence plus a worse intention and allows 4 times plus a fine capped at $10,000. The Acts say 'a penalty equal to', but Interpretation Act s 41 treats a stated penalty as a maximum, so the comparison is between maximums. For individuals the order is the right way round. A prosecutor can choose the lesser charge.",
+  "current": "changed since 2021, but not on this point: Act 40 of 2024, s 6 widened MediShield Life s 19 to false information about other public schemes; the 5 and 4 multipliers and the $10,000 are untouched. The CPF and CareShield sections are unchanged. Act 40 of 2024 has been in force since 1 April 2025.",
+  "lean": "B05_02",
+  "theorems": [
+   "company_scheming_cheaper_iff: for a company the worse offence has the lower maximum exactly when the amount is above $10,000",
+   "company_gap: from $10,000 up, the maximum drops by exactly the amount minus $10,000",
+   "individual_order_is_right: for a person the worse offence always has the higher maximum",
+   "example_50000: up to $250,000 for the lesser offence, up to $210,000 for the worse one"
+  ],
+  "rechecked": "Corrected 'must pay 5 times' to 'up to 5 times', because Interpretation Act s 41 makes stated penalties maximums; the comparison still holds; title, sums and proof now compare maximums. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-03",
+  "title": "Withheld CPF: payroll manager can get 7 years, consenting director only 6 months",
+  "kind": "penalty",
+  "summary": "An employer who takes CPF money out of wages and does not pay it in faces up to 7 years. On its words, 'employer' includes a manager or agent responsible for paying wages. But a director charged only for consenting to the company's offence faces up to 6 months and $5,000 the first time, 12 months and $10,000 if repeated. A director who personally handles wages may count as an employer too, and other crimes such as breach of trust may apply.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-007",
+    "label": "Central Provident Fund Act 1953, s 7(3)",
+    "quote": "fails to pay the contributions to the Fund within such time as may be prescribed, the employer shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 7 years or to both."
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-002",
+    "label": "Central Provident Fund Act 1953, s 2(1), 'employer' (c)",
+    "quote": "any manager, agent or person responsible for the payment of wages to an employee on behalf of an employer"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-060",
+    "label": "Central Provident Fund Act 1953, s 60",
+    "quote": "that director, manager, secretary or other officer as well as the body corporate shall be guilty of an offence."
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-061",
+    "label": "Central Provident Fund Act 1953, s 61(2)(b) and (c)",
+    "quote": "an offence under section 7(3) … to a fine of not less than $1,000 and not more than $5,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The director is charged under s 60 and is not personally the one responsible for paying wages.",
+   "The payroll manager is the person who recovered the money and did not pay it in."
+  ],
+  "example": "A company deducts $20,000 of workers' CPF and keeps it on the director's order. Payroll manager, as 'employer' under paragraph (c): up to $10,000 and 84 months. Director under ss 60 and 61(2): $1,000 to $5,000 and up to 6 months. 84 / 6 = 14 times. A sole proprietor doing the same alone also faces 84 months. Even a repeat-offender director stops at 12 months.",
+  "innocent": "The director's fine has a $1,000 floor. A director who personally controls wages may also be an 'employer' and could be charged under s 7(3), and ordinary criminal breach of trust remains available.",
+  "amended": "Checked again: CPF (Amendment) Acts 39 of 2021, 36 of 2023, 33 of 2024 and 14 of 2026, the Platform Workers Act 2024 Fourth Schedule, and every other 2021 to 2026 Act naming the CPF Act. The Platform Workers Act 2024, Fourth Schedule, para 12 added s 8A(3) and (5) to s 61(2)(b), copying the pattern to platform operators. The figures for employers and directors are unchanged.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Sections 2(1), 7(3), 60 and 61(2) say this directly: s 61(2)(b) names the s 7(3) offence and sets the lower officer penalty. Caveat: a director who is personally responsible for paying wages is also an 'employer' and faces the 7 years, and other criminal law, such as criminal breach of trust, may apply.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2024 (Platform Workers Act), Fourth Schedule para 12 added platform operators to s 61(2), and para 3 changed the s 7 heading and s 7(1). Later changes to s 2(1) leave 'employer' alone. The figures here are the same. Act 30 of 2024 has been in force since 1 January 2025.",
+  "lean": "B05_03",
+  "theorems": [
+   "manager_at_least_seven_times: anyone responsible for paying wages faces at least 7 times the prison term of any director who is not personally an employer, repeat offenders included",
+   "first_offence_fourteen_times: for a consenting director's first offence the prison ratio is exactly 14 and the fine ratio 2"
+  ],
+  "rechecked": "Sections 2(1), 7(3), 60 and 61(2) and the full Platform Workers amendments confirmed; added first-offence and repeat figures and the employer-director caveat to the summary; title now says 'can'. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-04",
+  "title": "Marry the person on your CPF nomination and the wedding cancels the nomination",
+  "kind": "order",
+  "summary": "Marriage revokes every CPF nomination the member made earlier, with no exception for one naming the person being married. For a non-Muslim with no children and a living parent, a fiancee named for 100% can drop to 50% by becoming the wife, with the rest going to the parents. The rule is deliberate, and a new nomination after the wedding fixes it.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-025",
+    "label": "Central Provident Fund Act 1953, s 25(5)(a)",
+    "quote": "Any nomination made by a member of the Fund under subsection (1) is revoked — … by his or her marriage"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-025",
+    "label": "Central Provident Fund Act 1953, s 25(2)(a)",
+    "quote": "the total amount payable on the member’s death out of the Fund must be paid to the Public Trustee for disposal in accordance with — … the Intestate Succession Act 1967, if the member is not a Muslim at the time of his or her death"
+   },
+   {
+    "act": "intestate-succession-act",
+    "file": "section-007",
+    "label": "Intestate Succession Act 1967, s 7, rule 4",
+    "quote": "If an intestate dies leaving a surviving spouse and no issue but a parent or parents, the spouse shall be entitled to one-half of the estate and the parent or parents to the other half of the estate."
+   },
+   {
+    "act": "2021/039-central-provident-fund-amendment-act",
+    "file": "section-050",
+    "label": "CPF (Amendment) Act 2021, s 50 (new s 25A(1)(a))",
+    "quote": "the Board must pay all the moneys payable on the member’s death out of the Fund to the Public Trustee for disposal"
+   }
+  ],
+  "assumptions": [
+   "The member is not a Muslim, has no children and has a living parent.",
+   "The partner was nominated for the whole balance.",
+   "No new nomination is made after the wedding."
+  ],
+  "example": "CPF balance $200,000. Monday: member nominates fiancee for 100%. If he dies on Tuesday, she gets $200,000. If they marry on Wednesday and he dies on Thursday, the nomination is gone: wife $100,000, parents $100,000. Marrying cost her $100,000. Nominating again on Wednesday evening restores the full $200,000.",
+  "innocent": "The rule mirrors the traditional rule that marriage revokes a will and protects spouses against old nominations. It is deliberate, simply blunt, and easily cured by a new nomination.",
+  "amended": "Checked again: CPF (Amendment) Acts 39 of 2021, 36 of 2023, 33 of 2024 and 14 of 2026, the Platform Workers Act 2024 Fourth Schedule, and every other 2021 to 2026 Act naming the CPF Act. The marriage rule in s 25(5) is unchanged. Act 39 of 2021, ss 49 and 50 moved the no-nomination rule from s 25(2) to a new s 25A(1) with the same result, on a date to be appointed; later Acts treat s 25A as in place. Act 39 of 2021, s 60 also changed when the Board is taken to know of a marriage (s 25(6), (6AA)). Act 36 of 2023 amended s 25(1), (1A), (4A) and (6A) only. No 2021 to 2026 Act names the Intestate Succession Act.",
+  "wow": 5,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Section 25(5)(a) has no exception for a nominee who becomes the spouse, and rule 4 then gives half to the parents. Caveat: this is deliberate, like the rule that marriage revokes a will, and a new nomination fixes it. With no parents and no children alive the spouse would get everything.",
+  "current": "changed since 2021, but not on this point: Act 39 of 2021, ss 49, 50 and 60 moved the no-nomination rule to s 25A and changed when the Board has notice of a marriage; Act 36 of 2023, ss 12, 20 and 26 limited who may nominate and tidied s 25. The marriage rule in s 25(5) is untouched. Act 39 of 2021 started in stages from 2022, and Act 36 of 2023 in stages from 1 February to 1 July 2024.",
+  "lean": "B05_04",
+  "theorems": [
+   "wedding_wipes_every_nomination: whatever happened before, no nomination stands right after the wedding",
+   "marrying_the_nominee_costs_the_nominee: for every history and every balance above zero, a partner nominated for everything gets strictly less after marrying the member",
+   "nominating_after_the_wedding_restores_all: the same two steps in the other order leave the partner with everything",
+   "example_200000: $200,000 before the wedding, $100,000 after"
+  ],
+  "rechecked": "Marriage rule in s 25(5)(a) and the half-share rule confirmed; both amending Acts read in full and neither adds an exception; title now names CPF and the summary states the conditions. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-05",
+  "title": "CPF mortgage insurance can refuse after an execution, but only for year-one crimes",
+  "kind": "cliff",
+  "summary": "The CPF Home Protection Scheme need not pay if the member is executed for a crime committed within one year of being insured. The exclusion stops there. For a capital crime committed after that year, no exclusion in that list applies, unless war or riot was involved, and the Act says the Board 'must' pay towards the home loan, up to the insured sum.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-036",
+    "label": "Central Provident Fund Act 1953, s 36(9)(b)",
+    "quote": "if the member suffered capital punishment for any criminal act committed within one year from the date that he or she is insured under the Scheme"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-036",
+    "label": "Central Provident Fund Act 1953, s 36(9)(c)",
+    "quote": "arose out of or is consequent upon or contributed by his or her own intentional criminal act committed within one year from the date that he or she is insured under the Scheme"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-036",
+    "label": "Central Provident Fund Act 1953, s 36(1)",
+    "quote": "Where a member of the Scheme dies at any time during the period he or she is insured under the Scheme, the Board must, upon proof of death, pay"
+   }
+  ],
+  "assumptions": [
+   "Cover is still in force on the date of death and none of the s 36(10) disclosure grounds applies.",
+   "Regulations under s 36(12) do not change the result."
+  ],
+  "example": "Two members insured on 1 January 2020 each owe $300,000 at death and are insured for all of it. A's capital crime was on 1 June 2020, inside the year: the Board need not pay. B's was on 1 June 2021, outside the year: 'the Board must … pay', up to the loan and accrued interest. The later crime, not a lesser one, clears the mortgage.",
+  "innocent": "Contestability periods are normal in life insurance, and the money protects the family and lender rather than the offender. The clause for suicide works the same way.",
+  "amended": "Checked again: CPF (Amendment) Acts 39 of 2021, 36 of 2023, 33 of 2024 and 14 of 2026, the Platform Workers Act 2024 Fourth Schedule, and every other 2021 to 2026 Act naming the CPF Act. Act 33 of 2024 amended ss 28, 31, 32 and 39 and added s 32A, but not s 36. Unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The exclusion in s 36(9)(b) is limited to crimes within one year, (c) has the same limit, and s 36(1) says the Board 'must' pay otherwise. Caveats: first-year exclusions are normal in life insurance, the money goes mainly to the lender, regulations could add to this, and the courts' general rule against profiting from crime was not tested.",
+  "current": "unchanged since 2021",
+  "lean": "B05_05",
+  "theorems": [
+   "must_pay_iff_crime_after_year_one: for every insured member executed for a crime unconnected with war or riot, the Board must pay exactly when the crime came after the first year",
+   "later_crime_never_worse: if the Board must pay for one crime date, it must pay for any later one",
+   "two_members: a crime 152 days after cover began is excluded, one 517 days after is not"
+  ],
+  "rechecked": "Confirmed s 36(1), (8), (9) and (12) are unamended; corrected 'pays off the home loan' to a payment up to the insured sum and noted that the Board may refuse rather than must."
+ },
+ {
+  "id": "B05-06",
+  "title": "As written, some finance offences fine a company nothing if fixed before conviction",
+  "kind": "gap",
+  "summary": "Several Finance Companies Act and Chit Funds Act offences carry only a daily fine 'after conviction'. As written, a company that breaks the rule for years and complies the day before conviction has no such day, so its maximum fine is $0. The general penalty applies only where no penalty is expressly provided. Directors and managers can still be prosecuted separately, and the licence can be revoked.",
+  "provisions": [
+   {
+    "act": "finance-companies-act",
+    "file": "section-021",
+    "label": "Finance Companies Act 1967, s 21(3)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 for every day during which the default continues after conviction."
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-014",
+    "label": "Finance Companies Act 1967, s 14(5)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day during which the default continues after conviction."
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-048",
+    "label": "Finance Companies Act 1967, s 48",
+    "quote": "for which no penalty is expressly provided"
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-008",
+    "label": "Finance Companies Act 1967, s 8(4)",
+    "quote": "a fine not exceeding $2,000 for every day during which the default continues."
+   },
+   {
+    "act": "chit-funds-act",
+    "file": "section-048",
+    "label": "Chit Funds Act 1971, s 48(2)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day during which the default continues after conviction."
+   },
+   {
+    "act": "chit-funds-act",
+    "file": "section-013",
+    "label": "Chit Funds Act 1971, s 13(4)",
+    "quote": "a fine not exceeding $300 for every day during which the default continues after conviction."
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-029",
+    "label": "Finance Companies Act 1967, s 29(3)",
+    "quote": "a fine not exceeding $2,000 for every day during which the default continues after conviction."
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-047",
+    "label": "Finance Companies Act 1967, s 47(7), the usual pattern",
+    "quote": "a fine not exceeding $50,000 and, in the case of a continuing offence, to a further fine not exceeding $5,000 for every day"
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-049",
+    "label": "Finance Companies Act 1967, s 49(1), directors and managers",
+    "quote": "a fine not exceeding $20,000 or to imprisonment for a term not exceeding 3 years or to both."
+   }
+  ],
+  "assumptions": [
+   "The daily fine counts only days after conviction, as written.",
+   "The default ends before conviction.",
+   "Only the company's own fine is counted; directors and managers face separate offences."
+  ],
+  "example": "A finance company withholds required data for 1,000 days, then files it the day before conviction. Section 21(3): 0 days after conviction x $5,000 = $0. Compare opening one unapproved branch for 1,000 days under s 8(4), which lacks 'after conviction': up to 1,000 x $2,000 = $2,000,000.",
+  "innocent": "The aim is to force compliance, directors and managers can be prosecuted separately, and the regulator can revoke the licence. A court might stretch the general penalty to cover the past default.",
+  "amended": "Searched every 2021 to 2026 Act naming the Finance Companies Act. Direct amendments: Act 25 of 2021, s 124 (court terminology), Act 15 of 2021, s 28 (already in the text) and Act 18 of 2022, s 199 (ss 15(1)(c)(ii), 44A, 47, 54). Sections 8, 14, 21, 29 and 48: unchanged. No 2021 to 2026 Act names the Chit Funds Act.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "These sections give only a daily fine 'after conviction', while neighbours such as s 47(7) give a base fine plus a 'further' daily fine, so the base fine looks forgotten. Section 48 is shut out because a penalty is expressly provided. Caveats: the zero is for the company only. Directors and managers who failed to secure compliance have their own offence (Finance Companies Act s 49: $20,000 or 3 years; Chit Funds Act s 59: $5,000 or 3 years), and the licence can be revoked.",
+  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 199 amended s 47 (quoted only for comparison) in subsections (1)(e) and (9). The daily-fine sections of both Acts are unchanged. Act 18 of 2022 started in stages from 28 April 2023.",
+  "lean": "B05_06",
+  "theorems": [
+   "fixed_before_conviction_zero: however long the default lasted, ending it by conviction makes the company's maximum fine zero",
+   "fine_only_if_still_in_default: the maximum is above zero only if the default is still running after conviction",
+   "thousand_days: 1,000 days of default gives $0 under s 21(3) and $2,000,000 under s 8(4)"
+  ],
+  "rechecked": "All daily-fine sections, both general penalties and the director offences confirmed; the separate liability of directors now sits in the summary; wow lowered. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-07",
+  "title": "For CPF home insurance, a temporary total loss can count as 'total permanent disability'",
+  "kind": "contradiction",
+  "summary": "The CPF home insurance scheme defines 'total permanent disability' to include the 'total or permanent' loss of function of two limbs, two eyes, or one of each. On its words, because it says 'or', a total but temporary loss is enough. The scheme seems to expect this, since instalment payments stop on recovery; the odd part is the label.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-028",
+    "label": "Central Provident Fund Act 1953, s 28(1), 'total permanent disability' (b)",
+    "quote": "the total or permanent loss, which arises on or after 1 May 2016, of the physical function of — … 2 limbs; or … one eye and one limb."
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-028",
+    "label": "Central Provident Fund Act 1953, s 28(1), 'total permanent disability' (a)",
+    "quote": "being physically or mentally incapacitated from ever continuing in any employment"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-040",
+    "label": "Central Provident Fund Act 1953, s 40, 'incapacitated'",
+    "quote": "has the meaning given by section 28"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-036",
+    "label": "Central Provident Fund Act 1953, s 36(2)(b)",
+    "quote": "for a period not exceeding 2 years"
+   }
+  ],
+  "assumptions": [
+   "'Or' keeps its ordinary meaning.",
+   "A temporary paralysis or immobilisation is accepted as a total loss of physical function while it lasts."
+  ],
+  "example": "A nerve illness totally paralyses both legs for 3 months, followed by full recovery. Paragraph (a) fails, since she will work again. Paragraph (b): total loss, yes; permanent loss, no; 'total or permanent', yes. She has a total PERMANENT disability, and the Board pays her home loan instalments until she recovers, for at most 2 years.",
+  "innocent": "Section 36(2), (4) and (6) pay instalments for up to 2 years and stop on recovery, so temporary incapacity seems expected. The odd part may be only the label.",
+  "amended": "Checked again: CPF (Amendment) Acts 39 of 2021, 36 of 2023, 33 of 2024 and 14 of 2026, the Platform Workers Act 2024 Fourth Schedule, and every other 2021 to 2026 Act naming the CPF Act. Act 39 of 2021, s 22 removed the 'Housing Authority' definition and Act 33 of 2024, s 17 added two definitions in s 28(1); this one was left alone. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The definition says 'total or permanent', and s 36(4) stops payment on recovery, so temporary incapacity is clearly covered. That also means the scheme works as designed and the surprise is mostly in the label. Whether an illness that wears off is a 'loss' of function is open to argument.",
+  "current": "changed since 2021, but not on this point: Act 39 of 2021, s 22 removed the 'Housing Authority' definition and Act 33 of 2024, s 17 added 'assessed risk' and 'premium loading' to s 28(1). Act 39 of 2021 started in stages from 2022; Act 33 of 2024, s 17, has been in force since 26 May 2025.",
+  "lean": "B05_07",
+  "theorems": [
+   "temporary_total_loss_qualifies: any total loss of enough limbs or eyes qualifies, permanent or not",
+   "wider_than_label_iff: the definition is wider than its label exactly when the person will work again and the loss is total or permanent but not both",
+   "three_months: both legs paralysed for 3 months qualifies, with 3 months of instalments"
+  ],
+  "rechecked": "Definition and s 36 confirmed, amending text read in full; title rewritten so it is accurate alone, and the summary now says the scheme appears to intend this. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-08",
+  "title": "An IOU payable to bearer on demand can be fined at its full face value",
+  "kind": "penalty",
+  "summary": "Under the Currency Act, making a promissory note payable to bearer on demand without permission is an offence, and the fine can equal the note's amount, with no dollar cap. Destroying real banknotes, if charged as one offence, carries a fine of up to $2,000 under the same Act. Naming a payee instead of 'bearer' avoids the offence.",
+  "provisions": [
+   {
+    "act": "currency-act",
+    "file": "section-014",
+    "label": "Currency Act 1967, s 14(1)(a)",
+    "quote": "draw, accept, make or issue any bill of exchange, promissory note or engagement for the payment of money payable to bearer on demand"
+   },
+   {
+    "act": "currency-act",
+    "file": "section-014",
+    "label": "Currency Act 1967, s 14(3)",
+    "quote": "to a fine equal to the amount of the bill, note or engagement in respect of which the offence is committed even if the amount of such fine may be in excess of the original jurisdiction of such Court."
+   },
+   {
+    "act": "currency-act",
+    "file": "section-023",
+    "label": "Currency Act 1967, s 23(1)",
+    "quote": "mutilates or destroys any currency note or coin"
+   },
+   {
+    "act": "currency-act",
+    "file": "section-023",
+    "label": "Currency Act 1967, s 23(1), penalty",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000."
+   }
+  ],
+  "assumptions": [
+   "The note is payable to bearer on demand and is not a cheque or draft on a banker within s 14(2).",
+   "Destroying the cash is charged as one offence.",
+   "The fine 'equal to the amount' is read as a maximum, as the Interpretation Act, s 41, does with penalties generally."
+  ],
+  "example": "A signs 'I promise to pay the bearer on demand $1,000,000'. Fine: up to $1,000,000, before anyone is paid. B burns $1,000,000 of his own banknotes in one fire, charged as one offence. Fine: up to $2,000. A's maximum is 500 times B's. Naming a payee instead of 'bearer' takes A outside the section.",
+  "innocent": "It protects the state's monopoly on money: a bearer note payable on demand is a private banknote. Scaling the fine to the amount is deliberate.",
+  "amended": "Searched 2021 to 2026 Acts for the Currency Act: Act 4 of 2021, s 15 (s 29 only) and a list entry in the Cross-Border Railways (Border Control Co-location) Act 2026. This section: unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 14(3) ties the fine to the amount of the note and even lifts the Magistrate's Court limit. Caveats: under the Interpretation Act, s 41, a stated penalty is generally a maximum; burning many notes could be charged as many offences; and scaling the fine to a private banknote's value is deliberate, to protect the state's monopoly on issuing money.",
+  "current": "unchanged since 2021",
+  "lean": "B05_08",
+  "theorems": [
+   "no_ceiling: for any figure there is a forbidden note whose maximum fine is larger",
+   "worse_than_burning: any forbidden note above $2,000 has a higher maximum fine than burning any quantity of real cash in one offence",
+   "naming_a_payee_escapes: naming a payee instead of 'bearer' always brings the fine to zero",
+   "example_million: $1,000,000 promised to bearer has 500 times the maximum fine for burning $1,000,000 in one offence"
+  ],
+  "rechecked": "Corrected: the Interpretation Act, s 41, turns the fixed fine into a maximum, so the title and proof now say 'can', and the burning comparison now says one offence."
+ },
+ {
+  "id": "B05-09",
+  "title": "Selling an unapproved banknote T-shirt can mean jail; burning the note, only a fine",
+  "kind": "penalty",
+  "summary": "Under the Currency Act, selling merchandise that shows any part of a banknote's design, at any size or colour, without the Monetary Authority's permission can bring up to 3 months in jail, a fine of up to $2,000, or both. Destroying a real banknote is punished under the same Act by a fine of up to $2,000 and no jail.",
+  "provisions": [
+   {
+    "act": "currency-act",
+    "file": "section-020",
+    "label": "Currency Act 1967, s 20(1)(b)",
+    "quote": "import, manufacture, sell, circulate or otherwise distribute any merchandise or product containing such a photograph, drawing or design in any size, scale or colour."
+   },
+   {
+    "act": "currency-act",
+    "file": "section-020",
+    "label": "Currency Act 1967, s 20(5)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months or to both."
+   },
+   {
+    "act": "currency-act",
+    "file": "section-023",
+    "label": "Currency Act 1967, s 23(1)(a)",
+    "quote": "mutilates or destroys any currency note or coin"
+   },
+   {
+    "act": "currency-act",
+    "file": "section-023",
+    "label": "Currency Act 1967, s 23(1), penalty",
+    "quote": "shall be liable on conviction to a fine not exceeding $2,000."
+   }
+  ],
+  "assumptions": [
+   "No permission from the Authority.",
+   "Only the Currency Act is applied; s 23(4) leaves the Penal Code available."
+  ],
+  "example": "A sells one T-shirt with a giant blue $50 note on it: up to $2,000 and 3 months. B publicly burns twenty real $50 notes: up to $2,000 and 0 months. The picture is protected by prison; the money is not.",
+  "innocent": "Images of money can help counterfeiters and spread widely, while a person who burns cash mostly hurts himself. The Authority can also give permission.",
+  "amended": "Searched 2021 to 2026 Acts for the Currency Act: Act 4 of 2021, s 15 (s 29 only) and a list entry in the Cross-Border Railways (Border Control Co-location) Act 2026. These sections: unchanged.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Both sections checked. Section 20(1)(b) covers a picture of any part of a note 'in any size, scale or colour' and carries 3 months; s 23(1) has no imprisonment at all. Section 23(4) keeps the Penal Code open, and MAS can permit the picture.",
+  "current": "unchanged since 2021",
+  "lean": "B05_09",
+  "theorems": [
+   "picture_worse_than_money: selling even one unpermitted picture at any size risks more jail than destroying any amount of real money, with no lower maximum fine",
+   "one_shirt_against_1000: one T-shirt risks $2,000 and 3 months; burning $1,000 of notes risks $2,000 and no jail"
+  ],
+  "rechecked": "Confirmed ss 20 and 23 are unamended; added the missing permission condition and 'can' to the title and named the Act."
+ },
+ {
+  "id": "B05-10",
+  "title": "As written, a pen mark can stop a banknote being legal tender",
+  "kind": "cliff",
+  "summary": "Under the Currency Act, a note is legal tender only if it has not been 'illegally dealt with'. A note counts as that once it is defaced by writing 'any mark, word, letter or figure' on it, even if it is not damaged. The test looks at the note, not the person, so an innocent later holder is caught. People can still accept such notes, and a court might not treat a tiny tick as defacing.",
+  "provisions": [
+   {
+    "act": "currency-act",
+    "file": "section-013",
+    "label": "Currency Act 1967, s 13(2)",
+    "quote": "Currency notes issued by the Authority, if the notes have not been illegally dealt with, are legal tender up to their face value for the payment of any amount."
+   },
+   {
+    "act": "currency-act",
+    "file": "section-013",
+    "label": "Currency Act 1967, s 13(6)(b)",
+    "quote": "has been defaced by writing or impressing on any note any mark, word, letter or figure"
+   },
+   {
+    "act": "currency-act",
+    "file": "section-013",
+    "label": "Currency Act 1967, s 13(6)(b), closing words",
+    "quote": "whether the note has or has not been impaired or diminished by such defacement."
+   }
+  ],
+  "assumptions": [
+   "The pen mark counts as defacement by writing.",
+   "The payee insists on strict legal tender."
+  ],
+  "example": "You owe $50. Clean $50 note: legal tender, and unless the payee gave prior written notice the debt is satisfied (s 13(5)). The same note with a cashier's small pen tick from last year: 'illegally dealt with', so legal tender for $0. You did nothing, and the note is still genuine.",
+  "innocent": "People accept marked notes daily, and s 15 lets the Authority exchange notes. 'Defaced' may imply more than a trivial tick.",
+  "amended": "Searched 2021 to 2026 Acts for the Currency Act: Act 4 of 2021, s 15 (s 29 only) and a list entry in the Cross-Border Railways (Border Control Co-location) Act 2026. This section: unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Section 13(6)(b) deems the note illegally dealt with once it is defaced by writing 'any mark', impaired or not, and s 13(2) then removes legal tender status without asking who did it. Caveats: 'defaced' may need more than a tiny tick, people accept such notes every day, and MAS may exchange them.",
+  "current": "unchanged since 2021",
+  "lean": "B05_10",
+  "theorems": [
+   "marks_never_fall: passing a note on never removes its marks",
+   "marked_note_tender_for_nobody: once anyone has written on the note, it is legal tender for nothing, whoever holds it later",
+   "clean_note_full_value: an unmarked note with only fair wear is legal tender for its full face value",
+   "fifty_dollar_note: a $50 note with one tick is legal tender for $0, without it $50"
+  ],
+  "rechecked": "Confirmed s 13(2) and (6) are unamended; added 'as written' and 'can' to the title and moved the caveat about tiny marks into the summary."
+ },
+ {
+  "id": "B05-11",
+  "title": "Read literally, a finance company director's mother must help cover bad insider loans",
+  "kind": "oddity",
+  "summary": "All directors of a finance company must personally indemnify it for losses on unsecured loans to insiders. The same section says 'director' in that subsection includes a director's spouse, parents and children. Substituted literally, the relatives join the people who must pay. A court would very probably read the words as widening only the list of borrowers, so this is a drafting oddity, not a real bill.",
+  "provisions": [
+   {
+    "act": "finance-companies-act",
+    "file": "section-023",
+    "label": "Finance Companies Act 1967, s 23(5)",
+    "quote": "All the directors of a finance company are liable jointly and severally to indemnify a finance company against any loss arising from the making of any unsecured advance, loan or credit facility to —"
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-023",
+    "label": "Finance Companies Act 1967, s 23(6)(b)",
+    "quote": "the reference to “director” in subsection (5) includes the wife, husband, father, mother, son or daughter of a director"
+   }
+  ],
+  "assumptions": [
+   "The extended meaning applies everywhere 'director' appears in subsection (5), including its opening words."
+  ],
+  "example": "The company loses $900,000 on an unsecured loan to a director. It has 3 directors, each with a spouse and two living parents who have no role in the company. Ordinary reading: 3 people liable. Literal reading: 3 + 9 = 12 people, each liable for the full $900,000 because liability is joint and several.",
+  "innocent": "The clear purpose is to widen the class of borrowers (loans to a director's family), not the class of payers. The singular 'reference to director' may also point to paragraphs (a) to (d). A court would probably read it that way.",
+  "amended": "Searched every 2021 to 2026 Act naming the Finance Companies Act. Act 15 of 2021, s 28 changed only s 23(4) (already in the text); Act 18 of 2022, s 199 does not touch s 23. Unchanged.",
+  "wow": 2,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The literal reading works: s 23(6)(b) extends 'director' throughout subsection (5), and that subsection opens with 'All the directors'. But a court would very probably limit it to borrowers. The same formula appears in s 21A(3)(a) and Insurance Act s 37(2), where it only widens the list of borrowers. Show it only as a literal-reading oddity, never as advice that relatives are liable.",
+  "current": "unchanged since 2021",
+  "lean": "B05_11",
+  "theorems": [
+   "relative_owes_whole_loss: on the literal reading every listed relative of a board member owes the whole loss",
+   "relative_owes_nothing_otherwise: without the extended meaning a relative who is not on the board owes nothing",
+   "count_liable: with k relatives for each director, the number liable is (k + 1) times the board",
+   "three_directors: three directors with three relatives each make 12 people liable, not 3"
+  ],
+  "rechecked": "Confirmed s 23(5) and (6)(b) are unamended; named finance companies in the title, put the likely court reading into the summary and lowered the score."
+ },
+ {
+  "id": "B05-12",
+  "title": "An under-18 widow gets her CPF nomination paid directly; an under-18 widower does not",
+  "kind": "contradiction",
+  "summary": "CPF money for a nominee under 18 goes to the Public Trustee, unless the nominee is the member's widow. The exception does not mention widowers, although the same section elsewhere names 'widower, widow' separately. The surviving spouse's sex decides who controls the money.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-025",
+    "label": "Central Provident Fund Act 1953, s 25(3)(a)",
+    "quote": "if that person (not being a widow of the deceased member) is below 18 years of age at the time of payment of that portion"
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-025",
+    "label": "Central Provident Fund Act 1953, s 25(7), 'proper claimant' (b)",
+    "quote": "is the widower, widow, child, grandchild, parent, brother, sister, nephew, niece, grandparent, uncle or aunt of the deceased nominated person."
+   },
+   {
+    "act": "interpretation-act",
+    "file": "section-002",
+    "label": "Interpretation Act 1965, s 2(1)",
+    "quote": "words importing the masculine gender include females"
+   }
+  ],
+  "assumptions": [
+   "The spouse married before 18 under a special licence or a valid foreign marriage.",
+   "The spouse was nominated after the marriage, for direct payment."
+  ],
+  "example": "Two spouses aged 17 are each nominated for $80,000. The 17-year-old widow is paid $80,000 herself. The 17-year-old widower's $80,000 goes to the Public Trustee for his benefit until the law releases it.",
+  "innocent": "Marriage under 18 is rare and needs a ministerial licence. The text is probably an old protection for young widows. The widower still benefits; he only loses direct control.",
+  "amended": "Act 36 of 2023, ss 12, 20 and 26 amended s 25(1), (1A), (4A) and (6A); Act 39 of 2021, ss 49 and 60 amended s 25(2), (2A), (4) and (6). None touches s 25(3). Interpretation Act s 2 was amended by Acts 24 and 31 of 2022, 32 of 2024 and 5 of 2025, but not the rule that masculine words include females.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds",
+  "reason": "The exception says 'widow' only. The Interpretation Act does not rescue the widower: it lets masculine words include females, not the reverse. Section 25(7) shows the drafter knew the word 'widower'. It is rare, since marriage below 18 needs a special licence, and the widower still gets the benefit of the money.",
+  "current": "changed since 2021, but not on this point: Act 36 of 2023, ss 12, 20 and 26 amended s 25(1), (1A), (4A) and (6A) only, and later Acts changed other definitions in Interpretation Act s 2. Section 25(3) and the gender rule are untouched. Act 36 of 2023 started in stages from 1 February to 1 July 2024.",
+  "lean": "B05_12",
+  "theorems": [
+   "differ_iff_under_18: husband and wife are treated differently exactly when below 18",
+   "widow_always_direct: a widow is paid directly at any age",
+   "both_seventeen: at 17 the widow is paid and the widower's share goes to the Public Trustee"
+  ],
+  "rechecked": "Section 25(3) wording and the one-way gender rule confirmed; the note on later changes was incomplete and is corrected; title now names CPF. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-13",
+  "title": "For CPF rates, a member with no known birth year never turns 35",
+  "kind": "oddity",
+  "summary": "For contribution rates, a member whose year of birth cannot be found is deemed to be under 35 'at the time the determination is made', so on those words the answer never changes. For dormant accounts the same Act deems the same person to have turned 20 on a fixed date, so there he does age. The rates can be recalculated if the birth date turns up.",
+  "provisions": [
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-002",
+    "label": "Central Provident Fund Act 1953, s 2(8)(c)",
+    "quote": "where the year in which the member was born cannot be ascertained, he or she is deemed to be below 35 years of age at the time the determination is made."
+   },
+   {
+    "act": "central-provident-fund-act",
+    "file": "section-002",
+    "label": "Central Provident Fund Act 1953, s 2(1C)(c)",
+    "quote": "where the year in which the member was born cannot be ascertained, he or she is deemed to have attained the age of 20 years — … on the date of the member’s last known contribution to the Fund; or … if that date cannot be readily ascertained, on 1 January 1970."
+   }
+  ],
+  "assumptions": [
+   "The year of birth remains unknown and the Board is never notified of it."
+  ],
+  "example": "Unknown birth year; no contribution date can be ascertained. Dormancy rule on 1 January 2021: 20 on 1 January 1970, so 71. Contribution-rate rule on the same day: under 35. In 2041 the first rule says 91 and the second still says under 35. From 15 years after the anchor date, no single age satisfies both rules.",
+  "innocent": "The rules serve different purposes, and both start with 'for the purposes of'. The under-35 rule is a safe default, and s 2(9) allows recalculation once a birth date is notified.",
+  "amended": "Checked again: CPF (Amendment) Acts 39 of 2021, 36 of 2023, 33 of 2024 and 14 of 2026, the Platform Workers Act 2024 Fourth Schedule, and every other 2021 to 2026 Act naming the CPF Act. The Platform Workers Act 2024, Fourth Schedule, extended s 2(9) to platform operators. Section 2(8)(c) and (1C)(c): unchanged.",
+  "wow": 3,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Both deeming rules are quoted correctly, and the contribution rule is tied to 'the time the determination is made', so it never ages. Caveats: each rule is limited to its own purpose, so there is no legal conflict, and s 2(9) allows recalculation once the birth date is known. Corrected: the two ages can fit one person until 15 years after the anchor date.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2024 (Platform Workers Act), Fourth Schedule para 1 extended the recalculation rule in s 2(9) to platform operators, and other Acts added definitions to s 2(1) and replaced s 2(6). Sections 2(8)(c) and 2(1C)(c) are untouched. Act 30 of 2024 has been in force since 1 January 2025.",
+  "lean": "B05_13",
+  "theorems": [
+   "never_turns_35: no passage of time makes age 35 or more fit the contribution-rate rule",
+   "agree_iff_before_15_years: the two deemed ages can describe one person only until 15 years after the anchor date",
+   "example_2021_2041: anchored to 1970, the member is 71 in 2021 and 91 in 2041 for dormancy, yet below 35 for contribution rates"
+  ],
+  "rechecked": "Both deeming rules confirmed and every amendment to s 2 read; title limited to contribution rates and the recalculation caveat added to the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B05-14",
+  "title": "Finance companies need $50 million, but one revocation ground still starts below $500,000",
+  "kind": "reference",
+  "summary": "A finance company may not hold a licence without $50 million of capital. The specific ground for revoking a licence for thin capital still bites only below $500,000, one hundredth of that. It looks like an old number left behind. There is no real gap, because breaking any rule in the Act is a separate ground for revocation.",
+  "provisions": [
+   {
+    "act": "finance-companies-act",
+    "file": "section-007",
+    "label": "Finance Companies Act 1967, s 7(1)(b)",
+    "quote": "its issued and paid-up capital is at least $50 million and its capital funds are not less than that amount."
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-015",
+    "label": "Finance Companies Act 1967, s 15(1)(b)(iv)",
+    "quote": "carries on business while its paid-up capital (unimpaired by losses or otherwise) is less than $500,000"
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-015",
+    "label": "Finance Companies Act 1967, s 15(1)(b)(v)",
+    "quote": "is contravening or has contravened the provisions of this Act"
+   }
+  ],
+  "assumptions": [
+   "The company was licensed after 18 January 1995.",
+   "Capital funds and unimpaired paid-up capital are the same figure."
+  ],
+  "example": "Capital falls to $1,000,000. Section 7: $49,000,000 short, so it must not hold a licence. Section 15(1)(b)(iv): $1,000,000 is not less than $500,000, so the capital ground is not met. It is met only at $499,999, after 99% of the required capital has gone.",
+  "innocent": "The regulator can use ground (v), contravening the Act, instead, so there is no real gap. The $500,000 line is only a leftover.",
+  "amended": "Searched every 2021 to 2026 Act naming the Finance Companies Act. Act 18 of 2022, s 199 changed s 15(1)(c)(ii) only; Acts 15 and 25 of 2021 do not touch these figures. The $500,000 in s 15(1)(b)(iv) and the $50 million in s 7 are unchanged.",
+  "wow": 2,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "The two figures are as quoted and 100 times apart. Caveat: no real gap, because ground (v), contravening the Act, already covers any shortfall. The $500,000 ground is dead wood.",
+  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 199(1) updated a cross-reference in s 15(1)(c)(ii). Both figures are untouched. Act 18 of 2022 started in stages from 28 April 2023.",
+  "lean": "B05_14",
+  "theorems": [
+   "silent_zone: the company breaches the minimum while the capital ground stays silent exactly from $500,000 to $49,999,999",
+   "capital_ground_adds_nothing: whenever the capital ground applies, the general ground already does",
+   "ninety_nine_percent_gone: when the capital ground applies, more than 99% of the required capital is missing",
+   "one_million_left: at $1,000,000 the minimum is breached but the capital ground is not met"
+  ],
+  "rechecked": "Both figures and the catch-all ground confirmed; title no longer suggests $500,000 is the only trigger and the summary says there is no real gap. Start dates checked on 22 December 2026."
+ }
+]

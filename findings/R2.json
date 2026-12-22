@@ -1,0 +1,488 @@
+[
+ {
+  "id": "R2-01",
+  "title": "Investment-fund companies are wound up under rules Parliament had already repealed",
+  "kind": "reference",
+  "summary": "A variable capital company (VCC) is wound up by borrowing Part 10 of the Companies Act, and put into receivership by borrowing Part 8. The Insolvency, Restructuring and Dissolution Act 2018 (IRDA) repealed the winding-up and receivership sections from 30 July 2020. Parliament passed the replacement wording, and a clause saying the old text still applies, in 2019, but the 2020 Revised Edition records that neither had started.",
+  "provisions": [
+   {
+    "act": "variable-capital-companies-act",
+    "file": "section-130",
+    "label": "Variable Capital Companies Act 2018, s 130(1)",
+    "quote": "Part 10 and section 389 (as it applies to the provisions in Part 10) of the Companies Act 1967 apply in relation to the winding up of a VCC"
+   },
+   {
+    "act": "variable-capital-companies-act",
+    "file": "section-125",
+    "label": "Variable Capital Companies Act 2018, s 125(1)",
+    "quote": "Part 8 of the Companies Act 1967 applies in relation to a receiver or manager of the property of a VCC"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-253",
+    "label": "Companies Act 1967, ss 253 to 262",
+    "quote": "to 262. [Repealed by Act 40 of 2018]"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-217",
+    "label": "Companies Act 1967, ss 217 to 227",
+    "quote": "to 227. [Repealed by Act 40 of 2018]"
+   },
+   {
+    "act": "variable-capital-companies-act",
+    "file": "legislative-history",
+    "label": "VCC Act legislative history, item 2",
+    "quote": "Commencement : 15 January 2020 (except sections 17(b) to (i), 18 to 21, 25, 29, 30, 32 to 35, 40, 43 to 48, 50 to 53, 55 to 62, 63(b) and (e), 64(1) and (2)(a) and (d), 65 and 66(1), (2) and (3))"
+   },
+   {
+    "act": "2019/028-variable-capital-companies-miscellaneous-amendments-act",
+    "file": "section-065",
+    "label": "VCC (Miscellaneous Amendments) Act 2019, s 65(1)",
+    "quote": "Before the appointed day, a reference in the VCC Act to a provision of the Companies Act that is repealed by the IRDA, is to that provision as in force immediately before it is repealed."
+   },
+   {
+    "act": "interpretation-act",
+    "file": "section-015",
+    "label": "Interpretation Act 1965, s 15(2)(a)",
+    "quote": "any reference in any other written law to the provision so repealed is to be construed as a reference to the provision so re-enacted"
+   },
+   {
+    "act": "skills-development-levy-act",
+    "file": "section-024",
+    "label": "Skills Development Levy Act 1979, s 24(3)(a)",
+    "quote": "section 328 of the Companies Act 1967 as in force before it was repealed by the Insolvency, Restructuring and Dissolution Act 2018 (as applied by section 130 of the VCC Act as in force before the operative date)"
+   }
+  ],
+  "assumptions": [
+   "The date is 31 December 2021, after the IRDA took effect and before the postponed 2019 sections start.",
+   "The legislative history correctly lists section 65 of the 2019 Act among the sections not started.",
+   "No regulation outside this collection settles the point; section 5(4) of the VCC Act and section 66(4) of the 2019 Act allow regulations."
+  ],
+  "example": "Ordinary company, winding-up application on 1 December 2021: IRDA Part 8 applies directly. VCC, same day: s 130 sends you to Companies Act Part 10; ss 253 to 262 there read \"[Repealed]\". Route A (Interpretation Act s 15(2)(a)): read the reference as the IRDA re-enactment. Route B (s 24(3)(a) of the Skills Development Levy Act, and the unstarted s 65(1)): use the old text as it stood before repeal. The clause choosing Route B had not started.",
+  "innocent": "The reference does not simply fail. Interpretation Act s 15(2)(a) can carry it to the IRDA, or the contrary intention in the levy Act and s 65(1) can keep the old text alive for VCCs. A court would pick one, and regulations not in this collection may already do so.",
+  "amended": "Searched 2022 to 2026 Acts for the VCC Act and the 2019 amending Act. None rewrites ss 125 or 130 or repeals the 2019 replacements. Act 24 of 2025, ss 129, 130, 131 and 149, still describes ss 33A, 33B, 33D and 130B \"as inserted by\" the 2019 Act, which fits their still waiting but does not prove it. Commencement notices after 2021 are not in the collection.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "R2-02",
+  "title": "The Constitution sets the President a deadline under Articles it does not contain",
+  "kind": "reference",
+  "summary": "Article 21A gives the President 30 days to decide on a Bill \"to which Article 5A or 5B applies\", and Article 37IF exempts powers under Articles 5A, 5B and 5C. None of those Articles is in the Constitution. Parliament passed them in 2016 to guard the elected presidency from amendment, but the section adding them was left out when the rest started on 1 April 2017.",
+  "provisions": [
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-021a",
+    "label": "Constitution, Art 21A(2)(a)(i)",
+    "quote": "whether to concur with the introduction of a Bill to which Article 5A or 5B applies"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-037if",
+    "label": "Constitution, Art 37IF(5)",
+    "quote": "This Article does not apply to the President’s discretionary powers under Articles 5A, 5B, 5C and 22H."
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "legislative-history",
+    "label": "Constitution, legislative history, Act 28 of 2016",
+    "quote": "Commencement : 1 April 2017 (except sections 2(a), (c), … (d) and (e), 3 and 30(b))"
+   },
+   {
+    "act": "2016/028-constitution-of-the-republic-of-singapore-amendment-act",
+    "file": "article-003",
+    "label": "Constitution (Amendment) Act 2016, s 3",
+    "quote": "New Articles 5A, 5B and 5C"
+   }
+  ],
+  "assumptions": [
+   "The legislative history is right that section 3 of Act 28 of 2016 did not start on 1 April 2017.",
+   "No later notice has started it; none could be checked in the collection."
+  ],
+  "example": "A Bill to change the rules on the elected President. Under the 2016 plan: Article 5A would require the President’s concurrence before the Bill is introduced, and Article 21A gives 30 days to decide. In the text in force: there is no Article 5A, so no such concurrence is needed, and the 30-day clock never has anything to time. Article 5(2) still requires a two-thirds vote.",
+  "innocent": "This is deliberate staging. The machinery was put in place first so the Articles can be switched on later; until then the references do nothing and harm nobody.",
+  "amended": "unchanged. Searched every Constitution amendment Act of 2022 to 2025 for Articles 5A, 5B and 5C: no hits. The text of Article 21A in the collection already cites the Maintenance of Racial Harmony Act 2025 and still refers to Article 5A.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "R2-03",
+  "title": "The law punishes misuse of a data right that never started",
+  "kind": "reference",
+  "summary": "Making a \"data porting request\" under section 26H for someone else’s data without authority carries a fine of up to $5,000, up to 12 months’ jail, or both. The 2020 Revised Edition has no section 26H: the Act stops at 26E and goes to the next Part. The section creating the right to move your data was passed in 2020 but left out when the offence started on 1 February 2021.",
+  "provisions": [
+   {
+    "act": "personal-data-protection-act",
+    "file": "section-051",
+    "label": "Personal Data Protection Act 2012, s 51(1)(c)",
+    "quote": "gives a porting organisation a data porting request under section 26H(1) to transmit personal data about another individual to a receiving organisation without the authority of that other individual"
+   },
+   {
+    "act": "personal-data-protection-act",
+    "file": "section-051",
+    "label": "Personal Data Protection Act 2012, s 51(2)",
+    "quote": "a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "personal-data-protection-act",
+    "file": "section-048h",
+    "label": "Personal Data Protection Act 2012, s 48H(1)(c)",
+    "quote": "a refusal by a porting organisation to transmit any applicable data pursuant to a data porting request under section 26H"
+   },
+   {
+    "act": "personal-data-protection-act",
+    "file": "legislative-history",
+    "label": "Personal Data Protection Act 2012, legislative history",
+    "quote": "Commencement : 1 February 2021 (except sections 14, 24, 39, 42, 44 and 45)"
+   },
+   {
+    "act": "2020/040-personal-data-protection-amendment-act",
+    "file": "section-014",
+    "label": "Personal Data Protection (Amendment) Act 2020, s 14",
+    "quote": "An individual may give a porting organisation a request (called a data porting request)"
+   }
+  ],
+  "assumptions": [
+   "The date is 31 December 2021.",
+   "A request made before section 26H starts is not a request \"under section 26H(1)\"."
+  ],
+  "example": "Ana asks a company, without Ben’s authority, for access to Ben’s data under s 21(1): offence under s 51(1)(a), up to $5,000 or 12 months. Ana instead asks it to transfer Ben’s data to another service: s 51(1)(c) needs a request under s 26H(1); there is no s 26H(1), so that offence cannot be committed. If the company refuses to move Ana’s own data, s 48H(1)(c) offers a review of a refusal under the same missing section.",
+  "innocent": "Staged commencement. The offence and the review power wait harmlessly until the portability Part starts, and the company still may not hand over Ben’s data under the ordinary consent rules.",
+  "amended": "Searched 2022 to 2026 Acts for the 2020 amending Act, section 26H and data porting. Act 31 of 2022, s 24(3), deleted ss 42, 44 and 45 of the 2020 Act as superseded and left s 14 in place. No Act found adds or drops s 26H. Later commencement notices are not in the collection.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "R2-04",
+  "title": "Condo budget rule cited two missing paragraphs until a 2026 fix",
+  "kind": "reference",
+  "summary": "Section 38(3) lists what a condo’s management fund may be spent on, and stops at paragraph (c). Subsections (3A) and (3B) demand an owners’ vote on spending \"under subsection (3)(d) and (e)\". Those paragraphs, on social activities and legal services, were passed in 2017 but held back when the voting rule started on 1 February 2019.",
+  "provisions": [
+   {
+    "act": "building-maintenance-and-strata-management-act",
+    "file": "section-038",
+    "label": "Building Maintenance and Strata Management Act 2004, s 38(3A)",
+    "quote": "The estimated expenses for matters under subsection (3)(d) and (e) must be included in an annual budget placed before an annual general meeting to be approved by an ordinary resolution."
+   },
+   {
+    "act": "building-maintenance-and-strata-management-act",
+    "file": "section-038",
+    "label": "Building Maintenance and Strata Management Act 2004, s 38(3)(c)",
+    "quote": "transferring moneys therein not required to meet the liabilities of the management fund to the sinking fund."
+   },
+   {
+    "act": "building-maintenance-and-strata-management-act",
+    "file": "legislative-history",
+    "label": "Same Act, legislative history, Act 35 of 2017",
+    "quote": "1 February 2019 (except sections 2(d) and (f), 15, 27(e), 53 and 58(a) and (c))"
+   },
+   {
+    "act": "2017/035-building-maintenance-and-strata-management-amendment-act",
+    "file": "section-027",
+    "label": "Amendment Act 2017, s 27(e)",
+    "quote": "engaging any legal services for the management corporation"
+   },
+   {
+    "act": "2026/015-statutes-miscellaneous-amendments-act",
+    "file": "section-016",
+    "label": "Statutes (Miscellaneous Amendments) Act 2026, s 16(c)",
+    "quote": "organising any social, cultural, educational or sports activity or any other similar activity, that is for the benefit of all the subsidiary proprietors and occupiers"
+   },
+   {
+    "act": "2026/015-statutes-miscellaneous-amendments-act",
+    "file": "section-015",
+    "label": "Statutes (Miscellaneous Amendments) Act 2026, s 15",
+    "quote": "in section 27, delete paragraph (e)"
+   }
+  ],
+  "assumptions": [
+   "The date is between 1 February 2019 and the start of section 16 of Act 15 of 2026.",
+   "Section 27(e) of the 2017 Act was not started separately; the 2026 Act deletes it as unused."
+  ],
+  "example": "A condo wants $20,000 for a festival party. As passed in 2017: allowed by (3)(d), if the annual budget is voted. In force from 2019: (3)(d) does not exist, so the voting rule catches nothing, and the spending must be justified under (3)(a) or (b) instead. A $20,000 legal bill under (3)(e): same result.",
+  "innocent": "The spending may already fall under s 38(3)(b), carrying out the corporation’s powers and duties, so management funds were probably not frozen. A careful council would have put the items to a vote anyway.",
+  "amended": "changed by Act 15 of 2026: s 16 inserts s 38(3)(d), (e) and (f), and s 15 deletes the never-started s 27(e) of the 2017 Act. Act 15 of 2026 starts on a date to be notified; the date is not in the collection.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "R2-05",
+  "title": "Merchant bank depositors are ranked against a repealed list; sister laws were updated",
+  "kind": "reference",
+  "summary": "When a merchant bank fails, section 62B(2) puts depositors behind the \"preferential debts specified in section 328(1) of the Companies Act 1967\". Section 328 was repealed on 30 July 2020. The matching rules for banks, insurers and finance companies all point to its replacement, section 203(1) of the Insolvency, Restructuring and Dissolution Act 2018. This one took effect on 1 July 2021, eleven months after the list it cites was gone.",
+  "provisions": [
+   {
+    "act": "banking-act",
+    "file": "section-062b",
+    "label": "Banking Act 1970, s 62B(2)",
+    "quote": "other than preferential debts specified in section 328(1) of the Companies Act 1967"
+   },
+   {
+    "act": "companies-act",
+    "file": "section-328",
+    "label": "Companies Act 1967, s 328",
+    "quote": "[Repealed by Act 40 of 2018]"
+   },
+   {
+    "act": "banking-act",
+    "file": "section-061",
+    "label": "Banking Act 1970, s 61(2)",
+    "quote": "other than the preferential debts specified in section 203(1) of the Insolvency, Restructuring and Dissolution Act 2018"
+   },
+   {
+    "act": "insurance-act",
+    "file": "section-123",
+    "label": "Insurance Act 1966, s 123(2)",
+    "quote": "other than the preferential debts specified in section 203(1) of the Insolvency, Restructuring and Dissolution Act"
+   },
+   {
+    "act": "finance-companies-act",
+    "file": "section-044",
+    "label": "Finance Companies Act 1967, s 44(2)",
+    "quote": "other than the preferential debts specified in section 203(1) of the Insolvency, Restructuring and Dissolution Act 2018"
+   },
+   {
+    "act": "interpretation-act",
+    "file": "section-015",
+    "label": "Interpretation Act 1965, s 15(2)(a)",
+    "quote": "any reference in any other written law to the provision so repealed is to be construed as a reference to the provision so re-enacted"
+   }
+  ],
+  "assumptions": [
+   "Section 30 of Act 1 of 2020, which added s 62B, started on 1 July 2021, as the legislative history lists.",
+   "Section 203(1) of the IRDA re-enacts section 328(1)."
+  ],
+  "example": "A bank fails: wages and other debts listed in IRDA s 203(1) come first, then depositors (s 61(2)). A merchant bank fails: the debts \"specified in section 328(1)\" come first, and that section reads \"[Repealed]\". Read literally, nothing outranks depositors. Read with Interpretation Act s 15(2)(a), the answer is the same as for a bank.",
+  "innocent": "Interpretation Act s 15(2)(a) very likely repairs this by reading section 328(1) as section 203(1). It is a missed update, not a real change to who is paid first.",
+  "amended": "unchanged on this point. Act 18 of 2022, s 193(10), amended s 62B(3) but left s 62B(2) alone. No other 2022 to 2026 Act in the collection amends Banking Act s 62B.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "R2-06",
+  "title": "Port officers got powers under unstarted sections until a 2025 fix",
+  "kind": "reference",
+  "summary": "The port law defines an \"appointed officer\" as someone appointed under section 89A(1), and lets that officer investigate and settle offences under rules made under section 89C. The Act has no section 89A or 89C: it goes from 89 to 90. The powers started on 15 October 2021, but the Part on inland boats creating the officers did not. A 2024 Act then gave the number 89A to something else, special administration orders.",
+  "provisions": [
+   {
+    "act": "maritime-and-port-authority-of-singapore-act",
+    "file": "section-002",
+    "label": "Maritime and Port Authority of Singapore Act 1996, s 2",
+    "quote": "“appointed officer” means a person authorised or appointed as an appointed officer under section 89A(1)"
+   },
+   {
+    "act": "maritime-and-port-authority-of-singapore-act",
+    "file": "section-102",
+    "label": "Same Act, s 102(2)",
+    "quote": "in relation to any offence under the regulations made under section 89C that is prescribed as a compoundable offence"
+   },
+   {
+    "act": "maritime-and-port-authority-of-singapore-act",
+    "file": "legislative-history",
+    "label": "Same Act, legislative history, Act 40 of 2017",
+    "quote": "15 October 2021 (sections 2(a) and (g), 5, 10(a), 11, 13, 15, 16 and 19(1))"
+   },
+   {
+    "act": "2017/040-maritime-and-port-authority-of-singapore-amendment-act",
+    "file": "section-009",
+    "label": "Amendment Act 2017, s 9",
+    "quote": "REGULATION OF INLAND CRAFT Administration of this Part 89A."
+   },
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-040",
+    "label": "Transport Sector (Critical Firms) Act 2024, s 40",
+    "quote": "Power to make special administration order and other orders 89A."
+   },
+   {
+    "act": "2025/017-transport-sector-miscellaneous-amendments-act",
+    "file": "section-006",
+    "label": "Transport Sector (Miscellaneous Amendments) Act 2025, s 6(a)",
+    "quote": "in the definition of “appointed officer”, replace “section 89A(1)” with “section 89H(1)”"
+   }
+  ],
+  "assumptions": [
+   "The date is between 15 October 2021 and the start of section 6 of Act 17 of 2025.",
+   "Section 9 of the 2017 Act was not started; the 2025 Act deletes it as unused."
+  ],
+  "example": "Before the fix: the Chief Executive wants to authorise an \"appointed officer\" to settle a reservoir boating offence under s 102(2). Step 1, appoint under s 89A(1): no such section. Step 2, find an offence under s 89C regulations: no such section, so no such regulations. The power has nobody to use it and nothing to use it on. After the 2025 Act: ss 89H and 89J supply both.",
+  "innocent": "The powers were switched on early and simply sat idle; ordinary port officers kept their own powers under s 102(1).",
+  "amended": "changed by Act 17 of 2025: s 6 replaces the references with ss 89H and 89J and adds the new Part 13A, and s 8 deletes the never-started s 9 of the 2017 Act. Act 20 of 2024, s 40, had put a different s 89A into the same Act. Both start on dates to be notified, not in the collection.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "R2-07",
+  "title": "Minister may lengthen passports under a paragraph the law editors removed",
+  "kind": "reference",
+  "summary": "The Minister may increase \"the validity period specified in subsection (1)(b)\" for Singapore passports. Subsection (1) no longer has any paragraphs. In 2007 it had two: (a) 11 years for passports issued before 1 April 2005, and (b) 6 years for later ones. The 2020 Revised Edition kept only the 6-year rule, dropped the letters, and left the cross-reference behind.",
+  "provisions": [
+   {
+    "act": "passports-act",
+    "file": "section-008",
+    "label": "Passports Act 2007, s 8(4)",
+    "quote": "increase the validity period specified in subsection (1)(b) for all Singapore ordinary passports"
+   },
+   {
+    "act": "passports-act",
+    "file": "section-008",
+    "label": "Passports Act 2007, s 8(1)",
+    "quote": "every Singapore ordinary passport is valid for a period not exceeding 6 years for Singapore ordinary passports issued on or after 1 April 2005"
+   },
+   {
+    "act": "2007/033-passports-act",
+    "file": "section-008",
+    "label": "Passports Act 2007 as passed, s 8(1)(b)",
+    "quote": "for a period not exceeding 6 years for Singapore ordinary passports issued on or after 1st April 2005"
+   }
+  ],
+  "assumptions": [
+   "The text of the 2020 Revised Edition in the collection matches the Gazette."
+  ],
+  "example": "2007 text: s 8(4) points to s 8(1)(b), the 6-year limit, and the Minister can raise it. 2020 Revised Edition: s 8(4) points to s 8(1)(b), and s 8(1) is a single sentence with no (b). Read literally there is no period to increase; read sensibly it is still the 6 years.",
+  "innocent": "A tidy-up slip with no doubt about meaning: only one validity period is left, so the reference can only mean that one. A law revision is not meant to change the law.",
+  "amended": "unchanged. Act 26 of 2022 (s 3 of the Passports Act) and Act 16 of 2024 (s 32 and new s 32A) amend other sections; no 2022 to 2026 Act found touches s 8.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "R2-08",
+  "title": "Harassment orders may be served under court rules from a missing section",
+  "kind": "reference",
+  "summary": "Protection orders may be served as the Family Justice Rules \"made under section 19A\" say, and those rules must be presented to Parliament. The Act has no section 19A: it goes from 19 to 20. The 2019 amending Act contained it, but the commencement list leaves out that section (25) and the one giving Family Courts these cases (31).",
+  "provisions": [
+   {
+    "act": "protection-from-harassment-act",
+    "file": "section-016cb",
+    "label": "Protection from Harassment Act 2014, s 16CB",
+    "quote": "or, where applicable, the Family Justice Rules made under section 19A"
+   },
+   {
+    "act": "protection-from-harassment-act",
+    "file": "section-020a",
+    "label": "Protection from Harassment Act 2014, s 20A",
+    "quote": "Family Justice Rules made under section 19A and regulations made under section 20 must be presented to Parliament"
+   },
+   {
+    "act": "protection-from-harassment-act",
+    "file": "legislative-history",
+    "label": "Same Act, legislative history, Act 17 of 2019",
+    "quote": "1 June 2021 (sections 2, 3(2)(e) and (f), 13, 15 to 19, 20(8), 22, 23, 24(a) and (h), 28(2), 29 and 30)"
+   },
+   {
+    "act": "2019/017-protection-from-harassment-amendment-act",
+    "file": "section-025",
+    "label": "Protection from Harassment (Amendment) Act 2019, s 25",
+    "quote": "Family Justice Rules 19A."
+   }
+  ],
+  "assumptions": [
+   "The date is 31 December 2021.",
+   "The legislative history lists every section of Act 17 of 2019 that had started."
+  ],
+  "example": "A victim gets a protection order. Service under Rules of Court made under s 19: available. Service under Family Justice Rules made under s 19A: no section 19A, so no such rules. The second route waits for Family Courts to get these cases.",
+  "innocent": "The words \"where applicable\" cover it: until Family Courts hear harassment cases the family rules are not applicable, and orders are served under the ordinary Rules of Court.",
+  "amended": "No 2022 to 2026 Act found adds or drops s 19A. Act 18 of 2023, s 43, deleted only s 31(c) of the 2019 Act. Act 23 of 2025, s 110, replaces ss 23(2B) and 26(6A) of the Family Justice Act 2014, the provisions s 31 of the 2019 Act was to add, so the scheme is still being prepared or has since started; commencement notices are not in the collection.",
+  "wow": 2,
+  "confidence": 4
+ },
+ {
+  "id": "R2-09",
+  "title": "Architects’ complaint rule points to section 7B, which does not exist",
+  "kind": "reference",
+  "summary": "The Board of Architects may skip the usual review when a complaint concerns \"any matter set out in section 7B(2)\", and act \"under that section\". There is no section 7B; the Act goes from 7 to 8. The 2005 Act that wrote the rule said section 17B(2), the power to strike off an architect who registered by fraud. The digit 1 has gone missing.",
+  "provisions": [
+   {
+    "act": "architects-act",
+    "file": "section-029",
+    "label": "Architects Act 1991, s 29(3)",
+    "quote": "where the complaint or information relates to any matter set out in section 7B(2), and in such a case, the Board may take any action that it thinks fit under that section"
+   },
+   {
+    "act": "2005/028-architects-amendment-act",
+    "file": "section-016",
+    "label": "Architects (Amendment) Act 2005, s 16",
+    "quote": "where the complaint or information relates to any matter set out in section 17B(2)"
+   },
+   {
+    "act": "architects-act",
+    "file": "section-017b",
+    "label": "Architects Act 1991, s 17B(2)(a)",
+    "quote": "he or she has obtained his or her registration by fraud or misrepresentation"
+   }
+  ],
+  "assumptions": [
+   "The missing digit is in the Gazette’s printed text and was not lost when the PDF was read. Check the Gazette PDF before publishing."
+  ],
+  "example": "A complaint says an architect registered with a forged degree. As passed in 2005: the matter is in s 17B(2)(a), so the Board may act at once. As printed in the 2020 Revised Edition: the shortcut covers only matters in s 7B(2), which does not exist, so read literally every complaint must go to the Registrar first under s 29(1).",
+  "innocent": "An obvious misprint that a court would read as 17B(2). It could also be an error in the text extraction, though s 18(9) of the same Act prints \"17B(2)\" correctly.",
+  "amended": "unchanged. Act 25 of 2024 (s 2) and Act 15 of 2026 (s 15) amend other sections of the Architects Act; none found touches s 29.",
+  "wow": 3,
+  "confidence": 3
+ },
+ {
+  "id": "R2-10",
+  "title": "Two Acts still rely on a commodity-licence section that was edited out",
+  "kind": "reference",
+  "summary": "The Securities and Futures Act does not apply to anyone holding a transitional licence \"mentioned in section 66 of the Commodity Trading Act 1992\", and that Act’s own section 13(5) defines the term by section 66. The Commodity Trading Act now ends at section 65. Section 66 gave old licence holders two years from 8 October 2018 and is absent from the 2020 Revised Edition.",
+  "provisions": [
+   {
+    "act": "securities-and-futures-act",
+    "file": "section-004b",
+    "label": "Securities and Futures Act 2001, s 4B",
+    "quote": "a transitional approval or transitional licence mentioned in section 66 of the Commodity Trading Act 1992 is in force"
+   },
+   {
+    "act": "commodity-trading-act",
+    "file": "section-013",
+    "label": "Commodity Trading Act 1992, s 13(5)",
+    "quote": "“transitional licence” has the meaning given by section 66"
+   },
+   {
+    "act": "2017/004-securities-and-futures-amendment-act",
+    "file": "section-197",
+    "label": "Securities and Futures (Amendment) Act 2017, s 197(f)",
+    "quote": "A transitional approval or transitional licence is valid for 2 years after the appointed date"
+   }
+  ],
+  "assumptions": [
+   "Section 66 was left out because its two years had run, not lost when the PDF was read.",
+   "The appointed date is 8 October 2018, the date printed in ss 12 and 13."
+  ],
+  "example": "7 October 2020: a broker with an old commodity licence is outside the Securities and Futures Act under s 4B. After the two years: no transitional licence can be in force, so s 4B exempts nobody. In the 2020 Revised Edition the section that says what a transitional licence is has gone too.",
+  "innocent": "Harmless. The licences had all expired, so the leftover exemption and definition apply to no one.",
+  "amended": "unchanged. No 2022 to 2026 Act found mentions the Commodity Trading Act or s 4B of the Securities and Futures Act.",
+  "wow": 2,
+  "confidence": 4
+ },
+ {
+  "id": "R2-11",
+  "title": "Funfair law still blames an operator excused by a deleted section",
+  "kind": "reference",
+  "summary": "When a ride has no permit, one of the people \"responsible\" for it is whoever is allowed \"by virtue of section 75\" to run it without one. The Act now ends at section 74. Section 75 was a 2011 grace period for existing rides, six months or until the old licence would have expired.",
+  "provisions": [
+   {
+    "act": "amusement-rides-safety-act",
+    "file": "section-002",
+    "label": "Amusement Rides Safety Act 2011, s 2, “person responsible”",
+    "quote": "the person who is allowed by virtue of section 75 to operate the amusement ride without an operating permit"
+   },
+   {
+    "act": "2011/006-amusement-rides-safety-act",
+    "file": "section-075",
+    "label": "Amusement Rides Safety Act 2011 as passed, s 75(1)(a)",
+    "quote": "may continue operating that amusement ride without an operating permit, as if this Act had not been enacted, until the expiration of 6 months beginning on the appointed day"
+   }
+  ],
+  "assumptions": [
+   "Section 75 was left out as spent, not lost when the PDF was read.",
+   "The Act started on 1 July 2011, as the legislative history says."
+  ],
+  "example": "August 2011: an operator with no old licence runs a ride during the six-month grace period and is a \"person responsible\" under (b)(iv). Today: no one can be allowed by section 75, so (b)(iv) names nobody; the owner is still caught by (b)(i).",
+  "innocent": "A spent transitional section was dropped in tidying up. The other limbs still catch the owner and the premises.",
+  "amended": "unchanged. Act 23 of 2023, s 29, amends ss 6 and 24 only.",
+  "wow": 1,
+  "confidence": 4
+ }
+]

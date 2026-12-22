@@ -1,0 +1,565 @@
+[
+ {
+  "id": "B29-01",
+  "title": "Having phone-fraud gear risks ten years; actually committing the fraud risks three",
+  "kind": "penalty",
+  "summary": "Holding a thing you intend to use to get telephone service dishonestly carries up to $100,000 or 10 years. Dishonestly using the service without paying is a separate offence with no stated penalty, so the general penalty applies: up to $10,000 or 3 years. Preparing is punished ten times harder in money, and over three times harder in jail, than doing it.",
+  "provisions": [
+   {
+    "act": "telecommunications-act",
+    "file": "section-063",
+    "label": "Telecommunications Act 1999, s 63",
+    "quote": "dishonestly uses or permits another person to use any telecommunication service provided by a telecommunication licensee with intent to avoid payment … shall be guilty of an offence"
+   },
+   {
+    "act": "telecommunications-act",
+    "file": "section-064",
+    "label": "Telecommunications Act 1999, s 64(1)-(2)",
+    "quote": "has in the custody or under the control of the person any thing which may be used for the purpose of obtaining … to use the thing mentioned in subsection (1)"
+   },
+   {
+    "act": "telecommunications-act",
+    "file": "section-064",
+    "label": "Telecommunications Act 1999, s 64(5)",
+    "quote": "a fine not exceeding $100,000 or to imprisonment for a term not exceeding 10 years or to both"
+   },
+   {
+    "act": "telecommunications-act",
+    "file": "section-085",
+    "label": "Telecommunications Act 1999, s 85",
+    "quote": "for which no penalty is expressly provided … a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The comparison is of maximum sentences for one offence under this Act, not of sentences actually given.",
+   "The user in the second case is charged only under s 63 and not also under s 64 or the Penal Code."
+  ],
+  "example": "Ann has a cloned device and intends to make free calls with it, but has made none: s 64(2)(a)(i), s 64(5), maximum $100,000 and 10 years. Ben makes free calls by dishonestly using someone's line, holding no device of his own: s 63 states no penalty, so s 85 gives $10,000 and 3 years. 100,000 / 10,000 = 10 and 10 > 3.",
+  "innocent": "Section 64 also covers suppliers of fraud devices, who can cause large losses, and a person who uses a device will usually also have it in custody and can be charged under s 64. Penal Code cheating may also apply to the user.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Telecommunications Act 1999'. Direct amendments found: s 46 (Act 31 of 2022) and s 37 (Act 13 of 2026). Sections 63, 64 and 85: unchanged.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B29-02",
+  "title": "Hitting a telecom cable by accident risks twenty times the fine for sabotage",
+  "kind": "penalty",
+  "summary": "Wilfully destroying telecommunications plant carries up to $50,000 or 3 years. Damaging a licensee's cable while doing earthworks, with no intent required, carries up to $1 million or 5 years. The digger can escape only by proving all reasonable precautions and all due diligence.",
+  "provisions": [
+   {
+    "act": "telecommunications-act",
+    "file": "section-068",
+    "label": "Telecommunications Act 1999, s 68(1)",
+    "quote": "wilfully removes, destroys or damages any installation or plant used for telecommunications … a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "telecommunications-act",
+    "file": "section-068",
+    "label": "Telecommunications Act 1999, s 68(2)",
+    "quote": "in the course of carrying out any earthworks, damages or suffers to be damaged any cable … a fine not exceeding $1 million or to imprisonment for a term not exceeding 5 years or to both"
+   },
+   {
+    "act": "telecommunications-act",
+    "file": "section-068",
+    "label": "Telecommunications Act 1999, s 68(4)",
+    "quote": "it is a defence for the person charged to prove that the person took all reasonable precautions and exercised all due diligence"
+   }
+  ],
+  "assumptions": [
+   "The same cable is cut in both cases, and it belongs to a telecommunication system licensee.",
+   "The wilful offender is not carrying out earthworks, so only s 68(1) applies.",
+   "The careless digger cannot prove the s 68(4) defence."
+  ],
+  "example": "Saboteur cuts a cable in a duct with an axe: s 68(1), maximum $50,000 and 3 years. Contractor cuts the same cable with a digger after skipping one check: s 68(2), maximum $1,000,000 and 5 years. 1,000,000 / 50,000 = 20.",
+  "innocent": "Subsection (2) opens with 'Despite subsection (1)': Parliament chose heavy deterrence for contractors, who gain by skipping cable checks. A saboteur could also face other laws, and careful contractors have a defence.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Telecommunications Act 1999'. Direct amendments found: s 46 (Act 31 of 2022) and s 37 (Act 13 of 2026). Section 68: unchanged.",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B29-03",
+  "title": "The tenth member turns an unregistered hobby club into an unlawful society",
+  "kind": "cliff",
+  "summary": "A club of 10 or more people, whatever its purpose, is a society, and every unregistered society is deemed unlawful. Nine members: no offence. Ten members: each member risks jail of up to 3 years and whoever runs the club up to 5 years.",
+  "provisions": [
+   {
+    "act": "societies-act",
+    "file": "section-002",
+    "label": "Societies Act 1966, s 2, 'society'",
+    "quote": "“society” includes any club, company, partnership or association of 10 or more persons, whatever its nature or object"
+   },
+   {
+    "act": "societies-act",
+    "file": "section-014",
+    "label": "Societies Act 1966, s 14(1)",
+    "quote": "Every society, not being a registered society, shall be deemed to be an unlawful society"
+   },
+   {
+    "act": "societies-act",
+    "file": "section-014",
+    "label": "Societies Act 1966, s 14(2)",
+    "quote": "manages or assists in the management of any unlawful society … imprisonment for a term not exceeding 5 years"
+   },
+   {
+    "act": "societies-act",
+    "file": "section-014",
+    "label": "Societies Act 1966, s 14(3)",
+    "quote": "is or acts as a member of an unlawful society, or attends a meeting … a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "societies-act",
+    "file": "section-021",
+    "label": "Societies Act 1966, s 21(1)(c)",
+    "quote": "it shall be presumed until the contrary is proved that it consists of and has at all material times consisted of 10 or more persons"
+   },
+   {
+    "act": "2023/034-societies-amendment-act",
+    "file": "section-018",
+    "label": "Societies (Amendment) Act 2023, s 18(2)",
+    "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 5 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The group is organised enough to be a 'club' or 'association', operates in Singapore, and fits none of exclusions (a) to (i) in s 2.",
+   "It has not registered.",
+   "A group with fewer than 10 members can prove its number, because s 21(1)(c) presumes 10 or more."
+  ],
+  "example": "A book club in Singapore has 9 members and an organiser among them: not a society, no offence. A tenth person joins and nobody registers: s 2 is met, s 14(1) deems it unlawful, the organiser faces up to 5 years under s 14(2), the other nine face up to 3 years each under s 14(3).",
+  "innocent": "The Act is aimed at secret societies, and ordinary clubs can register easily under s 4A. A loose circle of friends may not be an 'association' at all, and prosecution of a harmless club is unlikely. The number 10 is a deliberate line.",
+  "amended": "Changed by Act 34 of 2023 (Societies (Amendment) Act): s 14(2) gains a fine of up to $10,000 as an alternative, and the s 14(3) fine rises from $5,000 to $10,000 (commencement by notification). The 10-person line and s 14(1) are unchanged. That Act also lets the Registrar refuse some s 4A applications.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B29-04",
+  "title": "One word, 'or', excuses a lie that leaves nothing out",
+  "kind": "contradiction",
+  "summary": "Giving false information about an import approval is an offence. But the offence 'does not apply' if the information is not materially false OR if it did not omit anything important. A complete, detailed lie omits nothing, so read literally it satisfies the second exception.",
+  "provisions": [
+   {
+    "act": "small-motorised-vehicles-safety-act",
+    "file": "section-013",
+    "label": "Small Motorised Vehicles (Safety) Act 2020, s 13(1)(b)",
+    "quote": "the document, statement or information is false or misleading, or the statement or information omits any matter or thing without which the statement or information (as the case may be) is misleading"
+   },
+   {
+    "act": "small-motorised-vehicles-safety-act",
+    "file": "section-013",
+    "label": "Small Motorised Vehicles (Safety) Act 2020, s 13(2)",
+    "quote": "Subsection (1) does not apply if the document, statement or information — … is not false or misleading in a material particular; or … did not omit any matter or thing without which the statement or information (as the case may be) is misleading in a material particular"
+   }
+  ],
+  "assumptions": [
+   "'Or' in s 13(2) is read literally, so either exception alone is enough.",
+   "The false statement leaves nothing out; its only fault is that it is untrue."
+  ],
+  "example": "Statement A: 'the scooter's top speed is 25 km/h' when the maker knows it is 60. False in a material particular, so (2)(a) fails. Nothing is omitted, so (2)(b) holds. (a) or (b) = true, so s 13(1) does not apply. With 'and' in place of 'or': false, so the offence stands.",
+  "innocent": "A court would very likely read the two limbs distributively: (a) answers a charge of falsity, (b) answers a charge of omission. It could also say that a false statement omits the truth. The slip is in drafting, not in purpose.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Small Motorised'. Acts 31 of 2022, 5 of 2026 and 26 of 2026 amend this Act; the last adds s 13A after s 13. Section 13(2): unchanged. The same 'or' appears in the Vulnerable Adults Act 2018, s 32(2).",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B29-05",
+  "title": "A $2,000 fine removes an appointed town councillor, but an MP survives $9,999",
+  "kind": "contradiction",
+  "summary": "An appointed member of a Town Council loses office for 5 years on a fine of at least $2,000. An MP is disqualified only from $10,000, and an MP stays on the Town Council for as long as he or she is an MP. The two can share the same offence and the same fine, and only the appointed member goes.",
+  "provisions": [
+   {
+    "act": "town-councils-act",
+    "file": "section-014",
+    "label": "Town Councils Act 1988, s 14(8)(f)",
+    "quote": "has been sentenced to imprisonment for a term of at least one year or to a fine of at least $2,000 and has not received a free pardon"
+   },
+   {
+    "act": "town-councils-act",
+    "file": "section-014",
+    "label": "Town Councils Act 1988, s 14(9)",
+    "quote": "ceases, if not so removed, at the end of 5 years"
+   },
+   {
+    "act": "town-councils-act",
+    "file": "section-013",
+    "label": "Town Councils Act 1988, s 13(2)",
+    "quote": "vacates office as an elected member of a Town Council only when he or she ceases to be a Member of Parliament"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-045",
+    "label": "Constitution, Art 45(1)(e)(i)",
+    "quote": "to a fine of not less than $10,000 (or its equivalent in a foreign currency when sentenced)"
+   }
+  ],
+  "assumptions": [
+   "Neither person receives a pardon or has the disqualification removed by the President.",
+   "The offence is not an election offence with its own disqualification rule.",
+   "The MP is not expelled and does not resign the seat."
+  ],
+  "example": "Both are fined $5,000 for the same offence. Appointed member: 5,000 >= 2,000, out for 5 years. MP who chairs the council: 5,000 < 10,000, still an MP, still chairperson. At $1,999 both stay; at $10,000 both go.",
+  "innocent": "The Constitution protects voters' choice, so a higher bar for removing an elected MP is defensible, and an appointed member can be removed at any time anyway. The Town Councils figure may simply not have been updated.",
+  "amended": "The Constitution figure of $10,000 is in Act 19 of 2022. Searched the 2022 to 2026 Acts for 'Town Councils Act': amendments found touch s 2(4) (Act 8 of 2023) and s 82 (Act 19 of 2025). Section 14(8)(f) is unchanged at $2,000. The text of the constitutional amendment is in 2022/019.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B29-06",
+  "title": "Read literally, swatting a mosquito without written approval is a wildlife offence",
+  "kind": "oddity",
+  "summary": "The Wildlife Act counts invertebrates as animals, and wildlife as every wild species except a short list of pets and farm animals. Intentionally killing any wildlife without the Director-General's written approval risks $10,000 or 6 months in jail on a first offence. Mosquitoes, ants and cockroaches are not on the excluded list.",
+  "provisions": [
+   {
+    "act": "wildlife-act",
+    "file": "section-002",
+    "label": "Wildlife Act 1965, s 2, 'animal'",
+    "quote": "“animal” includes any mammal, bird, reptile, amphibian, fish or invertebrate, whether of a wild nature or otherwise"
+   },
+   {
+    "act": "wildlife-act",
+    "file": "section-002",
+    "label": "Wildlife Act 1965, s 2, 'wildlife species'",
+    "quote": "any species of animals of a wild nature, but excludes domestic dogs and cats, horses, cattle, sheep, goats, domestic pigs and poultry"
+   },
+   {
+    "act": "wildlife-act",
+    "file": "section-005c",
+    "label": "Wildlife Act 1965, s 5C(1)",
+    "quote": "A person must not intentionally kill, trap, take or keep any wildlife in any place unless the person has the Director-General’s written approval to do so"
+   },
+   {
+    "act": "wildlife-act",
+    "file": "section-005c",
+    "label": "Wildlife Act 1965, s 5C(3)(b)(ii)(A)",
+    "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "No general written approval under s 5(1) and no exemption order under s 20 covers the insect. Either may well exist; neither is in the Acts I could search.",
+   "The insect is not found damaging crops or property, so the occupier's defence in s 6(1) does not apply.",
+   "No other law, such as vector control, requires or authorises the killing."
+  ],
+  "example": "A person at a bus stop kills a mosquito on purpose. Mosquito: invertebrate, so an animal. Wild and not on the excluded list, so wildlife. Killed intentionally, no approval: s 5C(1) is broken, maximum $10,000 and 6 months. Killing a stray domestic cat is outside this Act altogether.",
+  "innocent": "Section 5(1) lets the Director-General give approval to everyone by a notice on a website, and s 20 allows exemptions for whole classes of wildlife, so pests are probably dealt with there. Section 3 also leaves the Control of Vectors and Pesticides Act untouched.",
+  "amended": "Act 15 of 2026, s 19 rewrites the penalties in s 5C(3)(b)(ii) with the same first-offence maximum. Definitions in s 2 and the ban in s 5C(1): unchanged. Searched all 2022 to 2026 Acts for 'Wildlife Act'.",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B29-07",
+  "title": "Setting a trap that could kill people costs less than trapping protected wildlife",
+  "kind": "penalty",
+  "summary": "Setting a spring gun, spiked pit or similar device likely to endanger human life carries up to $20,000 or 12 months. Trapping a protected animal carries up to $50,000 or 2 years. The danger to people is worth less than half the danger to the animal.",
+  "provisions": [
+   {
+    "act": "wildlife-act",
+    "file": "section-007",
+    "label": "Wildlife Act 1965, s 7(1)",
+    "quote": "any spring gun, engine, pitfall, sharpened stake, snare trap or other device which is likely to endanger human life"
+   },
+   {
+    "act": "wildlife-act",
+    "file": "section-007",
+    "label": "Wildlife Act 1965, s 7(3)",
+    "quote": "a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "wildlife-act",
+    "file": "section-005c",
+    "label": "Wildlife Act 1965, s 5C(3)(a)",
+    "quote": "in respect of a protected wildlife, to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Nobody is hurt by the device.",
+   "The device is set to catch wildlife, without written approval.",
+   "Only offences under this Act are compared."
+  ],
+  "example": "Hunter A sets a spring gun beside a path to kill a wild pig and catches nothing: s 7(3), maximum $20,000 and 12 months. Hunter B traps one protected bird in a harmless net: s 5C(3)(a), maximum $50,000 and 24 months. 50,000 / 20,000 = 2.5; 24 / 12 = 2.",
+  "innocent": "Section 7 punishes only setting the device in a wildlife Act. If anyone is hurt or endangered, the Penal Code applies with heavier penalties. The two offences can also be charged together.",
+  "amended": "Act 15 of 2026, s 19 amends ss 5A(3) and 5C(3)(b)(ii) only. Sections 7(3) and 5C(3)(a): unchanged. Searched all 2022 to 2026 Acts for 'Wildlife Act'.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B29-08",
+  "title": "At exactly 24 weeks, neither limit on ending a pregnancy applies",
+  "kind": "gap",
+  "summary": "Past 24 weeks, treatment is allowed only in an emergency. Between 16 and 24 weeks it needs a doctor with special qualifications or skill. The words are 'more than 24' and 'less than 24', so a pregnancy of exactly 24 weeks falls under neither rule.",
+  "provisions": [
+   {
+    "act": "termination-of-pregnancy-act",
+    "file": "section-004",
+    "label": "Termination of Pregnancy Act 1974, s 4(1)(a)",
+    "quote": "if the pregnancy is of more than 24 weeks’ duration, unless the treatment is immediately necessary to save the life or to prevent grave permanent injury"
+   },
+   {
+    "act": "termination-of-pregnancy-act",
+    "file": "section-004",
+    "label": "Termination of Pregnancy Act 1974, s 4(1)(b)",
+    "quote": "if the pregnancy is of more than 16 weeks’ duration but less than 24 weeks’ duration, unless the treatment is carried out by an authorised medical practitioner who"
+   },
+   {
+    "act": "termination-of-pregnancy-act",
+    "file": "section-004",
+    "label": "Termination of Pregnancy Act 1974, s 4(2)",
+    "quote": "calculated from the first day of the last normal menstruation of the pregnant woman to the end of the 24th week"
+   }
+  ],
+  "assumptions": [
+   "Duration is measured so that a value of exactly 24 weeks is possible, for example 168 completed days.",
+   "The other rules in s 3 (consent, authorised doctor, approved institution, residence) still apply."
+  ],
+  "example": "168 days = 24 x 7 = exactly 24 weeks. (a) needs more than 168: no. (b) needs more than 112 and less than 168: no. So no s 4 limit. At 167 days (b) applies and the doctor needs special qualifications or skill. At 169 days (a) applies and only an emergency will do.",
+  "innocent": "This is an ordinary drafting slip lasting one day at most, and a court would probably close it by reading (b) up to the end of the 24th week, using s 4(2). Regulations or medical rules may cover the point.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Termination of Pregnancy': Act 19 of 2025 and Act 22 of 2026 amend s 2, s 8 and add a liability section. Section 4: unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B29-09",
+  "title": "Married at 18, you can choose sterilisation alone; unmarried at 20, you cannot",
+  "kind": "contradiction",
+  "summary": "From 21, anyone with capacity can consent alone. Below 21, a married person still needs only his or her own consent, whatever the age, but an unmarried person needs a parent or guardian to agree too. The younger person can have the freer choice about a treatment meant to be permanent.",
+  "provisions": [
+   {
+    "act": "voluntary-sterilisation-act",
+    "file": "section-003",
+    "label": "Voluntary Sterilisation Act 1974, s 3(2)(b)",
+    "quote": "in the case of a married person who is below 21 years of age — if the person consents to the treatment"
+   },
+   {
+    "act": "voluntary-sterilisation-act",
+    "file": "section-003",
+    "label": "Voluntary Sterilisation Act 1974, s 3(2)(c)",
+    "quote": "in the case of an unmarried person who is below 21 years of age — if the person, and at least one parent or guardian of the person, both consent to the treatment"
+   },
+   {
+    "act": "voluntary-sterilisation-act",
+    "file": "section-003",
+    "label": "Voluntary Sterilisation Act 1974, s 3(5)",
+    "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 5 years or to both"
+   }
+  ],
+  "assumptions": [
+   "Both people have mental capacity.",
+   "The 18-year-old is validly married.",
+   "The explanation and certificate required by s 3(3) are given."
+  ],
+  "example": "Married, 18: (b) applies, own consent is enough. Unmarried, 20 years and 364 days: (c) applies, own consent plus a parent's. If the doctor goes ahead on the second person's word alone, the doctor faces up to $10,000 and 5 years under s 3(5). One day later, at 21, (a) applies and own consent is enough.",
+  "innocent": "The law long treated marriage as a mark of adulthood, and sterilisation is a family-planning decision for couples. The rule looks deliberate.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Voluntary Sterilisation': Act 11 of 2023, Act 19 of 2025 and Act 22 of 2026 amend ss 2, 6, 11 and 13. Section 3: unchanged.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B29-10",
+  "title": "Insulting an equal in the Vigilante Corps is punished more than selling ammunition",
+  "kind": "penalty",
+  "summary": "A Vigilante Corps member who pawns or sells the arms or ammunition issued to him faces up to $500 or 3 months, plus the value of the goods. One who insults an on-duty member of the same rank faces up to $1,000 or 6 months.",
+  "provisions": [
+   {
+    "act": "vigilante-corps-act",
+    "file": "section-026",
+    "label": "Vigilante Corps Act 1967, s 26(1)",
+    "quote": "pawns, sells, loses by neglect, makes away with or wilfully or negligently damages any arms, ammunition … a fine not exceeding $500 or to imprisonment for a term not exceeding 3 months"
+   },
+   {
+    "act": "vigilante-corps-act",
+    "file": "section-025",
+    "label": "Vigilante Corps Act 1967, s 25(1)",
+    "quote": "threatens or insults any police officer or member of senior or equal rank when that police officer or member is on duty … a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "Only offences under this Act are compared.",
+   "The value of the goods, which s 26(1) makes the seller repay, is not counted as punishment."
+  ],
+  "example": "Member A sells 10 issued cartridges: maximum $500 or 3 months, and he pays for the cartridges. Member B calls an on-duty colleague of equal rank a fool: maximum $1,000, 6 months, or both. Fine 1,000 / 500 = 2; jail 6 / 3 = 2.",
+  "innocent": "Section 26 covers trivial losses such as a torn uniform, so its maximum is low. Selling ammunition would be prosecuted under the general arms laws or as criminal breach of trust, with far heavier penalties.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Vigilante Corps': no mention. Unchanged, and no repeal found.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B29-11",
+  "title": "Tourism cess evaders may be fined one dollar, but never jailed five months",
+  "kind": "oddity",
+  "summary": "Evading tourism cess is punishable by a fine of up to $5,000 or jail of 'not less than 6 months'. The section sets a minimum jail term where a maximum would be expected, and names no maximum. A court can choose any small fine, but nothing between no jail and 6 months.",
+  "provisions": [
+   {
+    "act": "singapore-tourism-cess-collection-act",
+    "file": "section-018",
+    "label": "Singapore Tourism (Cess Collection) Act 1972, s 18(1)",
+    "quote": "a fine not exceeding $5,000 or to imprisonment for a term of not less than 6 months or to both"
+   },
+   {
+    "act": "singapore-tourism-cess-collection-act",
+    "file": "section-017",
+    "label": "Singapore Tourism (Cess Collection) Act 1972, s 17",
+    "quote": "a fine not exceeding $5,000 and in default of payment to imprisonment for a term not exceeding 6 months"
+   }
+  ],
+  "assumptions": [
+   "The words 'not less than' are read as written.",
+   "Upper limits from outside this section, such as the sentencing power of the trial court, are not counted."
+  ],
+  "example": "Court wants a mild sentence for hiding $300 of cess. Fine of $1: allowed (1 <= 5,000). Jail of 1 month: not allowed (1 < 6). Jail of 6 months: allowed. Jail of 5 years: s 18(1) sets no bar. The next-door offence, s 17, uses 'not exceeding 6 months'.",
+  "innocent": "A minimum jail term for wilful tax evasion can be deliberate, and the trial court's own sentencing limit supplies a ceiling. The contrast with s 17 may be intended.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Cess Collection': no mention. Unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B29-12",
+  "title": "Moving an election boundary can free a fifth of a Town Council's surplus",
+  "kind": "cliff",
+  "summary": "After an election with unchanged boundaries, a Town Council must lock 80% of its surplus into sinking funds if the same party wins and 100% if a different party wins. If the constituency's boundaries were altered, the general rule is 80% whoever wins. The same change of party then leaves 20% free to spend.",
+  "provisions": [
+   {
+    "act": "town-councils-act",
+    "file": "section-048",
+    "label": "Town Councils Act 1988, s 48(3)",
+    "quote": "without any prior alteration to the boundaries of such constituency"
+   },
+   {
+    "act": "town-councils-act",
+    "file": "section-048",
+    "label": "Town Councils Act 1988, s 48(3)(b)",
+    "quote": "stood in elections for different political parties — all its surpluses relating to such area of the Town comprised in that constituency must be transferred"
+   },
+   {
+    "act": "town-councils-act",
+    "file": "section-048",
+    "label": "Town Councils Act 1988, s 48(4)(b)",
+    "quote": "except as otherwise provided in subsections (5), (6) and (7), the Town Council must transfer 80% of its surpluses"
+   }
+  ],
+  "assumptions": [
+   "The alteration is not a merger or split that keeps the Town's total area identical, because ss 48(5) and (6) bring back the 80% or 100% test.",
+   "Fixed assets and capital commitments under s 48(7) are zero.",
+   "The Town has one constituency."
+  ],
+  "example": "Surplus $10 million, seat changes party. Boundaries unchanged: s 48(3)(b), transfer 100% = $10 million, $0 left. Boundaries altered: s 48(4)(b), transfer 80% = $8 million, $2 million left. Difference $2 million.",
+  "innocent": "When boundaries move, it can be unclear who the 'previous Member' was, so one flat rate is simpler. No town can alter its own boundaries.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Town Councils Act': amendments found touch s 2(4) (Act 8 of 2023) and s 82 (Act 19 of 2025). Section 48: unchanged.",
+  "wow": 2,
+  "confidence": 4
+ },
+ {
+  "id": "B29-13",
+  "title": "Late paperwork risks two years; sending out an unapproved debt collector risks one",
+  "kind": "penalty",
+  "summary": "A licensed debt collection firm that sends out an unapproved collector faces up to $10,000 or 12 months the first time. A firm that fails to report on time that a collector has stopped working faces up to $10,000 or 2 years, even the first time.",
+  "provisions": [
+   {
+    "act": "2022/027-debt-collection-act",
+    "file": "section-018",
+    "label": "Debt Collection Act 2022, s 18(1)-(2)",
+    "quote": "must not deploy an individual as the licensee’s debt collector unless the Licensing Officer has granted approval … to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "2022/027-debt-collection-act",
+    "file": "section-028",
+    "label": "Debt Collection Act 2022, s 28(1)",
+    "quote": "must notify the Licensing Officer of the cessation of the deployment of any individual as a debt collector of the licensee not later than the prescribed time"
+   },
+   {
+    "act": "2022/027-debt-collection-act",
+    "file": "section-028",
+    "label": "Debt Collection Act 2022, s 28(3)",
+    "quote": "a fine not exceeding $10,000 or to imprisonment for a term not exceeding 2 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The licensee is not a repeat offender. For a repeat offender s 18(2)(b) also reaches 2 years, with a $20,000 fine.",
+   "The licensee is an individual who can be jailed, or the comparison is only of the stated maximum terms."
+  ],
+  "example": "Firm A deploys a man never approved: first offence, maximum 12 months. Firm B's approved collector resigns and the firm reports it one day late: maximum 24 months. 24 / 12 = 2.",
+  "innocent": "A former collector still on the register could go on using the approval, so prompt notice matters. The court would give a late form a small fine.",
+  "amended": "This is a 2022 Act. Searched the later 2022 to 2026 Acts for 'Debt Collection Act': no amendment found. Unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B29-14",
+  "title": "After 20 days of haze, further days add nothing to the fine",
+  "kind": "cliff",
+  "summary": "A company causing haze in Singapore faces up to $100,000 a day, but the total fine cannot pass $2 million. The maximum is reached on day 20. With an ignored preventive notice at $50,000 a day more, it is reached on day 14.",
+  "provisions": [
+   {
+    "act": "transboundary-haze-pollution-act",
+    "file": "section-005",
+    "label": "Transboundary Haze Pollution Act 2014, s 5(2)(a)",
+    "quote": "a fine not exceeding $100,000 for every day or part of a day that there is haze pollution in Singapore"
+   },
+   {
+    "act": "transboundary-haze-pollution-act",
+    "file": "section-005",
+    "label": "Transboundary Haze Pollution Act 2014, s 5(2)(b)",
+    "quote": "a fine not exceeding $50,000 for every day or part of a day that the entity fails to comply with the preventive measures notice"
+   },
+   {
+    "act": "transboundary-haze-pollution-act",
+    "file": "section-005",
+    "label": "Transboundary Haze Pollution Act 2014, s 5(5)",
+    "quote": "the court must not impose an aggregate fine exceeding $2 million"
+   },
+   {
+    "act": "2026/027-transboundary-haze-pollution-amendment-act",
+    "file": "section-006",
+    "label": "Transboundary Haze Pollution (Amendment) Act 2026, s 6(e)",
+    "quote": "in subsection (5), replace “$2 million” with “$20 million”"
+   }
+  ],
+  "assumptions": [
+   "One conviction covers the whole episode.",
+   "The court imposes the daily maximum.",
+   "In the second case the notice is ignored on every day counted."
+  ],
+  "example": "Day 20: 20 x $100,000 = $2,000,000. Day 60: 60 x $100,000 = $6,000,000, cut to $2,000,000. With an ignored notice: 13 x $150,000 = $1,950,000; 14 x $150,000 = $2,100,000, cut to $2,000,000. After the 2026 change: $1,000,000 a day, cap $20,000,000, so still day 20; with notice $1,500,000 a day, still day 14.",
+  "innocent": "A cap on a daily fine is common. Civil claims under s 6 have no cap in that section, and fresh conduct could bring a fresh charge.",
+  "amended": "Changed by Act 27 of 2026, s 6 (commencement by notification): daily maximum up to $1 million, notice fine up to $500,000 a day, cap up to $20 million. All three rise tenfold, so the cap still bites on the same days.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B29-15",
+  "title": "Singapore law still names a convent's head as Lady Superior 'in Penang'",
+  "kind": "oddity",
+  "summary": "A 1923 Singapore ordinance makes the 'Lady Superior in Penang' a body corporate, and no successor qualifies until a Singapore Minister approves her and the Gazette says so. A 2024 Act took Penang out of the corporation's name and added 'appointed for Singapore', but left 'Lady Superior in Penang' in the sections it amended.",
+  "provisions": [
+   {
+    "act": "society-of-saint-maur-incorporation-ordinance",
+    "file": "section-002",
+    "label": "Society of Saint Maur Incorporation Ordinance 1923, s 2",
+    "quote": "her successors for the time being in the office of Lady Superior in Penang of the Society of Saint Maur duly qualified as hereinafter provided shall be a body corporate"
+   },
+   {
+    "act": "society-of-saint-maur-incorporation-ordinance",
+    "file": "section-003",
+    "label": "Society of Saint Maur Incorporation Ordinance 1923, s 3",
+    "quote": "unless and until her appointment as such Lady Superior has been notified to the Minister, and the same has been approved by him"
+   },
+   {
+    "act": "2024/007-society-of-saint-maur-incorporation-amendment-act",
+    "file": "section-003",
+    "label": "Society of Saint Maur Incorporation (Amendment) Act 2024, s 3",
+    "quote": "after “Saint Maur”, insert “appointed for Singapore”"
+   },
+   {
+    "act": "2024/007-society-of-saint-maur-incorporation-amendment-act",
+    "file": "section-002",
+    "label": "Society of Saint Maur Incorporation (Amendment) Act 2024, s 2(b)",
+    "quote": "replace “The Lady Superior of the Convent of the Holy Infant Jesus in Penang” with “The Lady Superior of the Convent of the Holy Infant Jesus”"
+   }
+  ],
+  "assumptions": [
+   "The 2024 insertions are applied literally to the 2020 Revised Edition text.",
+   "No separate revision has since removed 'in Penang'."
+  ],
+  "example": "Section 3 before 2024: 'the office of Lady Superior in Penang of the Society of Saint Maur'. After inserting the 2024 words: 'the office of Lady Superior in Penang of the Society of Saint Maur appointed for Singapore'. One officer is now described by both places.",
+  "innocent": "The words name a historic office, not a place of work, and the 2024 Act makes clear that the holder is the one appointed for Singapore. Nothing turns on it in practice.",
+  "amended": "Changed by Act 7 of 2024: name shortened, 'appointed for Singapore' or 'for Singapore' inserted in ss 2 to 5, s 6 and the three Schedules of land deleted, s 7 replaced. 'In Penang' in the title of the office in ss 2 to 5 was not deleted.",
+  "wow": 3,
+  "confidence": 4
+ }
+]

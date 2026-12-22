@@ -1,0 +1,776 @@
+[
+  {
+    "id": "B18-01",
+    "title": "Until July 2025, one gun in three pieces could count as three",
+    "kind": "cliff",
+    "summary": "Until 1 July 2025, 'arm' in the Arms Offences Act 1973 included any component part of a gun. Unlawfully holding more than 2 arms made the law presume trafficking, punished with death, or life imprisonment with caning. Holding 2 meant 5 to 10 years and caning. The accused could disprove the presumption, and a court might have counted parts of one gun as one arm. The Guns, Explosives and Weapons Control Act 2021 removed the presumption when it started.",
+    "provisions": [
+      {
+        "act": "arms-offences-act",
+        "file": "section-002",
+        "label": "Arms Offences Act 1973, s 2, 'arm'",
+        "quote": "any component part thereof and includes any bomb or grenade and any component part thereof"
+      },
+      {
+        "act": "arms-offences-act",
+        "file": "section-003",
+        "label": "Arms Offences Act 1973, s 3(1)",
+        "quote": "imprisonment for a term of not less than 5 years and not more than 10 years"
+      },
+      {
+        "act": "arms-offences-act",
+        "file": "section-006",
+        "label": "Arms Offences Act 1973, s 6(2)",
+        "quote": "Any person proved to be in unlawful possession of more than 2 arms shall, until the contrary is proved, be presumed to be trafficking in arms"
+      },
+      {
+        "act": "2021/003-guns-explosives-and-weapons-control-act",
+        "file": "section-093",
+        "label": "Guns, Explosives and Weapons Control Act 2021, s 93(m)",
+        "quote": "by deleting subsection (2) of section 6"
+      }
+    ],
+    "assumptions": [
+      "The possession is unlawful and no exemption applies.",
+      "Each separate component part is counted as one arm, as the definition literally says.",
+      "The accused has no previous conviction for a scheduled offence.",
+      "The accused does not disprove the presumption.",
+      "The accused can lawfully be caned (Criminal Procedure Code s 325 excludes women and men over 50)."
+    ],
+    "example": "Person A unlawfully holds 2 complete pistols: 2 arms, not more than 2, so s 3(1) applies: 5 to 10 years and at least 6 strokes. Person B unlawfully holds a barrel, a slide and a trigger unit from one pistol: 3 component parts = 3 arms, more than 2, so B is presumed to be trafficking: death, or life imprisonment and at least 6 strokes. (On the same reading A's assembled pistols could also be counted by their parts; the point is that the count is not tied to whole guns.)",
+    "innocent": "The presumption could be rebutted, and a court could have counted a set of parts of one gun as a single arm. The rule targeted people who smuggle guns in pieces, and it is gone.",
+    "amended": "The Guns, Explosives and Weapons Control Act 2021 (Act 3 of 2021) would remove this: s 93(m) deletes s 6(2), s 93(c) limits trafficking to importing, supplying or transferring 2 or more guns with harmful intent, and s 3(2)(b) treats a collection of the major parts of a gun as a gun. It starts on a date set by Gazette notice that is not in the texts checked. Signs that the old law was still alive after 2021: Act 31 of 2022 s 4 lists Arms Offences Act 1973 s 3(1) unlawful possession of 'any arm', and Act 5 of 2025 s 4 amends the 1913 Act and s 10 of the 1973 Act. Signs that the new law may have started since: the Second Schedule of Act 16 of 2026 lists the 2021 Act among current border laws and does not list the 1913 Act.",
+    "wow": 3,
+    "confidence": 3,
+    "verdict": "holds with caveat",
+    "current": "changed: this is repealed law, told as history. The Guns, Explosives and Weapons Control Act 2021 (Act 3 of 2021), in force since 1 July 2025, deleted s 6(2) and the definition of 'arm' (s 93).",
+    "reason": "The definition of 'arm' in s 2 covered 'any component part', and s 6(2) counted arms, not guns, so the literal count is right for the law until 1 July 2025. Caveats: a court could have counted parts of one gun as one arm, and the presumption could be rebutted. It is told as history.",
+    "theorems": [
+      "one_gun_in_pieces: one gun taken apart into n loose parts triggers the trafficking presumption exactly when n is 3 or more",
+      "two_pistols_less_than_one_in_pieces: two whole pistols do not trigger it, one pistol in three pieces does"
+    ],
+    "lean": "B18_01",
+    "rechecked": "Read Act 3 of 2021 s 93 in full: it deletes the presumption, but no text gives its start date; title softened to 'could', caveats moved into the summary, wow lowered to 3. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-02",
+    "title": "Quitting because your boss testified in a labour case looks like a crime",
+    "kind": "oddity",
+    "summary": "On its words, an employee who stops working because the employer gave evidence in a labour case, is a member of a trade union, or is entitled to the benefit of a collective agreement commits an offence, with a penalty of up to $1,000. A 2024 Act copies the rule for platform workers such as delivery riders. Once the other facts are proved, the worker must prove that the reason was something else. A court might limit it to strikes, and the Public Prosecutor must consent to any charge.",
+    "provisions": [
+      {
+        "act": "industrial-relations-act",
+        "file": "section-083",
+        "label": "Industrial Relations Act 1960, s 83",
+        "quote": "An employee who ceases work in the service of his employer by reason of the circumstance that the employer"
+      },
+      {
+        "act": "industrial-relations-act",
+        "file": "section-083",
+        "label": "Industrial Relations Act 1960, s 83(c)",
+        "quote": "has appeared as a witness, or has given any evidence, in a proceeding under this Act, shall be guilty of an offence"
+      },
+      {
+        "act": "industrial-relations-act",
+        "file": "section-084",
+        "label": "Industrial Relations Act 1960, s 84(1)",
+        "quote": "the onus shall be on the defendant to prove that he was not actuated by the reason alleged in the charge"
+      },
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-06",
+        "label": "Platform Workers Act 2024, Sixth Schedule para 22, new IRA s 77J",
+        "quote": "A platform worker who ceases to provide a platform service for a platform operator by reason of the circumstance that the platform operator"
+      }
+    ],
+    "assumptions": [
+      "'Ceases work' includes leaving the job for good; the section does not limit it to strikes.",
+      "The listed circumstance is the reason for leaving."
+    ],
+    "example": "Ana's employer gives evidence in the Industrial Arbitration Court. Ana dislikes what was said and stops working there because of it: s 83(c), penalty up to $1,000. Ben leaves the same employer because the pay is low: no offence. In 2024 the rule was extended: a rider who logs off for good because the platform testified falls under s 77J, with the same $1,000 maximum.",
+    "innocent": "It mirrors s 82, which forbids employers to sack workers for the same reasons (up to $5,000 or 12 months). It may be aimed at strikes and boycotts rather than ordinary resignation, and s 84(2) requires the Public Prosecutor's written consent.",
+    "amended": "Searched 2022 to 2026 Acts for the Industrial Relations Act. Section 83 itself is unchanged. Act 30 of 2024 (Sixth Schedule) added s 77J in the same words for platform workers and extended the burden of proof and consent rules to it. Acts 5 of 2023, 25 of 2023, 5 of 2025 and 22 of 2025 amend other sections.",
+    "wow": 5,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "changed since 2021, but not on this point: Act 30 of 2024 copies s 83 for platform workers as s 77J and extends s 84 to it; s 83 is the same. Act 30 of 2024 has been in force since 1 January 2025.",
+    "reason": "Sections 82 to 84 were read in full. The words 'ceases work ... by reason of the circumstance that the employer ... has appeared as a witness' cover quitting, and s 84(1) puts the burden on the worker. The 2024 Act copied the rule for platform workers as s 77J and extended s 84 to it. Caveats: the heading speaks of 'industrial action', so a court may read it as aimed at strikes and boycotts, and the Public Prosecutor must consent in writing. The start date of s 77J is set by Gazette notice and was not checked.",
+    "theorems": [
+      "testimony_yes_low_pay_no: stopping work because the employer gave evidence is the offence, stopping over low pay is not",
+      "no_proof_means_conviction: once the other facts are proved, a worker who cannot prove another reason is convicted whatever the true reason was",
+      "innocent_but_convicted: so a worker who committed no offence can still be convicted for lack of proof"
+    ],
+    "lean": "B18_02",
+    "rechecked": "Confirmed ss 82 to 84 and new s 77J; corrected the union limb and softened the title, since a court could limit the section to industrial action. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-03",
+    "title": "A 2025 rule on silence after job interviews, not yet started, seems to cancel itself out",
+    "kind": "contradiction",
+    "summary": "The Workplace Fairness Act 2025, which has not started, says inviting someone to an interview counts as hiring them, even if no job follows. A later 2025 Act presumes rejection if, one month after an interview, the employer 'has not hired' the person in that same sense. Read literally, anyone invited to the interview was already 'hired', so the presumption never helps them. A court would very likely read it by its purpose instead. The government aims to start both Acts at the end of 2027.",
+    "provisions": [
+      {
+        "act": "2025/008-workplace-fairness-act",
+        "file": "section-005",
+        "label": "Workplace Fairness Act 2025, s 5(2)(b)",
+        "quote": "takes any step towards an offer of employment to the individual (whether or not the employer eventually offers to employ the individual)"
+      },
+      {
+        "act": "2025/008-workplace-fairness-act",
+        "file": "section-005",
+        "label": "Workplace Fairness Act 2025, s 5(2)(b)(i)",
+        "quote": "inviting the individual to an interview, test or examination for the purposes of possible employment"
+      },
+      {
+        "act": "2025/022-workplace-fairness-dispute-resolution-act",
+        "file": "section-003",
+        "label": "Workplace Fairness (Dispute Resolution) Act 2025, s 3, new s 5(3)(b)",
+        "quote": "the individual attended an interview, test or examination with the employer for the purpose of possible employment and, as of the date one month after the interview, test or examination, the employer has not"
+      },
+      {
+        "act": "2025/022-workplace-fairness-dispute-resolution-act",
+        "file": "section-003",
+        "label": "Workplace Fairness (Dispute Resolution) Act 2025, s 3, new s 5(3)(b)(i)",
+        "quote": "hired the individual within the meaning of subsection (2)"
+      }
+    ],
+    "assumptions": [
+      "The candidate attended the interview because the employer invited them.",
+      "'Has not hired or invited' means neither has happened.",
+      "'Hired within the meaning of subsection (2)' looks at everything the employer has done up to the one-month date."
+    ],
+    "example": "1 March: employer invites Mei to an interview. Under s 5(2)(b)(i) the employer 'hires' Mei on 1 March. 10 March: she attends. 10 April: still silence. To presume a rejection, s 5(3)(b) needs the employer not to have hired her within the meaning of s 5(2). It did, on 1 March. So the condition fails and no rejection is presumed. Only someone who was interviewed without any invitation or earlier step could meet it.",
+    "innocent": "A court would read the rule by its purpose: s 5(3)(b)(ii) speaks of a 'further interview', so the drafter plainly meant a new step after the interview. The broad meaning of 'hires' is meant to catch discrimination at every stage of recruitment.",
+    "amended": "Searched 2022 to 2026 Acts for 'Workplace Fairness'. The only amending Act is Act 22 of 2025, which created the clash by adding s 5(3) and (4) without changing s 5(2). Both Acts start on dates to be appointed.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "not started: Acts 8 and 22 of 2025 are not in force as of 22 December 2026, and the Ministry of Manpower aims for the end of 2027.",
+    "reason": "Sections 5(1) to (4) were read together. Inviting someone to an interview is 'hiring' under s 5(2)(b)(i), and s 5(3)(b) works only if the employer has not 'hired' in that same sense, so an invited candidate is never covered on the literal words. Limb (ii) about a further interview is also left with nothing to do, which shows the drafter meant something narrower, and a court would very likely read it that way. The rule comes from Act 22 of 2025 and no later Act changes it; its start date was not checked.",
+    "theorems": [
+      "invited_candidates_never_covered: whatever else the employer did, a candidate who was invited to the interview is never presumed rejected",
+      "second_limb_is_redundant: the 'further interview' limb never changes the result",
+      "mei_is_not_presumed_rejected: invited on day 1, interviewed on day 10, silence to day 41, and no presumption"
+    ],
+    "lean": "B18_03",
+    "rechecked": "Confirmed s 5 as amended by Act 22 of 2025; retitled in plain words and put the likely court reading and unknown start dates in the summary. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-04",
+    "title": "A 2026 Act, not yet started, seems to bar showing others your own national health record",
+    "kind": "oddity",
+    "summary": "The Health Information Act 2026, which has not started, will let you open your own record in the national system, or authorise another person to open it for you. But on its words, nobody outside the authorised users may disclose national-system information 'about any individual', and consent is no defence. We found no clear exception for your own record. The maximum is $100,000, 4 years' jail, or both. A court or regulations may well say otherwise, and a copy you keep may fall outside the rule. The Ministry of Health expects the Act to start in early 2027.",
+    "provisions": [
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-017",
+        "label": "Health Information Act 2026, s 17(1)",
+        "quote": "may access and collect accessible health information about P in any manner prescribed"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-040",
+        "label": "Health Information Act 2026, s 40(2)",
+        "quote": "A person who is not a user or an authorised individual of a user must not disclose accessible health information about any individual"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-040",
+        "label": "Health Information Act 2026, s 40(4)",
+        "quote": "a fine not exceeding $100,000 or to imprisonment for a term not exceeding 4 years or to both"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-040",
+        "label": "Health Information Act 2026, s 40(7)",
+        "quote": "It is not a defence in any proceedings for an offence under subsection (3) or (4) that the accused disclosed accessible health information about an individual on the basis that the individual has consented"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-003",
+        "label": "Health Information Act 2026, s 3(4)",
+        "quote": "health information about the individual that is made available on the national electronic records system"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-017",
+        "label": "Health Information Act 2026, s 17(2)(c)",
+        "quote": "an individual whom P has authorised to act on P’s behalf to access and collect accessible health information about P"
+      }
+    ],
+    "assumptions": [
+      "The patient is not a user or an authorised individual of a user.",
+      "'Any individual' includes the person who is disclosing.",
+      "No regulation or other written law permits the disclosure.",
+      "What is shown is the extract taken from the national system, not a separate clinic record."
+    ],
+    "example": "Li opens her own record under s 17(1): allowed. She could authorise her sister to open it on her behalf under s 17(2)(c): also allowed. Instead she sends the page to her sister. She is not a user, the page reproduces accessible health information about an individual (herself), and s 17 permits only access and collection. Section 40(2) is met, and her own consent does not help under s 40(7). If Li writes down what her doctor told her, s 40(5) protects her, even if the words are identical.",
+    "innocent": "Nobody is likely to prosecute a patient for this. A court may say the section protects patients from others, regulations may permit it, and s 3(5) and s 40(5) take out records held separately and information that merely matches the national record.",
+    "amended": "Searched 2022 to 2026 Acts for 'Health Information Act'. Only Act 22 of 2026 s 47 amends it, changing officer titles in ss 91 and 92. Section 40 is unchanged. The Act starts on a date to be appointed.",
+    "wow": 3,
+    "confidence": 3,
+    "verdict": "holds with caveat",
+    "current": "not started: Act 1 of 2026 is not in force as of 22 December 2026, and the Ministry of Health expects early 2027.",
+    "reason": "Sections 2, 3, 11, 16 to 23, 29, 30 and 38 to 43 were checked for an exception, and none covers a patient showing her own record. Caveats: s 3(5) takes out information that is part of a record someone keeps about the patient, and it could be argued that her saved copy is one. Regulations under s 17(1) could allow sharing, and a prosecution is very unlikely. The Act is from 2026, s 40 has not been amended, and its start date was not checked.",
+    "theorems": [
+      "whose_record_and_consent_are_irrelevant: the offence does not depend on whose record it is or on whether that person agrees",
+      "sister_may_open_it_but_li_may_not_show_it: Li's sister may open the record with Li's authority, but Li commits an offence by showing her the same page",
+      "same_words_from_memory_are_fine: the same words from another source are no offence"
+    ],
+    "lean": "B18_04",
+    "rechecked": "Confirmed ss 3, 11, 16, 17 and 38 to 43 contain no clear exception; softened the title and summary because s 3(5), s 40(5) or regulations could be read to protect a patient. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-05",
+    "title": "Luring an adult unmarried Muslim woman from her guardian: up to 3 years' jail",
+    "kind": "penalty",
+    "summary": "Among Muslims, taking or enticing any unmarried woman out of the keeping of her wali (marriage guardian) without his consent carries up to 3 years' jail plus a fine. The section has no age limit, so on its words a 30-year-old counts, even if she agrees. A court may find that an independent adult is not in anyone's keeping. Illegally conducting a Muslim marriage carries at most 6 months.",
+    "provisions": [
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-135",
+        "label": "Administration of Muslim Law Act 1966, s 135",
+        "quote": "Any person who takes or entices any unmarried woman out of the keeping of the wali of the unmarried woman without the consent of the wali"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-135",
+        "label": "Administration of Muslim Law Act 1966, s 135",
+        "quote": "imprisonment for a term not exceeding 3 years and shall also be liable to a fine"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-002",
+        "label": "Administration of Muslim Law Act 1966, s 2, 'wali'",
+        "quote": "the lawful guardian according to the Muslim law for purposes of marriage of a woman who is to be married"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-129",
+        "label": "Administration of Muslim Law Act 1966, s 129",
+        "quote": "this Part only applies to Muslims"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-133",
+        "label": "Administration of Muslim Law Act 1966, s 133",
+        "quote": "a fine not exceeding $500 or to imprisonment for a term not exceeding 6 months or to both"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-095",
+        "label": "Administration of Muslim Law Act 1966, s 95(1)(c)(ii)",
+        "quote": "refuses his consent to the marriage, on grounds that the Kadi does not consider satisfactory"
+      }
+    ],
+    "assumptions": [
+      "The person charged is a Muslim (s 129).",
+      "The woman is unmarried, about to marry, and in the keeping of her wali.",
+      "'Woman' includes an adult; the section sets no upper age."
+    ],
+    "example": "Aisha is 30, unmarried and lives with her father, who is her wali. Her fiance persuades her to move out against her father's wishes. The words of s 135 are met whether or not she agrees: up to 3 years and a fine. If someone then conducts their marriage in breach of the Act, s 133 allows at most 6 months and $500, one sixth of the jail term.",
+    "innocent": "'Keeping' and 'entices' may need real custody, as in old laws on abducting girls, which an independent adult is not in. The Act elsewhere lets a Kadi marry a woman whose wali unreasonably refuses (s 95(1)(c)), so the marriage itself is not blocked.",
+    "amended": "Searched 2022 to 2026 Acts for 'Administration of Muslim Law Act'. Acts 11 of 2022 and 4 of 2024 amend many sections but not s 129, 133 or 135. Other Acts that mention it do not touch Part 9. Unchanged.",
+    "wow": 4,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "changed since 2021, but not on this point: Act 11 of 2022 changes other definitions in s 2; the meaning of wali and ss 95, 129, 133 and 135 are the same. The changes to s 2 have been in force since 17 August and 30 November 2022.",
+    "reason": "Section 135 has no age limit and says nothing about the woman's own wish. A Kadi may even marry her over the wali's refusal (s 95(1)(c)), while persuading her to leave him stays an offence. Caveats: it applies only to Muslims (s 129), the definition of wali speaks of a woman 'who is to be married', and a court may find that an independent adult is not in anyone's 'keeping'. The 2022 and 2024 amending Acts leave ss 95(1), 129, 133 and 135 alone.",
+    "theorems": [
+      "age_and_her_wish_do_not_matter: changing the woman's age or whether she agrees never changes the result",
+      "lawful_to_marry_criminal_to_leave: at every age from 18 there is a case where a Kadi may marry her without the wali's consent, yet persuading her to leave his keeping is an offence",
+      "aisha: a willing 30-year-old is covered"
+    ],
+    "lean": "B18_05",
+    "rechecked": "Confirmed ss 2, 95, 129, 133 and 135; retitled to say 'up to' and that it is a Muslim law rule, and put the 'keeping' caveat in the summary. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-06",
+    "title": "Muslim couples living together unmarried: the woman can be held twice as long",
+    "kind": "penalty",
+    "summary": "Under the Administration of Muslim Law Act, a Muslim man or woman who lives with someone they are not lawfully married to faces a fine of up to $500, up to 6 months' jail, or both. For a woman only, the court may instead order detention in a 'place of safety' for up to 12 months. That is meant as protection and replaces the sentence. If one partner is not Muslim, only the Muslim partner commits this offence.",
+    "provisions": [
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-134",
+        "label": "Administration of Muslim Law Act 1966, s 134(1)",
+        "quote": "Any man who cohabits and lives with a woman, whether a Muslim or not, to whom he is not lawfully married"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-134",
+        "label": "Administration of Muslim Law Act 1966, s 134(2)",
+        "quote": "a fine not exceeding $500 or to imprisonment for a term not exceeding 6 months or to both"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-134",
+        "label": "Administration of Muslim Law Act 1966, s 134(3)",
+        "quote": "order that she be detained in a place of safety established under any written law for such period not exceeding 12 months as it may determine"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-129",
+        "label": "Administration of Muslim Law Act 1966, s 129",
+        "quote": "this Part only applies to Muslims"
+      }
+    ],
+    "assumptions": [
+      "Both people cohabit and are not lawfully married to each other.",
+      "A place of safety established under a written law exists."
+    ],
+    "example": "Two unmarried Muslims live together and both are convicted. He: at most 6 months. She: at most 6 months in jail, or instead up to 12 months in a place of safety. 12 / 6 = 2 times as long. If he is not a Muslim, s 129 takes him out: only she can be charged.",
+    "innocent": "A place of safety is meant as protection rather than punishment and replaces the sentence instead of adding to it. The Act applies personal religious law to Muslims on purpose.",
+    "amended": "No 2022 to 2026 Act amends s 129 or 134. Acts 11 of 2022 and 4 of 2024 amend other sections of the Act.",
+    "wow": 4,
+    "confidence": 5,
+    "verdict": "holds with caveat",
+    "current": "unchanged since 2021",
+    "reason": "Section 134 is quoted exactly: 6 months at most for either partner, but for a woman the court may instead order up to 12 months in a place of safety. No other section offers this for a man. Caveat: the place of safety is meant as protection, not as a jail term, and it replaces the sentence instead of adding to it. Not amended by the 2022 or 2024 Acts.",
+    "theorems": [
+      "man_at_most_six: no order under s 134 can hold a man for more than 6 months",
+      "woman_up_to_twelve: a woman can be held for 12 months, and never longer",
+      "mixed_couple_one_offender: exactly one partner is liable if and only if exactly one is a Muslim"
+    ],
+    "lean": "B18_06",
+    "rechecked": "Confirmed ss 129 and 134 are unchanged and the 6 and 12 month maximums; the summary now names the Act and says the detention replaces the sentence."
+  },
+  {
+    "id": "B18-07",
+    "title": "Until July 2025, one illegal gun could bring two very different sentences",
+    "kind": "contradiction",
+    "summary": "Until 1 July 2025, two Acts punished unlawful possession of a gun. The Arms and Explosives Act 1913 allowed up to 3 years and a fine of up to $5,000. The Arms Offences Act 1973 defined unlawful possession by pointing to that first Act, then required 5 to 10 years and at least 6 strokes of the cane. The ranges never overlapped, so the prosecutor's choice of charge decided. The Guns, Explosives and Weapons Control Act 2021 replaced both rules when it started.",
+    "provisions": [
+      {
+        "act": "arms-and-explosives-act",
+        "file": "section-013",
+        "label": "Arms and Explosives Act 1913, s 13(3)",
+        "quote": "a fine not exceeding $5,000 for every such gun and to imprisonment for a term which may extend to 3 years"
+      },
+      {
+        "act": "arms-offences-act",
+        "file": "section-002",
+        "label": "Arms Offences Act 1973, s 2, 'unlawful possession'",
+        "quote": "possession or control contrary to the provisions of the Arms and Explosives Act 1913"
+      },
+      {
+        "act": "arms-offences-act",
+        "file": "section-003",
+        "label": "Arms Offences Act 1973, s 3(1)",
+        "quote": "imprisonment for a term of not less than 5 years and not more than 10 years and shall also be punished with caning with not less than 6 strokes"
+      },
+      {
+        "act": "arms-offences-act",
+        "file": "section-011",
+        "label": "Arms Offences Act 1973, s 11",
+        "quote": "The provisions of this Act have effect without affecting the provisions of the Arms and Explosives Act"
+      }
+    ],
+    "assumptions": [
+      "One unlicensed firearm that is a 'gun' or 'arm' under both Acts.",
+      "No exemption and no previous scheduled offence.",
+      "The accused can lawfully be caned (Criminal Procedure Code s 325 excludes women and men over 50)."
+    ],
+    "example": "One unlicensed pistol. Charged under the 1913 Act: 0 to 3 years, up to $5,000, no caning. Charged under the 1973 Act: 5 to 10 years and at least 6 strokes. The longest term under the first is 2 years shorter than the shortest term under the second, so the ranges never meet. The facts to prove are the same; the choice of charge decides.",
+    "innocent": "Overlapping offences are common, the prosecutor chooses the charge, and s 11 shows Parliament knew both would stand. The 1973 Act was a deliberate toughening.",
+    "amended": "The Guns, Explosives and Weapons Control Act 2021 (Act 3 of 2021) would change this: s 98(a) repeals the 1913 Act, and s 93(e) limits the 5-year minimum to carrying a gun with criminal intent. It starts on a date set by Gazette notice that is not in the texts checked. Signs that the old law was still alive after 2021: Act 31 of 2022 s 4 lists Arms Offences Act 1973 s 3(1) unlawful possession of 'any arm', and Act 5 of 2025 s 4 amends the 1913 Act and s 10 of the 1973 Act. Signs that the new law may have started since: the Second Schedule of Act 16 of 2026 lists the 2021 Act among current border laws and does not list the 1913 Act.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "changed: this is repealed law, told as history. The Guns, Explosives and Weapons Control Act 2021 (Act 3 of 2021), in force since 1 July 2025, repealed the 1913 Act (s 98(a)) and replaced s 3 of the 1973 Act (s 93(e)).",
+    "reason": "Section 2 of the 1973 Act defines unlawful possession by the 1913 Act, so for a gun the facts are the same and the sentence ranges (0 to 3 years, 5 to 10 years) never meet. Caveats: s 11 shows Parliament knew both would stand, prosecutors often choose between overlapping offences, and the 1973 Act was a deliberate toughening. The 2021 Act ended the overlap on 1 July 2025, so this is told as history.",
+    "theorems": [
+      "same_facts: unlicensed possession of a gun breaks both Acts on exactly the same facts",
+      "no_common_sentence: no sentence is lawful under both Acts",
+      "at_least_two_years_apart: any prison term under the 1973 Act is at least 2 years longer than any under the 1913 Act"
+    ],
+    "lean": "B18_07",
+    "rechecked": "Confirmed both ranges and the 2021 Act's replacement of them; no text gives its start date, so it is told as history and the title no longer calls it 'one crime'. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-08",
+    "title": "An injured new driver can get more daily injury pay than an experienced one",
+    "kind": "cliff",
+    "summary": "Under rules added by the Platform Workers Act 2024, an injured platform worker is paid from average daily earnings over the past 90 days, after 60% is taken off for car expenses. A worker with no earnings record gets a flat $27 a day. So a driver who worked 90 days and grossed less than $6,075, about $67 a day, gets less than a first-day driver on ordinary medical leave. For 30 days of leave the line rises to about $7,389. The Commissioner may adjust earnings that are unrepresentative.",
+    "provisions": [
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-09",
+        "label": "WICA new Fifth Schedule Part 3 para 4(2) (Platform Workers Act 2024, Ninth Schedule)",
+        "quote": "Where the platform worker’s ADE is unavailable for the relevant platform service during the lookback period"
+      },
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-09",
+        "label": "WICA new Fifth Schedule Part 3 para 4(2)",
+        "quote": "periodical payments computed in accordance with the formula $27 × D"
+      },
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-09",
+        "label": "WICA new Fifth Schedule Part 3 para 4(1)(d)",
+        "quote": "for any subsequent days of medical leave — two‑thirds of the platform worker’s ADE"
+      },
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-09",
+        "label": "WICA new Fifth Schedule Part 3 para 6(1)(b)(ii)(C)",
+        "quote": "exclusively or primarily by using a motor vehicle other than a motorcycle — 60%"
+      }
+    ],
+    "assumptions": [
+      "Both drive a car and are on ordinary medical leave, not hospitalisation leave, within one year of the accident.",
+      "The experienced driver worked on at least 90 days, so earnings are divided by 90. A driver with fewer working days is divided by that smaller number.",
+      "The first-day driver has no earlier earnings, so average daily earnings are 'unavailable'.",
+      "$27 x D is the total for D days, so $27 for each day.",
+      "The Commissioner does not adjust the earnings under para 6(5).",
+      "If $27 x D were instead paid for each day of leave, as another finding (B17-11) reads the words, the new driver would get even more."
+    ],
+    "example": "Experienced driver: $4,500 gross over 90 days. ADE = 4,500 / 90 x (100% - 60%) = 50 x 40% = $20. For 30 days of medical leave: 14 x $20 + 16 x $13.33 = $493.33. First-day driver: 30 x $27 = $810. Up to 14 days the line is E / 90 x 40% = 27, so E = $6,075. For 30 days it is E = $7,388.52.",
+    "innocent": "The flat rate is a safety net for people with no record. The Commissioner may adjust earnings that do not fairly reflect the worker's income, and low earners are often part-timers whose real loss is small.",
+    "amended": "Searched 2024 to 2026 Acts for the Work Injury Compensation Act 2019. Only Act 30 of 2024 creates this schedule. Act 32 of 2024 mentions the 2019 Act but does not change these paragraphs. Unchanged.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "new since 2021: made by Act 30 of 2024, Ninth Schedule, in force since 1 January 2025, and not amended since.",
+    "reason": "Paragraphs 4 and 6 were read in full and the arithmetic redone: the lines at $6,075 and $7,388.52 are right. Caveats: the line is only $67.50 gross a day, so it catches low earners and not typical full-time drivers. The flat rate is a safety net, and the Commissioner may adjust earnings that do not reflect the worker's income. The rule comes from Act 30 of 2024 and no later Act changes it; its start date was not checked.",
+    "theorems": [
+      "below_6075_always_less: with under $6,075 gross in 90 days, the experienced driver gets less for every length of leave",
+      "exact_line_up_to_14_days: for 14 days or less, $6,075 is the exact line",
+      "line_for_30_days: for 30 days, $7,388.51 still gets less and $7,388.52 does not",
+      "worked_example: $4,500 gross gives $493.33 for 30 days, against $810.00"
+    ],
+    "lean": "B18_08",
+    "rechecked": "Redid the arithmetic: $6,075 is right and $7,388.52 rounds to $7,389, not $7,388; the summary now names the Act and the Commissioner's power, and current now says the rule is new. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-09",
+    "title": "In an Act not yet started, insiders who leak health records face half an outsider's first-offence maximum",
+    "kind": "penalty",
+    "summary": "Under the Health Information Act 2026, which has not started, a clinic or staff member trusted with access who unlawfully discloses a national health record faces up to $50,000 or 2 years, or both, on a first conviction. An outsider who does the same faces up to $100,000 or 4 years, or both, at once. The insider reaches that level only on a second conviction. An insider who snoops for a banned purpose already faces the higher level. The Ministry of Health expects the Act to start in early 2027.",
+    "provisions": [
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-040",
+        "label": "Health Information Act 2026, s 40(1)",
+        "quote": "A user or an authorised individual of a user must not disclose accessible health information about any individual"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-040",
+        "label": "Health Information Act 2026, s 40(3)(a)",
+        "quote": "on the first conviction — to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-040",
+        "label": "Health Information Act 2026, s 40(4)",
+        "quote": "shall be liable on conviction to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 4 years or to both"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-038",
+        "label": "Health Information Act 2026, s 38(4)(a)",
+        "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both, unless paragraph (b) applies"
+      },
+      {
+        "act": "2026/001-health-information-act",
+        "file": "section-039",
+        "label": "Health Information Act 2026, s 39(2)",
+        "quote": "a fine not exceeding $100,000 or to imprisonment for a term not exceeding 4 years or to both"
+      }
+    ],
+    "assumptions": [
+      "First conviction for both people.",
+      "No exception permits the disclosure.",
+      "For access offences, the insider's purpose is not an 'excluded purpose' such as hiring or insurance; there s 38(5) already gives $100,000 or 4 years."
+    ],
+    "example": "A nurse authorised to use the system sends a celebrity's record to a friend: maximum $50,000 and 2 years. The friend, an outsider, forwards the same record: maximum $100,000 and 4 years. Snooping works the same way: s 38(4)(a) gives the nurse 2 years, s 39(2) gives an outsider 4 years.",
+    "innocent": "Insiders also risk losing access, their licence and their job. An outsider usually has to break in, and a lower first tier may be meant for lapses by busy staff. These are maximums, not fixed sentences.",
+    "amended": "Searched 2022 to 2026 Acts for 'Health Information Act'. Act 22 of 2026 s 47 changes only ss 91 and 92. The penalties are unchanged. The Act starts on a date to be appointed.",
+    "wow": 4,
+    "confidence": 5,
+    "verdict": "holds",
+    "current": "not started: Act 1 of 2026 is not in force as of 22 December 2026, and the Ministry of Health expects early 2027. Act 22 of 2026 changes only ss 91 and 92.",
+    "reason": "Sections 38 to 40 were read in full. For a first conviction the insider's maximum is $50,000 or 2 years and the outsider's is $100,000 or 4 years, both for leaking and for ordinary snooping. The one exception is snooping for an excluded purpose (s 38(5)), where a first-time insider faces the same maximum as an outsider. These are maximums, and insiders may also face professional consequences. The Act is from 2026, the penalties have not been amended, and its start date was not checked.",
+    "theorems": [
+      "first_time_outsider_double: on a first conviction the outsider's maximum fine and jail term are exactly double, except where the insider snooped for an excluded purpose",
+      "leaking_insider_never_above_outsider: for leaking, no number of earlier convictions puts the insider above a first-time outsider",
+      "second_leak_equals_outsiders_first: an insider's second leak has the same maximum as an outsider's first"
+    ],
+    "lean": "B18_09",
+    "rechecked": "Read ss 38 to 40 in full and confirmed every maximum; title now limited to a first conviction, and the summary gives the exception and the unknown start date. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-10",
+    "title": "As written, an arbitration appeal deadline can pass before you may appeal",
+    "kind": "order",
+    "summary": "Under the Arbitration Act 2001, an appeal must be brought within 28 days of the date of the award. But it may not be brought until the party has used any available right to ask the arbitrator for a correction or an additional award. That request can be made up to 30 days after receiving the award, and an additional award can take another 60 days. The words restarting the 28 days mention only an 'arbitral process of appeal or review', listed separately from that step. A court can extend time.",
+    "provisions": [
+      {
+        "act": "arbitration-act",
+        "file": "section-050",
+        "label": "Arbitration Act 2001, s 50(2)(b)",
+        "quote": "any available recourse under section 43 (correction or interpretation of award and additional award)"
+      },
+      {
+        "act": "arbitration-act",
+        "file": "section-050",
+        "label": "Arbitration Act 2001, s 50(3)",
+        "quote": "Any application or appeal must be brought within 28 days of the date of the award or, if there has been any arbitral process of appeal or review"
+      },
+      {
+        "act": "arbitration-act",
+        "file": "section-043",
+        "label": "Arbitration Act 2001, s 43(5)",
+        "quote": "the tribunal must make the additional award within 60 days of the receipt of the request"
+      },
+      {
+        "act": "arbitration-act",
+        "file": "section-048",
+        "label": "Arbitration Act 2001, s 48(2)",
+        "quote": "if a request has been made under section 43, from the date on which that request had been disposed of by the arbitral tribunal"
+      },
+      {
+        "act": "arbitration-act",
+        "file": "section-043",
+        "label": "Arbitration Act 2001, s 43(4)",
+        "quote": "within 30 days of receipt of the award and upon notice to the other party, request the arbitral tribunal to make an additional award"
+      }
+    ],
+    "assumptions": [
+      "The award left out a claim, so s 43 recourse is 'available'.",
+      "A s 43 request is not an 'arbitral process of appeal or review', because s 50(2) lists the two separately.",
+      "The court gives no extension of time."
+    ],
+    "example": "Award dated 1 June. Last day to appeal: 29 June (28 days). The party asks for an additional award on 5 June. The tribunal has 60 days, to 4 August. Appeal on 29 June: barred, recourse not exhausted. Appeal on 5 August: 65 days after the award, 37 days late. For setting aside an award, s 48(2) expressly restarts the clock after a s 43 request; s 50(3) does not.",
+    "innocent": "Section 53(4) applies the Rules of Court on extending time, so a court can rescue the party. A court may also treat s 43 as a 'process of review', or count time from the additional award.",
+    "amended": "Searched 2022 to 2026 Acts for 'Arbitration Act 2001'. Act 31 of 2022 s 22 amends ss 28 and 30, and Act 5 of 2025 s 4 amends ss 13 and 62. Sections 43, 48 and 50 are unchanged.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "changed since 2021, but not on this point: Act 25 of 2021, in force since 1 April 2022, changed only procedural wording in one quoted section.",
+    "reason": "Sections 43, 48 to 50 and 53 were read. Section 50(3) restarts the clock only for the process named in s 50(2)(a), not for s 43 requests in s 50(2)(b), while s 48(2) does restart it for them. The dates in the example are right. Caveats: s 53(4) lets the court extend time, and a court may count from the corrected or additional award. It bites only when the award has an error or omission that s 43 covers.",
+    "theorems": [
+      "appeal_possible_iff: there is a day on which an appeal is allowed exactly when the arbitrator answers by day 28",
+      "everyone_in_time_but_no_appeal: however early the party asks, an arbitrator who takes the full 60 days closes the appeal, with nobody late",
+      "request_window_outlasts_appeal: a request on day 29 or 30 is in time, but the appeal is already lost",
+      "worked_example: asked on day 4 and answered on day 64, which is 36 days past the deadline"
+    ],
+    "lean": "B18_10",
+    "rechecked": "Confirmed ss 43, 48, 50 and 53 are unchanged; title now says 'as written' and names arbitration, and the court's power to extend time is in the summary. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-11",
+    "title": "In a Muslim marriage, a girl under 18 may get an exception; a boy cannot",
+    "kind": "gap",
+    "summary": "The minimum age for a marriage under Singapore's Muslim law Act is 18 for both parties. A Kadi may 'in special circumstances' still marry a girl under 18 who has reached puberty. The section gives no minimum age in years for her and no matching exception for a boy. The Kadi's discretion and other laws, including those on sex with minors, still limit it.",
+    "provisions": [
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-096",
+        "label": "Administration of Muslim Law Act 1966, s 96(4)",
+        "quote": "No marriage may be solemnised under this Act if at the date of the marriage either party is below 18 years of age"
+      },
+      {
+        "act": "administration-of-muslim-law-act",
+        "file": "section-096",
+        "label": "Administration of Muslim Law Act 1966, s 96(5)",
+        "quote": "a Kadi may in special circumstances solemnise the marriage of a girl who is below 18 years of age but has attained the age of puberty"
+      }
+    ],
+    "assumptions": [
+      "All other conditions of Muslim law and the Act are met.",
+      "The Kadi finds 'special circumstances'.",
+      "Only the words of this Act are considered; other laws on sex with minors still apply."
+    ],
+    "example": "A girl of 17 who has reached puberty: a Kadi may marry her in special circumstances. A boy aged 17 years and 364 days: no exception, in any circumstances. The Act's text would give the same answer for a girl of 13 as for a girl of 17, because the only lower limit is puberty.",
+    "innocent": "The Kadi's discretion is the safeguard, and rules, guidelines and criminal law on sex with minors set practical limits outside this section.",
+    "amended": "Searched 2022 to 2026 Acts for 'Administration of Muslim Law Act'. Act 11 of 2022 s 20 added s 96(6) and (7) on presence in Singapore and left s 96(4) and (5) alone. Act 4 of 2024 does not amend s 96. Unchanged.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "changed since 2021, but not on this point: Act 11 of 2022 s 20 adds s 96(6) and (7) on physical presence in Singapore; s 96(4) and (5) are the same. No start notice was found for s 20; most other sections of the Act started in 2022.",
+    "reason": "Section 96(4) bars marriage under 18 for both parties, and s 96(5) opens an exception only for 'a girl' who has reached puberty. The Act sets no lower age in years for her. The Kadi's discretion, rules outside the Act and the criminal law still limit it. Act 11 of 2022 added s 96(6) and (7) and left these two subsections alone; Act 4 of 2024 does not touch s 96. Limited to marriages under this Act: the Women's Charter lets the Minister license a marriage under 18 (s 21(2)) where the parties are not both Muslims (s 3(4)).",
+    "theorems": [
+      "no_exception_for_boys: for a boy under 18 no circumstances are special enough",
+      "for_girls_only_puberty_counts: for a girl under 18 in special circumstances, the only test on her side is puberty, not her age in years",
+      "seventeen: at 17, in the same circumstances, she may marry and he may not"
+    ],
+    "lean": "B18_11",
+    "rechecked": "Confirmed s 96(4) and (5); the old title said Muslim boys 'never may' marry, but civil marriage to a non-Muslim by special licence is a separate route, so the title is now limited to Muslim marriages. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-12",
+    "title": "Under a 2025 Act not yet started, employer silence can halve your time to complain of hiring bias",
+    "kind": "order",
+    "summary": "Under a 2025 Act that has not started, if an employer decides not to hire you and gives no notice, you have 2 months from the decision to ask for mediation. But one month of silence after you apply is presumed to be a rejection and is deemed to be notice of it, and then you have only 1 month. A late request can be accepted with a reasonable excuse. The government aims to start the Act at the end of 2027.",
+    "provisions": [
+      {
+        "act": "2025/022-workplace-fairness-dispute-resolution-act",
+        "file": "section-003",
+        "label": "Workplace Fairness (Dispute Resolution) Act 2025, s 3, new s 5(4)",
+        "quote": "the employer is deemed to have given notice of the decision to the individual on that date"
+      },
+      {
+        "act": "2025/022-workplace-fairness-dispute-resolution-act",
+        "file": "section-004",
+        "label": "Workplace Fairness (Dispute Resolution) Act 2025, s 4, new s 36E(2)(a)",
+        "quote": "within one month after the date of the notice (or deemed notice)"
+      },
+      {
+        "act": "2025/022-workplace-fairness-dispute-resolution-act",
+        "file": "section-004",
+        "label": "Workplace Fairness (Dispute Resolution) Act 2025, s 4, new s 36E(2)(b)",
+        "quote": "if the employer did not give notice of the decision to the claimant — within 2 months after the date of the decision"
+      }
+    ],
+    "assumptions": [
+      "The employer never replies and takes no step such as asking for documents.",
+      "The presumed decision date is one month after the application.",
+      "No longer period is set by order under s 36E(7)."
+    ],
+    "example": "Apply on 1 March and hear nothing. On 1 April the employer is presumed to have rejected you and is deemed to have told you so. The mediation request is due by 1 May. If no notice were deemed, a decision on 1 April would give until 1 June. The applicant has received nothing in either case.",
+    "innocent": "The presumption helps applicants, who could otherwise never prove a decision was made. The Commissioner may accept a late request with a reasonable excuse (s 36F(1)(a)), and not knowing about the deemed notice could be one.",
+    "amended": "Searched 2022 to 2026 Acts for 'Workplace Fairness'. Act 22 of 2025 is the source of these rules and no later Act amends them. It starts on a date to be appointed.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "not started: Act 22 of 2025 is not in force as of 22 December 2026, and the Ministry of Manpower aims for the end of 2027.",
+    "reason": "Sections 5(3), 5(4), 36E and 36F were read. A real decision without notice gives 2 months, while silence is turned into a deemed notice and gives 1 month. Caveats: the same presumption helps applicants, because without it they would have to prove that a decision was made at all, and the Commissioner may accept a late request with a reasonable excuse. The rule comes from Act 22 of 2025 and no later Act changes it; its start date was not checked.",
+    "theorems": [
+      "silence_costs_a_month: for every application date, the deemed notice makes the deadline one month earlier than for a decision of the same date without notice",
+      "half_the_time: measured from the decision, the time is exactly half",
+      "march_application: apply in March and the request is due by May, not June"
+    ],
+    "lean": "B18_12",
+    "rechecked": "Confirmed new ss 5(3), 5(4), 36E and 36F; title and summary now limited to hiring decisions, and the late-request rule and unknown start date are stated. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-13",
+    "title": "One delivery on foot can double a car courier's assessed CPF earnings",
+    "kind": "cliff",
+    "summary": "Under CPF rules added by the Platform Workers Act 2024, contributions are worked out on earnings after a fixed deduction: 60% for car jobs, 20% for jobs on foot. When several jobs are paid together and the pay for each cannot be worked out, the lowest percentage applies to all of them. So one job on foot among 99 car jobs can double the assessed earnings for the same pay. Platforms that record pay job by job avoid this.",
+    "provisions": [
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-04",
+        "label": "CPF Act new Fourth Schedule para 3(b) (Platform Workers Act 2024, Fourth Schedule)",
+        "quote": "the lowest of the percentages corresponding to the exclusive or primary mode of transport used to perform each of the tasks"
+      },
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-04",
+        "label": "CPF Act new Fourth Schedule para 2",
+        "quote": "computed as the applicable percentage of those platform earnings"
+      },
+      {
+        "act": "2024/030-platform-workers-act",
+        "file": "schedule-04",
+        "label": "CPF Act new Fourth Schedule para 3, table",
+        "quote": "By using a motor vehicle other than a 60% motorcycle"
+      }
+    ],
+    "assumptions": [
+      "All jobs are for the same platform service and operator.",
+      "The earnings for each job cannot be determined singly, for example one payment covers them all."
+    ],
+    "example": "A courier is paid $2,000 for 100 car deliveries: deduction 60% = $1,200, assessed earnings $800. The same $2,000 for 99 car deliveries and 1 on foot: deduction 20% = $400, assessed earnings $1,600. The assessed amount doubles, although the courier's real costs barely change.",
+    "innocent": "Platforms normally record pay for each job, so this rule is a fallback that encourages good records. Higher assessed earnings also mean more savings in the worker's own CPF account.",
+    "amended": "Act 30 of 2024 created this schedule. Later CPF amending Acts, including 33 of 2024 and 14 of 2026, do not touch it.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "new since 2021: made by Act 30 of 2024, Fourth Schedule, in force since 1 January 2025, and not amended since.",
+    "reason": "Paragraphs 1 to 3 and the table were read in full: where pay for several tasks cannot be split, the lowest percentage applies to all of it. Caveats: this is a fallback, since platforms normally know the pay for each task, and the higher assessed earnings also mean more savings in the worker's own account. The rule comes from Act 30 of 2024 and no later Act changes it; its start date was not checked.",
+    "theorems": [
+      "foot_sets_the_rate: any mix that includes a task on foot gets the 20% deduction",
+      "one_walk_doubles: for any earnings and any number of car jobs, adding one job on foot for the same total pay exactly doubles the assessed earnings",
+      "worked_example: $2,000 is assessed at $800 for 100 car jobs and at $1,600 if one of them is on foot"
+    ],
+    "lean": "B18_13",
+    "rechecked": "Read paras 1 to 3 and the table and checked later CPF Acts; the summary now names the Act, says 'can', and states that job-by-job records avoid the result. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-14",
+    "title": "Until July 2025, a 1913 explosives Act let the Minister ban food exports",
+    "kind": "oddity",
+    "summary": "Until 1 July 2025, the Arms and Explosives Act 1913 let the Minister prohibit the export of guns, tanks, poison gas and 'any sort of victuals which may be used as food for man'. Breaking a ban carried a fine of up to $5,000 under that section, whether the cargo was rice or a tank, though another section punished unlicensed arms exports more heavily. The Guns, Explosives and Weapons Control Act 2021 repealed it when it started.",
+    "provisions": [
+      {
+        "act": "arms-and-explosives-act",
+        "file": "section-009",
+        "label": "Arms and Explosives Act 1913, s 9(1)(a)",
+        "quote": "guns, arms, explosives or any specified class of explosives, aircraft, armoured cars, tanks, naval, military or air force stores"
+      },
+      {
+        "act": "arms-and-explosives-act",
+        "file": "section-009",
+        "label": "Arms and Explosives Act 1913, s 9(1)(c)",
+        "quote": "provisions or any sort of victuals which may be used as food for man"
+      },
+      {
+        "act": "arms-and-explosives-act",
+        "file": "section-009",
+        "label": "Arms and Explosives Act 1913, s 9(2)",
+        "quote": "a fine not exceeding $5,000"
+      }
+    ],
+    "assumptions": [
+      "The Minister has published a notification that covers the item.",
+      "Only the penalty in s 9 is compared. Exporting guns, arms or military stores without a licence is also an offence under s 13(2), with up to $10,000 and 3 years."
+    ],
+    "example": "A notification bans the export of rice and of tanks. Exporting one sack of rice in breach: fine up to $5,000 under s 9(2). Exporting one tank in breach: fine up to $5,000 under s 9(2).",
+    "innocent": "This is a wartime supply power: food was a strategic good. It does nothing until the Minister issues a notification, and other laws punish arms exports more heavily.",
+    "amended": "The Guns, Explosives and Weapons Control Act 2021 (Act 3 of 2021) would end this: s 98(a) repeals the whole 1913 Act. It starts on a date set by Gazette notice that is not in the texts checked. Signs that the old law was still alive after 2021: Act 31 of 2022 s 4 lists Arms Offences Act 1973 s 3(1) unlawful possession of 'any arm', and Act 5 of 2025 s 4 amends the 1913 Act and s 10 of the 1973 Act. Signs that the new law may have started since: the Second Schedule of Act 16 of 2026 lists the 2021 Act among current border laws and does not list the 1913 Act.",
+    "wow": 3,
+    "confidence": 4,
+    "verdict": "holds with caveat",
+    "current": "changed: this is repealed law, told as history. The Guns, Explosives and Weapons Control Act 2021 (Act 3 of 2021), in force since 1 July 2025, repealed the whole 1913 Act (s 98(a)).",
+    "reason": "Section 9(1)(c) and the single fine in s 9(2) are quoted correctly. Caveats: it is an old wartime supply power that does nothing until the Minister issues a notification, and s 13(2) punishes unlicensed export of arms and military stores more heavily, so food and tanks are equal only under s 9. The 2021 Act repealed it on 1 July 2025, so this is told as history. An oddity with nothing to prove.",
+    "theorems": [],
+    "lean": "",
+    "rechecked": "Confirmed s 9 and the repeal in Act 3 of 2021 s 98(a), start date unknown; put the heavier arms-export offence in the summary. Start dates checked on 22 December 2026."
+  },
+  {
+    "id": "B18-15",
+    "title": "Paying late road tax revives your registration, but not for one day",
+    "kind": "gap",
+    "summary": "Under a 2026 amendment, a car whose registration is cancelled for unpaid tax gets it back once the tax is paid and a licence taken out. The revival runs from the day after the cancellation took effect, so the first day stays unregistered. The revived registration also does not erase the crime of having used the car in between, which carries up to $20,000 or 2 years.",
+    "provisions": [
+      {
+        "act": "2026/026-land-transport-and-related-matters-no-2-act",
+        "file": "section-074",
+        "label": "Road Traffic Act 1961, new s 31B(1) (Act 26 of 2026, s 74)",
+        "quote": "with effect from the day immediately after the effective date of the cancellation of the registration of the vehicle"
+      },
+      {
+        "act": "2026/026-land-transport-and-related-matters-no-2-act",
+        "file": "section-074",
+        "label": "Road Traffic Act 1961, new s 31B(2)",
+        "quote": "does not affect any criminal liability incurred by a person for contravening section 10(1) by keeping or using the de‑registered vehicle before its registration is reinstated"
+      },
+      {
+        "act": "2026/026-land-transport-and-related-matters-no-2-act",
+        "file": "section-061",
+        "label": "Road Traffic Act 1961, new s 10(3)(a) (Act 26 of 2026, s 61)",
+        "quote": "to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 2 years or to both"
+      }
+    ],
+    "assumptions": [
+      "Registration is cancelled under s 31A(1)(b), 12 months of unpaid tax.",
+      "The tax is then fully paid and a licence taken out in any prescribed time.",
+      "The car was used after the cancellation was made, so s 31A(2), which protects use before a backdated cancellation, does not help."
+    ],
+    "example": "Cancellation is made and takes effect on 1 June. The owner drives on 10 June, then pays everything on 20 June. The register now runs again from 2 June, so the car counts as registered on 10 June, yet s 31B(2) keeps the owner liable for that drive. 1 June itself is never covered: the old registration ended that day and the new one starts on 2 June.",
+    "innocent": "Parliament says openly that late payment does not wipe out the offence, which is ordinary deterrence. The missing day has little practical effect.",
+    "amended": "These provisions come from Act 26 of 2026, after Act 5 of 2026 s 57 raised the s 10(3) penalty from $2,000 to $20,000. No later Act in the corpus changes them. Act 26 starts on a date to be appointed.",
+    "wow": 1,
+    "confidence": 4,
+    "verdict": "killed",
+    "current": "unchanged since 2021",
+    "reason": "The words are quoted correctly, but there is no surprising result. Section 31B(2) says openly that late payment does not wipe out the earlier offence, which is ordinary deterrence. The one-day gap has no consequence we could find: use on the first day before the cancellation was made is protected by s 31A(2), and use after it is an offence with or without the gap.",
+    "theorems": [],
+    "lean": ""
+  }
+]

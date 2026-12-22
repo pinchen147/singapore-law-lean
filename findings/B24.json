@@ -1,0 +1,602 @@
+[
+ {
+  "id": "B24-01",
+  "title": "Using a child to spread obscene films halves the maximum jail term",
+  "kind": "penalty",
+  "summary": "Distributing an obscene film, or helping an adult to do it, carries up to 2 years in jail on a first conviction. The special offence of causing a child to do the same thing carries up to 12 months. The maximum fine is the same, $80,000, so the child offence is never heavier and its jail limit is half.",
+  "provisions": [
+   {
+    "act": "films-act",
+    "file": "section-029",
+    "label": "Films Act 1981, s 29(3)(a)",
+    "quote": "to a fine not exceeding $80,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "films-act",
+    "file": "section-032",
+    "label": "Films Act 1981, s 32(1)",
+    "quote": "Any person who causes or procures any child or young person or, having custody, charge or care of a child or young person, allows that child or young person to commit or abet in the commission of any offence mentioned in section 29, 30 or 31 shall be guilty of an offence"
+   },
+   {
+    "act": "films-act",
+    "file": "section-032",
+    "label": "Films Act 1981, s 32(1)(a)",
+    "quote": "to a fine not exceeding $80,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "penal-code",
+    "file": "section-109",
+    "label": "Penal Code 1871, s 109",
+    "quote": "be punished with the punishment provided for the offence"
+   }
+  ],
+  "assumptions": [
+   "First conviction.",
+   "The film is obscene and the organiser knows it.",
+   "The organiser is charged under s 32(1) when the helper is under 18, and with abetting s 29(3) under Penal Code s 109 when the helper is an adult.",
+   "Only the statutory maximum is compared, not the sentence a court would give."
+  ],
+  "example": "Adult helper: Ben gets his friend aged 30 to distribute an obscene film. Abetting s 29(3): up to $80,000, up to 2 years, or both. Child helper: Ben gets a boy aged 13 to distribute the same film. s 32(1)(a): up to $80,000, up to 12 months, or both. 24 months against 12 months.",
+  "innocent": "Section 32 is an extra offence. It also catches a carer who merely allows the act, and covers the lighter offences in ss 30 and 31, where 12 months can be an increase. Prosecutors may still be able to charge the organiser with abetting s 29 even when a child is used, or use other child protection laws, so the lower limit need not bind in practice.",
+  "amended": "Searched all 2022 to 2026 Acts for 'Films Act'. Only 2026/013 (Part 7 ownership controls in the IMDA Act) and 2026/016 Second Schedule (a list of laws) mention it. Neither changes s 29 or 32: unchanged.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B24-02",
+  "title": "Publishing a riddle about a lottery can count as running one",
+  "kind": "oddity",
+  "summary": "The old Common Gaming Houses Act made it a crime to publish a riddle relating to a public lottery, with a fine of at least $20,000 and jail as well. That Act was repealed in 2022, but the riddle survived: the Gambling Control Act lists publishing one as an illustration of conducting a lottery. Unlicensed conducting carries up to $500,000 and jail of up to 7 years, and strict liability applies.",
+  "provisions": [
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-010",
+    "label": "Gambling Control Act 2022, s 10(1), Illustrations",
+    "quote": "Printing or publishing in Singapore any lottery ticket or list of prizes or any announcement of the result of a lottery or any announcement or riddle relating to a lottery."
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-018",
+    "label": "Gambling Control Act 2022, s 18(2)(a)",
+    "quote": "shall be liable on conviction to a fine not exceeding $500,000 and shall also be punished with imprisonment for a term not exceeding 7 years"
+   },
+   {
+    "act": "2022/015-gambling-control-act",
+    "file": "section-018",
+    "label": "Gambling Control Act 2022, s 18(6)",
+    "quote": "Strict liability applies to an offence under this section."
+   },
+   {
+    "act": "common-gaming-houses-act",
+    "file": "section-005",
+    "label": "Common Gaming Houses Act 1961, s 5(d) (repealed)",
+    "quote": "writes, prints or publishes or causes to be written, printed or published any lottery ticket or list of prizes or any announcement of the result of a public lottery or any announcement or riddle relating to a public lottery"
+   }
+  ],
+  "assumptions": [
+   "The riddle relates to a lottery as the Act defines one.",
+   "The publisher has no licence, class licence or exemption, and is not covered by s 10(3).",
+   "The illustration is read as showing conduct that itself falls within s 10(1)."
+  ],
+  "example": "Old law: print one riddle hinting at winning lottery numbers. Fine of $20,000 to $200,000 and also jail of up to 5 years (s 5). Current text: the same riddle is an illustration of conducting a lottery. First conviction under s 18(2)(a): fine of up to $500,000 and also jail of up to 7 years. If it is treated as conduct under s 10(2) instead, s 18(3)(a) gives up to $200,000 and up to 5 years.",
+  "innocent": "Riddles were a way to pass number tips in illegal lotteries, so the ban has a real purpose. An illustration should be read with s 10(1), which speaks of organising, operating or assisting in a lottery, so an innocent joke about a lottery is probably outside it. Section 10(3)(c) also takes out mere gambling advertisements.",
+  "amended": "Common Gaming Houses Act 1961 repealed by the Gambling Control Act 2022 (Act 15 of 2022), s 139. The riddle wording was carried into s 10(1) and s 47. Later amendments seen, including 2024/029 s 93 (casino matters), do not touch the illustration or the s 18 penalties.",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B24-03",
+  "title": "Holding a password to hack costs more than hacking with it",
+  "kind": "penalty",
+  "summary": "Plain unauthorised access to a computer carries up to $5,000 or 2 years. Obtaining or keeping a password, intending to use it for that same access, carries up to $10,000 or 3 years. The step before the crime has twice the maximum fine and one more year of jail, and the gap continues for repeat offenders.",
+  "provisions": [
+   {
+    "act": "computer-misuse-act",
+    "file": "section-003",
+    "label": "Computer Misuse Act 1993, s 3(1)(a)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "computer-misuse-act",
+    "file": "section-010",
+    "label": "Computer Misuse Act 1993, s 10(1)(a)(i)",
+    "quote": "intending to use it to commit, or facilitate the commission of, an offence under section 3, 4, 5, 6 or 7"
+   },
+   {
+    "act": "computer-misuse-act",
+    "file": "section-010",
+    "label": "Computer Misuse Act 1993, s 10(2)(b)",
+    "quote": "a password, an access code, or similar data by which the whole or any part of a computer is capable of being accessed"
+   },
+   {
+    "act": "computer-misuse-act",
+    "file": "section-010",
+    "label": "Computer Misuse Act 1993, s 10(3)(a)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   }
+  ],
+  "assumptions": [
+   "First conviction.",
+   "The access causes no damage, so s 3(2) does not apply, and the computer is not a protected computer under s 11.",
+   "The hacker did not commit the password offence as well, or is charged only with the access."
+  ],
+  "example": "Before: Ann keeps a colleague's password, intending to peek at his files. s 10(3)(a): up to $10,000, up to 3 years, or both. After: Bo guesses the password and peeks at the same files without ever keeping it. s 3(1)(a): up to $5,000, up to 2 years, or both. Second conviction: $20,000 and 5 years against $10,000 and 3 years. By contrast s 12 punishes other preparatory acts at the s 3 level, never higher.",
+  "innocent": "Section 10 covers tools for the graver offences in ss 4 to 7 and people who sell them, so one higher maximum covers a wide range. A hacker who used a stored password can be charged with both offences.",
+  "amended": "Searched all 2022 to 2026 Acts. 2023/016 adds ss 8A, 8B and 20 and amends ss 2 and 13. 2025/021 ss 9 to 14 amend ss 2, 8A, 8B, 20 and the Schedules. None changes s 3 or s 10: unchanged.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B24-04",
+  "title": "A dead fire inspector can be suspended and must hand back his certificate",
+  "kind": "oddity",
+  "summary": "The Commissioner may cancel the registration of a fire inspector, or suspend him for up to 12 months, 'if he or she is deceased'. Death is the only listed ground that needs no hearing. The Commissioner must then notify the inspector, who has 14 days to surrender the certificate, and failing to do so is an offence.",
+  "provisions": [
+   {
+    "act": "fire-safety-act",
+    "file": "section-007",
+    "label": "Fire Safety Act 1993, s 7(1)",
+    "quote": "cancel the registration of any registered inspector or suspend him or her from practice for a period not exceeding 12 months under any of the following circumstances: … if he or she is deceased"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-007",
+    "label": "Fire Safety Act 1993, s 7(3)",
+    "quote": "The Commissioner must not exercise the Commissioner’s powers under subsection (1)(b), (c), (d), (e) or (f) or (2) unless an opportunity of being heard has been given"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-007",
+    "label": "Fire Safety Act 1993, s 7(4)",
+    "quote": "the Commissioner must, within 7 days of the expiry of such suspension, restore the name and particulars of that registered inspector to the register"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-007",
+    "label": "Fire Safety Act 1993, s 7(7)",
+    "quote": "The inspector concerned must, within 14 days of being notified of the removal of his or her name and particulars from the register of registered inspectors, surrender to the Commissioner the certificate"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-007",
+    "label": "Fire Safety Act 1993, s 7(8)",
+    "quote": "Any person who fails to comply with subsection (7) shall be guilty of an offence."
+   }
+  ],
+  "assumptions": [
+   "The words are applied exactly as written, without the usual rule that a dead person cannot be prosecuted or served.",
+   "The Commissioner picks suspension and not cancellation for the suspension part."
+  ],
+  "example": "Inspector dies on 1 March. The Commissioner may suspend him for 12 months from 1 April (s 7(1)(a)), with no hearing (s 7(3)). His name comes off the register and he must be notified (s 7(6)). By day 14 he must surrender the certificate (s 7(7)). When the 12 months end, his name must go back on the register within 7 days with a fresh certificate (s 7(4)).",
+  "innocent": "The ground is there so the register can be cleaned up by cancellation, and suspending a dead person is a drafting leftover from one shared list of grounds and remedies. No one can prosecute a dead person.",
+  "amended": "Searched all 2022 to 2026 Acts. 2023/023 s 21 adds s 99A and 2026/019 amends ss 2, 9, 18, 21, 26, 27 and later sections. None amends s 7: unchanged.",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B24-05",
+  "title": "Wiping up after official mosquito fogging is an offence, with no time limit",
+  "kind": "oddity",
+  "summary": "After the authorities order or carry out spraying or fogging, nobody may remove the pesticide or make it less effective. The section gives no end date and no exception for cleaning. The maximum is $5,000, 3 months in jail, or both.",
+  "provisions": [
+   {
+    "act": "control-of-vectors-and-pesticides-act",
+    "file": "section-021",
+    "label": "Control of Vectors and Pesticides Act 1998, s 21(3)",
+    "quote": "A person must not remove or render less effective any pesticide sprayed or fogged under subsection (1) or (2)."
+   },
+   {
+    "act": "control-of-vectors-and-pesticides-act",
+    "file": "section-023",
+    "label": "Control of Vectors and Pesticides Act 1998, s 23(b)",
+    "quote": "in any other case, to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The fogging was required by a notice under s 21(1) or done by the Director-General under s 21(2), not private pest control.",
+   "Mopping removes some pesticide.",
+   "First conviction."
+  ],
+  "example": "Private fogging: Mdm Tan pays a pest firm, then mops her floor. No offence under s 21(3). Official fogging: the same product is sprayed after a s 21(1) notice, and she mops the floor. Under the words of s 21(3) she has removed pesticide: up to $5,000, up to 3 months, or both. Mopping one hour later and one year later are treated alike.",
+  "innocent": "It stops people washing off a treatment during a disease outbreak, and officials would allow normal cleaning. Prosecution of someone mopping a kitchen is not realistic.",
+  "amended": "Searched all 2022 to 2026 Acts. 2022/031 s 20(4) changes s 46 (arrest warrants), 2026/015 s 20(3) changes citations in the definition of owner, and 2026/001 Third Schedule mentions the Act. Sections 21 and 23 are unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B24-06",
+  "title": "Losing a fire hazard appeal can cost more than ignoring the order",
+  "kind": "order",
+  "summary": "An appeal suspends a fire hazard order, and the time to comply only starts when the appeal ends. Yet if the appeal is dismissed or dropped, the appellant is guilty for each earlier day of not complying, at up to $1,000 a day with no cap. Someone who just ignored the same abatement order faces up to $10,000 at the first conviction, with daily fines only after that.",
+  "provisions": [
+   {
+    "act": "fire-safety-act",
+    "file": "section-032",
+    "label": "Fire Safety Act 1993, s 32(1)",
+    "quote": "the fire hazard order is suspended pending the determination or abandonment of the appeal"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-032",
+    "label": "Fire Safety Act 1993, s 32(4)",
+    "quote": "despite subsections (1) and (2), the appellant shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day during the period prior to the dismissal or abandonment of the appeal"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-032",
+    "label": "Fire Safety Act 1993, s 32(5)",
+    "quote": "there was substantial ground for the appeal and that the appeal was not brought merely for the purpose of delay"
+   },
+   {
+    "act": "fire-safety-act",
+    "file": "section-031",
+    "label": "Fire Safety Act 1993, s 31(5)(a)",
+    "quote": "to a fine not exceeding $10,000 and, in the case of a continuing offence, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues after conviction"
+   }
+  ],
+  "assumptions": [
+   "The order is an abatement order requiring structural works, so an appeal is allowed under s 32(3), and it is not a closing order.",
+   "The appellant cannot prove the s 32(5) defence.",
+   "The person who ignored the order complies as soon as convicted.",
+   "Both leave the order undone for the same 100 days."
+  ],
+  "example": "Ignore: Lim does nothing for 100 days, is convicted, then complies. Maximum $10,000 (s 31(5)(a)). Appeal: Koh appeals, does nothing for 100 days while the order is suspended, and loses. Maximum 100 x $1,000 = $100,000 (s 32(4)). The two maxima meet at day 10; from day 11 the appeal is worse.",
+  "innocent": "The rule is aimed at appeals made only to gain time, and s 32(5) removes the fine when there was substantial ground and no purpose of delay. The words 'despite subsections (1) and (2)' show Parliament meant to override the suspension.",
+  "amended": "Searched all 2022 to 2026 Acts. 2023/023 s 21 and 2026/019 ss 6 to 34 amend the Act but not ss 31 or 32: unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B24-07",
+  "title": "Carelessly damaging civil defence gear is worse than losing it forever",
+  "kind": "penalty",
+  "summary": "A Civil Defence Force member who negligently damages service property can get up to 3 years. A member who negligently causes its irrecoverable loss can get up to 2 years. A dented item therefore carries a higher maximum than one that is gone for good.",
+  "provisions": [
+   {
+    "act": "civil-defence-act",
+    "file": "section-037",
+    "label": "Civil Defence Act 1986, s 37",
+    "quote": "Any person who intentionally, recklessly or negligently destroys or damages service property shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 3 years"
+   },
+   {
+    "act": "civil-defence-act",
+    "file": "section-037a",
+    "label": "Civil Defence Act 1986, s 37A(2)",
+    "quote": "Any person who, by any negligent act or omission, causes the irrecoverable loss of any service property shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years"
+   }
+  ],
+  "assumptions": [
+   "The person is subject to the service offences in Part 5.",
+   "The act is negligent, not deliberate.",
+   "The loss is not also charged as destruction (s 37) or negligent duty (s 52)."
+  ],
+  "example": "Damage: a serviceman carelessly drops a radio on the road and cracks it. s 37: up to 3 years. Loss: he carelessly drops the same radio off a boat and it is never found. s 37A(2): up to 2 years. For deliberate acts the two offences match at 3 years.",
+  "innocent": "Section 37 puts intentional, reckless and negligent damage under one maximum, and a court would sentence careless damage near the bottom. Section 52 (negligent performance of duty) also carries 3 years and could cover many losses. The Singapore Armed Forces Act s 42(2) gives 2 years for both negligent damage and negligent loss, which suggests the gap here is accidental.",
+  "amended": "Searched all 2022 to 2026 Acts. 2022/024 ss 31 and 32 change s 70 and add s 85A (composition). Other mentions (2023/012, 2024/010, 2026/001, 2026/009, 2026/016) do not amend ss 37 or 37A: unchanged.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B24-08",
+  "title": "Shutting people out of a bomb shelter: fine. Altering the shelter: jail",
+  "kind": "penalty",
+  "summary": "In an emergency the owner of a public shelter must let anyone in to take refuge. Refusing carries a fine of up to $10,000 and no jail. Making an unauthorised alteration to the same shelter, even in peacetime, carries up to $10,000, 6 months in jail, or both.",
+  "provisions": [
+   {
+    "act": "civil-defence-shelter-act",
+    "file": "section-011",
+    "label": "Civil Defence Shelter Act 1997, s 11(1)(a)",
+    "quote": "to permit any person to enter and take refuge in the storey shelter, public shelter or improvised shelter"
+   },
+   {
+    "act": "civil-defence-shelter-act",
+    "file": "section-011",
+    "label": "Civil Defence Shelter Act 1997, s 11(2)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day"
+   },
+   {
+    "act": "civil-defence-shelter-act",
+    "file": "section-006",
+    "label": "Civil Defence Shelter Act 1997, s 6(1)(a)",
+    "quote": "must not carry out or permit another person to carry out therein, any repair or alteration, or anything else, which is likely to damage or otherwise impair the efficient use of the public shelter"
+   },
+   {
+    "act": "civil-defence-shelter-act",
+    "file": "section-006",
+    "label": "Civil Defence Shelter Act 1997, s 6(2)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "Part 5 has been brought into operation by order under s 1(3).",
+   "Only offences under this Act are compared.",
+   "The owner cannot prove the s 11(3) defence of taking all reasonable steps."
+  ],
+  "example": "Refusal: during an emergency the owner locks the public shelter and turns people away. s 11(2): up to $10,000, no jail. Alteration: in peacetime the same owner puts up a partition that impairs the shelter, without permission. s 6(2): up to $10,000, up to 6 months, or both.",
+  "innocent": "Other laws, such as the Penal Code or emergency regulations, could punish someone who causes death by locking people out. The Commissioner can also enter and take over a shelter.",
+  "amended": "Searched all 2022 to 2026 Acts. 2026/019 adds s 2(1) definition of regulated shelter product, a new Part 2A and s 28 rule-making powers. It does not change ss 6 or 11: unchanged.",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B24-09",
+  "title": "Inheriting any land, at any time, can cost you your executive condominium",
+  "kind": "gap",
+  "summary": "The Minister may order compulsory acquisition of an executive condominium if the buyer or the buyer's spouse has 'at any time acquired, by operation of law or otherwise' any interest in any other flat, house or land. Other grounds, such as moving out or subletting, stop after the 5 year minimum occupation period. This one has no end date and no exception for inheritance.",
+  "provisions": [
+   {
+    "act": "executive-condominium-housing-scheme-act",
+    "file": "section-009",
+    "label": "Executive Condominium Housing Scheme Act 1996, s 9(1)(b)",
+    "quote": "any purchaser thereof or his or her spouse has at any time acquired, by operation of law or otherwise, any title to, or an estate or interest in, any flat, house, building or land"
+   },
+   {
+    "act": "executive-condominium-housing-scheme-act",
+    "file": "section-009",
+    "label": "Executive Condominium Housing Scheme Act 1996, s 9(1)(a)",
+    "quote": "any purchaser thereof or his or her spouse has ceased to occupy the housing accommodation within the minimum occupation period"
+   },
+   {
+    "act": "executive-condominium-housing-scheme-act",
+    "file": "section-009",
+    "label": "Executive Condominium Housing Scheme Act 1996, s 9(10)",
+    "quote": "who has purchased or acquired, with the Minister’s prior written consent, any commercial property not exceeding $250,000 in value"
+   },
+   {
+    "act": "executive-condominium-housing-scheme-act",
+    "file": "section-002",
+    "label": "Executive Condominium Housing Scheme Act 1996, s 2(1)",
+    "quote": "means a period of 5 years starting from the date of issue of the temporary occupation permit"
+   }
+  ],
+  "assumptions": [
+   "Inheritance is an acquisition by operation of law or otherwise.",
+   "The home still belongs to the original purchaser.",
+   "No exemption has been granted under s 14.",
+   "The Minister chooses to use the power, which is discretionary."
+  ],
+  "example": "Temporary occupation permit issued 1 January 2010, so the minimum period ends after 5 years. Moving out in 2016 (year 7): outside s 9(1)(a), no ground. Inheriting a 1/10 share of a grandparent's house in 2030 (year 21): inside s 9(1)(b), so the Minister may direct the Board to acquire the home at a prescribed compensation.",
+  "innocent": "The power is 'may', not 'must', and the Minister can exempt people under s 14. Written terms or practice may already limit it to the first 5 years. The breadth may be there to stop schemes that hide ownership.",
+  "amended": "Searched all 2022 to 2026 Acts. 2023/031 s 68 replaces the definition of permanent resident and 2025/005 s 4(21) changes how developers' appointments are published. Section 9 is unchanged.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B24-10",
+  "title": "Leaving a welfare home you chose means jail; attacking staff can mean fine",
+  "kind": "penalty",
+  "summary": "A destitute person who asked to enter a welfare home commits an offence by leaving without permission. The only listed punishment is jail of up to 6 months. A resident who joins an attack on an officer can be given just a fine of up to $3,000, although the jail limit for that is higher at 2 years.",
+  "provisions": [
+   {
+    "act": "destitute-persons-act",
+    "file": "section-016",
+    "label": "Destitute Persons Act 1989, s 16(b)",
+    "quote": "to which the person has been admitted on the person’s own application under section 5"
+   },
+   {
+    "act": "destitute-persons-act",
+    "file": "section-016",
+    "label": "Destitute Persons Act 1989, s 16",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 6 months"
+   },
+   {
+    "act": "destitute-persons-act",
+    "file": "section-017",
+    "label": "Destitute Persons Act 1989, s 17(a)",
+    "quote": "takes part in any assault or attack on any officer of the welfare home"
+   },
+   {
+    "act": "destitute-persons-act",
+    "file": "section-017",
+    "label": "Destitute Persons Act 1989, s 17",
+    "quote": "to a fine not exceeding $3,000 or to imprisonment for a term not exceeding 2 years"
+   }
+  ],
+  "assumptions": [
+   "The resident was admitted under s 5 and was not discharged under s 11 or 12.",
+   "The court imposes one of the punishments listed in the section, without using general powers such as probation or discharge."
+  ],
+  "example": "Leaving: Mr Goh applied to enter the home himself. He walks out one morning without permission. Listed punishment: jail of up to 6 months, no fine option. Attack: Mr Ho takes part in an attack on an officer. Listed punishment: a fine of up to $3,000, or jail of up to 2 years. A $500 fine is open for Mr Ho, not for Mr Goh.",
+  "innocent": "The maximum for the attack is four times longer, so the attack is still ranked as more serious. Fining a person with no means of support makes little sense, and residents agree to the conditions under s 5. Courts can use a discharge or a warning.",
+  "amended": "Changed in wording only. The Social Residential Homes Act 2025 (Act 14 of 2025) s 64(g) to (i) swaps the superintendent for the person-in-charge in s 16. Leaving a home entered under s 5 stays an offence, and the jail-only punishment and s 17 are not amended.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B24-11",
+  "title": "Trawl net means jail; poison or explosives can end in a fine",
+  "kind": "penalty",
+  "summary": "Using a trawl net in Singapore waters, or helping to, carries jail of 3 months to 3 years with no fine option. Killing fish with poison or explosives falls under the general penalty: a fine of up to $10,000, up to 12 months in jail, or both. The dynamite fisher can walk away with a fine and the net hand normally cannot.",
+  "provisions": [
+   {
+    "act": "fisheries-act",
+    "file": "section-012",
+    "label": "Fisheries Act 1966, s 12(1)",
+    "quote": "No person shall use, operate or assist in the operation of a trawl-net in the territorial waters of Singapore."
+   },
+   {
+    "act": "fisheries-act",
+    "file": "section-012",
+    "label": "Fisheries Act 1966, s 12(2)",
+    "quote": "imprisonment for a presumptive minimum term of not less than 3 months and not exceeding 3 years"
+   },
+   {
+    "act": "fisheries-act",
+    "file": "section-010",
+    "label": "Fisheries Act 1966, s 10(1)",
+    "quote": "uses any poisonous or explosive substance with intent to stupefy, poison or kill fish shall be guilty of an offence"
+   },
+   {
+    "act": "fisheries-act",
+    "file": "section-013",
+    "label": "Fisheries Act 1966, s 13(1)",
+    "quote": "if no special penalty is provided, on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "criminal-procedure-code",
+    "file": "section-303a",
+    "label": "Criminal Procedure Code 2010, s 303A(3)",
+    "quote": "the court must impose a sentence of the same type of punishment but that is less than the presumptive minimum sentence"
+   }
+  ],
+  "assumptions": [
+   "Only Fisheries Act offences are compared.",
+   "The poison or explosive is used without a licence."
+  ],
+  "example": "Net: Ali helps haul a trawl net in territorial waters. Jail of 3 months to 3 years. Even in exceptional circumstances a first-time offender must still get the same type of punishment, that is jail. Explosives: Ben throws explosives into the sea to kill fish. Fine of up to $10,000, up to 12 months, or both; a $1 fine is legally open.",
+  "innocent": "Trawling damages the whole seabed and was tied to disputes at sea, so a harsher rule may be deliberate. Explosives and poisons are controlled by other Acts with heavy penalties, so the real exposure for the explosives user is higher.",
+  "amended": "Searched all 2022 to 2026 Acts. The Food Safety and Security Act 2025 (Act 7 of 2025) ss 372 to 374 amend ss 2, 23 and 27 of the Fisheries Act, not ss 10, 12 or 13: unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B24-12",
+  "title": "One ignored railway safety notice, two maximum fines ten times apart",
+  "kind": "contradiction",
+  "summary": "Failing to comply with a notice from the independent safety auditor under s 51 carries up to $50,000, 2 years in jail, or both. Two sections later, failing to comply with a requirement made by the same auditor under s 51 carries up to $5,000 or 6 months. The same silence fits both.",
+  "provisions": [
+   {
+    "act": "cross-border-railways-act",
+    "file": "section-051",
+    "label": "Cross-Border Railways Act 2018, s 51(4)",
+    "quote": "without reasonable excuse, fails to comply with the requirements of the notice shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "cross-border-railways-act",
+    "file": "section-053",
+    "label": "Cross-Border Railways Act 2018, s 53(3)(a)",
+    "quote": "without reasonable excuse, refuses or fails to comply with a requirement under section 51 made by the independent safety auditor or a rail safety inspector"
+   },
+   {
+    "act": "cross-border-railways-act",
+    "file": "section-053",
+    "label": "Cross-Border Railways Act 2018, s 53(3)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months"
+   }
+  ],
+  "assumptions": [
+   "The notice was given by the independent safety auditor after the railway opened.",
+   "The person has no reasonable excuse.",
+   "A requirement in a s 51 notice is 'a requirement under section 51'."
+  ],
+  "example": "The auditor sends a licensee a written notice under s 51(3) asking for brake test records. The licensee ignores it. Charged under s 51(4): up to $50,000, up to 2 years, or both. Charged under s 53(3)(a) for the same act: up to $5,000 or up to 6 months. The fine differs by a factor of 10 and the jail term by a factor of 4.",
+  "innocent": "Section 53(3)(a) was probably meant to point to s 52(3), where inspectors can require documents and answers, so this may be a wrong cross-reference. Prosecutors can simply choose the right charge.",
+  "amended": "Searched all 2022 to 2026 Acts with either kind of hyphen. Act 16 of 2026 (border control co-location) ss 54 to 58 amend ss 2, 58, 59, 60 and 61 of the 2018 Act, not ss 51 or 53, and its s 5(6) says it does not itself affect Part 9 of the 2018 Act: unchanged.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B24-13",
+  "title": "Own air conditioner in a cooling zone: jail. Unlicensed cooling seller: fine",
+  "kind": "penalty",
+  "summary": "In a declared district cooling area, an occupier who needs air conditioning must buy the district service. Not doing so carries up to $10,000, 12 months in jail, or both. A company that supplies the area with district cooling without a licence faces only a fine, up to $50,000.",
+  "provisions": [
+   {
+    "act": "district-cooling-act",
+    "file": "section-007",
+    "label": "District Cooling Act 2001, s 7(3)",
+    "quote": "Unless exempted, the occupier of every premises within a service area requiring air conditioning must use the district cooling services provided by a licensee"
+   },
+   {
+    "act": "district-cooling-act",
+    "file": "section-007",
+    "label": "District Cooling Act 2001, s 7(6)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "district-cooling-act",
+    "file": "section-032",
+    "label": "District Cooling Act 2001, s 32",
+    "quote": "Any person who provides district cooling services to any service area without a licence shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000."
+   }
+  ],
+  "assumptions": [
+   "The premises are inside a service area declared under s 7(1), services are available, and the occupier has no exemption.",
+   "The unlicensed supplier's service counts as providing district cooling services under s 32."
+  ],
+  "example": "Customer: a shop in the service area installs its own air conditioner and does not use the district service. s 7(6): up to $10,000, up to 12 months, or both. Seller: someone runs a cooling plant and pipes chilled water to the area with no licence. s 32: up to $50,000, no jail.",
+  "innocent": "The seller is normally a company, which cannot be jailed, and its maximum fine is five times higher. Occupiers can ask for exemption under s 7(4). The duty exists because the shared plant only works if everyone joins.",
+  "amended": "Searched all 2022 to 2026 Acts for 'District Cooling Act'. Only 2024/027 s 6 (new fund sections in the Energy Market Authority Act) mentions it. Sections 7 and 32 are unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B24-14",
+  "title": "Fake tiger products count as real tiger if the label says so",
+  "kind": "oddity",
+  "summary": "The endangered species law treats as an animal part 'any thing which is claimed by any person' or appears from its label to contain one. So a packet of flour labelled as tiger bone counts as tiger. Since the 2022 amendment, importing one specimen of the most protected species without a permit carries up to $100,000, 6 years in jail, or both.",
+  "provisions": [
+   {
+    "act": "2022/021-endangered-species-import-and-export-amendment-act",
+    "file": "section-002",
+    "label": "Endangered Species (Import and Export) Act 2006, s 2(1), as amended in 2022",
+    "quote": "any thing which is claimed by any person, or which appears from any accompanying document, or any packaging, label or mark, or any other circumstances, to contain any part or derivative of an animal"
+   },
+   {
+    "act": "2022/021-endangered-species-import-and-export-amendment-act",
+    "file": "section-004",
+    "label": "Endangered Species (Import and Export) Act 2006, s 4(2)(a), as substituted in 2022",
+    "quote": "to a fine not exceeding $100,000 for each specimen of that scheduled species"
+   },
+   {
+    "act": "endangered-species-import-and-export-act",
+    "file": "section-002",
+    "label": "Endangered Species (Import and Export) Act 2006, s 2(1), before 2022",
+    "quote": "any thing which is claimed by any person, or which appears from an accompanying document, the packaging, a label or mark or from any other circumstances, to contain a part or derivative of an animal"
+   }
+  ],
+  "assumptions": [
+   "The animal named on the label is listed in Appendix I of the Schedule.",
+   "There is no permit.",
+   "The product contains no real animal part.",
+   "The offender is an individual."
+  ],
+  "example": "Plain flour in a plain packet: not a scheduled species, no offence. The same flour in a packet labelled as containing tiger bone: deemed a recognisable part of a tiger. Importing one packet without a permit: up to $100,000, up to 6 years, or both, the same maximum as for real tiger bone.",
+  "innocent": "This is deliberate. It saves officers from having to prove by laboratory test what a powder contains, and fake products keep demand for real ones alive. The surprise is only for a reader who expects a fake to be a lesser matter.",
+  "amended": "Changed by the Endangered Species (Import and Export) (Amendment) Act 2022 (Act 21 of 2022): s 2 keeps the 'claimed by any person' rule in a new definition and s 4 raises the penalties. 2026/015 s 17 adds hybrid plants and certification under s 8A. The rule is still there.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B24-15",
+  "title": "The statute still tells everyone to offer their gold for sale",
+  "kind": "oddity",
+  "summary": "The Exchange Control Act 1953 says every person in Singapore entitled to sell any gold must offer it to an authorised dealer, unless the Monetary Authority consents to its being kept. Breach carries up to $10,000 or three times the value of the gold, up to 3 years in jail, and possible forfeiture. The Act itself contains no small-amount limit.",
+  "provisions": [
+   {
+    "act": "exchange-control-act",
+    "file": "section-004",
+    "label": "Exchange Control Act 1953, s 4(1)",
+    "quote": "Every person in Singapore who is entitled to sell, or to procure the sale of, any gold, … and is not an authorised dealer, shall offer it, or cause it to be offered, for sale to an authorised dealer, unless the Authority consents to his retention"
+   },
+   {
+    "act": "exchange-control-act",
+    "file": "section-002",
+    "label": "Exchange Control Act 1953, s 2(1)",
+    "quote": "includes any gold in whatever state or form other than gold which has been materially increased in value by skilled craftsmanship"
+   },
+   {
+    "act": "exchange-control-act",
+    "file": "schedule-05",
+    "label": "Exchange Control Act 1953, Fifth Schedule, Part 2, para 1(3)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 3 years or to both"
+   },
+   {
+    "act": "exchange-control-act",
+    "file": "section-038",
+    "label": "Exchange Control Act 1953, s 38(1)(a)",
+    "quote": "may be either general or special"
+   }
+  ],
+  "assumptions": [
+   "No general or special consent from the Authority covers the holder. The text of the Act cannot show whether one exists.",
+   "The gold is a plain bar or coin, not crafted jewellery.",
+   "The gold was not bought from an authorised dealer, because s 4(4) treats that buyer as having consent."
+  ],
+  "example": "A 10 gram gold bar received as a gift: must be offered to an authorised dealer (s 4(1)). Keeping it with no consent: up to $10,000 or 3 times its value if higher, up to 3 years, or both, and the bar may be forfeited. A finely made gold necklace of the same weight: outside the definition of gold, so no duty.",
+  "innocent": "The Authority can give a general consent under s 38(1), and people hold gold openly, so it has very probably switched the rule off by notice. The rule is then dormant and not a live duty. It must be shown as a rule of the statute text only.",
+  "amended": "Searched all 2022 to 2026 Acts for 'Exchange Control Act': no mention, so the text is unchanged and not repealed. Notices by the Monetary Authority are not in the files and were not checked.",
+  "wow": 5,
+  "confidence": 2
+ }
+]

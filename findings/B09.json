@@ -1,0 +1,547 @@
+[
+ {
+  "id": "B09-01",
+  "title": "The 31st egg turns your holiday groceries into an unlicensed import",
+  "kind": "cliff",
+  "summary": "One traveller may bring in food for private consumption without a licence if it weighs at most 15 kg and includes at most 30 eggs. All the conditions must be met, so a 31st egg takes the whole load outside the exemption. The strict-liability offence of unlicensed import carries up to $5,000 or 3 months' jail, or both.",
+  "provisions": [
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-044",
+    "label": "Food Safety and Security Act 2025, s 44(1)(c)(ii)",
+    "quote": "if any of the food is eggs — it is a clutch of not more than 30 eggs, or another number of eggs that is prescribed"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-044",
+    "label": "Food Safety and Security Act 2025, s 44(1)(d)",
+    "quote": "is imported by a single person who is an individual"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-043",
+    "label": "Food Safety and Security Act 2025, s 43(2)(a)",
+    "quote": "any food, or any prepacked food additive preparation, that is imported for private consumption"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-042",
+    "label": "Food Safety and Security Act 2025, s 42(1)",
+    "quote": "eggs and egg products"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-048",
+    "label": "Food Safety and Security Act 2025, s 48(3)(a)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The Act (or the relevant Part) has been brought into force; section 1 leaves the date to a Gazette notice, which is not in the text checked.",
+   "No order under section 44(5) has set another number, and no exemption under section 320 or 321 applies.",
+   "The traveller has no import licence and consignment permit.",
+   "The food is for the traveller's own use and is not food of higher regulatory concern."
+  ],
+  "example": "Tray of 30 eggs, 2 kg, one traveller: private consumption, Part 3 does not apply, no offence. Add one egg: 31 is more than 30, the exemption fails, and with no licence and permit section 48 applies: up to $5,000 or 3 months. A couple carrying 60 eggs: 30 each is fine, all 60 carried by one of them is an offence.",
+  "innocent": "Every allowance needs a line, the Minister can change the number by order, and a prosecutor would be unlikely to charge over one egg. The figures are maximums.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B09-02",
+  "title": "Knowingly making toxic animal feed risks less jail than making good feed unlicensed",
+  "kind": "penalty",
+  "summary": "Producing animal feed as a business without a licence carries up to 6 months' jail, and 8 months for a repeat offender. Producing feed you know is not fit for purpose, which includes feed that is toxic to animals or harmful to humans, carries up to 3 months, with no higher repeat tier. The strict-liability version for someone who did not know also carries 3 months.",
+  "provisions": [
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-202",
+    "label": "Food Safety and Security Act 2025, s 202(3)(a)(i)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-202",
+    "label": "Food Safety and Security Act 2025, s 202(3)(a)(ii)",
+    "quote": "to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 8 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-203",
+    "label": "Food Safety and Security Act 2025, s 203(1)(b)",
+    "quote": "the person knows, or ought reasonably to know, that the animal feed is not fit for purpose"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-203",
+    "label": "Food Safety and Security Act 2025, s 203(2)(a)",
+    "quote": "to a fine not exceeding $12,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-204",
+    "label": "Food Safety and Security Act 2025, s 204(2)(a)",
+    "quote": "to a fine not exceeding $8,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-016",
+    "label": "Food Safety and Security Act 2025, s 16(3)",
+    "quote": "spreads organisms or pathogenic agents to a level or in a manner that could be harmful to humans"
+   }
+  ],
+  "assumptions": [
+   "The Act (or the relevant Part) has been brought into force; section 1 leaves the date to a Gazette notice, which is not in the text checked.",
+   "Both producers are individuals.",
+   "Only the offences in sections 202, 203 and 204 are compared; other offences could be charged on the same facts."
+  ],
+  "example": "A, no licence, perfect feed: up to $10,000 or 6 months; second conviction within 5 years: $20,000 or 8 months. B, licensed, knowingly makes feed harmful to humans: up to $12,000 or 3 months, each time. B's fine is $2,000 higher the first time but B's jail is half. On a second conviction A's maximum is higher on both.",
+  "innocent": "The fine for unfit feed is higher on a first conviction, a licensee can also lose the licence, and harm further along the chain may be caught by the unsafe food offences.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B09-03",
+  "title": "Giving your holiday biscuits to a food bank is a strict-liability crime",
+  "kind": "oddity",
+  "summary": "Food brought in for private consumption may not be supplied, and supply includes donating. Giving it to a friend is outside the Act, but giving it to a charity is an offence of strict liability: up to $5,000 or 3 months' jail, or both. If you knew the food came in for private consumption, the maximum is $15,000 or 6 months.",
+  "provisions": [
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-161",
+    "label": "Food Safety and Security Act 2025, s 161(1)(d)",
+    "quote": "the food was imported on the basis that it was for private consumption only"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-161",
+    "label": "Food Safety and Security Act 2025, s 161(3)(a)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-160",
+    "label": "Food Safety and Security Act 2025, s 160(2)(a)(i)",
+    "quote": "to a fine not exceeding $15,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-008",
+    "label": "Food Safety and Security Act 2025, s 8(3)(a)(ii)",
+    "quote": "donate, or give to another without receiving any money or money’s worth"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-008",
+    "label": "Food Safety and Security Act 2025, s 8(5)(b)",
+    "quote": "giving food, an object, or a thing to another individual as part of a personal relationship between individuals that is not commercial in nature"
+   }
+  ],
+  "assumptions": [
+   "The Act (or the relevant Part) has been brought into force; section 1 leaves the date to a Gazette notice, which is not in the text checked.",
+   "The biscuits came in under the private consumption allowance and the traveller later decides to donate them.",
+   "No exemption under section 320 or 321 applies.",
+   "The Good Samaritan Food Donation Act 2024 does not help: section 4 of that Act covers liability for death or injury from eating the food, not this offence."
+  ],
+  "example": "One box of biscuits bought abroad for yourself. Give it to your neighbour as a friend: section 8(5)(b), the Act does not extend to it. Drop the same box at a food bank: a donation, so a supply, so section 161(1) is met in full. The importer cannot use the due diligence defence (section 164(3)).",
+  "innocent": "The rule stops traders from using the personal allowance to bring in unchecked food, and donated food reaches strangers. Prosecution over a biscuit tin is improbable, and an exemption order may exist outside the text checked.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
+  "wow": 5,
+  "confidence": 4
+ },
+ {
+  "id": "B09-04",
+  "title": "Accidentally delaying a food inspector is fined four times impersonating one",
+  "kind": "penalty",
+  "summary": "A person who 'intentionally or otherwise' delays an investigator doing his duties faces up to $10,000 or 6 months' jail. A person who pretends to be a food inspector faces up to $2,500 or 6 months under the same Act. The jail maximum is the same but the fine is four times larger for the delay.",
+  "provisions": [
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-253",
+    "label": "Food Safety and Security Act 2025, s 253(2)(b)",
+    "quote": "intentionally or otherwise obstructs, hinders or delays an investigator or an outsourced enforcement officer, in the discharge of his or her duties"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-253",
+    "label": "Food Safety and Security Act 2025, s 253(4)(a)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-255",
+    "label": "Food Safety and Security Act 2025, s 255(1)(c)",
+    "quote": "to be a food inspector when he or she is not a food inspector"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-255",
+    "label": "Food Safety and Security Act 2025, s 255(1)",
+    "quote": "to a fine not exceeding $2,500 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The Act (or the relevant Part) has been brought into force; section 1 leaves the date to a Gazette notice, which is not in the text checked.",
+   "Both offenders are individuals.",
+   "'Or otherwise' is read as covering unintended delay; the general defences in the Penal Code are left aside.",
+   "Only the offences in this Act are compared."
+  ],
+  "example": "A parks a trolley in the corridor without thinking and holds up the inspector: maximum fine $10,000. B poses as a food inspector: maximum fine $2,500. $10,000 / $2,500 = 4. Both face up to 6 months.",
+  "innocent": "Section 170 of the Penal Code separately punishes pretending to be a public servant and acting in that role with up to 2 years' jail, so a serious impostor can be charged there. General defences such as accident may protect a truly blameless delay.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged. Penal Code section 170: no amendment found in a search of the 2022 to 2026 Acts for that section number.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B09-05",
+  "title": "A cracked phone screen can mean you failed to show your food licence",
+  "kind": "oddity",
+  "summary": "A food licence can be shown on a phone. But it legally counts as not displayed if the officer cannot read the screen because of 'cracking, dimming, dirt or any other fault'. Failing to show a licence without delay carries up to $5,000 or 3 months' jail, and this section has no reasonable-excuse wording, although the next section does.",
+  "provisions": [
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-300",
+    "label": "Food Safety and Security Act 2025, s 300(4)(a)",
+    "quote": "is unable to be read by the police officer, investigator or outsourced enforcement officer to whom it is displayed because of cracking, dimming, dirt or any other fault, damage or obstruction"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-300",
+    "label": "Food Safety and Security Act 2025, s 300(1)",
+    "quote": "if the holder refuses or fails to show the holder’s FSSA authorisation without delay when requested to do so"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-300",
+    "label": "Food Safety and Security Act 2025, s 300(2)(a)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-301",
+    "label": "Food Safety and Security Act 2025, s 301(3)",
+    "quote": "A person who, without reasonable excuse, fails to comply with a direction"
+   }
+  ],
+  "assumptions": [
+   "The Act (or the relevant Part) has been brought into force; section 1 leaves the date to a Gazette notice, which is not in the text checked.",
+   "The licence is in digital form and the holder has no other way to show it without delay.",
+   "The officer is one of those listed in section 300(1) and (6)."
+  ],
+  "example": "A hawker opens the valid licence on a phone. Screen readable: section 300(3), taken to have shown it, no offence. Same licence, screen too cracked to read: section 300(4)(a), not displayed, so the holder has failed to show it: up to $5,000 or 3 months.",
+  "innocent": "An officer cannot check what cannot be read, and the holder can use another device. Similar wording exists for digital licences in other Singapore laws, and general criminal defences may apply.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B09-06",
+  "title": "Banned food licensees cannot be shift managers but can be directors",
+  "kind": "gap",
+  "summary": "A person whose food business licence is revoked can be disqualified for up to 3 years from holding the licence and from being an 'executive staffer' of the same type of food business. But 'executive staffer' excludes anyone who is an officer of the business, and officer includes a director. So this ban reaches the employed shift manager and not the company director.",
+  "provisions": [
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-298",
+    "label": "Food Safety and Security Act 2025, s 298(2)(b)",
+    "quote": "from being an executive staffer of the same type of licensable food business at any premises"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-298",
+    "label": "Food Safety and Security Act 2025, s 298(7)",
+    "quote": "who is not an officer of the food business if it is a corporation, an unincorporated association or a partnership"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-003",
+    "label": "Food Safety and Security Act 2025, s 3(1), officer",
+    "quote": "in relation to a corporation, means any director, partner, chief executive, manager, secretary or other similar officer of the corporation"
+   },
+   {
+    "act": "2025/007-food-safety-and-security-act",
+    "file": "section-092",
+    "label": "Food Safety and Security Act 2025, s 92(3)(a)",
+    "quote": "must be read as if the paragraph refers only to the officers of the entity instead of the entity"
+   }
+  ],
+  "assumptions": [
+   "The Act (or the relevant Part) has been brought into force; section 1 leaves the date to a Gazette notice, which is not in the text checked.",
+   "The disqualified person was the licence holder as an individual.",
+   "The new business is a company that already holds its own licence.",
+   "The company's licence has no condition barring the person."
+  ],
+  "example": "Ms Tan's restaurant licence is revoked and she is disqualified for 3 years. Job 1: employed to run daily operations at another company's restaurant, not an officer: executive staffer, barred. Job 2: director of that same company, running the same daily operations: an officer, so not an executive staffer, so section 298(2)(b) does not bar her.",
+  "innocent": "The Agency must weigh an officer's disqualification when deciding a licence application (section 92(2)(a) and (3)(a)) and can change licence conditions, so a disqualified director can be stopped another way. But that is a factor to weigh, not a ban.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B09-07",
+  "title": "Ex-financial firms pay eight times more for ignoring old orders than new",
+  "kind": "penalty",
+  "summary": "Once a firm stops being a specified financial institution, breaking a direction that carried over from before costs up to $1 million plus $100,000 a day. Breaking a fresh direction issued to it after that point costs up to $125,000 plus $12,500 a day. While it was still licensed, breaking a general section 3 direction cost at most $20,000.",
+  "provisions": [
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-061",
+    "label": "Financial Services and Markets Act 2022, s 61(3)",
+    "quote": "to a fine not exceeding $1 million and, in the case of a continuing offence, to a further fine not exceeding $100,000 for every day"
+   },
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-060",
+    "label": "Financial Services and Markets Act 2022, s 60(6)",
+    "quote": "to a fine not exceeding $125,000 and, in the case of a continuing offence, to a further fine not exceeding $12,500 for every day"
+   },
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-003",
+    "label": "Financial Services and Markets Act 2022, s 3(4)",
+    "quote": "A financial institution that fails or refuses to comply with a direction issued under this section shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $20,000"
+   }
+  ],
+  "assumptions": [
+   "The firm falls within the prescribed classes of specified financial institution in section 58.",
+   "The old direction was issued under section 3 and was in force when the firm ceased.",
+   "The new direction is issued under section 60(1).",
+   "Daily fines run only after conviction."
+  ],
+  "example": "Same firm, same instruction to keep records. Ordered on Monday under section 3, broken while licensed: up to $20,000. Broken after the licence ends: section 61(3), up to $1,000,000, which is 50 times more. If instead the order is first issued after the licence ends: section 60(6), up to $125,000. $1,000,000 / $125,000 = 8.",
+  "innocent": "A firm leaving supervision has nothing left to lose, so a heavy fine makes sense for carried-over orders, some of which came from Acts with heavy penalties. That does not explain why new orders to the same firm are fined less.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Act 19 of 2023, Act 12 of 2024 and Act 24 of 2026 amend other sections, not the quoted penalty provisions: unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B09-08",
+  "title": "Crypto firms: late lawsuit notice is fined more than trading after revocation",
+  "kind": "penalty",
+  "summary": "A licensed digital token service provider that is slow to tell MAS about any civil suit against it faces a fine of up to $250,000. One whose licence is revoked and carries on business anyway faces up to $100,000, plus $10,000 a day after conviction, under the section written for that case.",
+  "provisions": [
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-144",
+    "label": "Financial Services and Markets Act 2022, s 144(1)(a)",
+    "quote": "any civil or criminal proceeding instituted against the licensee, whether in Singapore or elsewhere"
+   },
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-144",
+    "label": "Financial Services and Markets Act 2022, s 144(3)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $250,000"
+   },
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-141",
+    "label": "Financial Services and Markets Act 2022, s 141(6)",
+    "quote": "must cease to carry on the business of providing any type of digital token service from the date the licence lapses"
+   },
+   {
+    "act": "2022/018-financial-services-and-markets-act",
+    "file": "section-141",
+    "label": "Financial Services and Markets Act 2022, s 141(8)",
+    "quote": "to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day"
+   }
+  ],
+  "assumptions": [
+   "Only sections 141(8) and 144(3) are compared.",
+   "The daily fine has not yet begun, since it runs only after conviction."
+  ],
+  "example": "Firm A is sued by a supplier for $500 and tells MAS too late: up to $250,000. Firm B has its licence revoked and keeps trading: up to $100,000 under section 141(8). After conviction B would need to continue 15 more days to reach $250,000 (100,000 + 15 x 10,000).",
+  "innocent": "Trading after revocation is also unlicensed trading under section 137, with up to $250,000 for a firm and up to 3 years' jail for an individual, so prosecutors can choose the heavier charge. The conflict is within the lighter, more specific section.",
+  "amended": "Searched the 2022 to 2026 Acts for this Act's name. Act 19 of 2023, Act 12 of 2024 and Act 24 of 2026 amend other sections, not the quoted penalty provisions: unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B09-09",
+  "title": "The same lie about being a public accountant carries 12 months or 6",
+  "kind": "penalty",
+  "summary": "Someone not registered who holds himself out to be a public accountant faces up to 12 months' jail, and 2 years on a repeat conviction. Two sections later, falsely representing oneself to be a public accountant, or forging the registration certificate, carries at most 6 months with no repeat tier. The first-time fine cap is $5,000 in both.",
+  "provisions": [
+   {
+    "act": "accountants-act",
+    "file": "section-056",
+    "label": "Accountants Act 2004, s 56(1)(b)",
+    "quote": "hold himself or herself out to be a public accountant"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-056",
+    "label": "Accountants Act 2004, s 56(6)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both and, in the case of a second or subsequent conviction, to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-058",
+    "label": "Accountants Act 2004, s 58(c)",
+    "quote": "forges, alters or counterfeits any certificate of registration as a public accountant issued under this Act"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-058",
+    "label": "Accountants Act 2004, s 58(e)",
+    "quote": "personates or falsely represents himself or herself to be a public accountant"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-058",
+    "label": "Accountants Act 2004, s 58",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months or to both"
+   }
+  ],
+  "assumptions": [
+   "The offender is an individual who is not registered and has no exemption under section 56(5).",
+   "Only offences in this Act are compared."
+  ],
+  "example": "A prints name cards saying 'public accountant': section 56, up to 12 months; second conviction up to 2 years. B forges a registration certificate: section 58, up to 6 months, every time. A's own conduct also fits section 58(e), so one lie has two maximums.",
+  "innocent": "Forgery and cheating are punished far more heavily under general criminal law, so section 58 may only be a fallback. Overlapping offences are common and the prosecutor picks.",
+  "amended": "Searched the 2022 to 2026 Acts for Accountants Act (Acts 32 and 36 of 2022, 21 of 2024, 24 of 2025 and others). Act 32 of 2022 s 16 widened section 56(6) to suspended accountants but kept the penalties; Act 24 of 2025 s 30 adjusted section 56(1A) only. Section 58: no amendment found.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B09-10",
+  "title": "It is a crime to break a rule that forbids nothing",
+  "kind": "oddity",
+  "summary": "Section 57(1) of the Accountants Act says an unregistered person 'is not entitled to recover' fees for public accountancy services. It prohibits no act. Section 57(3) then makes anyone who 'contravenes subsection (1)' a criminal, with up to 12 months' jail, or 2 years on a repeat conviction.",
+  "provisions": [
+   {
+    "act": "accountants-act",
+    "file": "section-057",
+    "label": "Accountants Act 2004, s 57(1)",
+    "quote": "a person is not entitled to recover any expenses or remuneration for or in respect of any public accountancy services rendered or provided unless"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-057",
+    "label": "Accountants Act 2004, s 57(3)",
+    "quote": "Any person who contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   }
+  ],
+  "assumptions": [
+   "'Contravene' needs a duty or prohibition to be broken.",
+   "Section 57(1) is read literally, as removing a right to payment."
+  ],
+  "example": "An unregistered person sues for a $3,000 audit fee. Section 57(1): the claim fails. Has he contravened it? The subsection says what he cannot obtain, not what he must not do. On the literal reading no conduct fits section 57(3); on a looser reading, asking for or accepting the fee is a crime.",
+  "innocent": "A court would probably read section 57(1) as forbidding a person to charge or collect the fee, which gives section 57(3) something to punish.",
+  "amended": "Searched the 2022 to 2026 Acts for Accountants Act (Acts 32 and 36 of 2022, 21 of 2024, 24 of 2025 and others). No amendment to section 57 found: unchanged.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B09-11",
+  "title": "The law orders four kinds of accounting practice to answer but punishes three",
+  "kind": "gap",
+  "summary": "If a public accountant, accounting corporation, accounting firm or accounting LLP refuses the Registrar's request for documents in a complaint review, section 41(7) creates an offence. But the words that fix guilt list only the first three. The accounting LLP is named as the refuser and then left out.",
+  "provisions": [
+   {
+    "act": "accountants-act",
+    "file": "section-041",
+    "label": "Accountants Act 2004, s 41(7)",
+    "quote": "If any public accountant, accounting corporation, accounting firm or accounting LLP refuses or fails, without reasonable excuse, to provide any document or information"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-041",
+    "label": "Accountants Act 2004, s 41(7)",
+    "quote": "the public accountant, accounting corporation or accounting firm (as the case may be) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-002",
+    "label": "Accountants Act 2004, s 2(1)",
+    "quote": "“accounting firm” means a firm approved as an accounting firm under section 18"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-002",
+    "label": "Accountants Act 2004, s 2(1)",
+    "quote": "“firm” means a sole proprietorship or partnership"
+   }
+  ],
+  "assumptions": [
+   "A limited liability partnership approved under section 18A is not also an accounting firm approved under section 18.",
+   "Penal words are read strictly."
+  ],
+  "example": "An accounting firm ignores the request without excuse: guilty, up to $2,000. An accounting LLP ignores the same request: the first half of the sentence applies to it, the second half names no LLP, so nobody is stated to be guilty.",
+  "innocent": "Plainly a slip made when LLPs were added; a court might read the missing words in, and the LLP still faces disciplinary action.",
+  "amended": "Searched the 2022 to 2026 Acts for Accountants Act (Acts 32 and 36 of 2022, 21 of 2024, 24 of 2025 and others). Act 24 of 2025 s 24 rewrote parts of section 41 (subsections (1), (1A), (3), (3A)) but did not touch subsection (7): the omission remains.",
+  "wow": 2,
+  "confidence": 5
+ },
+ {
+  "id": "B09-12",
+  "title": "Not reporting your house move risks jail; not reporting your shop's closure doesn't",
+  "kind": "penalty",
+  "summary": "A sole proprietor who does not report a new home address within 14 days faces up to $5,000 or 12 months' jail. One who does not report within 14 days that the business has closed faces up to $5,000 and no jail. A public accountant who fails to report a new address faces only a $1,000 fine.",
+  "provisions": [
+   {
+    "act": "business-names-registration-act",
+    "file": "section-019",
+    "label": "Business Names Registration Act 2014, s 19(1)",
+    "quote": "must lodge with the Registrar a notice of the individual’s new residential address within 14 days after the date of change"
+   },
+   {
+    "act": "business-names-registration-act",
+    "file": "section-035",
+    "label": "Business Names Registration Act 2014, s 35(3)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "business-names-registration-act",
+    "file": "section-022",
+    "label": "Business Names Registration Act 2014, s 22(3)",
+    "quote": "Any registered person who fails to comply with subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000"
+   },
+   {
+    "act": "accountants-act",
+    "file": "section-014",
+    "label": "Accountants Act 2004, s 14(2)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $1,000"
+   }
+  ],
+  "assumptions": [
+   "The person is a registered individual proprietor.",
+   "The move was not reported under section 10 of the National Registration Act 1965, which would count as telling the Registrar."
+  ],
+  "example": "Day 15 after moving home, nothing reported: up to $5,000 or 12 months, or both. Day 15 after closing the shop, nothing reported: up to $5,000, no jail. A public accountant late with the same address: up to $1,000.",
+  "innocent": "The home address is how officials find the owner. Reporting the move for the identity card counts as compliance, so few people are exposed.",
+  "amended": "Searched the 2022 to 2026 Acts for both names. Act 21 of 2024 and Act 3 of 2024 amend other sections of the Business Names Registration Act: sections 19, 22 and 35 unchanged. Accountants Act section 14(1) changed by Act 21 of 2024 (adds contact address) and Act 24 of 2025 (30 days becomes 14 days); the $1,000 fine in section 14(2) is unchanged.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B09-13",
+  "title": "A lender can seize pledged furniture because you cannot show a rent receipt",
+  "kind": "oddity",
+  "summary": "Under the Bills of Sale Act 1886, a lender holding household goods as security may seize them even when every repayment is on time, if the borrower fails without reasonable excuse to produce his last rent and property tax receipts on written demand. If the lender then sells them other than by public auction, the sale is void and a helper can be fined up to $200, but the section states no fine for the lender.",
+  "provisions": [
+   {
+    "act": "bills-of-sale-act",
+    "file": "section-008",
+    "label": "Bills of Sale Act 1886, s 8(1)(d)",
+    "quote": "if the grantor does not without reasonable excuse upon demand in writing by the grantee produce to him his last receipts for rent and property tax"
+   },
+   {
+    "act": "bills-of-sale-act",
+    "file": "section-009",
+    "label": "Bills of Sale Act 1886, s 9(2)",
+    "quote": "Any sale made in contravention of this section shall be absolutely void, and any person aiding or abetting such sale shall be liable to a fine not exceeding $200"
+   }
+  ],
+  "assumptions": [
+   "The bill of sale is valid, attested and registered, and given as security for money.",
+   "The borrower has no reasonable excuse for not producing the receipts."
+  ],
+  "example": "Loan secured on a piano, all instalments paid. Written demand for the last rent receipt, ignored without excuse: section 8(1)(d) permits seizure. The piano must stay on the premises 5 clear days, during which the borrower can apply to the High Court. A private sale after that is void; the helper faces up to $200.",
+  "innocent": "Unpaid rent or property tax could let someone else take the goods first, so receipts protect the lender. The court can stop the sale, and the lender loses out because the sale is void.",
+  "amended": "Searched the 2022 to 2026 Acts for 'Bills of Sale': no hits. Unchanged.",
+  "wow": 3,
+  "confidence": 4
+ }
+]

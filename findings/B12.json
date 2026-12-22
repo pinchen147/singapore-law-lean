@@ -1,0 +1,558 @@
+[
+ {
+  "id": "B12-01",
+  "title": "Selling a candy cigarette is punished harder than selling a child real ones",
+  "kind": "penalty",
+  "summary": "Selling sweets that look like cigarettes, to anyone, carries up to $10,000 or 6 months in jail. Selling real cigarettes to an under-aged person carries a fine of up to $5,000 and no jail. The 2026 amending Act raises the first to $100,000 or 3 years and leaves the second alone.",
+  "provisions": [
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(1)(a)",
+    "quote": "distribute, sell, offer for sale or possess for sale in Singapore, any confectionery or other food product, or any toy, device or article … that resembles, or is designed to resemble, a tobacco product"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(4)(a)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both, unless paragraph (b) applies"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-010",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(a) and (d)",
+    "quote": "sells any tobacco product to an under-aged person … an offence under paragraph (a) to a fine not exceeding $5,000 and, in the case of a second or subsequent conviction, to a fine not exceeding $10,000"
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-007",
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(4)(a)",
+    "quote": "to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 3 years or to both, unless paragraph (b) applies"
+   }
+  ],
+  "assumptions": [
+   "Both sellers are first offenders.",
+   "The shop selling real cigarettes holds a valid retail licence, so only s 10 is broken.",
+   "No exemption order under s 22 applies.",
+   "The comparison is of maximum penalties under this Act only."
+  ],
+  "example": "Shop A sells a box of candy cigarettes to a 40-year-old: s 16(1)(a) and (4)(a), maximum $10,000 and 6 months. Shop B sells 20 real cigarettes to a 12-year-old: s 10(1)(a) and (d), maximum $5,000 and 0 months. A repeat of B reaches $10,000, still with no jail. Once section 7 of the 2026 Act is in force, shop A faces $100,000 and 3 years, which is 20 times shop B's fine.",
+  "innocent": "Imitation products are banned outright, while tobacco is a licensed trade where the shop also risks losing its licence. The imitation ban also covers vaping-style devices, which explains the high ceiling. Maximums are not typical sentences.",
+  "amended": "Changed by Act 9 of 2026, s 7 (new s 16A: $100,000 or 3 years; repeat $200,000 or 6 years; toys and confectionery given as illustrations). All amending sections of that Act were listed: none touches s 10. It starts on a date the Minister appoints; the files do not show that date. Acts 31/2022, 12/2023, 32/2024, 7/2025 and 19/2025 mention the Act but do not change ss 10 or 16.",
+  "wow": 5,
+  "confidence": 5
+ },
+ {
+  "id": "B12-02",
+  "title": "Read literally, the ban on fake cigarettes also bans real ones",
+  "kind": "contradiction",
+  "summary": "Section 16 bans the sale of any 'article' that is 'capable of being smoked'. It never says that real tobacco products are left out. A real cigarette is an article capable of being smoked, yet section 18 lets licensed shops sell cigarettes.",
+  "provisions": [
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(1)(b)",
+    "quote": "A person must not import into Singapore, or distribute, sell, offer for sale or possess for sale in Singapore, any confectionery or other food product, or any toy, device or article … that is capable of being smoked"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(8)",
+    "quote": "It is not necessary for an item mentioned in subsection (1) or (2) to contain tobacco or a tobacco product or tobacco substitute."
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-018",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 18(3)(b)",
+    "quote": "sell or offer for sale by retail any tobacco product"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-018",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 18(11)",
+    "quote": "any tobacco product that is prohibited under section 15"
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-007",
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(1)(a)(ii)",
+    "quote": "any article, device or food product … that is capable of being smoked"
+   }
+  ],
+  "assumptions": [
+   "'Article' has its ordinary meaning; the Act does not define it.",
+   "Paragraphs (a) to (d) of s 16(1) are alternatives, joined by 'or'.",
+   "The section heading is not used to narrow the words."
+  ],
+  "example": "A licensed shop sells one ordinary cigarette. Under s 18(3) the licence covers the sale. Under s 16(1)(b): is it an article? Yes. Is it capable of being smoked? Yes. So the same sale is an offence with a maximum of $10,000 or 6 months. Section 16(8) says tobacco is not necessary, which does not say that tobacco takes an item out.",
+  "innocent": "A court would read s 16 with its heading, 'imitation tobacco products', and with the licensing scheme. Section 18(11) says a licence does not cover products banned by s 15 and does not mention s 16, which suggests nobody thought s 16 reached real cigarettes.",
+  "amended": "The wording is kept by Act 9 of 2026, s 7 (new s 16A(1)(a)(ii)), again with no exception for real tobacco. That Act's new definition of 'imitation tobacco product' excludes vaporisers but not tobacco products (s 4(d)).",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B12-03",
+  "title": "A pencil you can pretend to smoke fits the ban on imitation cigarettes",
+  "kind": "oddity",
+  "summary": "The law bans any toy, device or article that 'may be used in such a way as to mimic the act of smoking'. The test is what could be done with the thing, not what it is for or looks like. Even possessing one is an offence, with a fine of up to $2,000, rising to $10,000 under the 2026 Act.",
+  "provisions": [
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(1)(c)",
+    "quote": "that may be used in such a way as to mimic the act of smoking"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(3)(a)",
+    "quote": "possess in Singapore, other than for the purpose of sale in Singapore"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-016",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(7)",
+    "quote": "A person who contravenes subsection (3) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000."
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-007",
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(5)",
+    "quote": "A person who contravenes subsection (3) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000."
+   }
+  ],
+  "assumptions": [
+   "A pencil held between two fingers and drawn from the lips mimics the act of smoking.",
+   "'May be used' means 'can be used'.",
+   "No exemption under s 22 applies."
+  ],
+  "example": "Step 1: a pencil is an article. Step 2: it can be held and puffed like a cigarette, so s 16(1)(c) fits. Step 3: keeping it in a school bag is possession other than for sale, s 16(3)(a). Step 4: maximum fine $2,000 under s 16(7), or $10,000 under new s 16A(5). A round eraser that cannot be held that way falls outside.",
+  "innocent": "The clause was written for e-cigarettes and similar devices. A court would read it with its heading and purpose, and no prosecutor would charge a pencil. The Minister can also exempt things under s 22.",
+  "amended": "Act 9 of 2026, s 7 keeps the same words in new s 16A(1)(a)(iii) and raises the possession fine from $2,000 to $10,000. It starts on an appointed date that the files do not show.",
+  "wow": 5,
+  "confidence": 3
+ },
+ {
+  "id": "B12-04",
+  "title": "Buying cigarettes for a child is punished five times harder than giving them",
+  "kind": "penalty",
+  "summary": "Buying a tobacco product in order to give it to an under-aged person carries a fine of up to $2,500. Actually giving a tobacco product to an under-aged person carries up to $500. The preparation costs more than the deed.",
+  "provisions": [
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-010",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(b)",
+    "quote": "buys or acquires any tobacco product for the purpose of giving it, whether or not for a consideration, to an under-aged person"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-010",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(e)",
+    "quote": "an offence under paragraph (b) to a fine not exceeding $2,500"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-010",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(c) and (f)",
+    "quote": "gives or furnishes any tobacco product to an under-aged person … an offence under paragraph (c) to a fine not exceeding $500"
+   }
+  ],
+  "assumptions": [
+   "First offences.",
+   "The person who gives already had the cigarettes for personal use, so did not buy them for the child."
+  ],
+  "example": "Adult A buys a pack meaning to give it to a 15-year-old and is stopped at the shop door: maximum $2,500. Adult B takes a pack from a pocket and hands it to a 15-year-old, who smokes it: maximum $500. The ratio is 5. For repeat offences the figures are $5,000 and $1,000.",
+  "innocent": "The higher fine is aimed at people who buy cigarettes to order for children, which is planned. A casual offer from one's own pack is treated as less serious. Someone who buys and then gives commits both offences.",
+  "amended": "Unchanged. Act 9 of 2026 amends ss 1, 2, 14 to 18A, 23, 26, 28 to 30, 37 and others, but not s 10. The other 2022 to 2026 Acts that name this Act do not touch s 10.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B12-05",
+  "title": "A doctor who asks if you have a living will can be jailed",
+  "kind": "oddity",
+  "summary": "A person who has, or is likely to have, a patient's medical care must not ask whether the patient has made an advance medical directive. The maximum penalty is $5,000, 12 months in jail, or both. The search of the register comes only after the patient is certified terminally ill and can no longer decide.",
+  "provisions": [
+   {
+    "act": "advance-medical-directive-act",
+    "file": "section-015",
+    "label": "Advance Medical Directive Act 1996, s 15(1)",
+    "quote": "must not ask or otherwise enquire of the patient as to whether or not the patient has made or intends to make a directive"
+   },
+   {
+    "act": "advance-medical-directive-act",
+    "file": "section-015",
+    "label": "Advance Medical Directive Act 1996, s 15(4)",
+    "quote": "to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "advance-medical-directive-act",
+    "file": "section-009",
+    "label": "Advance Medical Directive Act 1996, s 9(1)(e)",
+    "quote": "forward the certificate to the Registrar with a request that a search of the register be conducted"
+   }
+  ],
+  "assumptions": [
+   "The question is asked outside the discussions allowed by s 15(2).",
+   "The person asking has, or is likely to have, medical care of the patient."
+  ],
+  "example": "A nurse filling in an admission form asks, 'Do you have an advance medical directive?' That is an enquiry under s 15(1), and the maximum is 12 months in jail. The doctor in charge may instead 'discuss and explore' the concept of directives under s 15(2), if the discussion is good medical practice and furthers public education.",
+  "innocent": "This is deliberate. It stops patients from feeling pushed to sign away treatment, and s 15(2) leaves room for a doctor's general discussion.",
+  "amended": "Unchanged in substance. Act 11 of 2023, s 28 only replaces 'Director' with 'Director-General' in ss 2, 6, 9 and 21. Acts 23/2022 and 32/2024 only list the Act in the Public Defenders Act.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B12-06",
+  "title": "A trade union with six members left cannot validly dissolve itself",
+  "kind": "gap",
+  "summary": "A registered trade union's dissolution takes effect only when the Registrar registers a notice of it. That notice must be signed by 7 members and by the secretary. A union that has shrunk to 6 members does not have 7 members to sign.",
+  "provisions": [
+   {
+    "act": "trade-unions-act",
+    "file": "section-042",
+    "label": "Trade Unions Act 1940, s 42(1)",
+    "quote": "notice of the dissolution signed by 7 members and by the secretary of the trade union shall, within 14 days of the dissolution, be sent to the Registrar"
+   },
+   {
+    "act": "trade-unions-act",
+    "file": "section-042",
+    "label": "Trade Unions Act 1940, s 42(2)",
+    "quote": "The dissolution shall have effect from the date of the registration."
+   },
+   {
+    "act": "trade-unions-act",
+    "file": "section-009",
+    "label": "Trade Unions Act 1940, s 9(1)",
+    "quote": "shall be signed by at least 7 members of the trade union"
+   },
+   {
+    "act": "trade-unions-act",
+    "file": "section-015",
+    "label": "Trade Unions Act 1940, s 15(1)(b)(vii)",
+    "quote": "that the trade union has ceased to exist"
+   }
+  ],
+  "assumptions": [
+   "The union has 6 members in all, and no one joins.",
+   "The Registrar cannot accept a notice with fewer signatures; s 42 gives no power to waive them."
+  ],
+  "example": "The union registers with 7 members, the minimum for the form. One retires, leaving 6. All 6 vote to close. The notice needs 7 members' signatures and only 6 exist, so it cannot be registered, and under s 42(2) the dissolution has no effect. With 7 members the same vote works.",
+  "innocent": "The Registrar can cancel the registration under s 15 with 2 months' notice, for example if the union has ceased to exist, and s 19 then says the union shall be dissolved. In practice officials would find a way.",
+  "amended": "Unchanged. Act 30 of 2024, Eighth Schedule amends ss 2, 10, 14, 15, 22, 27, 28, 30, 33 to 35, 46, 47, 49 and 62, but not s 42. Acts 17/2024 and 10/2025 do not amend it either.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B12-07",
+  "title": "A solvent partnership that files late is legally treated as unable to pay",
+  "kind": "oddity",
+  "summary": "A limited liability partnership must lodge a yearly declaration on whether it can pay its debts. If it does not, the winding-up rules treat it as unable to pay its debts until it lodges a declaration that it can. That is a ground on which the court may wind it up, whatever its bank balance.",
+  "provisions": [
+   {
+    "act": "limited-liability-partnerships-act",
+    "file": "schedule-05",
+    "label": "Limited Liability Partnerships Act 2005, Fifth Schedule para 3(2)(d)",
+    "quote": "the limited liability partnership fails to lodge a declaration as required under section 30, until such time as a declaration referred to in section 30(1)(a) is lodged"
+   },
+   {
+    "act": "limited-liability-partnerships-act",
+    "file": "schedule-05",
+    "label": "Limited Liability Partnerships Act 2005, Fifth Schedule para 3(1)(c)",
+    "quote": "the limited liability partnership is unable to pay its debts"
+   },
+   {
+    "act": "limited-liability-partnerships-act",
+    "file": "section-030",
+    "label": "Limited Liability Partnerships Act 2005, s 30(3)",
+    "quote": "subsequently once in every calendar year at intervals of not more than 15 months"
+   },
+   {
+    "act": "limited-liability-partnerships-act",
+    "file": "section-030",
+    "label": "Limited Liability Partnerships Act 2005, s 30(5)(b)",
+    "quote": "paragraph 3(2)(d) of the Fifth Schedule applies"
+   }
+  ],
+  "assumptions": [
+   "No extension of time was granted under s 30(4).",
+   "An eligible applicant, such as a creditor or a partner, applies to the court."
+  ],
+  "example": "A firm has $10 million in cash and owes $1,000. It lodged its last declaration 15 months and 1 day ago. Under para 3(2)(d) it counts as unable to pay its debts, so the ground in para 3(1)(c) is met. A firm with $0 that files on time and honestly says it cannot pay is not caught by para 3(2)(d); a creditor must prove its insolvency another way.",
+  "innocent": "The court 'may' wind up; it need not, and would not wind up a rich firm over a late form. The firm can cure the problem by filing. The rule gives creditors a lever against firms that go silent.",
+  "amended": "Unchanged. Act 21 of 2024 amends ss 2, 19, 34 to 37 and 94. Act 31 of 2022, s 22(5) changes only para 31(2) of the Fifth Schedule. A search of the 2022 to 2026 Acts found no change to s 30 or para 3.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B12-08",
+  "title": "Joining an illegal strike risks more jail than quitting to endanger life",
+  "kind": "penalty",
+  "summary": "Taking part in an illegal strike carries up to 6 months in jail. Breaking a work contract maliciously, knowing that it will probably endanger human life, carries up to 3 months in the same Act. So does using violence to force someone to stop work.",
+  "provisions": [
+   {
+    "act": "trade-disputes-act",
+    "file": "section-005",
+    "label": "Trade Disputes Act 1941, s 5(1)",
+    "quote": "to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months or to both"
+   },
+   {
+    "act": "trade-disputes-act",
+    "file": "section-011",
+    "label": "Trade Disputes Act 1941, s 11",
+    "quote": "will be to endanger human life or cause serious bodily injury … to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months or to both"
+   },
+   {
+    "act": "trade-disputes-act",
+    "file": "section-009",
+    "label": "Trade Disputes Act 1941, s 9(a)",
+    "quote": "uses violence to or intimidates such other person or his wife or children, or injures his property"
+   },
+   {
+    "act": "trade-disputes-act",
+    "file": "section-003",
+    "label": "Trade Disputes Act 1941, s 3(1)(a)",
+    "quote": "it has any other object than the furtherance of a trade dispute within the trade or industry in which the persons taking part in the industrial action are engaged"
+   }
+  ],
+  "assumptions": [
+   "Only offences under this Act are compared.",
+   "The strike is peaceful and illegal only because it supports workers in another industry."
+  ],
+  "example": "Worker A joins a peaceful one-day stoppage in sympathy with another industry: s 3(1)(a) makes it illegal, and s 5(1) allows 6 months. Worker B walks off a life-support job out of malice, knowing someone will probably die: s 11 allows 3 months. The maximum fine is $2,000 for both.",
+  "innocent": "Other laws, such as the Penal Code, can punish violence and causing harm much more heavily, so B would not be charged only under s 11. The Act treats illegal strikes as a threat to the whole public.",
+  "amended": "Penalties unchanged. Act 30 of 2024, Seventh Schedule extends ss 2, 3, 8, 10, 11 and 15 to platform workers and does not alter the maximums. Act 10 of 2025, s 54 changes only s 15(4A).",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B12-09",
+  "title": "The flag in your trade mark: 5 years; misused elsewhere: 6 months",
+  "kind": "penalty",
+  "summary": "Using the Singapore flag or arms, or something likely to be mistaken for the arms, on a trade mark without the President's order carries up to $50,000 or 5 years in jail. Regulations on the use of the national symbols can set at most $30,000 or 6 months. Shops that merely stock goods bearing the mark face the same 5 years.",
+  "provisions": [
+   {
+    "act": "trade-marks-act",
+    "file": "section-052",
+    "label": "Trade Marks Act 1998, s 52(1)",
+    "quote": "any representation of the Arms or the Flag of Singapore, or of any arms or devices likely to be mistaken for them"
+   },
+   {
+    "act": "trade-marks-act",
+    "file": "section-052",
+    "label": "Trade Marks Act 1998, s 52(2)(c)",
+    "quote": "has in the person’s possession for the purpose of trade or manufacture"
+   },
+   {
+    "act": "trade-marks-act",
+    "file": "section-052",
+    "label": "Trade Marks Act 1998, s 52(3)",
+    "quote": "to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
+   },
+   {
+    "act": "2022/029-national-symbols-act",
+    "file": "section-014",
+    "label": "National Symbols Act 2022, s 14(2)(d)",
+    "quote": "which penalty must not exceed a fine of $30,000 or imprisonment for a term not exceeding 6 months or both"
+   }
+  ],
+  "assumptions": [
+   "No order of the President authorises the trade mark.",
+   "No other offence outside these two Acts is counted."
+  ],
+  "example": "A bakery prints a small Singapore flag inside its logo: s 52(1) and (3), maximum 5 years, or 60 months. Someone who breaks the national symbols regulations in the worst possible way: maximum 6 months. That is 10 times less jail. A shop that stocks the bakery's boxes for sale is also within s 52(2).",
+  "innocent": "A flag inside a trade mark can suggest government backing and mislead buyers, and the figure matches the register-forgery offence in s 50 of the same Act. Prosecution would be rare, and the President can authorise the use.",
+  "amended": "Section 52 unchanged. Act 7 of 2022 (ss 40 to 54) and Act 31 of 2022 (ss 22 and 23) amend other sections of the Trade Marks Act. The comparison uses Act 29 of 2022, which replaced the Singapore Arms and Flag and National Anthem Act 1959.",
+  "wow": 4,
+  "confidence": 4
+ },
+ {
+  "id": "B12-10",
+  "title": "A partner who put in no money still owes half the lost capital",
+  "kind": "oddity",
+  "summary": "Unless partners agree otherwise, they share losses equally, including losses of capital, however unequal their contributions. A partner who brought only work must pay the money partner for half of what was lost. The work itself earns no pay by default.",
+  "provisions": [
+   {
+    "act": "partnership-act",
+    "file": "section-024",
+    "label": "Partnership Act 1890, s 24(a)",
+    "quote": "must contribute equally towards the losses whether of capital or otherwise sustained by the firm"
+   },
+   {
+    "act": "partnership-act",
+    "file": "section-024",
+    "label": "Partnership Act 1890, s 24(f)",
+    "quote": "no partner shall be entitled to remuneration for acting in the partnership business"
+   },
+   {
+    "act": "partnership-act",
+    "file": "section-044",
+    "label": "Partnership Act 1890, s 44(a)",
+    "quote": "losses, including losses and deficiencies of capital, shall be paid first out of profits, next out of capital, and lastly, if necessary, by the partners individually in the proportion in which they were entitled to share profits"
+   }
+  ],
+  "assumptions": [
+   "There are two partners and no agreement, express or implied, about losses or pay.",
+   "There are no outside debts and no advances."
+  ],
+  "example": "Ann puts in $100,000. Ben puts in $0 and works full time for a year. The business closes with $40,000 left. Lost capital: $100,000 - $40,000 = $60,000. Each bears $30,000, so Ben pays in $30,000. The pot is $70,000 and goes to Ann. Ann is down $30,000. Ben is down $30,000 plus a year of unpaid work.",
+  "innocent": "It is a default rule, and any agreement, even an implied one, displaces it. Partners share profits equally by default too, so sharing losses equally is the mirror image. Lawyers know the rule well.",
+  "amended": "Unchanged. No 2022 to 2026 Act names the Partnership Act 1890.",
+  "wow": 4,
+  "confidence": 5
+ },
+ {
+  "id": "B12-11",
+  "title": "At $500,000 in capital, a company is made a member of a federation",
+  "kind": "cliff",
+  "summary": "A local company with paid-up capital of $500,000 or more becomes a member of the Singapore Business Federation automatically, with no application. It must then pay a subscription, capped at $1,500 a calendar year and recoverable in court as a debt. One dollar less and it owes nothing.",
+  "provisions": [
+   {
+    "act": "singapore-business-federation-act",
+    "file": "section-005",
+    "label": "Singapore Business Federation Act 2001, s 5(1)",
+    "quote": "local company which has a paid-up share capital of or above the amount of $500,000 … becomes, by virtue of this section and without election, admission or appointment, a member of the Federation"
+   },
+   {
+    "act": "singapore-business-federation-act",
+    "file": "section-012",
+    "label": "Singapore Business Federation Act 2001, s 12(3)",
+    "quote": "must not exceed in the aggregate $1,500 in any calendar year"
+   },
+   {
+    "act": "singapore-business-federation-act",
+    "file": "section-012",
+    "label": "Singapore Business Federation Act 2001, s 12(4)",
+    "quote": "may be recovered by the Council by an action for a debt in any court of competent jurisdiction"
+   }
+  ],
+  "assumptions": [
+   "No ministerial order under s 5(2) exempts the company or changes the $500,000 figure.",
+   "The subscription is set at the legal maximum; the actual rate is outside the Act."
+  ],
+  "example": "Company A has paid-up capital of $499,999: not a member, and it owes $0. Company B has $500,000: a member by law, owing up to $1,500 a year. The extra $1 of capital can cost $1,500 every year, or $15,000 over ten years.",
+  "innocent": "A single apex chamber funded by larger firms was the purpose of the Act. The sum is small for such a company, and membership can end under the Federation's Constitution.",
+  "amended": "Unchanged. No 2022 to 2026 Act names the Singapore Business Federation Act.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B12-12",
+  "title": "Forging the patents register: 1 year; forging the designs register: 5 years",
+  "kind": "penalty",
+  "summary": "Knowingly making a false entry in the patents register carries up to $5,000 or 12 months in jail. The same act on the registered designs or trade marks register carries up to $50,000 or 5 years. Even wrongly stamping 'patented' on a product you sell carries a bigger fine than forging the patents register.",
+  "provisions": [
+   {
+    "act": "patents-act",
+    "file": "section-098",
+    "label": "Patents Act 1994, s 98",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "patents-act",
+    "file": "section-099",
+    "label": "Patents Act 1994, s 99(1)",
+    "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+   },
+   {
+    "act": "registered-designs-act",
+    "file": "section-065",
+    "label": "Registered Designs Act 2000, s 65",
+    "quote": "makes, or causes to be made, a false entry in the Register … to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
+   },
+   {
+    "act": "trade-marks-act",
+    "file": "section-050",
+    "label": "Trade Marks Act 1998, s 50",
+    "quote": "makes, or causes to be made, a false entry in the register … to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
+   }
+  ],
+  "assumptions": [
+   "The false entry is made knowingly.",
+   "Only offences under these three Acts are compared."
+  ],
+  "example": "One person knowingly makes a false entry in each register. Patents: $5,000 and 1 year. Designs: $50,000 and 5 years. Trade marks: $50,000 and 5 years. The patents fine is 10 times smaller. A seller who falsely stamps 'patented' on goods: $10,000, twice the fine for forging the register.",
+  "innocent": "The three Acts were written at different times and nobody aligned the figures. General forgery or computer-crime laws could be used for a serious case.",
+  "amended": "Unchanged. Act 7 of 2022 amends many sections of the Patents, Registered Designs and Trade Marks Acts, but none of ss 98, 99, 65 or 50. Act 31 of 2022 changes only s 30A of the designs Act and s 109 of the trade marks Act. Act 5 of 2025 changes only s 88(5)(a) of the Patents Act, ss 68A and 68B of the designs Act and ss 53A, 81 and 81A of the trade marks Act.",
+  "wow": 3,
+  "confidence": 5
+ },
+ {
+  "id": "B12-13",
+  "title": "A secondhand dealer who never keeps records has not broken a listed offence",
+  "kind": "gap",
+  "summary": "Dealers in secondhand phones, watches and gold must keep records of every purchase and sale. The offence clause covers failing to submit, retain or produce the records, but leaves out the duty to keep them. Throwing records away early risks 12 months in jail; never writing any is not itself listed.",
+  "provisions": [
+   {
+    "act": "secondhand-goods-dealers-act",
+    "file": "section-010",
+    "label": "Secondhand Goods Dealers Act 2007, s 10(1)",
+    "quote": "Every secondhand goods dealer must keep in the dealer’s shop"
+   },
+   {
+    "act": "secondhand-goods-dealers-act",
+    "file": "section-010",
+    "label": "Secondhand Goods Dealers Act 2007, s 10(5)(a)",
+    "quote": "contravenes subsection (2), (3) or (4)"
+   },
+   {
+    "act": "secondhand-goods-dealers-act",
+    "file": "section-018",
+    "label": "Secondhand Goods Dealers Act 2007, s 18",
+    "quote": "Any person who is guilty of an offence under this Act shall be liable on conviction to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both."
+   }
+  ],
+  "assumptions": [
+   "No officer has yet asked for the records under s 10(2) or (4).",
+   "The licence has no separate condition about keeping records.",
+   "'Retain the records' in s 10(3) presupposes that records were made."
+  ],
+  "example": "Dealer A writes full records and throws them away after 4 years: breaks s 10(3), so s 10(5)(a) and s 18 apply, maximum $20,000 and 12 months. Dealer B never writes anything: breaks s 10(1), which s 10(5)(a) does not list, and s 18 punishes only a person already guilty of an offence.",
+  "innocent": "The first time an officer asks, Dealer B cannot produce records and s 10(4) is broken. The licence can also be revoked under s 8(1)(a)(vii) for breaking any provision, and a licence condition may cover it (s 4). The gap is narrow.",
+  "amended": "Unchanged. Only Act 5 of 2025, s 4(52) names the Act, in an Act about the electronic Gazette.",
+  "wow": 3,
+  "confidence": 4
+ },
+ {
+  "id": "B12-14",
+  "title": "Any food that contains nicotine counts as a tobacco product",
+  "kind": "oddity",
+  "summary": "The law says a 'tobacco substitute' is 'any article, object or thing that contains nicotine', with no minimum amount and no exception for food. A tobacco substitute is a tobacco product. So if a tomato contains a trace of nicotine, selling it needs a tobacco licence.",
+  "provisions": [
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-002",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 2(1), 'tobacco substitute'",
+    "quote": "means any article, object or thing that contains nicotine, but does not include any of the following"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-018",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 18(3)(b)",
+    "quote": "sell or offer for sale by retail any tobacco product"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-011",
+    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 11(1)(a)",
+    "quote": "uses or has in the person’s possession, in a public place or on a road in Singapore, any tobacco product"
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-004",
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 4(l)",
+    "quote": "in the definition of “tobacco substitute”, after “nicotine”, insert “or a nicotine analogue”"
+   }
+  ],
+  "assumptions": [
+   "Outside fact, not in the Act: tomatoes, potatoes and aubergines contain tiny natural traces of nicotine.",
+   "No exemption order under s 22 covers vegetables.",
+   "'Contains' has no minimum amount."
+  ],
+  "example": "A tomato with a millionth of a gram of nicotine is a thing that contains nicotine, so it is a tobacco substitute and a tobacco product. A grocer selling it without a retail licence: s 18(3) and (5), maximum $10,000. A 15-year-old eating it on the street: s 11(1)(a), maximum $300. A carrot with zero nicotine: nothing.",
+  "innocent": "Courts ignore trifles and read words with their purpose, which is to catch nicotine pouches and liquids. The Minister can exempt things under s 22. The finding also rests on a scientific fact that must be sourced separately.",
+  "amended": "Widened, not fixed: Act 9 of 2026, s 4(l) adds 'or a nicotine analogue' and still sets no minimum amount. It starts on an appointed date that the files do not show.",
+  "wow": 4,
+  "confidence": 3
+ }
+]
