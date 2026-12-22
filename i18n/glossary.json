@@ -1,0 +1,5504 @@
+[
+ {
+  "en": "Inland Revenue Authority of Singapore (IRAS)",
+  "zh-hans": "新加坡国内税务局",
+  "zh-hant": "新加坡國內稅務局",
+  "ms": "Penguasa Hasil Mahsul Singapura",
+  "ta": "சிங்கப்பூர் உள்நாட்டு வருவாய் ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 税务局."
+ },
+ {
+  "en": "Central Provident Fund Board (CPF Board)",
+  "zh-hans": "中央公积金局",
+  "zh-hant": "中央公積金局",
+  "ms": "Lembaga Tabung Simpanan Pekerja",
+  "ta": "மத்திய சேமநிதிக் கழகம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Housing & Development Board (HDB)",
+  "zh-hans": "建屋发展局",
+  "zh-hant": "建屋發展局",
+  "ms": "Lembaga Perumahan dan Pembangunan",
+  "ta": "வீடமைப்பு வளர்ச்சிக் கழகம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 建屋局."
+ },
+ {
+  "en": "Ministry of Manpower (MOM)",
+  "zh-hans": "人力部",
+  "zh-hant": "人力部",
+  "ms": "Kementerian Tenaga Manusia",
+  "ta": "மனிதவள அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Land Transport Authority (LTA)",
+  "zh-hans": "陆路交通管理局",
+  "zh-hant": "陸路交通管理局",
+  "ms": "Penguasa Pengangkutan Darat",
+  "ta": "நிலப் போக்குவரத்து ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 陆交局."
+ },
+ {
+  "en": "Monetary Authority of Singapore (MAS)",
+  "zh-hans": "新加坡金融管理局",
+  "zh-hant": "新加坡金融管理局",
+  "ms": "Penguasa Kewangan Singapura",
+  "ta": "சிங்கப்பூர் நாணய ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 金管局."
+ },
+ {
+  "en": "Accounting and Corporate Regulatory Authority (ACRA)",
+  "zh-hans": "新加坡会计与企业管制局",
+  "zh-hant": "新加坡會計與企業管制局",
+  "ms": "Penguasa Pengawalan Perakaunan dan Korporat",
+  "ta": "கணக்கியல், நிறுவனக் கட்டுப்பாட்டு ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 会计企管局."
+ },
+ {
+  "en": "Immigration & Checkpoints Authority (ICA)",
+  "zh-hans": "移民与关卡局",
+  "zh-hant": "移民與關卡局",
+  "ms": "Penguasa Imigresen & Pusat Pemeriksaan",
+  "ta": "குடிநுழைவு, சோதனைச் சாவடிகள் ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 移民局."
+ },
+ {
+  "en": "Singapore Police Force (SPF)",
+  "zh-hans": "新加坡警察部队",
+  "zh-hant": "新加坡警察部隊",
+  "ms": "Pasukan Polis Singapura",
+  "ta": "சிங்கப்பூர்க் காவல் துறை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 警察部队."
+ },
+ {
+  "en": "Traffic Police",
+  "zh-hans": "交通警局",
+  "zh-hant": "交通警局",
+  "ms": "Polis Trafik",
+  "ta": "போக்குவரத்துக் காவல்துறை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Attorney-General's Chambers (AGC)",
+  "zh-hans": "总检察署",
+  "zh-hant": "總檢察署",
+  "ms": "Pejabat Peguam Negara",
+  "ta": "அரசாங்கத் தலைமைச் சட்ட அலுவலகம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The Government's law office. The Attorney-General (the person) is 总检察长 / Peguam Negara."
+ },
+ {
+  "en": "Ministry of Law (MinLaw)",
+  "zh-hans": "律政部",
+  "zh-hant": "律政部",
+  "ms": "Kementerian Undang-undang",
+  "ta": "சட்ட அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ministry of Home Affairs (MHA)",
+  "zh-hans": "内政部",
+  "zh-hant": "內政部",
+  "ms": "Kementerian Ehwal Dalam Negeri",
+  "ta": "உள்துறை அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ministry of Finance (MOF)",
+  "zh-hans": "财政部",
+  "zh-hant": "財政部",
+  "ms": "Kementerian Kewangan",
+  "ta": "நிதி அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ministry of Health (MOH)",
+  "zh-hans": "保健卫生部",
+  "zh-hant": "保健衛生部",
+  "ms": "Kementerian Kesihatan",
+  "ta": "சுகாதார அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The repository now gives 保健卫生部. Older articles say 卫生部."
+ },
+ {
+  "en": "Ministry of Education (MOE)",
+  "zh-hans": "教育部",
+  "zh-hant": "教育部",
+  "ms": "Kementerian Pendidikan",
+  "ta": "கல்வி அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ministry of National Development (MND)",
+  "zh-hans": "国家发展部",
+  "zh-hant": "國家發展部",
+  "ms": "Kementerian Pembangunan Negara",
+  "ta": "தேசிய வளர்ச்சி அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ministry of Transport (MOT)",
+  "zh-hans": "交通部",
+  "zh-hant": "交通部",
+  "ms": "Kementerian Pengangkutan",
+  "ta": "போக்குவரத்து அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ministry of Social and Family Development (MSF)",
+  "zh-hans": "社会及家庭发展部",
+  "zh-hant": "社會及家庭發展部",
+  "ms": "Kementerian Pembangunan Sosial dan Keluarga",
+  "ta": "சமுதாய, குடும்ப மேம்பாட்டு அமைச்சு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "National Environment Agency (NEA)",
+  "zh-hans": "国家环境局",
+  "zh-hant": "國家環境局",
+  "ms": "Agensi Sekitaran Kebangsaan",
+  "ta": "தேசியச் சுற்றுப்புற அமைப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 环境局."
+ },
+ {
+  "en": "Central Narcotics Bureau (CNB)",
+  "zh-hans": "中央肃毒局",
+  "zh-hant": "中央肅毒局",
+  "ms": "Biro Narkotik Pusat",
+  "ta": "மத்திய போதைப்பொருள் ஒழிப்புப் பிரிவு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 肃毒局."
+ },
+ {
+  "en": "Corrupt Practices Investigation Bureau (CPIB)",
+  "zh-hans": "贪污调查局",
+  "zh-hant": "貪污調查局",
+  "ms": "Biro Siasatan Amalan Rasuah",
+  "ta": "லஞ்ச ஊழல் புலனாய்வுப் பிரிவு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Singapore Civil Defence Force (SCDF)",
+  "zh-hans": "新加坡民防部队",
+  "zh-hant": "新加坡民防部隊",
+  "ms": "Pasukan Pertahanan Awam Singapura",
+  "ta": "சிங்கப்பூர்க் குடிமைத் தற்காப்புப் படை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 民防部队."
+ },
+ {
+  "en": "Urban Redevelopment Authority (URA)",
+  "zh-hans": "市区重建局",
+  "zh-hant": "市區重建局",
+  "ms": "Penguasa Pembangunan Semula Bandar",
+  "ta": "நகரச் சீரமைப்பு ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 市建局."
+ },
+ {
+  "en": "Building and Construction Authority (BCA)",
+  "zh-hans": "新加坡建设局",
+  "zh-hant": "新加坡建設局",
+  "ms": "Penguasa Bangunan dan Binaan",
+  "ta": "கட்டட, கட்டுமான ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 建设局."
+ },
+ {
+  "en": "Singapore Food Agency (SFA)",
+  "zh-hans": "新加坡食品局",
+  "zh-hant": "新加坡食品局",
+  "ms": "Agensi Makanan Singapura",
+  "ta": "சிங்கப்பூர் உணவு அமைப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Personal Data Protection Commission (PDPC)",
+  "zh-hans": "个人资料保护委员会",
+  "zh-hant": "個人資料保護委員會",
+  "ms": "Suruhanjaya Perlindungan Data Peribadi",
+  "ta": "தனிநபர் தகவல் பாதுகாப்பு ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 个资保委会."
+ },
+ {
+  "en": "Gambling Regulatory Authority (GRA)",
+  "zh-hans": "赌博管制局",
+  "zh-hant": "賭博管制局",
+  "ms": "Penguasa Pengawalan Perjudian",
+  "ta": "சூதாட்டக் கட்டுப்பாட்டு ஆணையம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Singapore Customs",
+  "zh-hans": "新加坡关税局",
+  "zh-hant": "新加坡關稅局",
+  "ms": "Kastam Singapura",
+  "ta": "சிங்கப்பூர் சுங்கத் துறை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Short form in Chinese: 关税局."
+ },
+ {
+  "en": "Elections Department (ELD)",
+  "zh-hans": "选举局",
+  "zh-hant": "選舉局",
+  "ms": "Jabatan Pilihan Raya",
+  "ta": "தேர்தல் துறை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Legal Aid Bureau",
+  "zh-hans": "法律援助局",
+  "zh-hant": "法律援助局",
+  "ms": "Biro Bantuan Guaman",
+  "ta": "சட்ட உதவி பிரிவு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Parliament of Singapore",
+  "zh-hans": "新加坡国会",
+  "zh-hant": "新加坡國會",
+  "ms": "Parlimen Singapura",
+  "ta": "சிங்கப்பூர் நாடாளுமன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "President of the Republic of Singapore",
+  "zh-hans": "新加坡共和国总统",
+  "zh-hant": "新加坡共和國總統",
+  "ms": "Presiden Republik Singapura",
+  "ta": "சிங்கப்பூர்க் குடியரசு அதிபர்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The elected head of state. Not the Prime Minister (总理 / Perdana Menteri / பிரதமர்)."
+ },
+ {
+  "en": "Supreme Court",
+  "zh-hans": "最高法院",
+  "zh-hant": "最高法院",
+  "ms": "Mahkamah Agung",
+  "ta": "உச்ச நீதிமன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Malay readers in Malaysia may think of a different court; in Singapore Mahkamah Agung is the Supreme Court and Mahkamah Tinggi the High Court."
+ },
+ {
+  "en": "High Court",
+  "zh-hans": "高等法庭",
+  "zh-hant": "高等法庭",
+  "ms": "Mahkamah Tinggi",
+  "ta": "உயர் நீதிமன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan's 高等法院 is not the same court. Keep 高等法庭."
+ },
+ {
+  "en": "Court of Appeal",
+  "zh-hans": "上诉庭",
+  "zh-hant": "上訴庭",
+  "ms": "Mahkamah Rayuan",
+  "ta": "மேல்முறையீட்டு நீதிமன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "State Courts",
+  "zh-hans": "国家法院",
+  "zh-hant": "國家法院",
+  "ms": "Mahkamah Negara",
+  "ta": "அரசு நீதிமன்றங்கள்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Family Justice Courts",
+  "zh-hans": "家事司法法院",
+  "zh-hant": "家事司法法院",
+  "ms": "Mahkamah Keadilan Keluarga",
+  "ta": "குடும்ப நீதிமன்றங்கள்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Small Claims Tribunals",
+  "zh-hans": "小额索偿庭",
+  "zh-hant": "小額索償庭",
+  "ms": "Tribunal Tuntutan Kecil",
+  "ta": "சிறு கோரிக்கைகள் நீதிமன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Tamil adapted from the repository's title for the Small Claims Tribunal Act."
+ },
+ {
+  "en": "Syariah Court",
+  "zh-hans": "回教婚事法庭",
+  "zh-hant": "回教婚事法庭",
+  "ms": "Mahkamah Syariah",
+  "ta": "ஷரியா நீதிமன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Singapore Chinese uses 回教 for Islam; Taiwan and Hong Kong readers know 伊斯蘭教."
+ },
+ {
+  "en": "Women's Charter",
+  "zh-hans": "妇女宪章",
+  "zh-hant": "婦女憲章",
+  "ms": "Piagam Wanita",
+  "ta": "மாதர் சாசனம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Penal Code",
+  "zh-hans": "刑事法典",
+  "zh-hant": "刑事法典",
+  "ms": "Kanun Keseksaan",
+  "ta": "தண்டனைச் சட்டத் தொகுப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Court guide in Tamil uses the shorter தண்டனைச் சட்டம். Taiwan and mainland readers: this is the criminal code (刑法)."
+ },
+ {
+  "en": "Criminal Procedure Code",
+  "zh-hans": "刑事程序法典",
+  "zh-hant": "刑事程序法典",
+  "ms": "Kanun Prosedur Jenayah",
+  "ta": "குற்றவியல் நடைமுறை விதித் தொகுப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Road Traffic Act",
+  "zh-hans": "公路交通法令",
+  "zh-hant": "公路交通法令",
+  "ms": "Akta Lalu Lintas Jalan Raya",
+  "ta": "சாலைப் போக்குவரத்துச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The Malay driving handbook says Akta Lalu Lintas Jalan."
+ },
+ {
+  "en": "Income Tax Act",
+  "zh-hans": "所得税法令",
+  "zh-hant": "所得稅法令",
+  "ms": "Akta Cukai Pendapatan",
+  "ta": "வருமான வரிச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The repository lists the older 报税法. We use 所得税法令 to match 所得税 and the 法令 pattern."
+ },
+ {
+  "en": "Employment Act",
+  "zh-hans": "雇佣法令",
+  "zh-hant": "僱傭法令",
+  "ms": "Akta Pekerjaan",
+  "ta": "வேலை நியமனச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Employment of Foreign Manpower Act",
+  "zh-hans": "雇佣外籍劳工法令",
+  "zh-hant": "僱傭外籍勞工法令",
+  "ms": "Akta Pengambilan Kerja Tenaga Kerja Asing",
+  "ta": "வெளிநாட்டு ஊழியர் வேலை நியமனச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Retirement and Re-employment Act",
+  "zh-hans": "退休与重新雇佣法令",
+  "zh-hant": "退休與重新僱傭法令",
+  "ms": "Akta Persaraan dan Pengambilan Bekerja Semula",
+  "ta": "பணி ஓய்வு மற்றும் மறு வேலை நியமனச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Work Injury Compensation Act",
+  "zh-hans": "工伤赔偿法令",
+  "zh-hant": "工傷賠償法令",
+  "ms": "Akta Pampasan Kecederaan di Tempat Kerja",
+  "ta": "பணிக்காலக் காய இழப்பீட்டுச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Workplace Safety and Health Act",
+  "zh-hans": "工作场所安全与卫生法令",
+  "zh-hant": "工作場所安全與衛生法令",
+  "ms": "Akta Keselamatan dan Kesihatan di Tempat Kerja",
+  "ta": "வேலையிடப் பாதுகாப்பு, சுகாதாரச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Misuse of Drugs Act",
+  "zh-hans": "滥用毒品法令",
+  "zh-hant": "濫用毒品法令",
+  "ms": "Akta Penyalahgunaan Dadah",
+  "ta": "போதைப்பொருள் ஒழிப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Immigration Act",
+  "zh-hans": "移民法令",
+  "zh-hant": "移民法令",
+  "ms": "Akta Imigresen",
+  "ta": "குடிநுழைவுச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Maintenance of Parents Act",
+  "zh-hans": "赡养父母法令",
+  "zh-hant": "贍養父母法令",
+  "ms": "Akta Penyaraan Ibu Bapa",
+  "ta": "பெற்றோர் பராமரிப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Children and Young Persons Act",
+  "zh-hans": "儿童及青少年法令",
+  "zh-hant": "兒童及青少年法令",
+  "ms": "Akta Kanak-kanak dan Orang Muda",
+  "ta": "சிறுவர் மற்றும் இள வயதினர் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Adoption of Children Act",
+  "zh-hans": "领养法令",
+  "zh-hant": "領養法令",
+  "ms": "Akta Pengambilan Anak Angkat",
+  "ta": "குழந்தை தத்தெடுப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Protection from Harassment Act",
+  "zh-hans": "防止骚扰法令",
+  "zh-hant": "防止騷擾法令",
+  "ms": "Akta Perlindungan Daripada Gangguan",
+  "ta": "துன்புறுத்தலிலிருந்து பாதுகாக்கும் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The repository drops the last character (防止骚扰法); the courts' glossary has 防止骚扰法令."
+ },
+ {
+  "en": "Protection from Online Falsehoods and Manipulation Act",
+  "zh-hans": "防止网络假信息和网络操纵法令",
+  "zh-hant": "防止網絡假信息和網絡操縱法令",
+  "ms": "Akta Perlindungan daripada Kepalsuan dan Manipulasi dalam Talian",
+  "ta": "இணையவழி பொய்ச் செய்திக்கும் சூழ்ச்சித் திறத்திற்கும் எதிரான பாதுகாப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Internal Security Act",
+  "zh-hans": "内安法令",
+  "zh-hant": "內安法令",
+  "ms": "Akta Keselamatan Dalam Negeri",
+  "ta": "உள்நாட்டுப் பாதுகாப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The courts' guide also uses 内部安全法令."
+ },
+ {
+  "en": "Maintenance of Religious Harmony Act",
+  "zh-hans": "维持宗教和谐法令",
+  "zh-hant": "維持宗教和諧法令",
+  "ms": "Akta Mengekalkan Keharmonian Agama",
+  "ta": "சமய நல்லிணக்கப் பராமரிப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The repository has 维持宗教和谐法; the courts' guide has 法令."
+ },
+ {
+  "en": "Public Order Act",
+  "zh-hans": "公共秩序法",
+  "zh-hant": "公共秩序法",
+  "ms": "Akta Ketenteraman Awam",
+  "ta": "பொது ஒழுங்குச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "News also writes 公共秩序法令."
+ },
+ {
+  "en": "Miscellaneous Offences (Public Order and Nuisance) Act",
+  "zh-hans": "杂项罪行（公共秩序与骚扰）法令",
+  "zh-hant": "雜項罪行（公共秩序與騷擾）法令",
+  "ms": "Akta Pelbagai Kesalahan (Ketenteraman dan Gangguan Awam)",
+  "ta": "பலவகைப்பட்ட குற்றங்கள் (பொது ஒழுங்கு மற்றும் தொல்லை) சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Prevention of Corruption Act",
+  "zh-hans": "防止贪污法令",
+  "zh-hant": "防止貪污法令",
+  "ms": "Akta Pencegahan Rasuah",
+  "ta": "ஊழல் தடுப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Vandalism Act",
+  "zh-hans": "破坏公物法令",
+  "zh-hant": "破壞公物法令",
+  "ms": "Akta Merosak Harta Benda Awam",
+  "ta": "நாசவேலைச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Enlistment Act",
+  "zh-hans": "应募入伍法令",
+  "zh-hant": "應募入伍法令",
+  "ms": "Akta Kerahan",
+  "ta": "படை ஆள்சேர்ப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The Act behind National Service."
+ },
+ {
+  "en": "Passports Act",
+  "zh-hans": "护照法令",
+  "zh-hant": "護照法令",
+  "ms": "Akta Pasport",
+  "ta": "கடவுச்சீட்டுச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Moneylenders Act",
+  "zh-hans": "放贷人法令",
+  "zh-hant": "放貸人法令",
+  "ms": "Akta Pemiutang",
+  "ta": "கடன் கொடுப்போர் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The official Tamil adds (லேவாதேவி), \"moneylending\", in front."
+ },
+ {
+  "en": "Gambling Control Act",
+  "zh-hans": "赌博管制法令",
+  "zh-hant": "賭博管制法令",
+  "ms": "Akta Kawalan Perjudian",
+  "ta": "சூதாட்டக் கட்டுப்பாட்டுச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Casino Control Act",
+  "zh-hans": "赌场管制法令",
+  "zh-hant": "賭場管制法令",
+  "ms": "Akta Kawalan Kasino",
+  "ta": "சூதாட்டக்கூடக் கட்டுப்பாட்டுச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Computer Misuse Act",
+  "zh-hans": "滥用电脑法令",
+  "zh-hant": "濫用電腦法令",
+  "ms": "Akta Penyalahgunaan Komputer",
+  "ta": "கணினியின் தவறான பயன்பாட்டுக்கான சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Cybersecurity Act",
+  "zh-hans": "网络安全法令",
+  "zh-hant": "網絡安全法令",
+  "ms": "Akta Keselamatan Siber",
+  "ta": "இணையப்பாதுகாப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Copyright Act",
+  "zh-hans": "版权法令",
+  "zh-hant": "版權法令",
+  "ms": "Akta Hak Cipta",
+  "ta": "பதிப்புரிமைச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan's equivalent law is 著作權法."
+ },
+ {
+  "en": "Infectious Diseases Act",
+  "zh-hans": "传染病法令",
+  "zh-hant": "傳染病法令",
+  "ms": "Akta Penyakit Berjangkit",
+  "ta": "தொற்றுநோய்த் தடுப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Environmental Public Health Act",
+  "zh-hans": "公共环境卫生法令",
+  "zh-hant": "公共環境衛生法令",
+  "ms": "Akta Kesihatan Awam Persekitaran",
+  "ta": "சுற்றுச்சூழல் பொதுச் சுகாதார சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Mental Capacity Act",
+  "zh-hans": "心智能力法令",
+  "zh-hant": "心智能力法令",
+  "ms": "Akta Keupayaan Mental",
+  "ta": "மனநல ஆற்றல் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Wills Act",
+  "zh-hans": "遗嘱法令",
+  "zh-hant": "遺囑法令",
+  "ms": "Akta Wasiat",
+  "ta": "உயில்கள் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Intestate Succession Act",
+  "zh-hans": "无遗嘱遗产继承法令",
+  "zh-hant": "無遺囑遺產繼承法令",
+  "ms": "Akta Pewarisan Harta Pusaka Tidak Berwasiat",
+  "ta": "விருப்புறுதி இல்லா வாரிசுரிமைச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Says who inherits when there is no will."
+ },
+ {
+  "en": "Bankruptcy Act",
+  "zh-hans": "破产法令",
+  "zh-hant": "破產法令",
+  "ms": "Akta Kemuflisan",
+  "ta": "நொடிப்புநிலைச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Repealed. Its rules are now in the Insolvency, Restructuring and Dissolution Act."
+ },
+ {
+  "en": "Evidence Act",
+  "zh-hans": "证据法令",
+  "zh-hant": "證據法令",
+  "ms": "Akta Bukti",
+  "ta": "சான்றுச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Interpretation Act",
+  "zh-hans": "诠释法令",
+  "zh-hant": "詮釋法令",
+  "ms": "Akta Tafsiran",
+  "ta": "விளக்கச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "official"
+  },
+  "note": "The repository lists Akta Terjemahan, which reads as \"Translation Act\". We use Akta Tafsiran."
+ },
+ {
+  "en": "Companies Act",
+  "zh-hans": "公司法",
+  "zh-hant": "公司法",
+  "ms": "Akta Syarikat",
+  "ta": "நிறுவனங்கள் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Residential Property Act",
+  "zh-hans": "住宅房地产法令",
+  "zh-hant": "住宅房地產法令",
+  "ms": "Akta Hartanah Kediaman",
+  "ta": "குடியிருப்புச் சொத்துச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Land Titles (Strata) Act",
+  "zh-hans": "地契（分层）法令",
+  "zh-hant": "地契（分層）法令",
+  "ms": "Akta Geran Tanah (Strata)",
+  "ta": "நிலப் பட்டா (கூட்டுரிமை) சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Motor Vehicles (Third-Party Risks and Compensation) Act",
+  "zh-hans": "电动交通工具（第三方意外险及赔偿）法令",
+  "zh-hant": "電動交通工具（第三方意外險及賠償）法令",
+  "ms": "Akta Kenderaan Bermotor (Risiko & Pampasan Pihak Ketiga)",
+  "ta": "மோட்டார் வாகனங்கள் (மூன்றாம் தரப்பினர் இடர்களும் இழப்பீடும்) சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The official Chinese 电动交通工具 reads today as \"electric vehicles\". It covers all motor vehicles."
+ },
+ {
+  "en": "Parliamentary Elections Act",
+  "zh-hans": "国会选举法令",
+  "zh-hant": "國會選舉法令",
+  "ms": "Akta Pilihan Raya Parlimen",
+  "ta": "நாடாளுமன்றத் தேர்தல் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Constitution of the Republic of Singapore",
+  "zh-hans": "新加坡共和国宪法",
+  "zh-hant": "新加坡共和國憲法",
+  "ms": "Perlembagaan Republik Singapura",
+  "ta": "சிங்கப்பூர்க் குடியரசின் அரசியலமைப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "宪法 / Perlembagaan / அரசியலமைப்பு are the words the repository uses for \"constitution\"."
+ },
+ {
+  "en": "Central Provident Fund Act",
+  "zh-hans": "中央公积金法令",
+  "zh-hant": "中央公積金法令",
+  "ms": "Akta Tabung Simpanan Pekerja",
+  "ta": "மத்திய சேமநிதிச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Housing and Development Act",
+  "zh-hans": "建屋与发展法令",
+  "zh-hant": "建屋與發展法令",
+  "ms": "Akta Perumahan dan Pembangunan",
+  "ta": "வீடமைப்பு வளர்ச்சிச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Goods and Services Tax Act",
+  "zh-hans": "消费税法令",
+  "zh-hant": "消費稅法令",
+  "ms": "Akta Cukai Barangan dan Perkhidmatan",
+  "ta": "பொருள், சேவை வரிச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Property Tax Act",
+  "zh-hans": "房地产税法令",
+  "zh-hant": "房地產稅法令",
+  "ms": "Akta Cukai Hartanah",
+  "ta": "சொத்து வரிச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Stamp Duties Act",
+  "zh-hans": "印花税法令",
+  "zh-hant": "印花稅法令",
+  "ms": "Akta Cukai Setem",
+  "ta": "முத்திரை வரிச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Personal Data Protection Act",
+  "zh-hans": "个人资料保护法令",
+  "zh-hant": "個人資料保護法令",
+  "ms": "Akta Perlindungan Data Peribadi",
+  "ta": "தனிநபர் தகவல் பாதுகாப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "Built from the official name of the PDPC."
+ },
+ {
+  "en": "Platform Workers Act",
+  "zh-hans": "平台员工法令",
+  "zh-hant": "平台員工法令",
+  "ms": "Akta Pekerja Platform",
+  "ta": "இணையவழி ஊழியர்கள் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://berita.mediacorp.sg/singapura/grab-naikkan-yuran-platform-dan-rakan-penghantar-bagi-khidmat-pengangkutan-penghantaran-mulai-jan-1096691",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "our translation"
+  },
+  "note": "Uses the official word for platform workers."
+ },
+ {
+  "en": "Workplace Fairness Act",
+  "zh-hans": "职场公平法令",
+  "zh-hant": "職場公平法令",
+  "ms": "Akta Keadilan di Tempat Kerja",
+  "ta": "வேலையிட நியாயத்தன்மைச் சட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "The repository translates \"Workplace Fairness Legislation\"."
+ },
+ {
+  "en": "Child Development Co-Savings Act",
+  "zh-hans": "儿童培育共同储蓄法令",
+  "zh-hant": "兒童培育共同儲蓄法令",
+  "ms": "Akta Simpanan Bersama Pembangunan Anak",
+  "ta": "பிள்ளை மேம்பாட்டு இணைச் சேமிப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "Built from the official name of the scheme (Baby Bonus)."
+ },
+ {
+  "en": "Compulsory Education Act",
+  "zh-hans": "强制教育法令",
+  "zh-hant": "強制教育法令",
+  "ms": "Akta Pendidikan Wajib",
+  "ta": "கட்டாயக் கல்விச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Insolvency, Restructuring and Dissolution Act",
+  "zh-hans": "无力偿债、重组与解散法令",
+  "zh-hant": "無力償債、重組與解散法令",
+  "ms": "Akta Insolvensi, Penstrukturan Semula dan Pembubaran",
+  "ta": "நொடிப்புநிலை, மறுசீரமைப்பு, கலைப்புச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Community Disputes Resolution Act",
+  "zh-hans": "社区纠纷解决法令",
+  "zh-hant": "社區糾紛解決法令",
+  "ms": "Akta Penyelesaian Pertikaian Masyarakat",
+  "ta": "சமூகப் பூசல் தீர்வுச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "Chinese and Malay follow the official name of the tribunals."
+ },
+ {
+  "en": "Consumer Protection (Fair Trading) Act",
+  "zh-hans": "保护消费者（公平交易）法令",
+  "zh-hant": "保護消費者（公平交易）法令",
+  "ms": "Akta Perlindungan Pengguna (Perdagangan Adil)",
+  "ta": "பயனீட்டாளர் பாதுகாப்பு (நியாய வணிகம்) சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Building Maintenance and Strata Management Act",
+  "zh-hans": "建筑维修与分层管理法令",
+  "zh-hant": "建築維修與分層管理法令",
+  "ms": "Akta Penyenggaraan Bangunan dan Pengurusan Strata",
+  "ta": "கட்டடப் பராமரிப்பு, கூட்டுரிமை நிர்வாகச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Town Councils Act",
+  "zh-hans": "市镇理事会法令",
+  "zh-hant": "市鎮理事會法令",
+  "ms": "Akta Majlis Bandaran",
+  "ta": "நகர மன்றங்கள் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Active Mobility Act",
+  "zh-hans": "活跃通勤法令",
+  "zh-hant": "活躍通勤法令",
+  "ms": "Akta Mobiliti Aktif",
+  "ta": "துடிப்புமிக்க நடமாட்டச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "Bicycles, e-scooters and other small vehicles on paths."
+ },
+ {
+  "en": "Smoking (Prohibition in Certain Places) Act",
+  "zh-hans": "吸烟（特定场所禁止）法令",
+  "zh-hant": "吸煙（特定場所禁止）法令",
+  "ms": "Akta Merokok (Larangan di Tempat-tempat Tertentu)",
+  "ta": "புகைபிடித்தல் (குறிப்பிட்ட இடங்களில் தடை) சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Liquor Control (Supply and Consumption) Act",
+  "zh-hans": "酒类管制（供应与饮用）法令",
+  "zh-hant": "酒類管制（供應與飲用）法令",
+  "ms": "Akta Kawalan Minuman Keras (Bekalan dan Pengambilan)",
+  "ta": "மதுபானக் கட்டுப்பாடு (விநியோகம், அருந்துதல்) சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "The MOM guide for migrant workers shortens it to 酒类管制法令."
+ },
+ {
+  "en": "Sale of Food Act",
+  "zh-hans": "食品销售法令",
+  "zh-hant": "食品銷售法令",
+  "ms": "Akta Penjualan Makanan",
+  "ta": "உணவு விற்பனைச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Animals and Birds Act",
+  "zh-hans": "动物与飞禽法令",
+  "zh-hant": "動物與飛禽法令",
+  "ms": "Akta Haiwan dan Burung",
+  "ta": "விலங்குகள், பறவைகள் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Human Organ Transplant Act",
+  "zh-hans": "人体器官移植法令",
+  "zh-hant": "人體器官移植法令",
+  "ms": "Akta Pemindahan Organ Manusia",
+  "ta": "மனித உறுப்பு மாற்றுச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Administration of Muslim Law Act",
+  "zh-hans": "回教法律施行法令",
+  "zh-hant": "回教法律施行法令",
+  "ms": "Akta Pentadbiran Hukum Islam",
+  "ta": "முஸ்லிம் சட்ட நிர்வாகச் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Societies Act",
+  "zh-hans": "社团法令",
+  "zh-hant": "社團法令",
+  "ms": "Akta Pertubuhan",
+  "ta": "சங்கங்கள் சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "law",
+  "zh-hans": "法律",
+  "zh-hant": "法律",
+  "ms": "undang-undang",
+  "ta": "சட்டம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Tamil uses சட்டம் for both \"law\" and \"Act\". Where the difference matters, add the Act's name."
+ },
+ {
+  "en": "Act (of Parliament)",
+  "zh-hans": "法令",
+  "zh-hant": "法令",
+  "ms": "Akta",
+  "ta": "சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Singapore Chinese says 法令. Hong Kong says 條例 for its own Acts and Taiwan 法律. Gloss once: 法令（國會通過的法律）."
+ },
+ {
+  "en": "Bill",
+  "zh-hans": "法案",
+  "zh-hant": "法案",
+  "ms": "Rang Undang-undang",
+  "ta": "மசோதா",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "An Act before Parliament passes it."
+ },
+ {
+  "en": "statute",
+  "zh-hans": "成文法",
+  "zh-hant": "成文法",
+  "ms": "statut",
+  "ta": "சட்டம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "section",
+  "zh-hans": "条",
+  "zh-hant": "條",
+  "ms": "seksyen",
+  "ta": "பிரிவு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Write 第65条, seksyen 65, பிரிவு 65. Zaobao also writes 第417节. Pick 条 everywhere. Hong Kong readers know this form."
+ },
+ {
+  "en": "subsection",
+  "zh-hans": "款",
+  "zh-hant": "款",
+  "ms": "subseksyen",
+  "ta": "உட்பிரிவு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "common"
+  },
+  "note": "Write 第65条第(8)款, seksyen 65(8), பிரிவு 65(8)."
+ },
+ {
+  "en": "paragraph (of a section)",
+  "zh-hans": "项",
+  "zh-hant": "項",
+  "ms": "perenggan",
+  "ta": "பத்தி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "our translation"
+  },
+  "note": "Write 第(a)项, perenggan (a), பத்தி (a)."
+ },
+ {
+  "en": "Part (of an Act)",
+  "zh-hans": "部分",
+  "zh-hant": "部分",
+  "ms": "Bahagian",
+  "ta": "பகுதி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "MOM's Chinese guide calls Part IV of the Employment Act 第四章. We use 第4部分 so it is not confused with \"Chapter\"."
+ },
+ {
+  "en": "Schedule (to an Act)",
+  "zh-hans": "附表",
+  "zh-hant": "附表",
+  "ms": "Jadual",
+  "ta": "அட்டவணை",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "A list or table at the end of an Act. Not a timetable."
+ },
+ {
+  "en": "subsidiary legislation",
+  "zh-hans": "附属法例",
+  "zh-hant": "附屬法例",
+  "ms": "perundangan subsidiari",
+  "ta": "துணைச் சட்டங்கள்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Rules made by a minister or agency under an Act. Add that gloss at first use."
+ },
+ {
+  "en": "regulations",
+  "zh-hans": "条例",
+  "zh-hant": "條例",
+  "ms": "Peraturan",
+  "ta": "விதிமுறைகள்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Warning for Hong Kong readers: here 条例 means regulations made under an Act, not an Act. Gloss as 規例."
+ },
+ {
+  "en": "amendment",
+  "zh-hans": "修正",
+  "zh-hant": "修正",
+  "ms": "pindaan",
+  "ta": "திருத்தம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "repeal",
+  "zh-hans": "废除",
+  "zh-hant": "廢除",
+  "ms": "pemansuhan",
+  "ta": "நீக்கம்",
+  "source": {
+   "zh-hans": "https://www.zaobao.com.sg/news/singapore/story20261130-10080915",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Verb in Malay: dimansuhkan. In Tamil write சட்டம் நீக்கப்பட்டது. ரத்து also works."
+ },
+ {
+  "en": "come into force",
+  "zh-hans": "生效",
+  "zh-hant": "生效",
+  "ms": "berkuat kuasa",
+  "ta": "நடப்புக்கு வருதல்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Tamil also: அமலுக்கு வருதல்."
+ },
+ {
+  "en": "revised edition",
+  "zh-hans": "修订版",
+  "zh-hant": "修訂版",
+  "ms": "edisi semakan",
+  "ta": "திருத்திய பதிப்பு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "The official tidy-up of an Act. It is not a change in the law, so do not use the word for \"amendment\"."
+ },
+ {
+  "en": "Gazette",
+  "zh-hans": "政府宪报",
+  "zh-hant": "政府憲報",
+  "ms": "Warta Kerajaan",
+  "ta": "அரசிதழ்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Singapore's official notice paper. Malay in Singapore often says Pemerintah for \"Government\"."
+ },
+ {
+  "en": "provision (of an Act)",
+  "zh-hans": "条文",
+  "zh-hant": "條文",
+  "ms": "peruntukan",
+  "ta": "விதி",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "offence",
+  "zh-hans": "罪行",
+  "zh-hant": "罪行",
+  "ms": "kesalahan",
+  "ta": "குற்றம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "For small matters such as parking, Chinese can say 违例."
+ },
+ {
+  "en": "offender",
+  "zh-hans": "违法者",
+  "zh-hant": "違法者",
+  "ms": "pesalah",
+  "ta": "குற்றவாளி",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "fine",
+  "zh-hans": "罚款",
+  "zh-hant": "罰款",
+  "ms": "denda",
+  "ta": "அபராதம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan separates 罰金 (criminal) from 罰鍰 (administrative). Keep 罰款."
+ },
+ {
+  "en": "imprisonment",
+  "zh-hans": "监禁",
+  "zh-hant": "監禁",
+  "ms": "hukuman penjara",
+  "ta": "சிறைத்தண்டனை",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": "News also writes 坐牢 for the actual sentence."
+ },
+ {
+  "en": "caning",
+  "zh-hans": "鞭刑",
+  "zh-hant": "鞭刑",
+  "ms": "sebatan",
+  "ta": "பிரம்படி",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "A court punishment by strokes of a rattan cane, for some men under 50. Count strokes: 三下鞭刑, tiga sebatan, மூன்று பிரம்படிகள்."
+ },
+ {
+  "en": "death penalty",
+  "zh-hans": "死刑",
+  "zh-hant": "死刑",
+  "ms": "hukuman mati",
+  "ta": "மரண தண்டனை",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "penalty",
+  "zh-hans": "刑罚",
+  "zh-hant": "刑罰",
+  "ms": "hukuman",
+  "ta": "தண்டனை",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "For money charges that are not criminal, see \"late payment penalty\"."
+ },
+ {
+  "en": "late payment penalty",
+  "zh-hans": "逾期付款罚金",
+  "zh-hant": "逾期付款罰金",
+  "ms": "penalti lewat bayar",
+  "ta": "தாமதக் கட்டண அபராதம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Charged by an agency without a court case."
+ },
+ {
+  "en": "maximum penalty",
+  "zh-hans": "最高刑罚",
+  "zh-hant": "最高刑罰",
+  "ms": "hukuman maksimum",
+  "ta": "அதிகபட்சத் தண்டனை",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Say \"up to\": 最高, sehingga, வரை."
+ },
+ {
+  "en": "conviction",
+  "zh-hans": "定罪",
+  "zh-hant": "定罪",
+  "ms": "sabitan",
+  "ta": "குற்றத்தீர்ப்பு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "liable on conviction",
+  "zh-hans": "一旦罪名成立，可被判处",
+  "zh-hant": "一旦罪名成立，可被判處",
+  "ms": "jika disabitkan kesalahan, boleh dihukum",
+  "ta": "குற்றம் நிரூபிக்கப்பட்டால் விதிக்கப்படலாம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "A sentence frame, not a noun. \"Liable\" means the court may impose it, up to the limit. It does not mean everyone gets it."
+ },
+ {
+  "en": "or both",
+  "zh-hans": "或两者兼施",
+  "zh-hant": "或兩者兼施",
+  "ms": "atau kedua-duanya sekali",
+  "ta": "அல்லது இரண்டும்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://berita.mediacorp.sg/singapura/lelaki-dihukum-penjara-selepas-tumbuk-penumpang-sandarkan-kerusi-dalam-penerbangan-scoot-1096706",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "accused person",
+  "zh-hans": "被告",
+  "zh-hant": "被告",
+  "ms": "tertuduh",
+  "ta": "குற்றஞ்சாட்டப்பட்டவர்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "charge (criminal)",
+  "zh-hans": "控状",
+  "zh-hant": "控狀",
+  "ms": "pertuduhan",
+  "ta": "குற்றச்சாட்டு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "prosecution",
+  "zh-hans": "控方",
+  "zh-hant": "控方",
+  "ms": "pihak pendakwa",
+  "ta": "அரசு தரப்பு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "plead guilty",
+  "zh-hans": "认罪",
+  "zh-hant": "認罪",
+  "ms": "mengaku salah",
+  "ta": "குற்றத்தை ஒப்புக்கொள்ளுதல்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "composition (pay to settle an offence)",
+  "zh-hans": "罚款销案",
+  "zh-hant": "罰款銷案",
+  "ms": "kompaun",
+  "ta": "இணக்கத் தீர்வு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "You pay a set sum and are not taken to court for that offence. Always gloss it."
+ },
+ {
+  "en": "appeal",
+  "zh-hans": "上诉",
+  "zh-hant": "上訴",
+  "ms": "rayuan",
+  "ta": "மேல்முறையீடு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "For a request to an agency (not a court) Tamil uses முறையீடு."
+ },
+ {
+  "en": "burden of proof",
+  "zh-hans": "举证责任",
+  "zh-hant": "舉證責任",
+  "ms": "beban pembuktian",
+  "ta": "மெய்ப்பிக்கும் பொறுப்பு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "beyond reasonable doubt",
+  "zh-hans": "无合理疑点",
+  "zh-hant": "無合理疑點",
+  "ms": "melebihi keraguan yang munasabah",
+  "ta": "நியாயமான ஐயத்துக்கு இடமின்றி",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "presumption (legal)",
+  "zh-hans": "推定",
+  "zh-hant": "推定",
+  "ms": "andaian",
+  "ta": "ஊகம்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Malay andaian is also our word for \"assumption\". Write andaian undang-undang for the legal one."
+ },
+ {
+  "en": "evidence",
+  "zh-hans": "证据",
+  "zh-hant": "證據",
+  "ms": "bukti",
+  "ta": "சான்று",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Malay bukti also means \"proof\". See the entry for \"proof\"."
+ },
+ {
+  "en": "compensation",
+  "zh-hans": "赔偿",
+  "zh-hant": "賠償",
+  "ms": "pampasan",
+  "ta": "இழப்பீடு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "liability",
+  "zh-hans": "责任",
+  "zh-hant": "責任",
+  "ms": "liabiliti",
+  "ta": "கடப்பாடு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "forfeiture",
+  "zh-hans": "没收",
+  "zh-hant": "沒收",
+  "ms": "perlucuthakan",
+  "ta": "பறிமுதல்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "disqualification",
+  "zh-hans": "取消资格",
+  "zh-hant": "取消資格",
+  "ms": "pembatalan kelayakan",
+  "ta": "தகுதியிழத்தல்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": "For driving, see \"disqualified from driving\"."
+ },
+ {
+  "en": "exemption",
+  "zh-hans": "豁免",
+  "zh-hant": "豁免",
+  "ms": "pengecualian",
+  "ta": "விதிவிலக்கு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "eligibility",
+  "zh-hans": "资格",
+  "zh-hant": "資格",
+  "ms": "kelayakan",
+  "ta": "தகுதி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "threshold",
+  "zh-hans": "门槛",
+  "zh-hant": "門檻",
+  "ms": "ambang",
+  "ta": "வரம்பு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "The figure at which a rule starts to apply. Tamil வரம்பு also means \"limit\"; say which side counts."
+ },
+ {
+  "en": "minister",
+  "zh-hans": "部长",
+  "zh-hant": "部長",
+  "ms": "menteri",
+  "ta": "அமைச்சர்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "court order",
+  "zh-hans": "庭令",
+  "zh-hant": "庭令",
+  "ms": "perintah mahkamah",
+  "ta": "நீதிமன்ற உத்தரவு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/criminal-docs/guidebook_for_accused_in_person_chinese.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "jurisdiction",
+  "zh-hans": "管辖权",
+  "zh-hant": "管轄權",
+  "ms": "bidang kuasa",
+  "ta": "சட்ட அதிகார வரம்பு",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-malay.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "bankruptcy",
+  "zh-hans": "破产",
+  "zh-hant": "破產",
+  "ms": "kemuflisan",
+  "ta": "நொடிப்புநிலை",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/bankruptcy-glossary.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/bankruptcy-glossary.pdf",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/bankruptcy-glossary.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "income tax",
+  "zh-hans": "所得税",
+  "zh-hant": "所得稅",
+  "ms": "cukai pendapatan",
+  "ta": "வருமான வரி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "chargeable income",
+  "zh-hans": "应税收入",
+  "zh-hant": "應稅收入",
+  "ms": "pendapatan bercukai",
+  "ta": "வரி விதிக்கப்படும் வருமானம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Income left after deductions and reliefs."
+ },
+ {
+  "en": "tax relief",
+  "zh-hans": "税务扣除",
+  "zh-hant": "稅務扣除",
+  "ms": "pelepasan cukai",
+  "ta": "வரி நிவாரணம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Reduces the income that is taxed. Taiwan: 免稅額或扣除額. Hong Kong: 免稅額."
+ },
+ {
+  "en": "tax rebate",
+  "zh-hans": "税务回扣",
+  "zh-hant": "稅務回扣",
+  "ms": "rebat cukai",
+  "ta": "வரித் தள்ளுபடி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taken off the tax itself. Do not mix it up with relief."
+ },
+ {
+  "en": "year of assessment",
+  "zh-hans": "估税年",
+  "zh-hant": "估稅年",
+  "ms": "tahun taksiran",
+  "ta": "வரி மதிப்பீட்டு ஆண்டு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "The year the tax is worked out, for income earned the year before. Gloss at first use."
+ },
+ {
+  "en": "tax resident",
+  "zh-hans": "纳税居民",
+  "zh-hant": "納稅居民",
+  "ms": "pemastautin cukai",
+  "ta": "வரி செலுத்தும் சிங்கப்பூர்வாசி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "official"
+  },
+  "note": "The repository prints Cukai Pemastautin, which reads as \"resident's tax\". A tax resident need not be a citizen."
+ },
+ {
+  "en": "non-resident (for tax)",
+  "zh-hans": "非纳税居民",
+  "zh-hant": "非納稅居民",
+  "ms": "bukan pemastautin cukai",
+  "ta": "வரி நோக்கத்திற்கான சிங்கப்பூர்வாசி அல்லாதவர்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Goods and Services Tax (GST)",
+  "zh-hans": "消费税",
+  "zh-hant": "消費稅",
+  "ms": "Cukai Barangan dan Perkhidmatan",
+  "ta": "பொருள், சேவை வரி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Mainland China's 消费税 is a different tax. Closest: 增值税. Taiwan: 營業稅. Hong Kong has none."
+ },
+ {
+  "en": "property tax",
+  "zh-hans": "房地产税",
+  "zh-hant": "房地產稅",
+  "ms": "cukai hartanah",
+  "ta": "சொத்து வரி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Paid by owners every year. Taiwan: 房屋稅. Hong Kong's nearest is 差餉."
+ },
+ {
+  "en": "annual value",
+  "zh-hans": "年值",
+  "zh-hant": "年值",
+  "ms": "nilai tahunan",
+  "ta": "ஆண்டு மதிப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The yearly rent the home could earn, as assessed by IRAS. Not its price."
+ },
+ {
+  "en": "stamp duty",
+  "zh-hans": "印花税",
+  "zh-hant": "印花稅",
+  "ms": "cukai setem",
+  "ta": "முத்திரை வரி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Additional Buyer's Stamp Duty (ABSD)",
+  "zh-hans": "额外买方印花税",
+  "zh-hant": "額外買方印花稅",
+  "ms": "Cukai Setem Tambahan Pembeli",
+  "ta": "கூடுதல் வாங்குபவர் முத்திரை வரி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Seller's Stamp Duty (SSD)",
+  "zh-hans": "卖方印花税",
+  "zh-hant": "賣方印花稅",
+  "ms": "Cukai Setem Penjual",
+  "ta": "விற்பவர் முத்திரை வரி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": ""
+ },
+ {
+  "en": "Central Provident Fund (CPF)",
+  "zh-hans": "公积金",
+  "zh-hant": "公積金",
+  "ms": "Tabung Simpanan Pekerja",
+  "ta": "மத்திய சேமநிதி",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Singapore's compulsory savings for retirement, housing and health. Mainland 公积金 covers housing only. Taiwan's nearest is 勞工退休金, Hong Kong's 強積金."
+ },
+ {
+  "en": "CPF contribution",
+  "zh-hans": "公积金缴交额",
+  "zh-hant": "公積金繳交額",
+  "ms": "sumbangan CPF",
+  "ta": "மத்திய சேமநிதிச் சந்தா",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "For the act of paying, say 缴交公积金."
+ },
+ {
+  "en": "CPF contribution rate",
+  "zh-hans": "公积金缴交率",
+  "zh-hant": "公積金繳交率",
+  "ms": "kadar sumbangan CPF",
+  "ta": "மத்திய சேமநிதிச் சந்தா விகிதம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Ordinary Account (OA)",
+  "zh-hans": "普通户头",
+  "zh-hant": "普通戶頭",
+  "ms": "Akaun Biasa",
+  "ta": "சாதாரணக் கணக்கு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan and Hong Kong say 帳戶 for 户头."
+ },
+ {
+  "en": "Special Account (SA)",
+  "zh-hans": "特别户头",
+  "zh-hant": "特別戶頭",
+  "ms": "Akaun Khas",
+  "ta": "சிறப்புக் கணக்கு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "MediSave Account (MA)",
+  "zh-hans": "保健储蓄户头",
+  "zh-hant": "保健儲蓄戶頭",
+  "ms": "Akaun MediSave",
+  "ta": "மெடிசேவ் மருத்துவச் சேமிப்புக் கணக்கு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Retirement Account (RA)",
+  "zh-hans": "退休户头",
+  "zh-hant": "退休戶頭",
+  "ms": "Akaun Persaraan",
+  "ta": "பணி ஓய்வுக்காலக் கணக்கு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Full Retirement Sum",
+  "zh-hans": "全额退休存款",
+  "zh-hant": "全額退休存款",
+  "ms": "Jumlah Persaraan Penuh",
+  "ta": "ஓய்வுக்கால முழுத்தொகை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Basic Retirement Sum",
+  "zh-hans": "基本退休存款",
+  "zh-hant": "基本退休存款",
+  "ms": "Jumlah Persaraan Asas",
+  "ta": "அடிப்படை ஓய்வுக்காலத் தொகை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "CPF LIFE",
+  "zh-hans": "公积金终身入息计划",
+  "zh-hant": "公積金終身入息計劃",
+  "ms": "CPF LIFE",
+  "ta": "மத்திய சேமநிதி லைஃப்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Pays a monthly income for life. The Malay is kept as the name CPF LIFE."
+ },
+ {
+  "en": "MediShield Life",
+  "zh-hans": "终身健保计划",
+  "zh-hant": "終身健保計劃",
+  "ms": "MediShield Hayat",
+  "ta": "மெடிஷீல்டு லைஃப்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "CareShield Life",
+  "zh-hans": "终身护保",
+  "zh-hant": "終身護保",
+  "ms": "CareShield Hayat",
+  "ta": "கேர்ஷீல்டு லைஃப்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "CPF withdrawal",
+  "zh-hans": "提取公积金",
+  "zh-hant": "提取公積金",
+  "ms": "pengeluaran CPF",
+  "ta": "மத்திய சேமநிதித் தொகையை மீட்டல்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "salary ceiling",
+  "zh-hans": "薪金顶限",
+  "zh-hant": "薪金頂限",
+  "ms": "had gaji",
+  "ta": "சம்பள உச்சவரம்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": "The part of pay above this does not attract CPF. The repository's Malay is Had Pendapatan (income limit)."
+ },
+ {
+  "en": "HDB flat",
+  "zh-hans": "组屋",
+  "zh-hant": "組屋",
+  "ms": "flat HDB",
+  "ta": "வீவக வீடு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.beritaharian.sg/singapura/hampir-97-pemilik-flat-hdb-punya-baki-pajakan-cukup-hingga-usia-95-tahun",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Public housing that most residents own on a 99-year lease. Taiwan readers: 類似國宅. Hong Kong readers: 類似居屋或公屋."
+ },
+ {
+  "en": "Build-To-Order (BTO) flat",
+  "zh-hans": "预购组屋",
+  "zh-hant": "預購組屋",
+  "ms": "flat Bina Ikut Tempahan",
+  "ta": "தேவைக்கேற்பக் கட்டித் தரப்படும் வீடு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "The full official Tamil ends in அடுக்குமாடி வீடுகள்."
+ },
+ {
+  "en": "resale flat",
+  "zh-hans": "转售组屋",
+  "zh-hant": "轉售組屋",
+  "ms": "flat jualan semula",
+  "ta": "மறுவிற்பனை வீடு",
+  "source": {
+   "zh-hans": "https://www.zaobao.com.sg/news/singapore/story20261222-10190358",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Taiwan and Hong Kong: 二手."
+ },
+ {
+  "en": "rental flat (HDB)",
+  "zh-hans": "租赁组屋",
+  "zh-hant": "租賃組屋",
+  "ms": "flat sewa",
+  "ta": "வாடகை வீடு",
+  "source": {
+   "zh-hans": "https://www.zaobao.com.sg/news/singapore/story20261222-10191683",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "executive condominium (EC)",
+  "zh-hans": "执行共管公寓",
+  "zh-hant": "執行共管公寓",
+  "ms": "kondominium eksekutif",
+  "ta": "எக்ஸிகியூட்டிவ் கூட்டுரிமைக் குடியிருப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "housing grant",
+  "zh-hans": "购屋津贴",
+  "zh-hant": "購屋津貼",
+  "ms": "geran perumahan",
+  "ta": "வீட்டு மானியம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Minimum Occupation Period (MOP)",
+  "zh-hans": "最低居住年限",
+  "zh-hant": "最低居住年限",
+  "ms": "Tempoh Penginapan Minimum",
+  "ta": "குறைந்தபட்சக் குடியிருப்புக் காலகட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Years an owner must live in the flat before selling it or renting out the whole flat."
+ },
+ {
+  "en": "Ethnic Integration Policy (EIP)",
+  "zh-hans": "种族融合政策",
+  "zh-hant": "種族融合政策",
+  "ms": "Dasar Integrasi Etnik",
+  "ta": "இன ஒருங்கிணைப்புக் கொள்கை",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Limits on each ethnic group's share of flats in a block and neighbourhood."
+ },
+ {
+  "en": "income ceiling",
+  "zh-hans": "收入顶限",
+  "zh-hant": "收入頂限",
+  "ms": "had pendapatan",
+  "ta": "வருமான உச்சவரம்பு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "顶限 is the Singapore word. Elsewhere: 上限."
+ },
+ {
+  "en": "lease",
+  "zh-hans": "屋契",
+  "zh-hant": "屋契",
+  "ms": "pajakan",
+  "ta": "குத்தகை",
+  "source": {
+   "zh-hans": "https://www.zaobao.com.sg/news/singapore/story20261222-10190358",
+   "zh-hant": "none",
+   "ms": "https://www.beritaharian.sg/singapura/hampir-97-pemilik-flat-hdb-punya-baki-pajakan-cukup-hingga-usia-95-tahun",
+   "ta": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": "Taiwan and Hong Kong readers: 土地租期 (99 年). For renting a room or flat use 租约."
+ },
+ {
+  "en": "flat owner",
+  "zh-hans": "屋主",
+  "zh-hant": "屋主",
+  "ms": "pemilik flat",
+  "ta": "வீட்டு உரிமையாளர்",
+  "source": {
+   "zh-hans": "https://www.zaobao.com.sg/news/singapore/story20261222-10190358",
+   "zh-hant": "none",
+   "ms": "https://www.beritaharian.sg/singapura/hampir-97-pemilik-flat-hdb-punya-baki-pajakan-cukup-hingga-usia-95-tahun",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "tenant",
+  "zh-hans": "租户",
+  "zh-hant": "租戶",
+  "ms": "penyewa",
+  "ta": "வாடகைதாரர்",
+  "source": {
+   "zh-hans": "https://www.judiciary.gov.sg/docs/default-source/news-and-resources-docs/glossary-of-commonly-used-terms-in-the-proceedings-of-the-state-courts-english-to-chinese.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "household income",
+  "zh-hans": "家庭收入",
+  "zh-hant": "家庭收入",
+  "ms": "pendapatan keluarga",
+  "ta": "குடும்ப வருமானம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "strata title",
+  "zh-hans": "分层地契",
+  "zh-hant": "分層地契",
+  "ms": "hak milik strata",
+  "ta": "நிலப்பட்டா பத்திரம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Ownership of one unit in a shared building. Taiwan: 區分所有權."
+ },
+ {
+  "en": "town council",
+  "zh-hans": "市镇理事会",
+  "zh-hant": "市鎮理事會",
+  "ms": "majlis bandaran",
+  "ta": "நகர மன்றம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Certificate of Entitlement (COE)",
+  "zh-hans": "拥车证",
+  "zh-hant": "擁車證",
+  "ms": "Sijil Hak Memiliki Kenderaan",
+  "ta": "வாகன உரிமைச் சான்றிதழ்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "The right to own and use a vehicle for 10 years, won by bidding. Always gloss it for readers outside Singapore."
+ },
+ {
+  "en": "Additional Registration Fee (ARF)",
+  "zh-hans": "汽车附加注册费",
+  "zh-hant": "汽車附加註冊費",
+  "ms": "Yuran Pendaftaran Tambahan",
+  "ta": "கூடுதல் பதிவுக் கட்டணம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Electronic Road Pricing (ERP)",
+  "zh-hans": "公路电子收费",
+  "zh-hant": "公路電子收費",
+  "ms": "Bayaran Elektronik Jalan Raya",
+  "ta": "மின்னியல் சாலைக் கட்டணமுறை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan: 電子道路收費."
+ },
+ {
+  "en": "road tax",
+  "zh-hans": "路税",
+  "zh-hant": "路稅",
+  "ms": "cukai jalan",
+  "ta": "சாலை வரி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Taiwan: 牌照稅. Hong Kong: 車輛牌照費."
+ },
+ {
+  "en": "driving licence",
+  "zh-hans": "驾驶执照",
+  "zh-hant": "駕駛執照",
+  "ms": "lesen memandu",
+  "ta": "ஓட்டுநர் உரிமம்",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "https://www.police.gov.sg/-/media/Spf/Advisories/TAMIL-BTT-last-updated-Jun-2021.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan: 駕照."
+ },
+ {
+  "en": "demerit points",
+  "zh-hans": "违例记分",
+  "zh-hant": "違例記分",
+  "ms": "mata denda",
+  "ta": "குற்றப்புள்ளிகள்",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "https://www.police.gov.sg/-/media/Spf/Advisories/TAMIL-BTT-last-updated-Jun-2021.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Malay also: mata demerit."
+ },
+ {
+  "en": "speed limit",
+  "zh-hans": "时速限制",
+  "zh-hant": "時速限制",
+  "ms": "had laju",
+  "ta": "வேக வரம்பு",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "speeding",
+  "zh-hans": "超速",
+  "zh-hant": "超速",
+  "ms": "memandu melebihi had laju",
+  "ta": "வேக வரம்பை மீறி ஓட்டுதல்",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "drink driving",
+  "zh-hans": "醉酒驾车",
+  "zh-hant": "醉酒駕車",
+  "ms": "memandu selepas minum arak",
+  "ta": "மது அருந்திவிட்டு வாகனம் ஓட்டுதல்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": "The repository's Malay is Minum Arak dan Memandu."
+ },
+ {
+  "en": "disqualified from driving",
+  "zh-hans": "取消驾驶资格",
+  "zh-hant": "取消駕駛資格",
+  "ms": "hilang kelayakan memandu",
+  "ta": "வாகனம் ஓட்டும் தகுதியை இழத்தல்",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Ordered by a court. Different from suspension."
+ },
+ {
+  "en": "licence suspension",
+  "zh-hans": "吊销驾照",
+  "zh-hant": "吊銷駕照（暫時吊扣）",
+  "ms": "penggantungan lesen memandu",
+  "ta": "உரிமம் தற்காலிக ரத்து",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Warning: in Singapore 吊销 is used for a suspension with an end date. In Taiwan 吊銷 means cancelled and 吊扣 means suspended, so gloss it."
+ },
+ {
+  "en": "seat belt",
+  "zh-hans": "安全带",
+  "zh-hant": "安全帶",
+  "ms": "tali pinggang keledar",
+  "ta": "இருக்கை வார்",
+  "source": {
+   "zh-hans": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "personal mobility device (PMD)",
+  "zh-hans": "个人代步工具",
+  "zh-hant": "個人代步工具",
+  "ms": "alat mobiliti peribadi",
+  "ta": "தனிநபர் நடமாட்டச் சாதனம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "For example, an e-scooter."
+ },
+ {
+  "en": "motor insurance",
+  "zh-hans": "汽车保险",
+  "zh-hant": "汽車保險",
+  "ms": "insurans kenderaan",
+  "ta": "வாகனக் காப்புறுதி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "expressway",
+  "zh-hans": "高速公路",
+  "zh-hant": "高速公路",
+  "ms": "ekspreswe",
+  "ta": "விரைவுச்சாலை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Older and driving-test texts say 快速公路."
+ },
+ {
+  "en": "employer",
+  "zh-hans": "雇主",
+  "zh-hant": "僱主",
+  "ms": "majikan",
+  "ta": "முதலாளி",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "employee",
+  "zh-hans": "员工",
+  "zh-hant": "員工",
+  "ms": "pekerja",
+  "ta": "ஊழியர்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan and Hong Kong law say 受僱人 and 僱員."
+ },
+ {
+  "en": "contract of service",
+  "zh-hans": "服务契约",
+  "zh-hant": "服務契約",
+  "ms": "kontrak pekerjaan",
+  "ta": "சேவை ஒப்பந்தம்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "official"
+  },
+  "note": "An employee's contract. A freelancer's \"contract for service\" is 服务合约 in MOM's guide. Gloss both; they look alike."
+ },
+ {
+  "en": "salary",
+  "zh-hans": "工资",
+  "zh-hant": "工資",
+  "ms": "gaji",
+  "ta": "சம்பளம்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "薪金 is also official, for example in 渐进式薪金模式."
+ },
+ {
+  "en": "overtime",
+  "zh-hans": "超时工作",
+  "zh-hant": "超時工作",
+  "ms": "kerja lebih masa",
+  "ta": "மிகைநேரம்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan and Hong Kong: 加班."
+ },
+ {
+  "en": "rest day",
+  "zh-hans": "休息日",
+  "zh-hant": "休息日",
+  "ms": "hari rehat",
+  "ta": "ஓய்வு நாள்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "annual leave",
+  "zh-hans": "年假",
+  "zh-hant": "年假",
+  "ms": "cuti tahunan",
+  "ta": "வருடாந்திர விடுப்பு",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Taiwan: 特別休假."
+ },
+ {
+  "en": "public holiday",
+  "zh-hans": "公共假期",
+  "zh-hant": "公共假期",
+  "ms": "cuti umum",
+  "ta": "பொது விடுமுறை",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "maternity leave",
+  "zh-hans": "产假",
+  "zh-hant": "產假",
+  "ms": "cuti bersalin",
+  "ta": "மகப்பேற்று விடுப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "paternity leave",
+  "zh-hans": "陪产假",
+  "zh-hant": "陪產假",
+  "ms": "cuti paterniti",
+  "ta": "தந்தைமை விடுப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "childcare leave",
+  "zh-hans": "育儿事假",
+  "zh-hant": "育兒事假",
+  "ms": "cuti penjagaan anak",
+  "ta": "பிள்ளைப் பராமரிப்பு விடுப்பு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "MOM's Chinese guide shortens it to 育儿假."
+ },
+ {
+  "en": "notice period",
+  "zh-hans": "离职通知期",
+  "zh-hant": "離職通知期",
+  "ms": "tempoh notis",
+  "ta": "முன்னறிவிப்புக் காலம்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "retrenchment",
+  "zh-hans": "裁员",
+  "zh-hant": "裁員",
+  "ms": "pembuangan kerja",
+  "ta": "ஆட்குறைப்பு",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.mom.gov.sg/~/media/mom/documents/employment-practices/ea-guidebook-malay.pdf",
+   "ta": "https://seithi.mediacorp.sg/singapore/employment-overall-employment-rate-local-residents-improved-906396"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "News in Malay also says diberhentikan kerja."
+ },
+ {
+  "en": "retirement age",
+  "zh-hans": "退休年龄",
+  "zh-hant": "退休年齡",
+  "ms": "umur persaraan",
+  "ta": "ஓய்வுபெறும் வயது",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "The age before which you cannot be dismissed for being old. It is not the CPF payout age."
+ },
+ {
+  "en": "re-employment",
+  "zh-hans": "重新雇佣",
+  "zh-hant": "重新僱傭",
+  "ms": "pengambilan bekerja semula",
+  "ta": "மறு வேலை நியமனம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Work offered after the retirement age."
+ },
+ {
+  "en": "Employment Pass (EP)",
+  "zh-hans": "就业准证",
+  "zh-hant": "就業准證",
+  "ms": "Pas Pekerjaan",
+  "ta": "வேலை அனுமதி அட்டை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "准证 is the Singapore word. Taiwan: 工作許可. Hong Kong: 工作簽證."
+ },
+ {
+  "en": "Work Permit",
+  "zh-hans": "工作准证",
+  "zh-hant": "工作准證",
+  "ms": "Permit Kerja",
+  "ta": "வேலை அனுமதிச்சீட்டு",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "migrant worker",
+  "zh-hans": "客工",
+  "zh-hant": "客工",
+  "ms": "pekerja asing",
+  "ta": "வெளிநாட்டு ஊழியர்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "客工 is the usual polite word. Prefer it to 外劳. Taiwan: 移工. Hong Kong: 外地勞工."
+ },
+ {
+  "en": "migrant domestic worker",
+  "zh-hans": "女佣",
+  "zh-hant": "女傭",
+  "ms": "pembantu rumah asing",
+  "ta": "வெளிநாட்டுப் பணிப்பெண்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan: 家庭看護工或幫傭. Hong Kong: 外傭."
+ },
+ {
+  "en": "foreign worker levy",
+  "zh-hans": "外国劳工税",
+  "zh-hant": "外國勞工稅",
+  "ms": "levi pekerja asing",
+  "ta": "வெளிநாட்டு ஊழியர் தீர்வை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "A monthly charge the employer pays. It must not be taken from the worker's pay."
+ },
+ {
+  "en": "Progressive Wage Model",
+  "zh-hans": "渐进式薪金模式",
+  "zh-hant": "漸進式薪金模式",
+  "ms": "Model Gaji Progresif",
+  "ta": "படிப்படியான சம்பள உயர்வு முறை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Workfare",
+  "zh-hans": "就业奖励计划",
+  "zh-hant": "就業獎勵計劃",
+  "ms": "Daya Kerja",
+  "ta": "வேலைநலன் திட்டம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "Singapore citizen",
+  "zh-hans": "新加坡公民",
+  "zh-hant": "新加坡公民",
+  "ms": "warganegara Singapura",
+  "ta": "சிங்கப்பூர்க் குடிமகன்",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "Tamil குடிமகன் is masculine; use குடிமக்கள் (plural) where you can."
+ },
+ {
+  "en": "permanent resident (PR)",
+  "zh-hans": "永久居民",
+  "zh-hant": "永久居民",
+  "ms": "Penduduk Tetap",
+  "ta": "நிரந்தரவாசி",
+  "source": {
+   "zh-hans": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-mandarin.pdf",
+   "zh-hant": "none",
+   "ms": "https://www.police.gov.sg/-/media/Spf/Files/TP/Online-Learning-Portal/Basic-Theory-of-Driving-11th-Edition-Malay.pdf",
+   "ta": "https://www.mom.gov.sg/-/media/mom/documents/employment-practices/workright/workright-guide-employment-laws-tamil.pdf"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "National Service (NS)",
+  "zh-hans": "国民服役",
+  "zh-hant": "國民服役",
+  "ms": "Perkhidmatan Negara",
+  "ta": "தேசியச் சேவை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Compulsory for male citizens and most second-generation permanent residents. Taiwan: 兵役."
+ },
+ {
+  "en": "identity card (NRIC)",
+  "zh-hans": "身份证",
+  "zh-hant": "身份證",
+  "ms": "kad pengenalan",
+  "ta": "அடையாள அட்டை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "Taiwan writes 身分證."
+ },
+ {
+  "en": "senior citizen",
+  "zh-hans": "乐龄人士",
+  "zh-hant": "樂齡人士",
+  "ms": "warga emas",
+  "ta": "மூத்த குடிமக்கள்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": "乐龄 is a Singapore word. Taiwan: 銀髮族. Hong Kong: 長者."
+ },
+ {
+  "en": "maintenance (support money)",
+  "zh-hans": "赡养费",
+  "zh-hant": "贍養費",
+  "ms": "nafkah",
+  "ta": "பராமரிப்புத் தொகை",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "common"
+  },
+  "note": "For a spouse, child or parent. Tamil பராமரிப்பு alone can mean \"upkeep\"."
+ },
+ {
+  "en": "lasting power of attorney (LPA)",
+  "zh-hans": "持久授权书",
+  "zh-hant": "持久授權書",
+  "ms": "surat kuasa berkekalan",
+  "ta": "நீண்டகால அதிகாரப் பத்திரம்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "will",
+  "zh-hans": "遗嘱",
+  "zh-hant": "遺囑",
+  "ms": "wasiat",
+  "ta": "உயில்",
+  "source": {
+   "zh-hans": "https://www.translatedterms.gov.sg/",
+   "zh-hant": "none",
+   "ms": "https://www.translatedterms.gov.sg/",
+   "ta": "https://www.translatedterms.gov.sg/"
+  },
+  "confidence": "official",
+  "confidence_by_language": {
+   "zh-hans": "official",
+   "zh-hant": "our translation",
+   "ms": "official",
+   "ta": "official"
+  },
+  "note": ""
+ },
+ {
+  "en": "theorem",
+  "zh-hans": "定理",
+  "zh-hant": "定理",
+  "ms": "teorem",
+  "ta": "தேற்றம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "A statement that has been proved. Say once: \"a statement a computer has checked step by step\"."
+ },
+ {
+  "en": "proof",
+  "zh-hans": "证明",
+  "zh-hant": "證明",
+  "ms": "bukti matematik",
+  "ta": "நிரூபணம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Mathematical proof. Malay bukti alone means evidence in court, so add matematik at first use. Tamil நிரூபணம் keeps it apart from சான்று (evidence)."
+ },
+ {
+  "en": "proof checker",
+  "zh-hans": "证明检查器",
+  "zh-hant": "證明檢查器",
+  "ms": "penyemak bukti",
+  "ta": "நிரூபணச் சரிபார்ப்பி",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "The program, Lean. Gloss: a program that checks every step of a proof."
+ },
+ {
+  "en": "Lean (the software)",
+  "zh-hans": "Lean",
+  "zh-hant": "Lean",
+  "ms": "Lean",
+  "ta": "Lean",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "Always in Latin letters. Never translate the name."
+ },
+ {
+  "en": "formal statement",
+  "zh-hans": "形式化陈述",
+  "zh-hant": "形式化陳述",
+  "ms": "pernyataan formal",
+  "ta": "முறைசார் கூற்று",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "our translation"
+  },
+  "note": "The rule rewritten so that a computer can read it."
+ },
+ {
+  "en": "cross-reference",
+  "zh-hans": "交叉引用",
+  "zh-hant": "交叉引用",
+  "ms": "rujukan silang",
+  "ta": "குறுக்கு மேற்கோள்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "our translation"
+  },
+  "note": "One section pointing to another."
+ },
+ {
+  "en": "broken reference",
+  "zh-hans": "失效引用",
+  "zh-hant": "失效引用",
+  "ms": "rujukan terputus",
+  "ta": "முறிந்த மேற்கோள்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "Points to a section that is not there. Do not suggest the whole law is invalid."
+ },
+ {
+  "en": "assumption",
+  "zh-hans": "假设",
+  "zh-hant": "假設",
+  "ms": "andaian",
+  "ta": "அனுமானம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Something we take as given before proving. In Tamil the courts' glossary gives அனுமானம் as a second word for legal presumption."
+ },
+ {
+  "en": "cliff (a sudden jump)",
+  "zh-hans": "断崖式变化",
+  "zh-hant": "斷崖式變化",
+  "ms": "lonjakan mendadak",
+  "ta": "திடீர் மாற்றம்",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "our translation",
+   "zh-hant": "our translation",
+   "ms": "our translation",
+   "ta": "our translation"
+  },
+  "note": "One more dollar or day changes the result by a lot. Do not use the word for a real cliff alone. At first use add: 差一元或一天，结果就大不相同."
+ },
+ {
+  "en": "finding",
+  "zh-hans": "发现",
+  "zh-hant": "發現",
+  "ms": "penemuan",
+  "ta": "கண்டறிவு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "our translation",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "our translation"
+  },
+  "note": "Not a court's finding or verdict."
+ },
+ {
+  "en": "source text",
+  "zh-hans": "原文",
+  "zh-hant": "原文",
+  "ms": "teks asal",
+  "ta": "மூல உரை",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "The English words of the Act. Always quoted in English."
+ },
+ {
+  "en": "example",
+  "zh-hans": "例子",
+  "zh-hant": "例子",
+  "ms": "contoh",
+  "ta": "எடுத்துக்காட்டு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "caveat",
+  "zh-hans": "注意事项",
+  "zh-hant": "注意事項",
+  "ms": "perkara yang perlu diambil perhatian",
+  "ta": "கவனிக்க வேண்டியவை",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "contradiction",
+  "zh-hans": "自相矛盾",
+  "zh-hant": "自相矛盾",
+  "ms": "percanggahan",
+  "ta": "முரண்பாடு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Two rules that cannot both be followed. Say so only when Lean proved it."
+ },
+ {
+  "en": "loophole",
+  "zh-hans": "漏洞",
+  "zh-hant": "漏洞",
+  "ms": "kelompongan undang-undang",
+  "ta": "சட்ட ஓட்டை",
+  "source": {
+   "zh-hans": "https://www.zaobao.com.sg/news/singapore/story20261222-10188742",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "A strong word. \"Gap\" (空白 / jurang / இடைவெளி) is safer when no one is exploiting it."
+ },
+ {
+  "en": "not legal advice",
+  "zh-hans": "不构成法律意见",
+  "zh-hant": "不構成法律意見",
+  "ms": "bukan nasihat undang-undang",
+  "ta": "சட்ட ஆலோசனை அல்ல",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": ""
+ },
+ {
+  "en": "unofficial translation",
+  "zh-hans": "非官方翻译",
+  "zh-hant": "非官方翻譯",
+  "ms": "terjemahan tidak rasmi",
+  "ta": "அதிகாரபூர்வமற்ற மொழிபெயர்ப்பு",
+  "source": {
+   "zh-hans": "none",
+   "zh-hant": "none",
+   "ms": "none",
+   "ta": "none"
+  },
+  "confidence": "common",
+  "confidence_by_language": {
+   "zh-hans": "common",
+   "zh-hant": "our translation",
+   "ms": "common",
+   "ta": "common"
+  },
+  "note": "Show beside every translated Act title."
+ }
+]
