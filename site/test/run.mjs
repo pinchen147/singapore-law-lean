@@ -66,11 +66,11 @@ const plain = build('plain', '--sample', '--hero', path.join(TMP, 'no-hero.json'
 // The older hero.json, one slide with no list around it.
 fs.writeFileSync(path.join(TMP, 'one-hero.json'), JSON.stringify({ ...hero.slides[0], featured: hero.featured }));
 const single = fs.readFileSync(path.join(build('single', '--sample', '--hero', path.join(TMP, 'one-hero.json')), 'index.html'), 'utf8');
-if (!single.includes('class="slide on"') || !single.includes('class="card chart') || single.includes('class="dots"')) fail('hero', 'single', 'the older hero.json shape does not work');
+if (!single.includes('class="slide on"') || !single.includes('class="card chart') || single.includes('id="hero-play"')) fail('hero', 'single', 'the older hero.json shape does not work');
 const nothing = path.join(TMP, 'nothing'); // A copy of the builder with no data folder beside it.
 fs.mkdirSync(path.join(nothing, 'i18n'), { recursive: true });
 fs.copyFileSync(path.join(I18N, 'ui.en.json'), path.join(nothing, 'i18n/ui.en.json'));
-for (const f of ['build.mjs', 'templates.mjs', 'chart.mjs', 'diagram.mjs', 'start.mjs', 'topics.mjs', 'static']) fs.cpSync(path.join(SITE, f), path.join(nothing, 'site', f), { recursive: true });
+for (const f of ['build.mjs', 'templates.mjs', 'chart.mjs', 'diagram.mjs', 'ink.mjs', 'scenes.mjs', 'stage.mjs', 'start.mjs', 'topics.mjs', 'static']) fs.cpSync(path.join(SITE, f), path.join(nothing, 'site', f), { recursive: true });
 execFileSync('node', [path.join(nothing, 'site/build.mjs')]);
 const empty = path.join(nothing, 'site/out');
 
@@ -94,14 +94,22 @@ const expectedIn = (code) => heroData.slides.map((s) => {
   return { finding: s.finding, states };
 });
 const expected = { '': expectedIn('en'), 'ta/': expectedIn('ta') };
-// The home page shows the first scenario of a chart, and the first row of choices with the other rows left as they start.
-const onHome = (want, i) => {
-  const d = heroData.slides[i].diagram;
-  if (want.chart) return { ...want, own: want.own.slice(0, 1), chart: want.chart.slice(0, 1), strip: null };
-  if (!d?.choices || d.choices.length < 2) return want;
-  const tail = d.choices.slice(1).map((c) => c.start), first = d.choices[0].options.map((o) => o.value);
-  const longest = Math.max(...first.map((v) => d.states[[v, ...tail].join()].jail)) || 1;
-  return { ...want, states: Object.fromEntries(first.map((v) => { const k = [v, ...tail].join(); return [v, { ...want.states[k], share: d.states[k].jail / longest }]; })) };
+// What the panel under each drawing must say, worked out here from hero.json: two labels, two amounts, and the fines or days.
+const PAIRS = { 'B12-01': ['real,child', 'candy,child'], 'B15-02': ['buyer', 'child'], 'B27-03': ['3', '4'], 'B09-01': ['30', '31'] };
+const NAMES = { 'B12-01': 'candy', 'B01-01': 'payday', 'B15-02': 'kidney', 'B27-03': 'letters', 'B23-04': 'factory', 'B09-01': 'eggs' };
+const panelWants = (s, code) => {
+  const own = JSON.parse(fs.readFileSync(path.join(I18N, `ui.${code}.json`), 'utf8')), name = NAMES[s.finding], money = (n) => `S$${n.toLocaleString('en-SG')}`;
+  const say = (k, v = {}) => own[k].replace(/\{(\w+)\}/g, (_, x) => v[x]), count = (n) => say(`scene.${name}.n`, { n: n.toLocaleString('en-SG') });
+  if (s.chart) {
+    const { points, drop } = s.chart.scenarios[0], kept = name === 'payday' ? 2 : 1;
+    return { name, two: drop.map((k) => [count(points[k][0]), money(points[k][kept])]), why: say(`scene.${name}.why`), note: say(`scene.${name}.note`), days: name === 'payday' ? points.map((q) => [count(q[0]), money(q[2]), q[2]]) : null, drop: drop[1], best: points[drop[0]][kept] };
+  }
+  const d = s.diagram, two = PAIRS[s.finding].map((k) => d.states[k]), said = (v) => v[code] ?? v.en;
+  if (two[0].bad || !two[1].bad || two[0].jail >= two[1].jail) fail('scene', s.finding, 'the two sides are the wrong way round');
+  if (d.stepper && Object.entries(d.states).some(([k, x]) => x.bad !== +k >= +PAIRS[s.finding][1])) fail('scene', s.finding, 'the line is not where the drawing puts it');
+  const jail = (m) => (!m ? say('scene.nojail') : m % 12 ? say(m === 1 ? 'diagram.month' : 'diagram.months', { n: m }) : say(m === 12 ? 'diagram.year' : 'diagram.years', { n: m / 12 }));
+  const label = (k) => (d.stepper ? count(+k) : said(d.choices[0].options.find((o) => o.value === k.split(',')[0]).label));
+  return { name, two: PAIRS[s.finding].map((k, i) => [label(k), jail(two[i].jail)]), why: say(`scene.${name}.why`), note: say(`scene.${name}.note`, { real: money(two[0].fine), candy: money(two[1].fine) }) };
 };
 
 // ---- HTML checks on every file ------------------------------------------------------------------
@@ -170,7 +178,7 @@ const chartPages = Object.entries(awkward).map(([name, chart]) => {
     const h = fs.readFileSync(file, 'utf8');
     if (!SAY[x.status].test(h)) fail('start date', p, `does not show "${x.status}"`);
     if (x.source_kind === 'official' ? !h.includes(`href="${esc(x.source)}"`) : x.source && h.includes(`href="${esc(x.source)}"`)) fail('start date', p, x.source_kind === 'official' ? `no source link for ${act}` : `links ${x.source}, which nobody opened`);
-    if (x.source && x.source_kind !== 'official' && !h.includes('Seen in a search result, not opened')) fail('start date', p, 'does not say the source was not opened');
+    if (x.source && x.source_kind !== 'official' && !h.includes('We saw this in a search result but did not open the official page.')) fail('start date', p, 'does not say the source was not opened');
   }
 }
 // The numbers on the home page, counted again from the data and the Lean files. Faults and other missing targets never share a total.
@@ -182,7 +190,7 @@ const chartPages = Object.entries(awkward).map(([name, chart]) => {
   const h = fs.readFileSync(path.join(main, 'index.html'), 'utf8'), refs = h.slice(h.indexOf('id="references"'), h.indexOf('id="coverage"'));
   const theorems = +(/<strong>([\d,]+)<\/strong> <span>Lean theorems/.exec(h)?.[1] ?? '0').replace(/,/g, '');
   if (Math.abs(theorems - proved) > proved * 0.05 || !theorems) fail('totals', '/', `${theorems} theorems shown, ${proved} have a #print axioms line`);
-  if (!refs.includes(`${n(sum('broken'))} faults in ${n(rows.filter((a) => a.broken.length).length)} Acts, out of ${n(sum('refs'))}`)) fail('totals', '/', 'wrong count of faults');
+  if (!refs.includes(`${n(sum('broken'))} of ${n(sum('refs'))} references are broken, in ${n(rows.filter((a) => a.broken.length).length)} Acts`)) fail('totals', '/', 'wrong count of faults');
   for (const k of ['explained', 'outside', 'unclear']) if (!refs.includes(n(sum(k)))) fail('totals', '/', `no count of ${k}`);
   // The home page lists the faults and nothing else. The explained ones are on a page of their own, and the two are never added.
   const all = fs.readFileSync(path.join(main, 'references/index.html'), 'utf8'), rest = all.slice(all.indexOf('id="rest"')), items = (x) => (x.match(/<li data-kind=/g) ?? []).length;
@@ -192,7 +200,7 @@ const chartPages = Object.entries(awkward).map(([name, chart]) => {
   // Every Lean file that a page links to must exist under that name.
   for (const p of fs.readdirSync(path.join(main, 'findings'))) for (const m of fs.readFileSync(path.join(main, 'findings', p, 'index.html'), 'utf8').matchAll(/blob\/main\/cases\/(\w+\.lean)/g)) if (real && !cases.includes(m[1])) fail('broken link', `/findings/${p}/`, `cases/${m[1]} is not in the repository`);
   // The look lives in one file.
-  for (const f of ['style.css', 'mark.svg', 'app.js']) if (/#[0-9a-f]{3,8}\b(?!")|border-radius:[^;}]*\dpx/i.test(fs.readFileSync(path.join(SITE, 'static', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/#[a-z][\w-]*/gi, ''))) fail('theme', f, 'has a colour or radius of its own');
+  for (const f of ['style.css', 'app.js', 'stage.css', 'stage.js']) if (/#[0-9a-f]{3,8}\b(?!")|border-radius:[^;}]*\dpx/i.test(fs.readFileSync(path.join(SITE, 'static', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/#[a-z][\w-]*/gi, ''))) fail('theme', f, 'has a colour or radius of its own');
 }
 const mainPages = checkHtml(main), stressPages = checkHtml(stress);
 for (const root of [empty]) checkHtml(root);
@@ -203,10 +211,10 @@ const LAYOUT = `(() => {
   if (document.documentElement.scrollWidth > w) out.push('page scrolls sideways');
   const name = (e) => e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '');
   for (const e of document.querySelectorAll('body *')) {
-    if (e.closest('pre, .scroll, .vh, .skip, .off, details:not([open]) > :not(summary), .jump, .sections, .stroke') || !e.getClientRects().length) continue;
+    if (e.closest('pre, .scroll, .vh, .skip, .off, details:not([open]) > :not(summary), .jump, .sections, .stroke, .world') || !e.getClientRects().length) continue;
     const r = e.getBoundingClientRect();
     if (r.width && (r.right > w + 1 || r.left < -1)) out.push(name(e) + ' leaves the screen');
-    if (!e.closest('svg') && getComputedStyle(e).display !== 'inline' && e.scrollWidth > e.clientWidth + 2 && e.clientWidth && !['INPUT', 'SELECT'].includes(e.tagName)) out.push(name(e) + ' text overflows its box');
+    if (!e.closest('svg') && getComputedStyle(e).display !== 'inline' && e.scrollWidth > e.clientWidth + 2 && e.clientWidth && !e.querySelector('.stage') && !e.matches('.stage, .scene') && !['INPUT', 'SELECT'].includes(e.tagName)) out.push(name(e) + ' text overflows its box');
   }
   return [...new Set(out)];
 })()`;
@@ -237,16 +245,40 @@ const CHART = `(() => {
 const HEIGHT = `(() => {
   const hero = document.querySelector('#hero'); if (!hero) return [];
   const seen = new Set();
-  for (const d of hero.querySelectorAll('.dots button')) { d.click(); const r = hero.getBoundingClientRect(), c = hero.querySelector('.controls').getBoundingClientRect(); seen.add([r.height, c.top - r.top, c.height].map(Math.round).join()); }
-  hero.querySelector('.dots button').click();
+  for (const d of hero.querySelectorAll('.jump button')) { d.click(); const r = hero.getBoundingClientRect(), c = hero.querySelector('.six').getBoundingClientRect(); seen.add([r.height, c.top - r.top, c.height].map(Math.round).join()); }
+  hero.querySelector('.jump button').click();
   return seen.size > 1 ? ['the hero changes height between slides: ' + [...seen].join(' / ')] : [];
+})()`;
+// Every page is signed, and every finding on the home page names an Act and a place in it.
+const SOURCES = `(() => {
+  const bad = [], by = document.querySelector('footer p:last-child a'), look = by && getComputedStyle(by);
+  if (by) { const r = document.createRange(); r.selectNodeContents(by.closest('p')); const b = r.getBoundingClientRect(), page = document.body.getBoundingClientRect(), off = (b.left + b.right - page.left - page.right) / 2; if (Math.abs(off) > 2) bad.push('the signature is ' + Math.round(off) + ' px off centre'); }
+  if (by?.href !== 'https://pinchen.me/' || by.textContent !== 'Pin Chen' || !look.textDecorationLine.includes('underline') || look.color !== getComputedStyle(document.body).color || by.closest('p').textContent.includes('©')) bad.push('the signature is missing or not a plain underlined link');
+  if (!document.querySelector('.home')) return bad;
+  const named = /\\b(Act|Code|Charter|Constitution|Ordinance)\\b.*(\\d|Schedule)/;
+  for (const x of document.querySelectorAll('#rows > li, .three > li, .slide')) { const s = x.querySelector('.from'); if (!named.test(s?.textContent ?? '')) bad.push('no Act and section: ' + x.textContent.trim().slice(0, 60)); else if (s.scrollWidth > s.clientWidth + 1 && s.clientWidth) bad.push('a source is cut short: ' + s.textContent); }
+  for (const a of document.querySelectorAll('.slide .from a')) if (!a.href.endsWith('#words')) bad.push('a source does not lead to the words');
+  return bad;
+})()`;
+// The outline of the chosen item, and the focus ring, keep clear of the words and the symbol inside it. No plain dot or box stands in for a symbol.
+const ROOM = `(() => {
+  const bad = [], all = [...document.querySelectorAll('.jump button')], real = !!document.querySelector('.stage');
+  for (const b of all) {
+    b.click(); b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    const o = b.getBoundingClientRect(), row = b.parentNode.getBoundingClientRect(), clear = (r, what) => { const room = Math.min(r.left - o.left, o.right - r.right, r.top - o.top, o.bottom - r.bottom); if (room < 7) bad.push('the outline is ' + Math.round(room) + ' px from ' + what); };
+    const walk = document.createTreeWalker(b.querySelector('.words'), NodeFilter.SHOW_TEXT); for (let n; (n = walk.nextNode());) { const range = document.createRange(); range.selectNodeContents(n); for (const r of range.getClientRects()) if (r.width) clear(r, n.textContent); }
+    if (real) { const m = b.querySelector('.mini'), r = m.getBoundingClientRect(); clear(r, 'the symbol'); if (r.height < 44 || r.height > 56 || m.querySelectorAll('path').length < 6) bad.push('a symbol is missing, plain or the wrong size'); }
+    if (o.left < row.left - 1 || o.right > row.right + 1) bad.push('the chosen item is cut off: ' + b.textContent);
+    if (getComputedStyle(b).borderTopColor === 'rgba(0, 0, 0, 0)') bad.push('the chosen item has no outline');
+  }
+  all[0]?.click(); return bad;
 })()`;
 const CONTRAST = "axe.run('.slides', {runOnly:{type:'rule',values:['color-contrast']}}).then((r) => r.violations.flatMap((v) => v.nodes.map((n) => n.target.join(' '))))";
 const slidesCheck = async (t, page, note) => {
   for (const x of await t.run(HEIGHT)) fail(`hero height${note}`, page, x);
-  const n = await t.run("document.querySelectorAll('.dots button').length");
-  for (let i = 1; i < n; i++) { await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`); for (const x of await t.run(CONTRAST)) fail(`contrast on slide ${i + 1}${note}`, page, x); }
-  if (n) await t.run("document.querySelector('.dots button').click(); new Promise((r) => setTimeout(r, 450))");
+  const n = await t.run("document.querySelectorAll('.jump button').length");
+  for (let i = 1; i < n; i++) { await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`); for (const x of await t.run(CONTRAST)) fail(`contrast on slide ${i + 1}${note}`, page, x); }
+  if (n) await t.run("document.querySelector('.jump button').click(); new Promise((r) => setTimeout(r, 450))");
 };
 const axeRun = () => `axe.run(document, {runOnly:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice']}).then((r) => r.violations.map((v) => v.id + ' at ' + v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' | ')))`;
 // The biggest shift is measured from the first paint, at phone width.
@@ -260,6 +292,8 @@ async function visit(t, origin, url, label) {
   const shift = await t.run(SHIFT);
   if (shift > 0.01) fail('layout shift', page, `more than 0.01 (${shift.toFixed(3)})`);
   for (const x of await t.run(LAYOUT)) fail('overflow at 360', page, x);
+  for (const x of await t.run(SOURCES)) fail('source or signature', page, x);
+  for (const x of await t.run(ROOM)) fail('tiles at 360', page, x);
   // The bars that replace a diagram without JavaScript, shown for a moment.
   for (const x of await t.run(`(() => { const all = document.querySelectorAll('.nojs'); if (!all.length) return []; const set = (n, v) => { for (const e of all) { e.classList.toggle('nojs', !v); e.previousElementSibling.hidden = v; } }; set(0, true); const out = ${LAYOUT}; set(0, false); return out; })()`)) fail('overflow at 360 without JavaScript', page, x);
   for (const x of await t.run(CHART)) fail('chart at 360', page, x);
@@ -269,6 +303,7 @@ async function visit(t, origin, url, label) {
   await t.size(1280, 900);
   for (const x of await t.run(CHART)) fail('chart at 1280', page, x);
   for (const x of await t.run(LAYOUT)) fail('overflow at 1280', page, x);
+  for (const x of await t.run(ROOM)) fail('tiles at 1280', page, x);
   await slidesCheck(t, page, ' at 1280');
   for (const x of t.errors) fail('console', page, x);
   for (const x of t.requests) if (!x.startsWith(origin) && !x.startsWith('data:')) fail('third party', page, x);
@@ -276,13 +311,12 @@ async function visit(t, origin, url, label) {
 
 // Uses the home page as a reader would. Each step returns true when it worked.
 const JOURNEY = {
-  'chart: slider changes the readouts': `(() => { const s = document.querySelector('.on .slider input'), d = () => document.querySelector('.on .readouts').textContent, a = d(); s.value = 2; s.dispatchEvent(new Event('input')); return d() !== a && s.getAttribute('aria-valuetext').length > 5; })()`,
+  'chart: slider changes the readouts': `(() => { if (document.querySelector('.on .stage')) return true; const s = document.querySelector('.on .slider input'), d = () => document.querySelector('.on .readouts').textContent, a = d(); s.value = 2; s.dispatchEvent(new Event('input')); return d() !== a && s.getAttribute('aria-valuetext').length > 5; })()`,
   'findings: 12 rows, then all of them': `(() => { const n = () => [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden).length, a = n(); document.querySelector('.list [data-more]').click(); return a === 12 && n() === document.querySelectorAll('#rows > li').length; })()`,
   'findings: kind filter': `(() => { const b = document.querySelector('button[data-kind=gap]'); document.querySelector('[data-more]').click(); b.click(); const n = [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden); return n.length === Math.min(12, +b.querySelector('span:last-child').textContent) && n.every((r) => r.dataset.kind === 'gap'); })()`,
   'findings: search with no result says so': `(() => { const i = document.querySelector('#find'); i.value = 'zzzz'; i.dispatchEvent(new Event('input')); const ok = !document.querySelector('[data-none]').hidden; i.value = ''; i.dispatchEvent(new Event('input')); document.querySelector('button[data-kind=""]').click(); return ok && document.querySelector('[data-none]').hidden; })()`,
-  'findings: an opened row loads its details': `new Promise((r) => { const d = document.querySelector('#rows details'); d.open = true; setTimeout(() => r(!!d.querySelector('.detail blockquote')), 600); })`,
   'references: faults first, and another group is fetched': `new Promise((r) => { const list = document.querySelector('#references .list'), shown = () => [...list.querySelectorAll('li')].filter((x) => !x.hidden), b = list.querySelectorAll('.chips button')[1], first = shown().every((x) => x.dataset.kind === 'fault' && x.querySelector('.tag.red')); b.click(); setTimeout(() => { const now = shown(); r(first && now.length === Math.min(12, +b.querySelector('span:last-child').textContent.replace(/\\D/g, '')) && now.every((x) => x.dataset.kind === b.dataset.kind && !x.querySelector('.tag.red'))); }, 700); })`,
-  'sections: the row of names stays at the top and marks the section': `new Promise((r) => { document.querySelector('#coverage').scrollIntoView(); setTimeout(() => { const s = document.querySelector('.sections'), a = s.querySelector('[aria-current]'); r(Math.abs(s.getBoundingClientRect().top) < 1 && a?.hash === '#coverage'); }, 300); })`,
+  'sections: the row of names stays at the top and marks the section': `new Promise((r) => { document.querySelector('#coverage').scrollIntoView(); setTimeout(() => { const s = document.querySelector('.top .sections'), a = s.querySelector('[aria-current]'); r(Math.abs(document.querySelector('.top').getBoundingClientRect().top) < 1 && a?.hash === '#coverage'); }, 300); })`,
   'acts: 12 rows on a page, and paging moves on': `(() => { const f = () => document.querySelector('#table tbody a').textContent, a = f(), n = document.querySelectorAll('#table tbody tr').length; document.querySelector('#next').click(); const b = f(); document.querySelector('#prev').click(); return n === 12 && a !== b && f() === a; })()`,
   'acts: sorting by findings puts the most first': `(() => { document.querySelector('[data-col=findings]').click(); const v = [...document.querySelectorAll('#table tbody tr')].map((r) => +r.cells[3].textContent); return v[0] > 0 && v.every((x, i) => !i || x <= v[i - 1]); })()`,
   'acts: search and topic filter': `(() => { const i = document.querySelector('#look'); i.value = 'umbrella tax'; i.dispatchEvent(new Event('input')); const n = document.querySelectorAll('#table tbody tr').length; i.value = ''; i.dispatchEvent(new Event('input')); document.querySelector('[data-topic=tax]').click(); return n === 2 && [...document.querySelectorAll('#table tbody tr')].every((r) => r.dataset.t.includes('tax')); })()`,
@@ -301,15 +335,17 @@ const TOUR = `(async () => {
   await wait(5500); check(at() === 0, 'moved on too early');
   await wait(2200); check(at() === 1, 'did not move on after 7 seconds');
   check(status() === '', 'an automatic change was announced');
-  check(dots.filter((d) => d.getAttribute('aria-current')).length === 1 && dots[1].getAttribute('aria-current') === 'true', 'the current dot is not marked');
+  check(dots.filter((d) => d.getAttribute('aria-current')).length === 1 && dots[1].getAttribute('aria-current') === 'true', 'the current tile is not marked');
+  const line = () => hero.querySelector('.jump [aria-current] i').getAnimations().length === 1 && hero.getAnimations({ subtree: true }).filter((a) => a.animationName === 'next').length === 1;
+  check(line(), 'the line on the current tile does not fill up');
   hero.dataset.every = '200'; restart(); check(await moves(), 'play does not start it again');
   enter(); check(!(await moves()), 'does not pause on hover'); leave(); check(await moves(), 'does not go on after hover');
   Object.defineProperty(document, 'hidden', { value: true, configurable: true }); document.dispatchEvent(new Event('visibilitychange'));
   check(!(await moves()), 'does not pause in a hidden tab');
   delete document.hidden; document.dispatchEvent(new Event('visibilitychange')); check(await moves(), 'does not go on in a visible tab');
-  play.click(); check(!(await moves()) && !hero.classList.contains('playing'), 'the pause button does not pause');
+  play.click(); check(!(await moves()) && !hero.classList.contains('playing'), 'the pause button does not pause'); check(!line(), 'the line still fills up when paused');
   const uses = {
-    'a name': () => dots[2].click(), 'a dot': () => $('.dots button').click(),
+    'a name': () => dots[2].click(),
     'the slider': () => { const s = $('.slider input'); s.value = 3; s.dispatchEvent(new Event('input', { bubbles: true })); },
   };
   for (const [name, use] of Object.entries(uses)) { restart(); use(); leave(); check(!(await moves()), 'does not stop for good after ' + name); }
@@ -318,7 +354,7 @@ const TOUR = `(async () => {
   swipe(-90, 5); check(at() === 0, 'a swipe left does not open the next slide');
   swipe(90, 5); check(at() === 3, 'a swipe right does not open the previous slide');
   swipe(-60, 200); check(at() === 3, 'scrolling down changes the slide');
-  for (const b of hero.querySelectorAll('.controls button, .jump button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim() || b.closest('[aria-hidden]'), 'a control has no name'); }
+  for (const b of hero.querySelectorAll('#hero-play, .jump button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim() || b.closest('[aria-hidden]'), 'a control has no name'); }
   return bad;
 })()`;
 // Moves every control of one card through every setting, as a reader would, and compares what the page shows with Lean.
@@ -379,6 +415,54 @@ const DRIVE = (want, sel) => `(async () => {
   }
   return [...bad];
 })()`;
+// The panel under a drawing: everything is there without a click, and the day slider agrees with Lean on every day.
+const STAGE = (want) => `(async () => {
+  const want = ${JSON.stringify(want)}, bad = new Set(), card = document.querySelector('.slide.on .stage'), check = (ok, what) => { if (!ok) bad.add(what); };
+  const $ = (q) => card.querySelector(q), $$ = (q) => [...card.querySelectorAll(q)], text = (x) => x.textContent.replace(/\\u2060/g, '').replace(/\\s+/g, ' ').trim();
+  for (const a of card.getAnimations({ subtree: true })) a.finish(); // Measured at rest.
+  check(card.dataset.scene === want.name, 'the wrong drawing');
+  const two = () => $$('.side').map((x) => [text(x.querySelector('.name')), text(x.querySelector('strong'))]);
+  check(JSON.stringify(two()) === JSON.stringify(want.two), 'shows ' + JSON.stringify(two()) + ' for ' + JSON.stringify(want.two));
+  check(text($('.why > p')) === want.why, 'the sentence is wrong'); check(text($('.note')) === want.note, 'the condition reads: ' + text($('.note')));
+  const count = { payday: [7, 7], kidney: [1, 10], letters: [3, 4], eggs: [30, 31] }[want.name], drawn = { payday: '.heap rect', kidney: 'path:not(.ground)', letters: 'g', eggs: 'ellipse' }[want.name];
+  if (count) check($$('.side').map((x) => x.querySelectorAll('svg ' + drawn).length).join() === count.join(), 'the small pictures show the wrong number');
+  check(!$('.quiz, fieldset, [data-guess]'), 'asks a question');
+  check(!/\\d/.test($('.world').textContent), 'a number is written in the drawing');
+  const red = getComputedStyle($$('.side strong')[1]).color; check(red !== getComputedStyle($$('.side strong')[0]).color, 'the surprising number is not marked');
+  const scene = $('.scene').getBoundingClientRect(), box = card.getBoundingClientRect();
+  if (innerWidth >= 1200 && document.documentElement.lang === 'en-SG') check(box.height <= 560, 'is ' + Math.round(box.height) + ' px tall');
+  const fits = (key) => {
+    for (const x of $$('.board p, .board .name, .board strong, .label')) { const r = x.getBoundingClientRect(); check(r.left >= box.left && r.right <= box.right + 1, key + ' runs out of the frame: ' + text(x).slice(0, 40)); }
+    const s = $$('.side').map((x) => x.getBoundingClientRect()), w = [...$$('.side strong'), ...$$('.side .name')].map((x) => x.getBoundingClientRect());
+    check(w[0].right <= s[1].left + 1 && w[2].right <= s[1].left + 1, key + ': the two sides touch');
+    const y = $('.why').getBoundingClientRect(); check(y.top >= s[1].bottom - 1 || Math.max(w[1].right, w[3].right) <= y.left + 1, key + ': the numbers touch the sentence');
+  };
+  fits('at first');
+  if (innerWidth >= 1200) {
+    scrollTo(0, 0); await new Promise((r) => requestAnimationFrame(r));
+    const at = (q) => document.querySelector(q).getBoundingClientRect(), row = [...document.querySelectorAll('.jump button')].map((x) => Math.round(x.getBoundingClientRect().top));
+    check(document.querySelectorAll('.jump').length === 1 && !document.querySelector('.dots') && new Set(row).size === 1, 'the names are not one row');
+    for (const q of ['.on .headline', '.on .stage', '.jump']) check(at(q).top >= at('.top').bottom - 1 && at(q).bottom <= 900, q + ' is not on the first screen: ends at ' + Math.round(at(q).bottom));
+    const all = [...document.querySelectorAll('.stage')].map((x) => x.getBoundingClientRect().height); check(Math.max(...all) - Math.min(...all) <= 48, 'the scenes differ in height: ' + all.map(Math.round)); check(at('.jump').top - Math.max(...[...document.querySelectorAll('.stage')].map((x) => x.getBoundingClientRect().bottom)) <= 90, 'a gap above the names');
+  }
+  for (const x of $$('.label')) { const r = x.getBoundingClientRect(), u = scene.height / 600, i = x.matches('.l1') ? 608 : 352, mid = scene.left + scene.width / 2 + (i - 480) * u; check(r.left >= mid - 112 * u && r.right <= mid + 112 * u && r.top >= scene.top + 416 * u && r.bottom <= scene.top + 488 * u, 'a tag is too small for "' + text(x) + '"'); }
+  if (want.days) {
+    const slider = $('input'), [less, more] = $$('[data-by]'), live = () => two()[1], tall = box.height, cut = () => parseFloat($$('.heap')[1].style.clipPath.slice(6));
+    check([...$$('button'), slider].every((x) => { const r = x.getBoundingClientRect(); return r.width >= 40 && r.height >= 40; }), 'a control is too small');
+    const at = (v, how) => {
+      const [day, kept, amount] = want.days[v]; check(live()[0] === day && live()[1] === kept, how + ' day ' + day + ' shows ' + live());
+      check(two()[0].join() === want.two[0].join(), 'the 60th day changes'); check(Math.abs(cut() - (100 - amount / 700)) < .02, day + ': the pile is ' + cut());
+      check((getComputedStyle($$('.side strong')[1]).color === red) === (v >= want.drop && amount < want.best), day + ': the colour is wrong'); check(text({ textContent: slider.getAttribute('aria-valuetext') }).includes(kept), day + ' is not announced');
+      const s = $('.scene').getBoundingClientRect(), k = $('.case').getBoundingClientRect(); check((k.left + k.right) / 2 > s.left && (k.left + k.right) / 2 < s.right && k.top >= s.top, day + ': the briefcase is out of the picture');
+      check(Math.abs(card.getBoundingClientRect().height - tall) < 1, 'the height changes'); 
+    };
+
+    for (const v of want.days.keys()) { slider.value = v; slider.dispatchEvent(new Event('input', { bubbles: true })); await new Promise((r) => setTimeout(r, 210)); at(v, 'slider'); }
+    fits('on the last day'); more.click(); at(want.days.length - 1, 'past the end'); check(more.getAttribute('aria-disabled') === 'true', 'the end is not marked');
+    less.click(); await new Promise((r) => setTimeout(r, 210)); at(want.days.length - 2, 'button'); check($('[role=status]').textContent.includes(want.days.at(-2)[1]), 'the button is not announced');
+  }
+  return [...bad];
+})()`;
 const drive = async (t, origin) => {
   const key = async (k, code) => { for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: k, code: k === ' ' ? 'Space' : k, windowsVirtualKeyCode: code, ...(k === ' ' && type === 'keyDown' ? { text: ' ' } : {}) }); };
   for (const [size, scheme] of [[360, 'light'], [1280, 'light']]) for (const lang of ['', 'ta/']) {
@@ -387,18 +471,22 @@ const drive = async (t, origin) => {
       if (!want.chart && !want.states) continue;
       const page = `/${lang} slide ${i + 1} (${want.finding}) at ${size}`;
       await t.go(`${origin}/${lang}`);
-      await t.run(`document.querySelectorAll('.dots button')[${i}].click(); document.querySelector('#hero-play').click(); new Promise((r) => setTimeout(r, 450))`);
+      await t.run(`document.querySelectorAll('.jump button')[${i}].click(); document.querySelector('#hero-play').click(); new Promise((r) => setTimeout(r, 450))`);
       if (!(await t.run("document.querySelector('#hero').classList.contains('playing')"))) fail('diagram', page, 'could not start the rotation');
+      const scene = await t.run("!!document.querySelector('.slide.on .stage')"), still = scene && !want.chart?.[0].at(20)?.[0].match(/^60$/);
+      if (real && !scene) fail('scene', page, 'has no drawing');
       // Keyboard first: one key from the starting position must cross the line and stop the rotation.
-      const before = await t.run("document.querySelector('.on .readouts').innerText");
+      if (!still) {
+      const now = "(document.querySelector('.on .board') ?? document.querySelector('.on .readouts')).innerText", before = await t.run(now);
       await t.send('Page.bringToFront');
-      await t.run("(document.querySelector('.on .slider input') ?? document.querySelector('.on .add') ?? document.querySelector('.on input')).focus()");
-      await (want.chart || !(await t.run("!!document.querySelector('.on .add')")) ? key('ArrowRight', 39) : key(' ', 32));
-      if ((await t.run("document.querySelector('.on .readouts').innerText")) === before) fail('diagram', page, 'one key press changes nothing');
+      await t.run("(document.querySelector('.on .stage input') ?? document.querySelector('.on .slider input') ?? document.querySelector('.on .add') ?? document.querySelector('.on input')).focus()");
+      await (await t.run("document.activeElement.tagName === 'BUTTON'") ? key(' ', 32) : key('ArrowRight', 39));
+      if ((await t.run(now)) === before) fail('diagram', page, 'one key press changes nothing');
       if (await t.run("document.querySelector('#hero').classList.contains('playing')")) fail('diagram', page, 'using it does not stop the rotation');
+      }
       await t.go(`${origin}/${lang}`);
-      await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
-      for (const x of await t.run(DRIVE(onHome(want, i), '.slide.on'))) fail('diagram', page, x);
+      await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
+      for (const x of await t.run(scene ? STAGE(panelWants(heroData.slides[i], langOf(`/${lang}`).code)) : DRIVE(want, '.slide.on'))) fail(scene ? 'scene' : 'diagram', page, x);
       await t.run(AXE);
       for (const x of await t.run(CONTRAST)) fail('contrast after the flip', page, x);
       await t.go(`${origin}/${lang}findings/${want.finding.toLowerCase()}/`);
@@ -432,12 +520,20 @@ const popup = async (t, origin) => {
       } else if (how === 'outside') await click(w / 2, 8); else await key('Escape', 27);
       const after = await t.run("[document.querySelector('#lean').open, document.activeElement.id, scrollY]");
       if (after[0]) { bad(`${how} does not close it`); await t.run("document.querySelector('#lean').close()"); }
+      if (how !== 'Escape' && (await t.run("document.activeElement.matches(':focus-visible') && getComputedStyle(document.activeElement).outlineStyle !== 'none'"))) bad(`${how}: the focus ring is shown to a mouse user`);
       if (after[1] !== 'what') bad(`${how}: the focus is not back on the button`);
       if (after[2] !== 24) bad(`${how}: the page moved to ${after[2]}`);
     }
     await click(...(await centre('#what')));
-    const says = await t.run(`(() => { const d = document.querySelector('#lean'), a = d.querySelector('.answer'), out = []; for (const b of d.querySelectorAll('[data-n], [data-lean]')) { b.click(); out.push([b.dataset.n ?? b.dataset.lean, a.classList.contains('no'), a.textContent]); } return out; })()`);
-    for (const [n, no, text] of says) if (!text || /[{}]/.test(text) || no !== !(+n <= 3) || (+n && !text.includes(n))) bad(`wrong answer for ${n}: ${text}`);
+    // Odd numbers only, sums that are right, nothing beyond the question before "Prove it", and a refusal after it.
+    const steps = await t.run(`(() => { const d = document.querySelector('#lean'), q = (x) => d.querySelector(x), out = [], n = (k) => +q('[data-num=' + k + '] output').textContent, seen = (k) => [...d.querySelectorAll('.' + k + ' .pair')].filter((x) => x.classList.contains('in')).length;
+      const right = () => n('a') % 2 === 1 && n('b') % 2 === 1 && +q('.total').textContent === n('a') + n('b') && seen('a') * 2 + 1 === n('a') && seen('b') * 2 + 1 === n('b');
+      if (!right() || n('a') !== 3 || n('b') !== 5) out.push('opens with the wrong sum'); if (q('.reveal').textContent.trim()) out.push('gives the proof away');
+      for (const k of ['a', 'b']) for (const by of ['2', '-2']) for (let i = 0; i < 7; i++) { q('[data-num=' + k + '] [data-by="' + by + '"]').click(); if (!right()) out.push('wrong sum at ' + n('a') + ' + ' + n('b')); }
+      q('#prove').click(); if (!q('.reveal .no').hidden) out.push('refuses before the claim'); if (q('.num').getClientRects().length) out.push('the numbers stay after the proof');
+      q('.dare button').click(); if (q('.no').hidden) out.push('does not refuse the false claim'); if (!d.contains(document.activeElement)) out.push('loses the focus'); return out; })()`);
+    for (const x of steps) bad(x);
+    if (w > 1000 && (await t.run("(() => { const b = document.querySelector('#lean .body'); return b.scrollHeight - b.clientHeight; })()")) > 1) bad('the proof needs scrolling on a desktop screen');
     await t.run(AXE); for (const x of await t.run(axeRun())) fail('accessibility', `${at}, popup open`, x);
     for (const x of await t.run(LAYOUT)) fail('overflow', `${at}, popup open`, x);
     await key('Escape', 27);
@@ -445,21 +541,133 @@ const popup = async (t, origin) => {
     const menu = await t.run(`(() => { const m = document.querySelector('.lang'), s = m.querySelector('summary'), a = [...m.querySelectorAll('a')], out = [], on = () => a.indexOf(document.activeElement), k = (key) => document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true })); s.focus(); k('ArrowDown'); out.push(m.open, a[on()]?.ariaCurrent === 'true'); k('Home'); out.push(on() === 0); k('ArrowUp'); out.push(on() === a.length - 1); k('ArrowDown'); out.push(on() === 0); k('End'); out.push(on() === a.length - 1); k('b'); out.push(a[on()].textContent.startsWith('B')); const r = m.querySelector('ul').getBoundingClientRect(); out.push(r.left >= 0 && r.right <= innerWidth); k('Escape'); out.push(!m.open && document.activeElement === s); return out; })()`);
     if (menu.includes(false)) fail('menu', at, `step ${menu.indexOf(false)} fails`);
   }
-  // The kidney can be dragged, and items can be tapped.
-  await t.size(1280, 900); await t.go(`${origin}/`);
-  const i = heroData.slides.findIndex((s) => s.diagram?.choices?.[0].moves), j = heroData.slides.findIndex((s) => s.diagram?.stepper);
-  if (i >= 0) {
-    await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
-    const [x, y] = await centre('.on .moves path'), [to] = await centre('.on .tiles label:nth-of-type(2)');
-    await t.send('Input.dispatchMouseEvent', { type: 'mousePressed', x, y, button: 'left', clickCount: 1 });
-    for (const k of [0.3, 0.7, 1]) await t.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: x + (to - x) * k, y, button: 'left', buttons: 1 });
-    await t.send('Input.dispatchMouseEvent', { type: 'mouseReleased', x: to, y, button: 'left', clickCount: 1 });
-    if (!(await t.run("document.querySelectorAll('.on .tiles input')[1].checked && document.querySelector('.on [role=status]').textContent !== ''"))) fail('drawing', '/', 'the kidney cannot be dragged');
+};
+// A finding opens over the page, from its row, from the source line and from "See the law and the proof", and every way of closing leaves the page as it was.
+const reading = async (t, origin) => {
+  const mouse = async (x, y) => { for (const type of ['mousePressed', 'mouseReleased']) await t.send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 }); };
+  const key = async (k, code, text) => { for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: k, code: k, windowsVirtualKeyCode: code, ...(text && type === 'keyDown' ? { text } : {}) }); };
+  const settle = "new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))";
+  const wait = async (what) => { for (let i = 0; i < 60; i++) { if (await t.run(what)) return true; await t.run('new Promise((r) => setTimeout(r, 50))'); } return false; };
+  const middle = (sel) => t.run(`(() => { const e = ${sel}; const r = e.getClientRects()[0]; return [r.left + Math.min(r.width / 2, 60), r.top + r.height / 2]; })()`);
+  const open = "document.querySelector('#reader').open", loaded = "!!document.querySelector('#reader .detail')";
+  const ring = "(() => { const s = getComputedStyle(document.activeElement); return s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) > 0 && document.activeElement.matches(':focus-visible'); })()";
+  const kept = "JSON.stringify([scrollY, location.pathname + location.hash, document.querySelector('#rows').closest('.list').querySelector('[aria-pressed=true]').dataset.kind, document.querySelector('#find').value, Math.round(document.querySelector('.brand').getBoundingClientRect().left), document.title])";
+  await t.scheme('light');
+  for (const [w, h] of [[1440, 900], [390, 844]]) for (const { code } of LANGS) {
+    const page = `/${code === 'en' ? '' : `${code}/`}`, at = `${page} at ${w}`, bad = (x) => fail('reader', at, x);
+    await t.size(w, h); await t.go(origin + page); await t.send('Page.bringToFront');
+    // Under a filter and a search, from a row in the middle of the list.
+    await t.run("(() => { const l = document.querySelector('#rows').closest('.list'), f = l.querySelector('#find'); l.querySelectorAll('.chips button')[1].click(); f.value = 'act'; f.dispatchEvent(new Event('input')); })()");
+    const passed = await t.run("[...document.querySelectorAll('#rows > li:not([hidden]) > a')].map((a) => a.getAttribute('href'))");
+    if (passed.length < 2) { bad('the filter leaves too little to test'); continue; }
+    const n = Math.min(2, passed.length - 1), row = `document.querySelector('#rows a[href="${passed[n]}"]')`;
+    await t.run(`${row}.scrollIntoView({ block: 'center', behavior: 'instant' }); ${settle}`);
+    const before = await t.run(kept);
+    for (const how of ['x', 'outside', 'Escape', 'Back']) {
+      if (how === 'Escape') { await t.run(`${row}.focus({ preventScroll: true })`); await key('Enter', 13, '\r'); } else await mouse(...(await middle(row)));
+      if (!(await wait(loaded))) { bad(`${how}: does not open or load`); continue; }
+      const got = await t.run(`(() => { const r = document.querySelector('#reader'), b = r.querySelector('.body'), head = r.querySelector('header'), top = head.getBoundingClientRect().top, y = scrollY, out = [];
+        const box = r.getBoundingClientRect(), parts = [...r.querySelectorAll('.detail > *')].map((x) => Math.round(x.getBoundingClientRect().left));
+        if (location.pathname !== ${JSON.stringify(passed[n])}) out.push('the address is ' + location.pathname);
+        if (r.querySelector('h2').textContent !== ${row}.querySelector('strong').textContent) out.push('shows another title');
+        if (!r.querySelector('.detail blockquote') || !b.querySelector('.from').textContent.trim()) out.push('the words or their source are missing');
+        if (new Set(parts).size > 1) out.push('more than one column');
+        if (b.scrollHeight <= b.clientHeight) out.push('does not scroll');
+        b.scrollTop = 400; if (Math.abs(b.scrollTop - 400) > 1 && b.scrollTop + b.clientHeight < b.scrollHeight - 1) out.push('does not scroll freely');
+        if (head.getBoundingClientRect().top !== top || scrollY !== y) out.push('the head or the page moves with the text');
+        if (r.scrollWidth > r.clientWidth + 1 || b.scrollWidth > b.clientWidth + 1) out.push('runs out sideways');
+        if (innerWidth > 1000 ? box.height > innerHeight * .88 + 1 || Math.abs(box.width - 782) > 2 : box.width < innerWidth - 15 || Math.round(box.height) !== innerHeight) out.push('has the wrong size: ' + Math.round(box.width) + ' x ' + Math.round(box.height));
+        const x = r.querySelector('#reader-close').getBoundingClientRect(), k = r.querySelector('#reader-kind').getBoundingClientRect(); if (Math.abs((x.top + x.bottom) / 2 - (k.top + k.bottom) / 2) > 6) out.push('the X is not on the first line');
+        const ids = [...document.querySelectorAll('[id]')].map((e) => e.id); if (new Set(ids).size !== ids.length) out.push('an id is used twice'); return out; })()`);
+      for (const x of got) bad(`${how}: ${x}`);
+      await t.send('Input.dispatchMouseEvent', { type: 'mouseWheel', x: 4, y: h - 6, deltaX: 0, deltaY: 300 });
+      if (how === 'x') await mouse(...(await middle("document.querySelector('#reader-close')")));
+      else if (how === 'outside') { if (w > 1000) await mouse(20, h / 2); else await t.run("document.querySelector('#reader').close()"); }
+      else if (how === 'Escape') await key('Escape', 27); else await t.run('history.back()');
+      if (!(await wait(`!${open} && location.pathname === ${JSON.stringify(page)}`))) { bad(`${how}: does not close, or keeps the address`); await t.go(origin + page); break; }
+      await t.run(settle);
+      const after = await t.run(kept);
+      if (after !== before) bad(`${how}: the page changed from ${before} to ${after}`);
+      if (!(await t.run(`document.activeElement === ${row}`))) bad(`${how}: the focus is not back on the row`);
+      if ((await t.run(ring)) !== (how === 'Escape')) bad(`${how}: the focus ring is ${how === 'Escape' ? 'missing' : 'shown to a mouse user'}`);
+    }
+    // Previous and Next follow the filter and keep one step in the history. Forward opens it again.
+    await t.run(`document.querySelector('#rows a[href="${passed[0]}"]').click()`); await wait(loaded);
+    if ((await t.run("document.querySelector('#reader-prev').getAttribute('aria-disabled')")) !== 'true') bad('Previous works on the first finding');
+    for (const url of passed.slice(1, 4)) { await t.run("document.querySelector('#reader-next').click()"); if (!(await wait(`${loaded} && location.pathname === ${JSON.stringify(url)}`))) bad(`Next does not lead to ${url}`); }
+    if ((await t.run("document.querySelector('#reader .body').scrollTop")) !== 0) bad('the next finding does not start at the top');
+    await t.run(AXE); for (const x of await t.run(axeRun())) fail('accessibility', `${at}, reader open`, x);
+    for (const x of await t.run(LAYOUT)) fail('overflow', `${at}, reader open`, x);
+    await t.run('history.back()'); if (!(await wait(`!${open} && location.pathname === ${JSON.stringify(page)}`))) bad('one step back does not close it after Next');
+    await t.run('history.forward()'); if (!(await wait(`${open} && ${loaded}`))) bad('Forward does not open it again');
+    await t.run('history.back()'); await wait(`!${open}`);
+    // The large findings: both links, for each of them, and the three selected ones.
+    const count = await t.run("document.querySelectorAll('.slide').length");
+    for (let i = 0; i < count; i++) for (const q of ['.from a', '.go']) {
+      const link = `document.querySelectorAll('.slide')[${i}].querySelector('${q}')`;
+      if (!(await t.run(`!!${link}`))) continue;
+      await t.run(`document.querySelectorAll('.jump button')[${i}]?.click(); scrollTo({ top: 0, behavior: 'instant' }); ${link}.scrollIntoView({ block: 'nearest', behavior: 'instant' }); new Promise((r) => setTimeout(r, 450))`);
+      const where = await t.run(`${link}.pathname`); await mouse(...(await middle(link)));
+      if (!(await wait(`${loaded} && location.pathname === ${JSON.stringify(where)}`))) { bad(`finding ${i + 1}, ${q}: does not open`); await t.go(origin + page); continue; }
+      if (q === '.from a' && !(await t.run("(() => { const b = document.querySelector('#reader .body').getBoundingClientRect(), r = document.querySelector('#reader header').getBoundingClientRect().top < 0 ? { top: -1 } : document.querySelector('#reader #words blockquote').getBoundingClientRect(); return r.top >= b.top - 1 && r.top < b.bottom - 40; })()"))) bad(`finding ${i + 1}: the source line does not open at the exact words`);
+      await mouse(...(await middle("document.querySelector('#reader-close')")));
+      if (!(await wait(`!${open} && location.pathname === ${JSON.stringify(page)}`))) bad(`finding ${i + 1}, ${q}: does not close`);
+      if (await t.run(ring)) bad(`finding ${i + 1}, ${q}: the focus ring is shown to a mouse user`);
+    }
+    for (let i = 0; i < await t.run("document.querySelectorAll('.three a').length"); i++) { await t.run(`document.querySelectorAll('.three a')[${i}].click()`); if (!(await wait(loaded))) bad('a selected finding does not open'); await t.run("document.querySelector('#reader-close').click()"); await wait(`!${open} && location.pathname === ${JSON.stringify(page)}`); }
+    // With Ctrl or Cmd, and with the middle button, it is an ordinary link.
+    if (!(await t.run(`(() => { let free = 0; const f = (e) => { if (!e.defaultPrevented) free++; e.preventDefault(); }; addEventListener('click', f); for (const x of [{ ctrlKey: true }, { metaKey: true }, { button: 1 }]) ${row}.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, ...x })); removeEventListener('click', f); return free === 3 && !${open}; })()`))) bad('a click for a new tab opens the box');
+    // A reference.
+    if (await t.run("!!document.querySelector('#refs .row')")) {
+      await t.run("document.querySelector('#refs .row').click()");
+      if (!(await wait(`${open} && !!document.querySelector('#reader blockquote')`))) bad('a reference does not open');
+      await t.run('history.back()'); if (!(await wait(`!${open}`))) bad('Back does not close a reference');
+    }
+    await t.go(origin + passed[n]);
+    if (!(await t.run("!document.querySelector('dialog[open]') && !!document.querySelector('.reading h1') && !!document.querySelector('#words blockquote')"))) bad('the address does not show the full page');
+    for (const x of t.errors) fail('console', `${at}, reader`, x);
   }
-  if (j >= 0) {
-    const n = await t.run(`(() => { document.querySelectorAll('.jump button')[${j}].click(); const c = document.querySelector('.on .diagram'), n = +c.querySelector('[data-count]').textContent; c.querySelectorAll('.it')[n].querySelector('.hit').dispatchEvent(new MouseEvent('click', { bubbles: true })); return +c.querySelector('[data-count]').textContent - n; })()`);
-    if (n !== 1) fail('drawing', '/', 'tapping the next item does not add it');
+};
+// Opening the popup hides the page's scrollbar. With one that takes up room, nothing on the page may move.
+const steady = async (t, origin) => {
+  await t.scheme('light');
+  for (const w of [1000, 1440]) for (const lang of ['', 'ta/']) {
+    await t.size(w, 900); await t.go(`${origin}/${lang}`);
+    const moved = await t.run(`(async () => {
+      const s = new CSSStyleSheet(); s.replaceSync('::-webkit-scrollbar{width:17px;background:#ccc}'); document.adoptedStyleSheets = [s];
+      const d = document.querySelector('#lean'), frame = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))), all = [...document.querySelectorAll('.top *, h1, .headline, .jump button, .scene')];
+      const at = () => all.map((x) => { const r = x.getBoundingClientRect(); return [r.left, r.top, r.width].map(Math.round).join(); });
+      await frame(); const bar = innerWidth - document.body.getBoundingClientRect().width, a = at(); // The root's own width includes the kept strip.
+      document.querySelector('#what').click(); await frame(); const b = at(); d.close(); await frame(); const c = at();
+      return [bar, all.filter((_, i) => a[i] !== b[i] || a[i] !== c[i]).map((x) => x.className || x.tagName).slice(0, 5)]; })()`);
+    if (moved[0] < 10) fail('popup', `/${lang} at ${w}`, `the test has no scrollbar to hide (${moved[0]} px)`);
+    if (moved[1].length) fail('popup', `/${lang} at ${w}`, `opening it moves ${moved[1]}`);
   }
+};
+// Each drawing in every language, and its moment: once when it comes into view, again on a click, never with reduced motion.
+const scenes = async (t, origin) => {
+  const RUNS = "document.getAnimations().filter((a) => a.effect.target.closest('.world') && a.playState === 'running')", wait = (ms) => t.run(`new Promise((r) => setTimeout(r, ${ms}))`);
+  const pick = (i) => t.run(`document.querySelectorAll('.jump button')[${i}].click(); document.querySelector('.on .scene').scrollIntoView({ block: 'center' })`);
+  for (const [w, h] of [[390, 844], [1440, 900]]) {
+    await t.size(w, h); await t.scheme('light', 'reduce');
+    for (const { code } of LANGS) {
+      await t.go(`${origin}/${code === 'en' ? '' : `${code}/`}`);
+      for (const [i, s] of heroData.slides.entries()) {
+        await pick(i); await wait(120);
+        for (const x of await t.run(STAGE(panelWants(s, code)))) fail('scene', `/${code} ${s.finding} at ${w}`, x);
+        await t.run("document.querySelector('.on .scene').click()"); if (await t.run(`${RUNS}.length`)) fail('scene', `/${code} ${s.finding} at ${w}`, 'moves with reduced motion');
+      }
+    }
+    await t.scheme('light', 'no-preference'); await t.go(`${origin}/`);
+    for (const [i, s] of heroData.slides.entries()) {
+      const bad = (x) => fail('scene', `/ ${s.finding} at ${w}`, x), look = "[...document.querySelectorAll('.on .world :is(g, path, p)')].map((x) => { const r = x.getBoundingClientRect(); return [r.left, r.top, r.width].map(Math.round) + getComputedStyle(x).opacity; }).join(';')";
+      await t.send('Page.bringToFront'); await pick(i); await wait(250); if (!(await t.run(`${RUNS}.length`))) bad('does not play when it comes into view');
+      await wait(3200); if (await t.run(`${RUNS}.length`)) bad('never comes to rest'); const rest = await t.run(look);
+      await t.run("document.querySelector('.on .scene').click()"); await wait(200); if (!(await t.run(`${RUNS}.length`))) bad('does not replay on a click'); if ((await t.run(look)) === rest) bad('nothing changes while it plays');
+      await wait(3200); if ((await t.run(look)) !== rest) bad('does not end as it was drawn');
+    }
+  }
+  for (const x of t.errors) fail('console', 'scenes', x);
 };
 let chrome, servers = [], visited = 0;
 const cleanup = async () => {
@@ -475,7 +683,7 @@ const cleanup = async () => {
 };
 for (const s of ['SIGINT', 'SIGTERM']) process.on(s, async () => { await cleanup(); process.exit(130); });
 
-const started = Date.now();
+const started = Date.now(), DONE = {}; // Thrown to stop after the part asked for with --only=reader.
 try {
   const a = await serve(main, await freePort()); servers.push(a);
   const b = await serve(stress, await freePort()); servers.push(b);
@@ -491,6 +699,7 @@ try {
     ...chartPages.map((p) => [c.origin, p, 'chart']),
     [c.origin, '/', 'no hero'], [c.origin, '/ta/', 'no hero'], [d.origin, '/', 'no data'], [d.origin, '/ms/', 'no data'],
   ];
+  const only = process.argv.find((x) => x.startsWith('--only='))?.slice(7); if (only) queue.length = 0;
   const total = queue.length;
   await Promise.all(Array.from({ length: 6 }, async () => {
     const t = await chrome.tab();
@@ -501,7 +710,20 @@ try {
   }));
 
   const t = await chrome.tab();
-  await popup(t, a.origin);
+  // The source above each headline must be among the words quoted, and its link must bring them on screen.
+  if (real) for (const x of heroData.slides) {
+    const f = JSON.parse(fs.readFileSync(path.join(SITE, '../data/findings.json'), 'utf8')).find((y) => y.id === x.finding), labels = f.provisions.map((p) => p.label);
+    if (!labels.some((l) => l.startsWith(`${x.cite.act}, `))) fail('cite', x.finding, `quotes nothing from the ${x.cite.act}`);
+    for (const n of x.cite.sections) if (!labels.some((l) => new RegExp(`\\bs ${n.replace(/[()]/g, '\\$&')}(?![\\dA-Z])`).test(l))) fail('cite', x.finding, `section ${n} is not among its quotations`);
+  }
+  if (only === 'scenes') { await drive(t, a.origin); await scenes(t, a.origin); throw DONE; }
+  if (only === 'reader') { await popup(t, a.origin); await reading(t, a.origin); throw DONE; }
+  await t.size(1440); await t.go(`${a.origin}/`);
+  for (const url of await t.run("[...document.querySelectorAll('.slide .from a')].map((x) => x.href)")) {
+    await t.go(url);
+    if (!(await t.run("(() => { const r = document.querySelector('#words blockquote')?.getBoundingClientRect(); return !!r && r.top >= document.querySelector('.top').getBoundingClientRect().bottom - 1 && r.bottom <= innerHeight; })()"))) fail('cite', url, 'the link does not bring the quoted words on screen');
+  }
+  await popup(t, a.origin); await reading(t, a.origin); await steady(t, a.origin); if (real) await scenes(t, a.origin);
   await drive(t, a.origin);
   if (!real) {
     await t.scheme('light'); await t.size(1280);
@@ -543,15 +765,15 @@ try {
         await t.scheme(scheme); await t.size(w, h); await t.go(origin + url);
         await t.shot(path.join(shots, `${name}-${size}-${scheme}.png`));
         await t.shot(path.join(shots, `${name}-${size}-${scheme}-full.png`), true);
-        for (let i = 1, n = await t.run("document.querySelectorAll('.dots button').length"); i < n; i++) {
-          await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 500))`);
+        for (let i = 1, n = await t.run("document.querySelectorAll('.jump button').length"); i < n; i++) {
+          await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 500))`);
           await t.shot(path.join(shots, `${name}-slide${i + 1}-${size}-${scheme}.png`), size === 'phone');
         }
       }
     }
   }
 } catch (e) {
-  fail('tester', '-', e.stack);
+  if (e !== DONE) fail('tester', '-', e.stack);
 } finally {
   await cleanup();
   fs.rmSync(TMP, { recursive: true, force: true });

@@ -3,7 +3,7 @@
 // Text never shares space with data: amounts sit in a column of their own on the left, names of points in a
 // band above the plot, and slider values below it.
 const H = 214, FOOT = 36, ROW = 22;
-const NARROW = 200; // The narrowest plot, in px. Labels are placed so that they fit even here.
+const NARROW = 184; // The narrowest plot, in px. Labels are placed so that they fit even here.
 const width = (s) => [...s].reduce((n, c) => n + (c > '\u2e80' ? 17 : c > '\u0b80' ? 13 : 9), 0); // Generous estimate, in px.
 
 export const format = (n, r = {}) => {
@@ -23,8 +23,7 @@ function ticks(lo, hi) {
   return out;
 }
 
-export function chartCard(full, { t, pick, raw, la, esc }, id = 'chart', simple = false) {
-  const chart = simple ? { ...full, scenarios: full.scenarios.slice(0, 1), strip: null } : full; // The home page shows one line and no table.
+export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
   const plot = chart.plot ?? 1;
   const readouts = chart.readouts;
   const xr = readouts.find((r) => r.column === 0) ?? {}, yr = readouts.find((r) => r.column === plot) ?? {};
@@ -113,11 +112,11 @@ export function chartCard(full, { t, pick, raw, la, esc }, id = 'chart', simple 
 
   return `<div class="card chart${first.drop && start >= first.drop[1] ? ' bad' : ''}">
 <div class="head">${text(chart.title, 'h2')}${chart.scenarios.length > 1 ? `<div class="tabs js" role="group" aria-labelledby="${id}-tabs"><span class="vh" id="${id}-tabs">${t('chart.scenarios')}</span>${chart.scenarios.map((s, i) => `<button type="button" data-scenario="${i}" aria-pressed="${i === 0}">${text(s.label)}</button>`).join('')}</div>` : ''}</div>
-${simple ? '' : `<div class="notes">${chart.scenarios.map((s, i) => `<p data-note="${i}"${i ? ' class="off"' : ''}>${s.note ? text(s.note) : ''}</p>`).join('')}</div>`}
+<div class="notes">${chart.scenarios.map((s, i) => `<p data-note="${i}"${i ? ' class="off"' : ''}>${s.note ? text(s.note) : ''}</p>`).join('')}</div>
 <div class="frame">${scale}<svg class="plot" height="${TOP + H + FOOT}" aria-hidden="true"><line class="cursor" x1="${X(at[0])}%" x2="${X(at[0])}%" y1="${TOP}" y2="${TOP + H}"/>${chart.scenarios.map(layer).join('')}<circle class="dot" r="9" cx="${X(at[0])}%" cy="${height(ranges[0])(at[plot])}"/>${feet}</svg></div>
 <p class="slider js"><label for="${id}-slider"${la('chart.move')}>${esc(raw('chart.move', { label: pick(xr.label).text }))}</label><input id="${id}-slider" type="range" min="0" max="${first.points.length - 1}" value="${start}"></p>
 ${strip || ''}<dl class="readouts">${readouts.map((r) => `<div>${text(r.label, 'dt')}<dd data-column="${r.column}"${isLoss(at[r.column], r) ? ' class="loss"' : ''}>${esc(format(at[r.column], r))}</dd></div>`).join('')}</dl>
-${simple ? '' : `<details class="numbers"><summary>${t('chart.table')}</summary><p>${t('chart.computed')}</p><div class="scroll" tabindex="0" role="group" aria-labelledby="${id}-table"><span class="vh" id="${id}-table">${t('chart.table')}</span>${table}</div></details>`}
+<details class="numbers"><summary>${t('chart.table')}</summary><p>${t('chart.computed')}</p><div class="scroll" tabindex="0" role="group" aria-labelledby="${id}-table"><span class="vh" id="${id}-table">${t('chart.table')}</span>${table}</div></details>
 <script type="application/json">${json}</script>
 </div>`;
 }

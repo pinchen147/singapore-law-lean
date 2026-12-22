@@ -9,6 +9,10 @@
 :root{color-scheme:light;
 --paper:#FFF;--ink:#111827;--soft:#5B6472;--rule:#E2E5EA;--edge:#8A93A1;--tint:#F3F4F6;
 --red:#D7261E;--red-tint:#FFF3F2;--veil:rgb(17 24 39/.45);
+/* The stage and the claim in the popup, and nowhere else: seven colours and one outline. */
+--mango:#FFC43D;--sea:#1B8F9E;--sky:#A9DDEB;--chilli:#EE5A36;--plum:#5A3C86;--pandan:#7DB249;--cream:#FFF0D2;--night:#1C1B33;
+--night2:#3A3654;--wood:#A9673A;--steel:#C3CBD4;--steel2:#98A5B3;--organ:#D9483B;--organ2:#A92F33;--lid:#E4EEF2;
+--tan:#E0A66E;
 --han:"PingFang SC","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei";
 --song:"Songti SC","Noto Serif SC","Source Han Serif SC","Noto Serif CJK SC";
 --sans:Anek,-apple-system,"Segoe UI",Roboto,"Noto Sans",var(--han),"Tamil Sangam MN","Noto Sans Tamil","Nirmala UI",sans-serif;

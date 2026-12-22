@@ -25,30 +25,55 @@ for (const menu of $$('.menu')) {
 // Changing the language keeps the place on the page.
 for (const a of $$('.lang a')) a.addEventListener('click', () => { a.hash = location.hash; });
 
+// A dialog closes with its button, with Escape and with a click outside. The box fills the dialog, so a press on the dialog itself landed outside it.
+// The focus goes back to where it was. Its ring shows only if the keyboard opened or closed the dialog.
+let keys = false;
+addEventListener('keydown', () => { keys = true; for (const x of $$('[data-quiet]')) delete x.dataset.quiet; }, true);
+addEventListener('pointerdown', () => { keys = false; }, true);
+const quiet = (x, on) => { if (on) x.dataset.quiet = ''; else delete x.dataset.quiet; };
+const shows = (box, opener) => {
+  const byKey = keys;
+  quiet(opener, !byKey);
+  if (box.open) return;
+  box.showModal(); quiet(document.activeElement, !byKey);
+  box.addEventListener('close', () => { if (box.open) return; quiet(opener, !byKey && !keys); opener.focus({ preventScroll: true }); }, { once: true });
+};
+const shuts = (box, button) => {
+  let outside = false;
+  button.addEventListener('click', () => box.close());
+  box.addEventListener('pointerdown', (e) => { outside = e.target === box; });
+  box.addEventListener('click', (e) => { if (outside && e.target === box) box.close(); });
+};
+
 // ---- "What is Lean?" ----
 const lean = $('#lean');
 {
-  const keys = $$('[data-n]', lean), answer = $('.answer', lean), line = $('.line', lean), LIMIT = 4;
-  const say = (what, n) => {
-    const text = $(`[data-say="${what}"]`, lean).content.cloneNode(true), walk = document.createTreeWalker(text, NodeFilter.SHOW_TEXT);
-    while (walk.nextNode()) walk.currentNode.data = walk.currentNode.data.replace('{n}', n);
-    answer.replaceChildren(text);
-    answer.classList.toggle('no', what !== 'yes');
+  const reveal = $('.reveal', lean), n = { a: 3, b: 5 };
+  const draw = () => {
+    for (const k of ['a', 'b']) {
+      const box = $(`[data-num=${k}]`, lean);
+      $('output', box).textContent = n[k];
+      $$(`.${k} .pair`, lean).forEach((p, i) => p.classList.toggle('in', i < (n[k] - 1) / 2));
+      for (const x of $$('button', box)) x.disabled = n[k] + +x.dataset.by < 1 || n[k] + +x.dataset.by > 11;
+    }
+    $('.total', lean).textContent = n.a + n.b;
   };
-  const mark = (b) => { b.classList.add(+b.dataset.n < LIMIT ? 'yes' : 'no'); };
-  for (const b of keys) b.addEventListener('click', () => { for (const x of keys) x.setAttribute('aria-pressed', x === b); mark(b); say(+b.dataset.n < LIMIT ? 'yes' : 'no', b.dataset.n); });
-  $('[data-lean=all]', lean).addEventListener('click', () => { line.classList.add('every'); keys.filter((b) => +b.dataset.n >= LIMIT).forEach(mark); say('all'); });
-  $('[data-lean=false]', lean).addEventListener('click', () => { mark(keys[LIMIT - 1]); say('false'); });
-  $('#what').addEventListener('click', () => lean.showModal()); // Closing gives the focus back to the button by itself.
-  $('.x', lean).addEventListener('click', () => lean.close());
-  // The box fills the dialog, so a press on the dialog itself landed outside it.
-  let outside = false;
-  lean.addEventListener('pointerdown', (e) => { outside = e.target === lean; });
-  lean.addEventListener('click', (e) => { if (outside && e.target === lean) lean.close(); });
+  for (const x of $$('[data-by]', lean)) x.addEventListener('click', () => { n[x.closest('[data-num]').dataset.num] += +x.dataset.by; draw(); });
+  $('#prove', lean).addEventListener('click', () => {
+    lean.classList.add('proved');
+    reveal.replaceChildren($('template', lean).content.cloneNode(true));
+    const dare = $('.dare button', reveal);
+    dare.addEventListener('click', () => { $('.no', reveal).hidden = false; });
+    quiet(dare, !keys); dare.focus({ preventScroll: true });
+  });
+  lean.addEventListener('close', () => { lean.classList.remove('proved'); reveal.replaceChildren(); Object.assign(n, { a: 3, b: 5 }); draw(); }); // Next time it starts again.
+  draw();
+  $('#what').addEventListener('click', () => shows(lean, $('#what')));
+  shuts(lean, $('.x', lean));
 }
 
 // The section being read is marked in the row of section names.
-const names = new Map($$('.sections a').map((a) => [$(a.hash), a]));
+const names = new Map($$('.sections a').map((a) => [$(a.hash), a]).filter(([x]) => x));
 if (names.size) {
   const seen = new IntersectionObserver((list) => {
     for (const x of list) x.target.dataset.seen = x.isIntersecting ? '1' : '';
@@ -67,7 +92,7 @@ copy?.addEventListener('click', async () => {
 });
 
 // ---- charts ----
-for (const card of $$('.chart')) {
+const chart = (card) => {
   const c = JSON.parse($('script', card).textContent);
   const slider = $('.slider input', card), svg = $('.plot', card), cursor = $('.cursor', card), dot = $('.dot', card);
   const cells = $$('.readouts dd', card), days = $$('.strip rect', card), tabs = $$('[data-scenario]', card);
@@ -115,10 +140,11 @@ for (const card of $$('.chart')) {
   svg.addEventListener('pointermove', (e) => { if (e.buttons) point(e); });
   svg.addEventListener('pointerdown', (e) => { svg.setPointerCapture(e.pointerId); point(e); });
   draw();
-}
+};
+$$('.chart').forEach(chart);
 
 // ---- diagrams ----
-for (const card of $$('.diagram')) {
+const diagram = (card) => {
   const c = JSON.parse($('script', card).textContent), radios = $$('input', card), items = $$('.it', card);
   const steps = $$('[data-by]', card), moves = $('.moves', card), status = $('[role=status]', card);
   let n = +c.start || 0;
@@ -155,30 +181,34 @@ for (const card of $$('.diagram')) {
     thing.addEventListener('pointerup', drop); thing.addEventListener('pointercancel', drop);
   }
   draw();
-}
+};
+$$('.diagram').forEach(diagram);
 
 // ---- hero: several findings in turn ----
 const hero = $('#hero');
 if (hero) {
-  const slides = $$('.slide', hero), names = $$('.jump button', hero), dots = $$('.dots button', hero), still = matchMedia('(prefers-reduced-motion: reduce)');
+  const slides = $$('.slide', hero), names = $$('.jump button', hero), still = matchMedia('(prefers-reduced-motion: reduce)');
   let now = 0, timer = 0, stopped = still.matches, hover = false, focus = false;
   const show = (i) => {
     now = (i + slides.length) % slides.length;
     slides.forEach((s, k) => s.classList.toggle('on', k === now));
-    dots.forEach((d, k) => d.classList.toggle('on', k === now));
     names.forEach((d, k) => (k === now ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
     const row = names[0].parentNode, d = names[now];
-    row.scrollTo({ left: d.offsetLeft - row.offsetLeft - 24 });
+    row.scrollTo({ left: d.offsetLeft - row.offsetLeft });
   };
   const plan = () => {
     clearTimeout(timer);
     hero.classList.toggle('playing', !stopped);
-    if (!stopped && !hover && !focus && !document.hidden) timer = setTimeout(() => { show(now + 1); plan(); }, +hero.dataset.every);
+    hero.classList.remove('running');
+    if (stopped || hover || focus || document.hidden) return;
+    timer = setTimeout(() => { if (!$('dialog[open]')) show(now + 1); plan(); }, +hero.dataset.every);
+    // The line on the current tile fills up in the same time.
+    void hero.offsetWidth; hero.style.setProperty('--every', `${hero.dataset.every}ms`); hero.classList.add('running');
   };
   const stop = () => { stopped = true; plan(); };
   // Only a change the reader asked for is announced.
-  const go = (i) => { stop(); show(i); $('#hero-status').replaceChildren(...[...names[now].childNodes].map((x) => x.cloneNode(true))); };
-  for (const row of [names, dots]) row.forEach((d, i) => d.addEventListener('click', () => go(i)));
+  const go = (i) => { stop(); show(i); $('#hero-status').replaceChildren(names[now].querySelector('.words').cloneNode(true)); };
+  names.forEach((d, i) => d.addEventListener('click', () => go(i)));
   $('#hero-play').addEventListener('click', () => { stopped = !stopped; focus = hover = false; plan(); });
   const box = $('.slides', hero);
   for (const type of ['input', 'click', 'pointerdown']) box.addEventListener(type, stop);
@@ -190,7 +220,7 @@ if (hero) {
   still.addEventListener('change', () => { if (still.matches) stop(); });
   // Swipe sideways, except where a sideways drag already means something.
   let from = null;
-  box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll, .moves') ? null : e.touches[0]; }, { passive: true });
+  box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll, .moves, .grab') ? null : e.touches[0]; }, { passive: true });
   box.addEventListener('touchend', (e) => {
     if (!from) return;
     const x = e.changedTouches[0].clientX - from.clientX, y = e.changedTouches[0].clientY - from.clientY;
@@ -204,15 +234,17 @@ if (hero) {
 const choose = (buttons, onPick) => { for (const b of buttons) b.addEventListener('click', () => { for (const x of buttons) x.setAttribute('aria-pressed', x === b); onPick(b); }); };
 
 // ---- lists: findings and references ----
+const lists = []; // For each list, its rows and the rows its filter lets through, for Previous and Next.
 for (const list of $$('.list')) {
   const ul = $('.rows', list), box = $('input', list), none = $('[data-none]', list), more = $('[data-more]', list), first = +list.dataset.first;
   const chips = $$('[data-kind][aria-pressed]', list);
-  let rows = [], texts = [], kind = $('[aria-pressed=true]', list).dataset.kind, open = false, rest = list.dataset.rest;
-  const read = () => { rows = [...ul.children]; texts = rows.map((r) => r.textContent.toLowerCase()); };
+  let rows = [], passed = [], texts = [], kind = $('[aria-pressed=true]', list).dataset.kind, open = false, rest = list.dataset.rest;
+  const read = () => { rows = [...ul.children]; rows.forEach((r, i) => { r.dataset.key ??= `r${i}`; }); texts = rows.map((r) => r.textContent.toLowerCase()); };
   const apply = () => {
     const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
     const hits = rows.filter((r, i) => (!kind || r.dataset.kind === kind) && words.every((w) => texts[i].includes(w)));
     const short = open || words.length ? hits.length : first;
+    passed = hits;
     for (const r of rows) r.hidden = true;
     hits.forEach((r, i) => { r.hidden = i >= short; });
     if (more) { more.parentNode.hidden = hits.length <= short; $('span:not([lang])', more).textContent = count(hits.length); }
@@ -231,31 +263,75 @@ for (const list of $$('.list')) {
       read();
     } catch { location.href = url; }
   };
-  more?.addEventListener('click', () => { const hits = apply(); open = true; apply(); $('summary', hits[first]).focus(); });
+  more?.addEventListener('click', () => { const hits = apply(); open = true; apply(); $('a', hits[first]).focus(); });
   read(); apply();
+  lists.push({ ul, find: (key) => rows.find((r) => r.dataset.key === key), around: (r) => (passed.includes(r) ? passed : rows) });
   ul.classList.add('ready');
   box.addEventListener('input', apply);
   choose(chips, async (b) => { kind = b.dataset.kind; open = false; if (rest && kind !== 'fault') await load(); apply(); });
 }
-{
-  // The details live on the finding's own page and are fetched when a row is opened.
-  for (const d of $$('details[data-src]')) d.addEventListener('toggle', async () => {
-    if (!d.open || d.dataset.done) return;
-    d.dataset.done = '1';
-    const slot = $('.slot', d);
-    slot.replaceChildren($('#loading').content.cloneNode(true));
+
+// ---- a finding or a reference, opened over the page ----
+// Opening adds an entry to the history, with the finding's own address, so Back closes it. Every way of closing ends in the dialog's close event.
+const reader = $('#reader');
+if (reader && lists.length) {
+  const body = $('.body', reader), prev = $('#reader-prev'), next = $('#reader-next'), name = document.title, pages = new Map();
+  let row = null, list = null, opener = null, byHistory = false;
+  const get = (url) => {
+    if (!pages.has(url)) pages.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }).then((h) => new DOMParser().parseFromString(h, 'text/html').querySelector('.detail')).catch((e) => { pages.delete(url); throw e; }));
+    return pages.get(url);
+  };
+  const fill = async (r, hash) => {
+    row = r;
+    const link = $('a', r), here = list.around(r), i = here.indexOf(r), about = $('.about', r), url = link.href;
+    $('#reader-kind').replaceChildren($('.tag', r).cloneNode(true));
+    $('#reader-title').replaceChildren($('strong', r).cloneNode(true));
+    prev.setAttribute('aria-disabled', i === 0); next.setAttribute('aria-disabled', i === here.length - 1);
+    body.scrollTop = 0;
+    if (about) { document.title = name; const copy = about.cloneNode(true); copy.hidden = false; body.replaceChildren(copy); return; }
+    document.title = `${$('strong', r).textContent} | ${name}`;
+    const from = document.createElement('p'); from.append($('.from', r).cloneNode(true));
+    body.replaceChildren(from, $('#loading').content.cloneNode(true));
     try {
-      const res = await fetch(d.dataset.src);
-      if (!res.ok) throw new Error(res.status);
-      const part = new DOMParser().parseFromString(await res.text(), 'text/html').querySelector('.detail');
-      part.querySelector('.lead')?.remove();
-      for (const h of part.querySelectorAll('h2')) { const h4 = document.createElement('h4'); h4.append(...h.childNodes); h.replaceWith(h4); }
-      slot.replaceChildren(document.adoptNode(part));
+      const part = document.importNode(await get(url), true);
+      if (row !== r) return;
+      for (const h of $$('h2', part)) { const h3 = document.createElement('h3'); h3.append(...h.childNodes); h.replaceWith(h3); }
+      body.replaceChildren(from, part);
+      $$('.chart', part).forEach(chart); $$('.diagram', part).forEach(diagram);
+      const to = hash && $(hash, part); // Only the text scrolls: scrollIntoView would move the head too.
+      if (to) body.scrollTop += to.getBoundingClientRect().top - body.getBoundingClientRect().top;
     } catch {
-      delete d.dataset.done;
-      slot.replaceChildren($('#failed').content.cloneNode(true));
+      if (row !== r) return;
+      const sorry = $('#failed').content.cloneNode(true); $('a', sorry).href = url; body.replaceChildren(from, sorry);
     }
+  };
+  const address = (r, hash = '') => ($('.about', r) ? location.href : $('a', r).href + hash);
+  const state = (r) => ({ list: lists.indexOf(list), key: r.dataset.key });
+  const open = (r, l, hash) => { list = l; byHistory = false; fill(r, hash); if (!reader.open) shows(reader, opener ?? $('a', r)); };
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest?.('a[data-open]');
+    if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // A new tab or window gets the page itself.
+    const l = lists.find((x) => x.ul.contains(a)) ?? lists.find((x) => x.find(a.dataset.open)), r = a.closest('.rows > li') ?? l?.find(a.dataset.open);
+    if (!r) return;
+    e.preventDefault(); opener = a; list = l;
+    history.pushState(state(r), '', address(r, a.hash)); open(r, l, a.hash);
   });
+  const step = (by) => () => {
+    const here = list.around(row), r = here[here.indexOf(row) + by];
+    if (r) { history.replaceState(state(r), '', address(r)); fill(r); }
+  };
+  prev.addEventListener('click', step(-1)); next.addEventListener('click', step(1));
+  shuts(reader, $('#reader-close'));
+  reader.addEventListener('close', () => {
+    if (reader.open) return; // Back and Forward in quick succession.
+    if (!byHistory) history.back(); // Closed by hand, so the entry it added goes too.
+    row = null; document.title = name; body.replaceChildren(); opener = null;
+  });
+  addEventListener('popstate', () => {
+    const s = history.state, r = s?.key && lists[s.list]?.find(s.key);
+    if (r) open(r, lists[s.list], location.hash); else if (reader.open) { byHistory = true; reader.close(); }
+  });
+  if (history.state?.key) history.replaceState(null, ''); // Left over from before a reload.
 }
 
 // ---- index of Acts ----

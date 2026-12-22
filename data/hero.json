@@ -214,7 +214,12 @@
      }
     }
    },
-   "cite": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16A(2)(a)"
+   "cite": {
+    "act": "Tobacco (Control of Advertisements and Sale) Act 1993",
+    "sections": [
+     "16A(4)(a)"
+    ]
+   }
   },
   {
    "finding": "B01-01",
@@ -1271,6 +1276,12 @@
      "column": 4,
      "cells": 80
     }
+   },
+   "cite": {
+    "act": "Income Tax Act 1947",
+    "sections": [
+     "13(6)"
+    ]
    }
   },
   {
@@ -1466,6 +1477,12 @@
       "fine": 100000
      }
     }
+   },
+   "cite": {
+    "act": "Human Organ Transplant Act 1987",
+    "sections": [
+     "13(3)"
+    ]
    }
   },
   {
@@ -1655,6 +1672,13 @@
       "fine": 10000
      }
     }
+   },
+   "cite": {
+    "act": "Postal Services Act 1999",
+    "sections": [
+     "33(a)",
+     "52"
+    ]
    }
   },
   {
@@ -2138,6 +2162,12 @@
       "start": 9
      }
     ]
+   },
+   "cite": {
+    "act": "Carbon Pricing Act 2018",
+    "sections": [
+     "16"
+    ]
    }
   },
   {
@@ -2487,6 +2517,13 @@
       "fine": 5000
      }
     }
+   },
+   "cite": {
+    "act": "Food Safety and Security Act 2025",
+    "sections": [
+     "44",
+     "48"
+    ]
    }
   }
  ],

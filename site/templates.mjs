@@ -1,7 +1,8 @@
 // Turns the data into HTML. Pure: no file access here.
 import { TOPICS, topicsOf } from './topics.mjs';
-import { chartCard, compareCard } from './chart.mjs';
+import { chartCard, compareCard, format } from './chart.mjs';
 import { diagramCard } from './diagram.mjs';
+import { stageCard, sceneOf, tile } from './stage.mjs';
 import { startOf } from './start.mjs';
 
 const SITE = 'https://singapore-law-lean.pinchen.me';
@@ -14,7 +15,7 @@ export const LANGS = [
   { code: 'ta', tag: 'ta', name: 'தமிழ்' },
 ];
 // Our mark: § with the solid square that ends a proof inside its ring.
-const MARK = '<svg viewBox="4 0 16 24" width="24" height="36" aria-hidden="true" class="mark"><circle cx="12" cy="12" r="4.4"/><path d="M16.3 5.7A4.35 3.9 0 0 0 7.65 5.7C7.65 7.2 8.3 8.2 9.3 8.700"/><path transform="rotate(180 12 12)" d="M16.3 5.7A4.35 3.9 0 0 0 7.65 5.7C7.65 7.2 8.3 8.2 9.3 8.700"/><path class="qed" d="M10.5 10.5h3v3h-3z"/></svg>';
+const MARK = '<svg width="34" height="34" aria-hidden="true" class="mark" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="var(--red)"/><path fill="var(--paper)" transform="translate(7.897 23.902) scale(0.02874 -0.02874)" d="M258 -160Q211 -160 178.0 -150.0Q145 -140 123.0 -123.0Q101 -106 91.0 -83.5Q81 -61 81 -36Q81 -3 102.0 17.5Q123 38 156 38Q190 38 208.0 17.5Q226 -3 226 -29Q226 -49 216.5 -61.5Q207 -74 191 -86V-90Q210 -94 225.5 -96.0Q241 -98 260 -98Q308 -98 332.0 -77.5Q356 -57 356 -22Q356 9 335.0 27.0Q314 45 260 59L215 71Q134 92 92.5 130.0Q51 168 51 227Q51 257 61.5 281.5Q72 306 90.0 325.0Q108 344 132.0 358.0Q156 372 184 381V389Q83 437 83 545Q83 624 142.0 667.0Q201 710 306 710Q352 710 385.5 700.0Q419 690 441.0 673.0Q463 656 473.0 633.5Q483 611 483 586Q483 553 462.0 532.5Q441 512 408 512Q374 512 356.0 532.5Q338 553 338 579Q338 599 347.5 611.5Q357 624 373 636V640Q354 644 338.5 646.0Q323 648 304 648Q256 648 232.0 627.5Q208 607 208 572Q208 541 229.0 523.0Q250 505 304 491L349 479Q430 458 471.5 420.0Q513 382 513 323Q513 293 502.5 268.5Q492 244 474.0 225.0Q456 206 432.0 192.0Q408 178 380 169V161Q481 113 481 5Q481 -74 422.0 -117.0Q363 -160 258 -160ZM340 177Q348 183 357.5 190.5Q367 198 375.5 208.5Q384 219 389.5 232.5Q395 246 395 262Q395 300 370.5 320.5Q346 341 283 357L238 369Q230 371 224 373Q216 367 206.0 359.0Q196 351 188.0 340.5Q180 330 174.5 317.0Q169 304 169 288Q169 250 193.5 229.5Q218 209 281 193L326 181Q334 179 340 177Z"/></svg>';
 const GITHUB = '<svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.200 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8z"/></svg>';
 const KINDS = ['cliff', 'penalty', 'contradiction', 'gap', 'order', 'reference', 'oddity'];
 const PAGE = 12, FIRST = 12; // Rows shown before paging, or before "Show all". style.css repeats both numbers.
@@ -48,6 +49,14 @@ export function stateOf(current) {
   if (/^unchanged\b/i.test(current) || /^changed since 2021, but not on\b/i.test(current)) return 'same';
   return !/, in force \d/i.test(current) && /start date[^.]*\bnot in\b|date set by Gazette notice, which is not in/i.test(current) ? 'later' : 'changed';
 }
+// Notes from reading the Acts come as fragments: "changed since 2021, but not on this point: s 17 adds". This makes sentences of them.
+const spelled = (s) => s.replace(/\b([Ii]n )?(s{1,2}) (?=\d)/g, (_, before = '', x) => `${before}${x === 'ss' ? 'sections' : 'section'} `);
+const capital = (s) => s.replace(/^[a-z]/, (c) => c.toUpperCase());
+const sentence = (s) => capital(spelled(s));
+export const note = (s) => {
+  const m = /^((?:un)?changed(?: since 2021)?(?:, but not on [^:.]+| in the comparison only)?|new since 2021|not started): (.+)$/s.exec(s);
+  return (m ? `${sentence(m[1])}. ${sentence(m[2])}` : sentence(s)).replace(/([^.!?])$/, '$1.');
+};
 const PROSE = ['title', 'summary', 'example', 'caveat', 'current'];
 function localise(f) {
   const out = { ...f };
@@ -137,30 +146,45 @@ export function makeSite(data) {
     };
     const actLink = (id, name) => (actById.has(id) ? `<a href="${base}acts/${id}/"${enAttr}>${esc(name)}</a>` : en(name));
     const findingUrl = (f) => `${base}findings/${slug(f.id)}/`;
-    const plate = (f) => { const p = f.provisions?.[0]; if (!p) return ''; const c = cite(p.label); return `<p class="cite"${enAttr}>${esc([c.act, c.place.replace(/, before .*$/, '')].filter(Boolean).join(', '))}</p>`; };
+// The Act and the section behind a finding: what hero.json names for a headline, or else the first words quoted. Act names stay in English.
+    const cites = new Map(slides.map((x) => [x.f, x.cite]));
+    const from = (f) => {
+      const c = cites.get(f), p = f.provisions?.[0];
+      if (!c && !p) return '';
+      const { act, place } = c ? { act: c.act, place: '' } : cite(p.label);
+      const [a, b] = c ? c.sections : [/^section (\S+)$/.exec(place)?.[1]];
+      return `${act ? `${en(act)}${code.startsWith('zh') ? ' ' : ', '}` : ''}<span class="at-section">${a ? t(b ? 'cite.two' : 'cite.one', { a, b }) : en(glue(place))}</span>`;
+    };
+    const opens = (f) => ` data-open="${slug(f.id)}"`; // app.js opens these over the page; without it they are ordinary links.
+    const fromLink = (f) => (f.provisions?.length ? `<p class="from"><a href="${findingUrl(f)}#words"${opens(f)}>${from(f)}</a></p>` : '');
 
     // One menu for the whole site: a summary, and a list of links or buttons. app.js adds the arrow keys.
     const pickerHtml = (cls, label, now, items) => `<details class="menu ${cls}"><summary><span class="label${cls === 'lang' ? ' vh' : ''}">${t(label)}: </span><span class="now">${now}</span></summary><ul>${items}</ul></details>`;
 
-    // "What is Lean?": the letter rule in three steps. Its answers are the theorems of cases/Explainer_Letters.lean.
-    const explain = {
-      words: `<p class="pair"><q lang="en"><b class="one">letters not exceeding 3 in number</b> … <b class="two">without hire, reward or other profit</b></q><code lang="en"><b class="one">letters ≤ 3</b> <span>and</span> <b class="two">paid = false</b></code></p>`,
-      file: `<a href="${REPO}/blob/main/cases/Explainer_Letters.lean">${t('lean.file')}</a>`,
-    };
-    const NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8];
+    // "What is Lean?": odd + odd = even, tried with a few numbers and then proved for all of them, as in cases/Explainer.lean.
+    const proof = `<a href="${REPO}/blob/main/cases/Explainer.lean">${t('lean.file')}</a>`;
+    // Dots in pairs, up to 11 on each side. The one left over stands nearest the middle: above on the left, below on the right.
+    const dots = (side) => `<g class="${side < 0 ? 'a' : 'b'}">${Array.from({ length: 5 }, (_, i) => { const x = 270 + side * (90 + i * 40); return `<g class="pair"><circle cx="${x}" cy="28" r="16"/><circle cx="${x}" cy="70" r="16"/></g>`; }).join('')}<circle class="one" cx="${270 + side * 48}" cy="${side < 0 ? 28 : 70}" r="16"/></g>`;
+    const number = (id, n) => `<span class="num" data-num="${id}"><button type="button" data-by="-2"><span aria-hidden="true">−</span><span class="vh">${t('lean.less')}</span></button><output>${n}</output><button type="button" data-by="2"><span aria-hidden="true">+</span><span class="vh">${t('lean.more')}</span></button></span><span class="any">${t('lean.any')}</span>`;
     const leanDialog = `<dialog id="lean" aria-labelledby="lean-title"><div class="inside">
 <header><h2 id="lean-title">${t('nav.lean')}</h2><button type="button" class="x"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span class="vh">${t('lean.close')}</span></button></header>
-<div class="body"><p>${t('lean.intro')}</p>
-<ol><li><p>${t('lean.1')}</p>${explain.words}</li>
-<li><p id="lean-try">${t('lean.2')}</p>
-<div class="line" role="group" aria-labelledby="lean-try">${NUMBERS.map((n) => `<button type="button" data-n="${n}" aria-pressed="false">${n}</button>`).join('')}<span class="stroke" aria-hidden="true"></span></div>
-<p class="answer" role="status"></p>
-<p class="acts"><button type="button" class="btn" data-lean="all">${t('lean.prove')}</button> <button type="button" class="btn" data-lean="false">${t('lean.claim')}</button></p>
-<template data-say="yes">${t('lean.yes')}</template><template data-say="no">${t('lean.no')}</template><template data-say="all">${t('lean.all')}</template><template data-say="false">${t('lean.refused')}</template></li>
-<li><p>${t('lean.3')} ${explain.file}</p></li></ol></div>
+<div class="body"><p>${t('lean.tag')}</p><p class="claim">${t('lean.claim')}</p>
+<div class="sum"><svg viewBox="0 0 540 98" aria-hidden="true">${dots(-1)}${dots(1)}</svg>
+<p>${number('a', 3)}<b>+</b>${number('b', 5)}<b>=</b><output class="total">8</output><span class="any">${t('lean.even')}</span></p></div>
+<div class="before"><p>${t('lean.try')}</p><button type="button" class="btn" id="prove">${t('lean.prove')}</button></div>
+<div class="reveal" role="status"></div>
+<template><p>${t('lean.why')}</p><p class="holds"><strong>${t('lean.verdict')}</strong></p><p class="dare"><button type="button" class="btn">${t('lean.odd')}</button> <strong class="no" hidden>${t('lean.no')}</strong></p>
+<p>${t('lean.law')} ${proof}</p></template></div>
 </div></dialog>`;
 
-    const page = (rel, { title, titleAttr = '', desc, descAttr = '', body, cls = '', index = true }) => {
+    // The box that a finding or a reference opens in. app.js fills it from the row and from the finding's own page.
+    const arrow = (id, key, d) => `<button type="button" class="x" id="${id}"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${d}"/></svg><span class="vh">${t(key)}</span></button>`;
+    const reader = `<dialog id="reader" aria-labelledby="reader-title"><div class="inside">
+<header><div class="grip"><span id="reader-kind"></span>${arrow('reader-prev', 'acts.previous', 'M15 5l-7 7 7 7')}${arrow('reader-next', 'acts.next', 'M9 5l7 7-7 7')}${arrow('reader-close', 'lean.close', 'M5 5l14 14M19 5L5 19')}</div><h2 id="reader-title" aria-live="polite"></h2></header>
+<div class="body" tabindex="0" autofocus role="region" aria-labelledby="reader-title"></div>
+</div><template id="loading"><p>${t('findings.loading')}</p></template><template id="failed"><p>${t('findings.failed')}</p><p><a>${t('findings.open')}</a></p></template></dialog>`;
+
+    const page = (rel, { title, titleAttr = '', desc, descAttr = '', body, cls = '', index = true, stage = false }) => {
       const full = rel === '' ? title : `${title} | ${raw('site.name')}`;
       const href = (l) => (l.code === 'en' ? '/' : `/${l.code}/`) + (index ? rel : '');
       const here = LANGS.find((l) => l.code === code);
@@ -182,23 +206,25 @@ ${sample || !index ? '<meta name="robots" content="noindex">\n' : ''}${alternate
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 ${assets['share.png'] ? `<meta property="og:image" content="${SITE}${assets['share.png']}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
-<link rel="icon" href="${assets['mark.svg']}" type="image/svg+xml">
+<link rel="icon" href="${assets['favicon.svg']}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${assets['touch-icon.png']}">
 <link rel="preload" href="${assets['anek-latin.woff2']}" as="font" type="font/woff2" crossorigin>
 ${['serif-bold.woff2', 'serif-regular.woff2'].map((f) => `<link rel="preload" href="${assets[f]}" as="font" type="font/woff2" crossorigin>`).join('\n')}
 ${code === 'ta' ? `<link rel="preload" href="${assets['anek-tamil.woff2']}" as="font" type="font/woff2" crossorigin>\n` : ''}<link rel="stylesheet" href="${assets['style.css']}">
-<script src="${assets['app.js']}" type="module"></script>
+${stage ? `<link rel="stylesheet" href="${assets['stage.css']}">\n` : ''}<script src="${assets['app.js']}" type="module"></script>${stage ? `\n<script src="${assets['stage.js']}" type="module"></script>` : ''}
 </head>
 <body${cls && ` class="${cls}"`}>
 <a class="skip" href="#main">${t('skip')}</a>
 ${sample ? `<aside class="sample"><strong>SAMPLE</strong> ${t('sample.banner')}</aside>` : ''}
-<header class="top wrap">
+<header class="top"><div class="wrap">
 <a class="brand" href="${base}">${MARK}<span${la('site.name')}>${esc(raw('site.name'))}</span></a>
-<nav aria-labelledby="nav-label"><span class="vh" id="nav-label">${t('nav.label')}</span>
+<nav class="sections" aria-labelledby="sections-label"><span class="vh" id="sections-label">${t('nav.sections')}</span>${['findings', 'references', 'coverage', 'method'].map((k) => `<a href="${rel === '' ? '' : base}#${k}">${t(`nav.${k}`)}</a>`).join('')}</nav>
+<nav class="tools" aria-labelledby="nav-label"><span class="vh" id="nav-label">${t('nav.label')}</span>
 <button type="button" id="what" class="js" aria-haspopup="dialog">${t('nav.lean')}</button><a class="nojs" href="${base}#method">${t('nav.lean')}</a>
-<a class="gh" href="${REPO}">${GITHUB}<span lang="en">GitHub</span></a>
+<a class="gh" href="${REPO}">${GITHUB}<span class="vh" lang="en">GitHub</span></a>
 ${pickerHtml('lang', 'lang.label', here.name, LANGS.map((l) => `<li><a href="${href(l)}" lang="${l.tag}" hreflang="${l.tag}"${l.code === code ? ' aria-current="true"' : ''}>${l.name}</a></li>`).join(''))}
 </nav>
-</header>
+</div></header>
 <main id="main" tabindex="-1">
 ${body}
 </main>
@@ -206,8 +232,9 @@ ${body}
 <p>${t('footer.copyright')} ${t('footer.gazette')}</p>
 <p>${t('footer.independent')} ${t('footer.advice')}</p>
 <p><a href="https://www.egazette.gov.sg">egazette.gov.sg</a> <a href="${REPO}">github.com/pinchen147/singapore-law-lean</a></p>
+<p class="signed">${t('footer.by', { name: 'Pin Chen' }).replace('Pin Chen', '<a class="by" href="https://pinchen.me" lang="en">Pin Chen</a>')}</p>
 </footer>
-${leanDialog}
+${leanDialog}${body.includes('data-open') && !body.includes('class="sheet reading') ? `\n${reader}` : ''}
 </body>
 </html>
 `;
@@ -226,34 +253,34 @@ ${leanDialog}
 
     const day = (iso, key) => new Intl.DateTimeFormat(missing(key) || code === 'en' ? 'en-SG' : tag, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
     // Only pages we opened are linked. The rest are named as what they are.
-    const source = (x) => (!x.source ? '' : x.source_kind === 'official' ? ` <a href="${esc(x.source)}">${t('start.source', { host: new URL(x.source).hostname.replace(/^www\./, '') })}</a>` : ` <span class="soft">${t('start.unopened')}</span>`);
+    const source = (x) => (!x.source ? '' : x.source_kind === 'official' ? ` <a href="${esc(x.source)}">${t('start.source', { host: new URL(x.source).hostname.replace(/^www\./, '') })}</a>` : ` ${t('start.unopened')}`);
     const started = (x) => `${en(x.name)}: <strong>${t(`start.${x.start}`, { date: x.date ? day(x.date, `start.${x.start}`) : '' })}</strong>`;
-    const status = (f) => {
-      const { state, top } = law.get(f);
-      return state ? `<div class="state${state === 'same' ? '' : ' warn'}"><p>${t('finding.now')} <strong>${t(`finding.state.${state}`)}</strong></p>${top.map((x) => `<p class="start ${x.start}">${started(x)}.${source(x)}</p>`).join('')}</div>` : '';
-    };
+    // Yes, changed, or we could not tell; then why; then the technical note.
     const stillLaw = (f) => {
       const { state, list } = law.get(f), stale = list.length && /start(s| date)|came into force|not in (our|the) (files|text)/i.test(f.current);
-      const own = /^(unchanged( since 2021)?|changed|unknown)$/i.test(f.current) ? '' : `<p>${stale ? `${t('finding.now.before')} ` : ''}${en(f.current)}</p>`;
-      return `<p>${t(`finding.now.${state}`)}</p>${list.length ? `<p>${t('start.title', { date: day(list[0].checked, 'start.title') })}</p><ul>${list.map((x) => `<li>${started(x)}.${x.sections ? ` ${en(x.sections.replace(/\.$/, ''))}.` : ''}${source(x)}</li>`).join('')}</ul>` : ''}${own}`;
+      const sure = list.some((x) => ['on', 'in'].includes(x.start)) || /in force (since|from|\d)/i.test(f.current);
+      const answer = ['same', 'changed'].includes(state) ? state : state === 'new' && sure ? 'new' : 'unsure';
+      const own = /^(unchanged( since 2021)?|changed|unknown)$/i.test(f.current) ? '' : `<p>${stale ? `${t('finding.now.before')} ` : ''}${en(note(f.current))}</p>`;
+      const dates = list.length ? `<p>${t('start.title', { date: day(list[0].checked, 'start.title') })}</p><ul>${list.map((x) => `<li>${started(x)}.${x.sections ? ` ${en(note(x.sections))}` : ''}${source(x)}</li>`).join('')}</ul>` : '';
+      return `<p><strong class="answer" data-state="${state}">${t(`finding.answer.${answer}`)}</strong> ${t(`finding.now.${state}`)}</p>${dates || own ? `<div class="aside">${own}${dates}</div>` : ''}`;
     };
 
-    const detail = (f, lead = '', chart = '') => {
-      const example = field(f, 'example'), caveat = field(f, 'caveat');
-      const conditions = translated[code]?.[f.id]?.assumptions;
-      const part = (key, body, note) => `<section class="part"><h2>${t(key)}</h2>${note ? `<p class="note">${t(note)}</p>` : ''}<div>${body}</div></section>`;
-      const given = f.assumptions?.length ? part('finding.conditions', `<ul>${(conditions ?? f.assumptions).map((a) => `<li>${conditions ? esc(sgd(a)) : en(a)}</li>`).join('')}</ul>`, 'finding.conditions.note') : '';
-      // Left: what happens and when. Right: the words behind it. On a phone they follow one another.
-      return `<div class="detail"><div>${lead && `<div class="lead">${lead}${chart}</div>`}
-${example.text ? part('finding.numbers', el('p', example)) : ''}
-${chart ? '' : given}
-</div><div>
-${chart ? given : ''}
+    // One column, the same on the finding's own page and in the box that opens over the list.
+    const sentences = new Intl.Segmenter(tag, { granularity: 'sentence' });
+    const detail = (f, chart = '') => {
+      const own = (k) => { const x = field(f, k); return x.attr || code === 'en' ? { ...x, text: sentence(x.text) } : x; };
+      const summary = own('summary'), example = own('example'), caveat = own('caveat'), conditions = translated[code]?.[f.id]?.assumptions;
+      const parts = [...sentences.segment(summary.text)].map((x) => x.segment), rest = parts.slice(2).join('').trim();
+      const part = (key, body, small) => `<section class="part"${key === 'finding.words' ? ' id="words"' : ''}><h2>${t(key)}</h2>${small ? `<p class="note">${t(small)}</p>` : ''}<div>${body}</div></section>`;
+      const drawn = `Hero_${f.id.replace(/-/g, '_')}`, files = [f.lean, slides.some((x) => x.f === f) && lean[drawn] && drawn].filter(Boolean);
+      const code_ = files.length ? `<details class="code"><summary>${t('finding.code')}</summary>${files.map((n, i) => `${i ? `<p>${t('finding.proof.slide')}</p>` : ''}${leanFile(n)}`).join('')}</details>` : `<p>${t('finding.proof.none')}</p>`;
+      return `<div class="detail">${el('p', { ...summary, text: parts.slice(0, 2).join('').trim() }, 'lede')}${rest ? el('p', { ...summary, text: rest }) : ''}${chart}
 ${f.provisions?.length ? part('finding.words', quotes(f), 'finding.words.note') : ''}
+${example.text ? part('finding.numbers', el('p', example)) : ''}
+${f.assumptions?.length ? part('finding.conditions', `<ul>${(conditions ?? f.assumptions).map((a) => `<li>${conditions ? esc(sgd(a)) : en(sentence(a))}</li>`).join('')}</ul>`, 'finding.conditions.note') : ''}
 ${caveat.text ? part('finding.caveat', el('p', caveat)) : ''}
 ${f.current ? part('finding.now', stillLaw(f)) : ''}
-</div>
-${f.theorems?.length ? part('finding.theorems', theorems(f), 'finding.theorems.note') : ''}
+${part('finding.theorems', `${f.theorems?.length ? theorems(f) : ''}${code_}`, f.theorems?.length ? 'finding.theorems.note' : '')}
 </div>`;
     };
 
@@ -267,35 +294,36 @@ ${f.theorems?.length ? part('finding.theorems', theorems(f), 'finding.theorems.n
     const brokenList = (list) => missingList(list, false);
 
     // ---- home ----------------------------------------------------------------------------------
-    const card = (x, id, simple) => (x?.diagram?.states ? `<div class="figure">${diagramCard(x.diagram, words, id, simple)}${x.compare ? `<div class="nojs figure">${compareCard(x.compare, words)}</div>` : ''}</div>` : x?.chart ? chartCard(x.chart, words, id, simple) : x?.compare ? compareCard(x.compare, words) : '');
+    const card = (x, id) => (x?.diagram?.states ? `<div class="figure">${diagramCard(x.diagram, words, id)}${x.compare ? `<div class="nojs figure">${compareCard(x.compare, words)}</div>` : ''}</div>` : x?.chart ? chartCard(x.chart, words, id) : x?.compare ? compareCard(x.compare, words) : '');
+    // The drawing, and for a reader without JavaScript the two sides of the line in words.
+    const stageHtml = (x, i) => {
+      if (!sceneOf(x.finding) || !(x.diagram?.states || x.chart?.scenarios[0].drop)) return '';
+      return `<div class="figure">${stageCard(x.finding, x, words, `stage${i + 1}`)}</div>`;
+    };
     const slideHtml = (x, i) => {
       const { f } = x, number = pick(x.number), after = pick(x.after), title = field(f, 'title');
       const headline = number.text
         ? `<h2 class="headline">${[el('span', pick(x.sentence)), el('strong', number), after.text ? el('span', after) : ''].join(code.startsWith('zh') ? '' : ' ')}</h2>`
         : `<h2 class="headline"${title.attr}>${esc(title.text)}</h2>`;
-      const note = pick(x.diagram?.note ?? x.chart?.scenarios?.[0]?.note);
-      // Choices that the simpler drawing leaves out, as they stand in it: "Who buys: A child".
-      const fixed = (x.diagram?.choices ?? []).slice(1).map((c) => `<p>${el('span', pick(c.label))}: ${el('span', pick(c.options.find((o) => o.value === c.start).label))}</p>`).join('');
       return `<div class="slide${i ? '' : ' on'}">
-<div class="what">${headline}</div>
-<div class="more"><p><a class="go" href="${findingUrl(f)}">${t(f.lean ? 'hero.link' : 'hero.link.words')}</a></p><details class="when"><summary>${t('hero.when')}</summary>${el('p', x.explanation ? pick(x.explanation) : field(f, 'summary'))}${note.text ? el('p', note) : ''}${fixed}</details></div>
-${card(x, `chart${i + 1}`, true) || `<div class="card"><h3>${t('hero.words')}</h3><div class="quotes">${quotes(f, 2)}</div></div>`}
+<div class="what">${fromLink(f)}${headline}</div>
+<div class="more"><p><a class="go" href="${findingUrl(f)}"${opens(f)}>${t(f.lean ? 'hero.link' : 'hero.link.words')}</a></p></div>
+${stageHtml(x, i) || card(x, `chart${i + 1}`) || `<div class="card"><h3>${t('hero.words')}</h3><div class="quotes">${quotes(f, 2)}</div></div>`}
 </div>`;
     };
     const icon = (d, cls = '') => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"${cls && ` class="${cls}"`}><path d="${d}"/></svg>`;
-    const shortName = (f) => { const key = `hero.short.${slug(f.id)}`; return ui.en[key] ? t(key) : el('span', field(f, 'title')); };
     const heroHtml = () => {
       const lead = findings.length
         ? `<h1>${t('home.title', { acts: num(acts.length), findings: num(findings.length), proved: num(findings.filter((f) => f.lean).length) })}</h1>`
         : `<h1>${t('hero.empty.title')}</h1><p class="lede">${t('hero.empty.text')}</p>`;
       if (!slides.length) return `<div class="wrap intro">${lead}</div>`;
       if (slides.length === 1) return `<div class="wrap intro">${lead}</div><section class="hero wrap">${slideHtml(slides[0], 0)}</section>`;
-      return `<div class="wrap intro">${lead}</div>
+      return `<div class="vh">${lead}</div>
 <section class="hero wrap" id="hero" data-every="7000" aria-labelledby="hero-label"><span class="vh" id="hero-label">${t('hero.label')}</span>
-<div class="jump js" role="group" aria-labelledby="jump-label"><span class="vh" id="jump-label">${t('hero.choose')}</span>${slides.map(({ f }, i) => `<button type="button"${i ? '' : ' aria-current="true"'}>${shortName(f)}</button>`).join('')}</div>
 <div class="slides">${slides.map(slideHtml).join('\n')}</div>
-<div class="controls js"><div class="dots" aria-hidden="true">${slides.map((_, i) => `<button type="button" tabindex="-1"${i ? '' : ' class="on"'}></button>`).join('')}</div>
-<button type="button" id="hero-play"><span class="when-on">${icon('M8 5v14M16 5v14')} ${t('hero.pause')}</span><span class="when-off">${icon('M8 5l11 7-11 7z', 'solid')} ${t('hero.play')}</span></button></div>
+<div class="six js"><div class="six-top"><h2 id="six-label">${t('tile.title', { n: code === 'en' ? ['', '', 'Two', 'Three', 'Four', 'Five', 'Six'][slides.length] ?? slides.length : slides.length })}</h2>
+<button type="button" id="hero-play"><span class="when-on">${icon('M8 5v14M16 5v14')}<span class="vh">${t('hero.pause')}</span></span><span class="when-off">${icon('M8 5l11 7-11 7z', 'solid')}<span class="vh">${t('hero.play')}</span></span></button></div>
+<div class="jump" role="group" aria-labelledby="six-label">${slides.map((x, i) => `<button type="button"${i ? '' : ' aria-current="true"'}>${tile(x, { ...words, title: el('span', field(x.f, 'title')) })}<i></i></button>`).join('')}</div></div>
 <p class="vh" role="status" id="hero-status"></p>
 <div class="others nojs"><p>${t('hero.others')}</p><ul>${slides.slice(1).map(({ f }) => `<li><a href="${findingUrl(f)}"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</a></li>`).join('')}</ul></div>
 </section>`;
@@ -310,24 +338,20 @@ ${card(x, `chart${i + 1}`, true) || `<div class="card"><h3>${t('hero.words')}</h
     }
     const kinds = [...new Set([...KINDS, ...findings.map((f) => f.kind)])].filter((k) => findings.some((f) => f.kind === k));
     const chip = (group, value, label, count, on = value === '') => `<button type="button" data-${group}="${esc(value)}" aria-pressed="${on}">${label}${count == null ? '' : ` <span>${num(count)}</span>`}</button>`;
-    const search = (id, key) => `<p class="search"><label class="vh" for="${id}">${t(key)}</label><input id="${id}" type="search" autocomplete="off" placeholder="${esc(raw(key))}"></p>`;
+    const search = (id, key) => `<p class="search js"><label class="vh" for="${id}">${t(key)}</label><input id="${id}" type="search" autocomplete="off" placeholder="${esc(raw(key))}"></p>`;
     const badge = (html, red) => `<span class="tag${red ? ' red' : ''}">${html}</span>`;
-    const placeOf = (f) => { const p = f.provisions?.[0]; if (!p) return ''; const c = cite(p.label); return `<span class="at"${enAttr}>${esc(glue([c.act, c.place.replace(/, before .*$/, '')].filter(Boolean).join(', ')))}</span>`; };
 
-    const row = (f) => `<li data-kind="${esc(f.kind)}"><details data-src="${findingUrl(f)}"><summary>${badge(kindName(f.kind))}${el('strong', field(f, 'title'))}${placeOf(f)}</summary>
-<div class="open">${el('p', field(f, 'summary'))}<div class="slot"></div><p><a href="${findingUrl(f)}">${t('findings.open')}</a></p></div></details></li>`;
+    const row = (f) => `<li data-kind="${esc(f.kind)}" data-key="${slug(f.id)}"><a class="row" href="${findingUrl(f)}"${opens(f)}>${badge(kindName(f.kind))}${el('strong', field(f, 'title'))}<span class="from">${from(f)}</span></a>${el('p', field(f, 'summary')).replace('<p', '<p hidden')}</li>`;
     // The end of every list: a button for the rest, and a line for when nothing matches.
     const listEnd = (n, none) => `${n > FIRST ? `<p class="js more"><button type="button" class="btn" data-more>${t('findings.more', { n: `<span>${num(n)}</span>` }).replace('&lt;span&gt;', '<span>').replace('&lt;/span&gt;', '</span>')}</button></p>` : ''}
 <p class="none" data-none role="status" hidden>${t(none)}</p>`;
 
     const findingsHtml = `<section id="findings" class="block wrap">
 <h2>${t('nav.findings')}</h2><p class="lede">${t('findings.intro')}</p>
-${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<ul class="three">${featured.map((f) => `<li><h3${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h3>${el('p', field(f, 'summary'))}<p><a href="${findingUrl(f)}">${t('findings.see')}<span class="vh">: ${esc(field(f, 'title').text)}</span></a></p></li>`).join('')}</ul>
-<h3>${t('findings.all')}</h3>
-<div class="list" data-first="${FIRST}"><div class="bar js"><div class="chips" role="group" aria-labelledby="kind-label"><span class="vh" id="kind-label">${t('findings.filter')}</span>${chip('kind', '', t('filter.all'), findings.length)}${kinds.map((k) => chip('kind', k, kindName(k), findings.filter((f) => f.kind === k).length)).join('')}</div>${search('find', 'findings.search')}</div>
+${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<ul class="three">${featured.map((f) => `<li><h3${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h3><p class="from">${from(f)}</p>${!ui.en[`featured.${slug(f.id)}`] || missing(`featured.${slug(f.id)}`) ? el('p', field(f, 'summary')) : `<p>${t(`featured.${slug(f.id)}`)}</p>`}<p><a href="${findingUrl(f)}"${opens(f)}>${t('findings.see')}<span class="vh">: ${esc(field(f, 'title').text)}</span></a></p></li>`).join('')}</ul>
+<div class="list" data-first="${FIRST}"><div class="titled"><h3>${t('findings.all')}</h3>${search('find', 'findings.search')}</div><div class="bar js"><div class="chips" role="group" aria-labelledby="kind-label"><span class="vh" id="kind-label">${t('findings.filter')}</span>${chip('kind', '', t('filter.all'), findings.length)}${kinds.map((k) => chip('kind', k, kindName(k), findings.filter((f) => f.kind === k).length)).join('')}</div></div>
 <ul class="rows" id="rows">${findings.map(row).join('\n')}</ul>
-${listEnd(findings.length, 'findings.none')}</div>
-<template id="loading">${t('findings.loading')}</template><template id="failed">${t('findings.failed')}</template>`}
+${listEnd(findings.length, 'findings.none')}</div>`}
 </section>`;
 
     const reasons = Object.entries(acts.flatMap((a) => a.explained ?? []).reduce((n, b) => ({ ...n, [b.reason]: (n[b.reason] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]);
@@ -335,9 +359,9 @@ ${listEnd(findings.length, 'findings.none')}</div>
     // One row for each missing target. Faults have a red tag that says what happened to it; the rest say why it is no fault.
     const refRow = (a, b) => {
       const known = b.reason !== 'fault', place = /^\d/.test(b.at ?? '') ? `section ${b.at}` : b.where.replace(/^(\w+)-0*(\d+)([a-z]*)$/, (_, w, n, x) => `${w} ${n}${x.toUpperCase()}`).replace(/^s(?=chedule)/, 'S');
-      const note = (b.note ?? '').replace(/; finding [\w-]+$/, '');
-      return `<li data-kind="${known ? slug(b.reason) : 'fault'}"><details><summary>${known ? badge(short(b.reason)) : badge(t(`refs.${fate(b)}`), true)}<strong${enAttr}>${esc(a.name)}, ${esc(glue(place))}</strong><span class="at"${enAttr}><span aria-hidden="true">→ </span>${esc(glue(target(b.cites)))}</span></summary>
-<div class="open">${known ? `<p>${reason(b.reason)}.</p>` : ''}${note ? `<p>${en(note.replace(/\.?$/, '.'))}</p>` : ''}${b.quote ? `<blockquote lang="en">${esc(b.quote)}</blockquote>` : ''}<p>${actLink(a.id, a.name)}</p></div></details></li>`;
+      const why = (b.note ?? '').replace(/; finding [\w-]+$/, '');
+      return `<li data-kind="${known ? slug(b.reason) : 'fault'}"><a class="row" href="${base}acts/${a.id}/" data-open>${known ? badge(short(b.reason)) : badge(t(`refs.${fate(b)}`), true)}<strong${enAttr}>${esc(a.name)}, ${esc(glue(place))}</strong><span class="at"${enAttr}><span aria-hidden="true">→ </span>${esc(glue(target(b.cites)))}</span></a>
+<div class="about" hidden><p>${t('refs.points')} <strong${enAttr}>${esc(glue(target(b.cites)))}</strong></p>${known ? `<p>${reason(b.reason)}.</p>` : ''}${why ? `<p>${en(note(why))}</p>` : ''}${b.quote ? `<blockquote lang="en">${esc(b.quote)}</blockquote>` : ''}<p>${actLink(a.id, a.name)}</p></div></li>`;
     };
     const faults = acts.flatMap((a) => (a.broken ?? []).map((b) => refRow(a, b)));
     const explained = acts.flatMap((a) => (a.explained ?? []).map((b) => refRow(a, b)));
@@ -379,22 +403,20 @@ ${pickerHtml('sort', 'acts.sort', t('acts.name'), ['name', ...COLS].map((c, i) =
     const para = (key, vars) => `<p>${t(key, vars)}</p>`;
     const methodHtml = `<section id="method" class="block wrap">
 <h2>${t('nav.method')}</h2><p class="lede">${t('method.lede')}</p>
-<ul class="rows">${answer('method.title', `${para('method.intro')}<ol><li>${t('lean.1')}${explain.words}</li><li>${t('lean.no', { n: 4 })} ${t('lean.all')} ${t('lean.refused')}</li><li>${t('lean.3')}</li></ol><p>${explain.file}</p>`, true)}
+<ul class="rows">${answer('method.title', `${para('method.intro')}<p><strong>${t('lean.claim')}</strong> ${t('lean.why')} ${t('lean.verdict')}</p><p>${t('lean.law')}</p><p>${proof}</p>`, true)}
 ${answer('method.which', para('method.which.text'))}
 ${answer('method.refs', `${para('method.refs.text')}${totals.theorems ? para('method.refs.separate', { n: num(totals.theorems) }) : ''}`)}
-${answer('method.rules', `${para('method.rules.text')}<p>${t('method.score')} <a href="${REPO}/tree/main/findings">${t('method.score.link')}</a></p>`)}
+${answer('method.rules', `${para('method.rules.text')}${findings.length && acts.length ? `<p>${t('method.rules.scope', { acts: num(acts.length), proved: num(findings.filter((f) => f.lean).length) })}</p>` : ''}<p>${t('method.score')} <a href="${REPO}/tree/main/findings">${t('method.score.link')}</a></p>`)}
 ${answer('method.open', para('method.open.text'))}
 ${answer('method.check', `<ol><li>${t('method.check.1')}<pre tabindex="0"><code>curl -sSf https://elan.lean-lang.org/elan-init.sh | sh</code></pre></li><li>${t('method.check.2')}<pre tabindex="0"><code>git clone ${REPO}.git
 cd singapore-law-lean</code></pre></li><li>${t('method.check.3')}<pre tabindex="0"><code>./check.sh cases/*.lean</code></pre></li></ol>`)}
 ${answer('method.data', `${para('method.data.text')}${downloadLinks ? `<ul>${downloadLinks}</ul>` : para('method.data.none')}<p>${t('method.sources')}:</p><ul><li><a href="https://www.egazette.gov.sg">${t('source.egazette')}</a></li><li><a href="https://github.com/lexifina/singapore-law">${t('source.collection')}</a></li><li><a href="https://lean-lang.org">${t('source.lean')}</a></li></ul>`)}</ul>
 </section>`;
 
-    const sections = `<nav class="sections" aria-labelledby="sections-label"><div class="wrap"><span class="vh" id="sections-label">${t('nav.sections')}</span>${['findings', 'references', 'coverage', 'method'].map((k) => `<a href="#${k}">${t(`nav.${k}`)}</a>`).join('')}</div></nav>`;
     page('', {
-      title: raw('site.name'), titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home',
+      title: raw('site.name'), titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home', stage: slides.some((x) => sceneOf(x.finding)),
       body: `${heroHtml()}
 <ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'coverage', acts.length)}${total('sections', totals.sections, 'coverage', acts.length)}${total('refs', totals.refs, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>
-${sections}
 ${findingsHtml}
 ${refsHtml}
 ${actsHtml}
@@ -411,12 +433,11 @@ ${methodHtml}`,
       const step = (g, key) => (g ? `<a href="${findingUrl(g)}"><span>${t(key)}</span> ${el('strong', field(g, 'title'))}</a>` : '<span></span>');
       page(`findings/${slug(f.id)}/`, {
         title: title.text, titleAttr: title.attr, desc: summary.text, descAttr: summary.attr,
-        body: `<article class="sheet wrap">
+        body: `<article class="sheet reading wrap">
 <p><a href="${base}#findings">${t('finding.back')}</a></p>
-<header><p>${badge(kindName(f.kind))}</p>${el('h1', title)}${plate(f)}${status(f)}</header>
-${detail(f, `${el('p', summary, 'lede')}
-<p class="js"><button type="button" id="copy"><span>${t('finding.copy')}</span><span hidden>${t('finding.copied')}</span></button></p>`, card(slides.find((x) => x.f === f), 'chart'))}
-<section class="part" id="proof"><h2>${t('finding.proof')}</h2><div>${f.lean ? leanFile(f.lean) : `<p>${t('finding.proof.none')}</p>`}${slides.some((x) => x.f === f) && lean[`Hero_${f.id.replace(/-/g, '_')}`] ? `<p>${t('finding.proof.slide')}</p>${leanFile(`Hero_${f.id.replace(/-/g, '_')}`)}` : ''}</div></section>
+<header><p>${badge(kindName(f.kind))}</p>${fromLink(f)}${el('h1', title)}
+<p class="js"><button type="button" id="copy"><span>${t('finding.copy')}</span><span hidden>${t('finding.copied')}</span></button></p></header>
+${detail(f, card(slides.find((x) => x.f === f), 'chart'))}
 <nav class="steps" aria-labelledby="steps-label"><span class="vh" id="steps-label">${t('nav.findings')}</span>${step(prev, 'finding.previous')}${step(next, 'finding.next')}</nav>
 </article>`,
       });

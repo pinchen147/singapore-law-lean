@@ -1,6 +1,6 @@
-// Interactive diagrams for the hero: the reader changes something small and the outcome flips.
+// Interactive diagrams for a finding's own page: the reader changes something small and the outcome flips.
 // Two controls, a set of picture choices and a stepper, share one readout. The shape of `diagram` is in README.md.
-// The home page shows a simpler version: the first row of choices only, and no fine or note. The title and the verdict are only announced.
+// The home page draws the same data as a scene instead (stage.mjs).
 // Every outcome a control can reach is already in `diagram.states`, computed by Lean (see hero.mjs), and every text
 // is already in the page, stacked in one cell, so nothing is worked out in the browser and nothing moves.
 import { format } from './chart.mjs';
@@ -23,13 +23,7 @@ const ITEM = {
   egg: { w: 30, h: 36, gap: 4, draw: (x, y) => `<path d="M${x + 15} ${y + 2}c7 0 12 11 12 19a12 12 0 0 1-24 0c0-8 5-19 12-19z"/>` },
 };
 
-export function diagramCard(full, { t, pick, raw, la, esc }, id, simple = false) {
-  let d = full;
-  if (simple && full.choices?.length > 1) {
-    const [first, ...rest] = full.choices, tail = rest.map((c) => c.start);
-    const of = (map) => map && Object.fromEntries(first.options.map((o) => [o.value, map[[o.value, ...tail].join()]]).filter(([, v]) => v));
-    d = { ...full, title: first.label, choices: [first], states: of(full.states), verdicts: of(full.verdicts) };
-  }
+export function diagramCard(d, { t, pick, raw, la, esc }, id) {
   const text = (v, tag = 'span', cls = '') => { const p = pick(v); return p.text === '' ? '' : `<${tag}${cls && ` class="${cls}"`}${p.attr}>${esc(p.text)}</${tag}>`; };
   const s = d.stepper, states = d.states;
   const start = s ? String(s.start) : d.choices.map((c) => c.start).join();
@@ -64,12 +58,12 @@ export function diagramCard(full, { t, pick, raw, la, esc }, id, simple = false)
   const json = JSON.stringify({ start, min: s?.min ?? 0, max: s?.max, states: Object.fromEntries(Object.entries(states).map(([k, x]) => [k, { bad: x.bad, verdict: verdicts.indexOf(verdictOf(k)), jail: jails.indexOf(x.jail), fine: fines.indexOf(x.fine), share: share(x.jail) }])) }).replace(/</g, '\\u003c');
 
   return `<div class="card diagram js${now.bad ? ' bad' : ''}" id="${id}">
-${text(d.title, 'h2', simple ? 'vh' : '')}
+${text(d.title, 'h2')}
 ${picks || ''}${steps}
-<p class="verdict${simple ? ' vh' : ''}">${stack('verdict', verdicts.map((v) => text(v)), verdicts.indexOf(verdictOf(start)))}</p>
-<dl class="readouts"><div><dt>${t('diagram.jail')}</dt><dd>${stack('jail', jails.map(jail), jails.indexOf(now.jail))}</dd></div>${simple ? '' : `<div><dt>${t('diagram.fine')}</dt><dd>${stack('fine', fines.map(fine), fines.indexOf(now.fine))}</dd></div>`}</dl>
+<p class="verdict">${stack('verdict', verdicts.map((v) => text(v)), verdicts.indexOf(verdictOf(start)))}</p>
+<dl class="readouts"><div><dt>${t('diagram.jail')}</dt><dd>${stack('jail', jails.map(jail), jails.indexOf(now.jail))}</dd></div><div><dt>${t('diagram.fine')}</dt><dd>${stack('fine', fines.map(fine), fines.indexOf(now.fine))}</dd></div></dl>
 <svg width="100%" height="22" aria-hidden="true" class="term"><rect width="${share(now.jail)}%" height="22" class="fill"/>${Array.from({ length: cells - 1 }, (_, i) => `<line x1="${+(((i + 1) * 100) / cells).toFixed(3)}%" x2="${+(((i + 1) * 100) / cells).toFixed(3)}%" y2="22"/>`).join('')}<rect width="100%" height="22" class="track"/></svg>
-${simple ? '' : `<p class="small">${text(d.note)} <span>${t('diagram.computed')}</span></p>`}
+<p class="small">${text(d.note)} <span>${t('diagram.computed')}</span></p>
 <p class="vh" role="status"></p>
 <script type="application/json">${json}</script>
 </div>`;
