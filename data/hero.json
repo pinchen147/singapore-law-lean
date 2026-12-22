@@ -1,0 +1,2062 @@
+{
+ "slides": [
+  {
+   "finding": "B12-01",
+   "sentence": {
+    "en": "Sell a candy cigarette and face up to"
+   },
+   "number": {
+    "en": "3 years"
+   },
+   "after": {
+    "en": "in jail."
+   },
+   "explanation": {
+    "en": "That is for a first offence, since 1 May 2026. Selling a child real cigarettes can bring a first offender a fine of up to S$5,000, but no jail. Before 1 May 2026, the longest jail term for the candy was 6 months."
+   },
+   "compare": {
+    "title": {
+     "en": "Longest jail term for a first offence"
+    },
+    "unit": {
+     "en": "years"
+    },
+    "rows": [
+     {
+      "label": {
+       "en": "Real cigarettes, sold to a child"
+      },
+      "value": 0,
+      "display": {
+       "en": "None"
+      }
+     },
+     {
+      "label": {
+       "en": "Candy cigarettes, sold to anyone"
+      },
+      "value": 3,
+      "display": {
+       "en": "Up to 3 years"
+      },
+      "loss": true
+     }
+    ]
+   },
+   "diagram": {
+    "title": {
+     "en": "What does the shop sell, and to whom?"
+    },
+    "choices": [
+     {
+      "label": {
+       "en": "What is sold"
+      },
+      "start": "real",
+      "options": [
+       {
+        "value": "real",
+        "label": {
+         "en": "Real cigarettes"
+        },
+        "art": "real"
+       },
+       {
+        "value": "candy",
+        "label": {
+         "en": "Candy cigarettes"
+        },
+        "art": "candy"
+       }
+      ]
+     },
+     {
+      "label": {
+       "en": "Who buys"
+      },
+      "start": "child",
+      "options": [
+       {
+        "value": "child",
+        "label": {
+         "en": "A child"
+        },
+        "art": "child"
+       },
+       {
+        "value": "adult",
+        "label": {
+         "en": "An adult"
+        },
+        "art": "person"
+       }
+      ]
+     }
+    ],
+    "safe": {
+     "en": "An offence, but no jail"
+    },
+    "bad": {
+     "en": "Jail is possible, whoever buys"
+    },
+    "note": {
+     "en": "First offence, licensed shop. The candy figures apply since 1 May 2026."
+    },
+    "states": {
+     "real,child": {
+      "bad": false,
+      "jail": 0,
+      "fine": 5000
+     },
+     "real,adult": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "candy,child": {
+      "bad": true,
+      "jail": 36,
+      "fine": 100000
+     },
+     "candy,adult": {
+      "bad": true,
+      "jail": 36,
+      "fine": 100000
+     }
+    },
+    "verdicts": {
+     "real,adult": {
+      "en": "No offence under the two rules compared"
+     }
+    }
+   },
+   "cite": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16A(2)(a)"
+  },
+  {
+   "finding": "B01-01",
+   "sentence": {
+    "en": "At S$1,000 a day, work one more day in Singapore and pay"
+   },
+   "number": {
+    "en": "S$9,150"
+   },
+   "after": {
+    "en": "in tax."
+   },
+   "explanation": {
+    "en": "A visitor who is not a tax resident pays no income tax on up to 60 days’ work here in a year. On day 61, every dollar since day 1 is taxed. Stopping anywhere from day 61 to day 70 leaves them with less than stopping at day 60. Directors, entertainers and professionals have other rules, and a tax treaty can change this."
+   },
+   "chart": {
+    "title": {
+     "en": "Take-home pay after tax"
+    },
+    "plot": 3,
+    "readouts": [
+     {
+      "label": {
+       "en": "Days worked"
+      },
+      "column": 0
+     },
+     {
+      "label": {
+       "en": "Tax"
+      },
+      "column": 1,
+      "prefix": "S$",
+      "loss": true
+     },
+     {
+      "label": {
+       "en": "Compared with 60 days"
+      },
+      "column": 3,
+      "prefix": "S$",
+      "signed": true
+     }
+    ],
+    "scenarios": [
+     {
+      "label": {
+       "en": "S$1,000 a day"
+      },
+      "note": {
+       "en": "Compared with stopping after 60 days, at S$1,000 a day."
+      },
+      "points": [
+       [
+        40,
+        0,
+        40000,
+        -20000,
+        0
+       ],
+       [
+        41,
+        0,
+        41000,
+        -19000,
+        0
+       ],
+       [
+        42,
+        0,
+        42000,
+        -18000,
+        0
+       ],
+       [
+        43,
+        0,
+        43000,
+        -17000,
+        0
+       ],
+       [
+        44,
+        0,
+        44000,
+        -16000,
+        0
+       ],
+       [
+        45,
+        0,
+        45000,
+        -15000,
+        0
+       ],
+       [
+        46,
+        0,
+        46000,
+        -14000,
+        0
+       ],
+       [
+        47,
+        0,
+        47000,
+        -13000,
+        0
+       ],
+       [
+        48,
+        0,
+        48000,
+        -12000,
+        0
+       ],
+       [
+        49,
+        0,
+        49000,
+        -11000,
+        0
+       ],
+       [
+        50,
+        0,
+        50000,
+        -10000,
+        0
+       ],
+       [
+        51,
+        0,
+        51000,
+        -9000,
+        0
+       ],
+       [
+        52,
+        0,
+        52000,
+        -8000,
+        0
+       ],
+       [
+        53,
+        0,
+        53000,
+        -7000,
+        0
+       ],
+       [
+        54,
+        0,
+        54000,
+        -6000,
+        0
+       ],
+       [
+        55,
+        0,
+        55000,
+        -5000,
+        0
+       ],
+       [
+        56,
+        0,
+        56000,
+        -4000,
+        0
+       ],
+       [
+        57,
+        0,
+        57000,
+        -3000,
+        0
+       ],
+       [
+        58,
+        0,
+        58000,
+        -2000,
+        0
+       ],
+       [
+        59,
+        0,
+        59000,
+        -1000,
+        0
+       ],
+       [
+        60,
+        0,
+        60000,
+        0,
+        0
+       ],
+       [
+        61,
+        9150,
+        51850,
+        -8150,
+        61
+       ],
+       [
+        62,
+        9300,
+        52700,
+        -7300,
+        62
+       ],
+       [
+        63,
+        9450,
+        53550,
+        -6450,
+        63
+       ],
+       [
+        64,
+        9600,
+        54400,
+        -5600,
+        64
+       ],
+       [
+        65,
+        9750,
+        55250,
+        -4750,
+        65
+       ],
+       [
+        66,
+        9900,
+        56100,
+        -3900,
+        66
+       ],
+       [
+        67,
+        10050,
+        56950,
+        -3050,
+        67
+       ],
+       [
+        68,
+        10200,
+        57800,
+        -2200,
+        68
+       ],
+       [
+        69,
+        10350,
+        58650,
+        -1350,
+        69
+       ],
+       [
+        70,
+        10500,
+        59500,
+        -500,
+        70
+       ],
+       [
+        71,
+        10650,
+        60350,
+        350,
+        71
+       ],
+       [
+        72,
+        10800,
+        61200,
+        1200,
+        72
+       ],
+       [
+        73,
+        10950,
+        62050,
+        2050,
+        73
+       ],
+       [
+        74,
+        11100,
+        62900,
+        2900,
+        74
+       ],
+       [
+        75,
+        11250,
+        63750,
+        3750,
+        75
+       ],
+       [
+        76,
+        11400,
+        64600,
+        4600,
+        76
+       ],
+       [
+        77,
+        11550,
+        65450,
+        5450,
+        77
+       ],
+       [
+        78,
+        11700,
+        66300,
+        6300,
+        78
+       ],
+       [
+        79,
+        11850,
+        67150,
+        7150,
+        79
+       ],
+       [
+        80,
+        12000,
+        68000,
+        8000,
+        80
+       ]
+      ],
+      "marks": [
+       {
+        "point": 20,
+        "label": {
+         "en": "60 days"
+        }
+       }
+      ],
+      "drop": [
+       20,
+       21
+      ],
+      "start": 20
+     },
+     {
+      "label": {
+       "en": "S$500 a day"
+      },
+      "note": {
+       "en": "Compared with stopping after 60 days, at S$500 a day."
+      },
+      "points": [
+       [
+        40,
+        0,
+        20000,
+        -10000,
+        0
+       ],
+       [
+        41,
+        0,
+        20500,
+        -9500,
+        0
+       ],
+       [
+        42,
+        0,
+        21000,
+        -9000,
+        0
+       ],
+       [
+        43,
+        0,
+        21500,
+        -8500,
+        0
+       ],
+       [
+        44,
+        0,
+        22000,
+        -8000,
+        0
+       ],
+       [
+        45,
+        0,
+        22500,
+        -7500,
+        0
+       ],
+       [
+        46,
+        0,
+        23000,
+        -7000,
+        0
+       ],
+       [
+        47,
+        0,
+        23500,
+        -6500,
+        0
+       ],
+       [
+        48,
+        0,
+        24000,
+        -6000,
+        0
+       ],
+       [
+        49,
+        0,
+        24500,
+        -5500,
+        0
+       ],
+       [
+        50,
+        0,
+        25000,
+        -5000,
+        0
+       ],
+       [
+        51,
+        0,
+        25500,
+        -4500,
+        0
+       ],
+       [
+        52,
+        0,
+        26000,
+        -4000,
+        0
+       ],
+       [
+        53,
+        0,
+        26500,
+        -3500,
+        0
+       ],
+       [
+        54,
+        0,
+        27000,
+        -3000,
+        0
+       ],
+       [
+        55,
+        0,
+        27500,
+        -2500,
+        0
+       ],
+       [
+        56,
+        0,
+        28000,
+        -2000,
+        0
+       ],
+       [
+        57,
+        0,
+        28500,
+        -1500,
+        0
+       ],
+       [
+        58,
+        0,
+        29000,
+        -1000,
+        0
+       ],
+       [
+        59,
+        0,
+        29500,
+        -500,
+        0
+       ],
+       [
+        60,
+        0,
+        30000,
+        0,
+        0
+       ],
+       [
+        61,
+        4575,
+        25925,
+        -4075,
+        61
+       ],
+       [
+        62,
+        4650,
+        26350,
+        -3650,
+        62
+       ],
+       [
+        63,
+        4725,
+        26775,
+        -3225,
+        63
+       ],
+       [
+        64,
+        4800,
+        27200,
+        -2800,
+        64
+       ],
+       [
+        65,
+        4875,
+        27625,
+        -2375,
+        65
+       ],
+       [
+        66,
+        4950,
+        28050,
+        -1950,
+        66
+       ],
+       [
+        67,
+        5025,
+        28475,
+        -1525,
+        67
+       ],
+       [
+        68,
+        5100,
+        28900,
+        -1100,
+        68
+       ],
+       [
+        69,
+        5175,
+        29325,
+        -675,
+        69
+       ],
+       [
+        70,
+        5250,
+        29750,
+        -250,
+        70
+       ],
+       [
+        71,
+        5325,
+        30175,
+        175,
+        71
+       ],
+       [
+        72,
+        5400,
+        30600,
+        600,
+        72
+       ],
+       [
+        73,
+        5475,
+        31025,
+        1025,
+        73
+       ],
+       [
+        74,
+        5550,
+        31450,
+        1450,
+        74
+       ],
+       [
+        75,
+        5625,
+        31875,
+        1875,
+        75
+       ],
+       [
+        76,
+        5700,
+        32300,
+        2300,
+        76
+       ],
+       [
+        77,
+        5775,
+        32725,
+        2725,
+        77
+       ],
+       [
+        78,
+        5850,
+        33150,
+        3150,
+        78
+       ],
+       [
+        79,
+        5925,
+        33575,
+        3575,
+        79
+       ],
+       [
+        80,
+        6000,
+        34000,
+        4000,
+        80
+       ]
+      ],
+      "marks": [
+       {
+        "point": 20,
+        "label": {
+         "en": "60 days"
+        }
+       }
+      ],
+      "drop": [
+       20,
+       21
+      ],
+      "start": 20
+     },
+     {
+      "label": {
+       "en": "S$2,000 a day"
+      },
+      "note": {
+       "en": "Compared with stopping after 60 days, at S$2,000 a day."
+      },
+      "points": [
+       [
+        40,
+        0,
+        80000,
+        -40000,
+        0
+       ],
+       [
+        41,
+        0,
+        82000,
+        -38000,
+        0
+       ],
+       [
+        42,
+        0,
+        84000,
+        -36000,
+        0
+       ],
+       [
+        43,
+        0,
+        86000,
+        -34000,
+        0
+       ],
+       [
+        44,
+        0,
+        88000,
+        -32000,
+        0
+       ],
+       [
+        45,
+        0,
+        90000,
+        -30000,
+        0
+       ],
+       [
+        46,
+        0,
+        92000,
+        -28000,
+        0
+       ],
+       [
+        47,
+        0,
+        94000,
+        -26000,
+        0
+       ],
+       [
+        48,
+        0,
+        96000,
+        -24000,
+        0
+       ],
+       [
+        49,
+        0,
+        98000,
+        -22000,
+        0
+       ],
+       [
+        50,
+        0,
+        100000,
+        -20000,
+        0
+       ],
+       [
+        51,
+        0,
+        102000,
+        -18000,
+        0
+       ],
+       [
+        52,
+        0,
+        104000,
+        -16000,
+        0
+       ],
+       [
+        53,
+        0,
+        106000,
+        -14000,
+        0
+       ],
+       [
+        54,
+        0,
+        108000,
+        -12000,
+        0
+       ],
+       [
+        55,
+        0,
+        110000,
+        -10000,
+        0
+       ],
+       [
+        56,
+        0,
+        112000,
+        -8000,
+        0
+       ],
+       [
+        57,
+        0,
+        114000,
+        -6000,
+        0
+       ],
+       [
+        58,
+        0,
+        116000,
+        -4000,
+        0
+       ],
+       [
+        59,
+        0,
+        118000,
+        -2000,
+        0
+       ],
+       [
+        60,
+        0,
+        120000,
+        0,
+        0
+       ],
+       [
+        61,
+        18300,
+        103700,
+        -16300,
+        61
+       ],
+       [
+        62,
+        18600,
+        105400,
+        -14600,
+        62
+       ],
+       [
+        63,
+        18900,
+        107100,
+        -12900,
+        63
+       ],
+       [
+        64,
+        19200,
+        108800,
+        -11200,
+        64
+       ],
+       [
+        65,
+        19500,
+        110500,
+        -9500,
+        65
+       ],
+       [
+        66,
+        19800,
+        112200,
+        -7800,
+        66
+       ],
+       [
+        67,
+        20100,
+        113900,
+        -6100,
+        67
+       ],
+       [
+        68,
+        20400,
+        115600,
+        -4400,
+        68
+       ],
+       [
+        69,
+        20700,
+        117300,
+        -2700,
+        69
+       ],
+       [
+        70,
+        21000,
+        119000,
+        -1000,
+        70
+       ],
+       [
+        71,
+        21300,
+        120700,
+        700,
+        71
+       ],
+       [
+        72,
+        21600,
+        122400,
+        2400,
+        72
+       ],
+       [
+        73,
+        21900,
+        124100,
+        4100,
+        73
+       ],
+       [
+        74,
+        22200,
+        125800,
+        5800,
+        74
+       ],
+       [
+        75,
+        22500,
+        127500,
+        7500,
+        75
+       ],
+       [
+        76,
+        22800,
+        129200,
+        9200,
+        76
+       ],
+       [
+        77,
+        23100,
+        130900,
+        10900,
+        77
+       ],
+       [
+        78,
+        23400,
+        132600,
+        12600,
+        78
+       ],
+       [
+        79,
+        23700,
+        134300,
+        14300,
+        79
+       ],
+       [
+        80,
+        24000,
+        136000,
+        16000,
+        80
+       ]
+      ],
+      "marks": [
+       {
+        "point": 20,
+        "label": {
+         "en": "60 days"
+        }
+       }
+      ],
+      "drop": [
+       20,
+       21
+      ],
+      "start": 20
+     }
+    ],
+    "own_scale": true,
+    "strip": {
+     "label": {
+      "en": "Days taxed"
+     },
+     "column": 4,
+     "cells": 80
+    }
+   }
+  },
+  {
+   "finding": "B15-02",
+   "sentence": {
+    "en": "Buy a kidney to save your child and face up to"
+   },
+   "number": {
+    "en": "10 years"
+   },
+   "after": {
+    "en": "in jail."
+   },
+   "explanation": {
+    "en": "Buy the same kidney to save yourself and you face up to 1 year. The lighter penalty applies only when the organ is for the buyer’s own body."
+   },
+   "compare": {
+    "title": {
+     "en": "Longest jail term for buying a kidney"
+    },
+    "unit": {
+     "en": "years"
+    },
+    "rows": [
+     {
+      "label": {
+       "en": "For yourself"
+      },
+      "value": 1,
+      "display": {
+       "en": "Up to 1 year"
+      }
+     },
+     {
+      "label": {
+       "en": "For your child"
+      },
+      "value": 10,
+      "display": {
+       "en": "Up to 10 years"
+      },
+      "loss": true
+     }
+    ]
+   },
+   "diagram": {
+    "title": {
+     "en": "Who is the kidney for?"
+    },
+    "choices": [
+     {
+      "label": {
+       "en": "Who is the kidney for?"
+      },
+      "start": "buyer",
+      "options": [
+       {
+        "value": "buyer",
+        "label": {
+         "en": "Yourself"
+        },
+        "art": "self"
+       },
+       {
+        "value": "child",
+        "label": {
+         "en": "Your child"
+        },
+        "art": "child"
+       },
+       {
+        "value": "spouse",
+        "label": {
+         "en": "Your spouse"
+        },
+        "art": "spouse"
+       },
+       {
+        "value": "friend",
+        "label": {
+         "en": "A friend"
+        },
+        "art": "friend"
+       }
+      ],
+      "moves": "kidney"
+     }
+    ],
+    "safe": {
+     "en": "The lighter offence"
+    },
+    "bad": {
+     "en": "The heavier offence"
+    },
+    "note": {
+     "en": "For paying a donor more than the costs the Act allows. Approved donor swaps are different."
+    },
+    "states": {
+     "buyer": {
+      "bad": false,
+      "jail": 12,
+      "fine": 10000
+     },
+     "child": {
+      "bad": true,
+      "jail": 120,
+      "fine": 100000
+     },
+     "spouse": {
+      "bad": true,
+      "jail": 120,
+      "fine": 100000
+     },
+     "friend": {
+      "bad": true,
+      "jail": 120,
+      "fine": 100000
+     }
+    }
+   }
+  },
+  {
+   "finding": "B27-03",
+   "sentence": {
+    "en": "Hand-deliver a fourth letter for a friend and, as written, face up to"
+   },
+   "number": {
+    "en": "3 years"
+   },
+   "after": {
+    "en": "in jail."
+   },
+   "explanation": {
+    "en": "Carrying letters is a licensed business in Singapore. The Act excuses up to 3 letters delivered for free, which looks like it covers a friend. It can also be read to cover only the sender. An order or a licence could change this, and we could not check for one."
+   },
+   "compare": {
+    "title": {
+     "en": "Longest jail term for delivering a friend’s letters"
+    },
+    "unit": {
+     "en": "years"
+    },
+    "rows": [
+     {
+      "label": {
+       "en": "3 letters: looks allowed"
+      },
+      "value": 0,
+      "display": {
+       "en": "None"
+      }
+     },
+     {
+      "label": {
+       "en": "4 letters: looks like a crime"
+      },
+      "value": 3,
+      "display": {
+       "en": "Up to 3 years"
+      },
+      "loss": true
+     }
+    ]
+   },
+   "diagram": {
+    "title": {
+     "en": "Letters your friend asks you to deliver"
+    },
+    "stepper": {
+     "label": {
+      "en": "Letters"
+     },
+     "add": {
+      "en": "Add a letter"
+     },
+     "remove": {
+      "en": "Take one away"
+     },
+     "art": "letter",
+     "max": 8,
+     "columns": 4,
+     "start": 3,
+     "min": 1
+    },
+    "safe": {
+     "en": "Looks allowed"
+    },
+    "bad": {
+     "en": "Looks like a crime"
+    },
+    "note": {
+     "en": "One errand, unpaid, for one sender. If the exception covers only the sender, even one letter looks like a crime."
+    },
+    "states": {
+     "0": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "1": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "2": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "3": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "4": {
+      "bad": true,
+      "jail": 36,
+      "fine": 10000
+     },
+     "5": {
+      "bad": true,
+      "jail": 36,
+      "fine": 10000
+     },
+     "6": {
+      "bad": true,
+      "jail": 36,
+      "fine": 10000
+     },
+     "7": {
+      "bad": true,
+      "jail": 36,
+      "fine": 10000
+     },
+     "8": {
+      "bad": true,
+      "jail": 36,
+      "fine": 10000
+     }
+    }
+   }
+  },
+  {
+   "finding": "B23-04",
+   "sentence": {
+    "en": "One more tonne of carbon can cost a factory"
+   },
+   "number": {
+    "en": "S$1,125,000"
+   },
+   "after": {
+    "en": "in tax."
+   },
+   "explanation": {
+    "en": "At 24,999 tonnes a year, a factory pays no carbon tax. At 25,000, it pays for every tonne from the first, at the 2026 rate of S$45. This is for a facility already registered as taxable, and government allowances can cut the bill."
+   },
+   "chart": {
+    "title": {
+     "en": "Carbon tax for one factory"
+    },
+    "plot": 1,
+    "readouts": [
+     {
+      "label": {
+       "en": "Tonnes in the year"
+      },
+      "column": 0
+     },
+     {
+      "label": {
+       "en": "Carbon tax"
+      },
+      "column": 1,
+      "prefix": "S$",
+      "loss": true
+     },
+     {
+      "label": {
+       "en": "Added by the last tonne"
+      },
+      "column": 2,
+      "prefix": "S$"
+     }
+    ],
+    "scenarios": [
+     {
+      "label": {
+       "en": "2026"
+      },
+      "note": {
+       "en": "S$45 a tonne from 2026, for a registered facility with no allowance."
+      },
+      "marks": [
+       {
+        "point": 10,
+        "label": {
+         "en": "25,000 tonnes"
+        }
+       }
+      ],
+      "points": [
+       [
+        20000,
+        0,
+        0
+       ],
+       [
+        21000,
+        0,
+        0
+       ],
+       [
+        22000,
+        0,
+        0
+       ],
+       [
+        23000,
+        0,
+        0
+       ],
+       [
+        24000,
+        0,
+        0
+       ],
+       [
+        24500,
+        0,
+        0
+       ],
+       [
+        24900,
+        0,
+        0
+       ],
+       [
+        24990,
+        0,
+        0
+       ],
+       [
+        24998,
+        0,
+        0
+       ],
+       [
+        24999,
+        0,
+        0
+       ],
+       [
+        25000,
+        1125000,
+        1125000
+       ],
+       [
+        25001,
+        1125045,
+        45
+       ],
+       [
+        25010,
+        1125450,
+        45
+       ],
+       [
+        25100,
+        1129500,
+        45
+       ],
+       [
+        25500,
+        1147500,
+        45
+       ],
+       [
+        26000,
+        1170000,
+        45
+       ],
+       [
+        27000,
+        1215000,
+        45
+       ],
+       [
+        28000,
+        1260000,
+        45
+       ],
+       [
+        29000,
+        1305000,
+        45
+       ],
+       [
+        30000,
+        1350000,
+        45
+       ]
+      ],
+      "drop": [
+       9,
+       10
+      ],
+      "start": 9
+     },
+     {
+      "label": {
+       "en": "2024–25"
+      },
+      "note": {
+       "en": "S$25 a tonne in 2024 and 2025, for a registered facility with no allowance."
+      },
+      "marks": [
+       {
+        "point": 10,
+        "label": {
+         "en": "25,000 tonnes"
+        }
+       }
+      ],
+      "points": [
+       [
+        20000,
+        0,
+        0
+       ],
+       [
+        21000,
+        0,
+        0
+       ],
+       [
+        22000,
+        0,
+        0
+       ],
+       [
+        23000,
+        0,
+        0
+       ],
+       [
+        24000,
+        0,
+        0
+       ],
+       [
+        24500,
+        0,
+        0
+       ],
+       [
+        24900,
+        0,
+        0
+       ],
+       [
+        24990,
+        0,
+        0
+       ],
+       [
+        24998,
+        0,
+        0
+       ],
+       [
+        24999,
+        0,
+        0
+       ],
+       [
+        25000,
+        625000,
+        625000
+       ],
+       [
+        25001,
+        625025,
+        25
+       ],
+       [
+        25010,
+        625250,
+        25
+       ],
+       [
+        25100,
+        627500,
+        25
+       ],
+       [
+        25500,
+        637500,
+        25
+       ],
+       [
+        26000,
+        650000,
+        25
+       ],
+       [
+        27000,
+        675000,
+        25
+       ],
+       [
+        28000,
+        700000,
+        25
+       ],
+       [
+        29000,
+        725000,
+        25
+       ],
+       [
+        30000,
+        750000,
+        25
+       ]
+      ],
+      "drop": [
+       9,
+       10
+      ],
+      "start": 9
+     },
+     {
+      "label": {
+       "en": "2023"
+      },
+      "note": {
+       "en": "S$5 a tonne up to 2023, for a registered facility."
+      },
+      "marks": [
+       {
+        "point": 10,
+        "label": {
+         "en": "25,000 tonnes"
+        }
+       }
+      ],
+      "points": [
+       [
+        20000,
+        0,
+        0
+       ],
+       [
+        21000,
+        0,
+        0
+       ],
+       [
+        22000,
+        0,
+        0
+       ],
+       [
+        23000,
+        0,
+        0
+       ],
+       [
+        24000,
+        0,
+        0
+       ],
+       [
+        24500,
+        0,
+        0
+       ],
+       [
+        24900,
+        0,
+        0
+       ],
+       [
+        24990,
+        0,
+        0
+       ],
+       [
+        24998,
+        0,
+        0
+       ],
+       [
+        24999,
+        0,
+        0
+       ],
+       [
+        25000,
+        125000,
+        125000
+       ],
+       [
+        25001,
+        125005,
+        5
+       ],
+       [
+        25010,
+        125050,
+        5
+       ],
+       [
+        25100,
+        125500,
+        5
+       ],
+       [
+        25500,
+        127500,
+        5
+       ],
+       [
+        26000,
+        130000,
+        5
+       ],
+       [
+        27000,
+        135000,
+        5
+       ],
+       [
+        28000,
+        140000,
+        5
+       ],
+       [
+        29000,
+        145000,
+        5
+       ],
+       [
+        30000,
+        150000,
+        5
+       ]
+      ],
+      "drop": [
+       9,
+       10
+      ],
+      "start": 9
+     }
+    ]
+   }
+  },
+  {
+   "finding": "B09-01",
+   "sentence": {
+    "en": "Bring in a 31st egg and, under a new law, face up to"
+   },
+   "number": {
+    "en": "3 months"
+   },
+   "after": {
+    "en": "in jail."
+   },
+   "explanation": {
+    "en": "Under a 2025 Act, a 31st egg makes the whole load an unlicensed import. The import part of that Act has not started, as far as we could find. Today’s limit is also 30 eggs a person, but we have not checked today’s penalty."
+   },
+   "compare": {
+    "title": {
+     "en": "Longest jail term for eggs in your luggage, under the new law"
+    },
+    "unit": {
+     "en": "months"
+    },
+    "rows": [
+     {
+      "label": {
+       "en": "30 eggs"
+      },
+      "value": 0,
+      "display": {
+       "en": "None"
+      }
+     },
+     {
+      "label": {
+       "en": "31 eggs"
+      },
+      "value": 3,
+      "display": {
+       "en": "Up to 3 months"
+      },
+      "loss": true
+     }
+    ]
+   },
+   "diagram": {
+    "title": {
+     "en": "Eggs in one traveller’s luggage, under the new law"
+    },
+    "stepper": {
+     "label": {
+      "en": "Eggs"
+     },
+     "add": {
+      "en": "Add an egg"
+     },
+     "remove": {
+      "en": "Take one out"
+     },
+     "art": "egg",
+     "max": 40,
+     "columns": 10,
+     "tray": 30,
+     "start": 30
+    },
+    "safe": {
+     "en": "Allowed without a licence"
+    },
+    "bad": {
+     "en": "The whole load is an unlicensed import"
+    },
+    "note": {
+     "en": "All the food together must also weigh 15 kg or less. This part of the 2025 Act has not started, as far as we could find."
+    },
+    "states": {
+     "0": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "1": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "2": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "3": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "4": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "5": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "6": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "7": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "8": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "9": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "10": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "11": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "12": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "13": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "14": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "15": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "16": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "17": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "18": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "19": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "20": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "21": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "22": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "23": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "24": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "25": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "26": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "27": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "28": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "29": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "30": {
+      "bad": false,
+      "jail": 0,
+      "fine": 0
+     },
+     "31": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "32": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "33": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "34": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "35": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "36": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "37": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "38": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "39": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     },
+     "40": {
+      "bad": true,
+      "jail": 3,
+      "fine": 5000
+     }
+    }
+   }
+  }
+ ],
+ "featured": [
+  "B16-03",
+  "B14-08",
+  "B16-01"
+ ]
+}

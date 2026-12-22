@@ -65,7 +65,7 @@ export async function launch() {
     const t = {
       errors, requests, send: s,
       size: (width, height = 900) => s('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false }),
-      scheme: (value) => s('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value }, { name: 'prefers-reduced-motion', value: 'reduce' }] }),
+      scheme: (value, motion = 'reduce') => s('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value }, { name: 'prefers-reduced-motion', value: motion }] }),
       async go(url) {
         errors.length = requests.length = 0;
         const done = new Promise((r, no) => { loaded = r; setTimeout(() => no(new Error(`Timed out: ${url}`)), 30000).unref(); });

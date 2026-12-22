@@ -59,13 +59,24 @@ const counts = [...Array.from({ length: 17 }, (_, i) => 600 + i * 25), 1001, ...
 const row = (levy) => (n) => { const l = levy(n); return [n, l, +(12 * n - l).toFixed(2), +(12 * n - l - 12000).toFixed(2)]; };
 const at = (n) => counts.indexOf(n);
 const law = counts.map(row((n) => (n > 1000 ? +(4.8 * n).toFixed(2) : 0)));
-put('hero.json', {
+const choices = {
+  title: { en: 'What happened to the kite?' },
+  choices: [{ label: { en: 'What happened to the kite?' }, start: 'given', moves: 'kidney', options: [['given', 'Given away', 'self'], ['stolen', 'Stolen', 'child'], ['late', 'Returned late', 'spouse'], ['lost', 'Lost', 'friend']].map(([value, en, art]) => ({ value, label: { en }, art })) }],
+  safe: { en: 'Allowed' }, bad: { en: 'An offence' }, verdicts: { lost: { en: 'An offence only if careless' } }, note: { en: 'For a first offence.' },
+  states: { given: { bad: false, jail: 0, fine: 0 }, stolen: { bad: true, jail: 1, fine: 1000 }, late: { bad: true, jail: 12, fine: 5000 }, lost: { bad: false, jail: 0, fine: 200 } },
+};
+const songbirds = {
+  title: { en: 'Whistles at one songbird' },
+  stepper: { label: { en: 'Whistles' }, add: { en: 'Whistle again' }, remove: { en: 'Take one back' }, art: 'egg', max: 20, columns: 10, tray: 10, start: 10, min: 0 },
+  safe: { en: 'Allowed' }, bad: { en: 'Every whistle becomes an offence' }, note: { en: 'For a first offence.' },
+  states: Object.fromEntries(Array.from({ length: 21 }, (_, n) => [n, { bad: n > 10, jail: n > 10 ? 18 : 0, fine: 0 }])),
+};
+const chartSlide = {
   finding: 'S01-01',
   sentence: { en: 'Rent out one more umbrella and keep' },
   number: { en: 'S$4,792' },
   after: { en: 'less.' },
   explanation: { en: 'A stall that rents out 1,000 umbrellas pays no levy. At 1,001, the levy covers every umbrella, starting from the first. It takes 1,667 umbrellas to catch up.' },
-  featured: ['S01-02', 'S01-03', 'S01-04'],
   chart: {
     title: { en: 'What the stall gains or loses' },
     plot: 3,
@@ -80,4 +91,30 @@ put('hero.json', {
       { label: { en: 'No levy' }, note: { en: 'If there were no levy at all.' }, points: counts.map(row(() => 0)), start: at(1001) },
     ],
   },
+};
+put('hero.json', {
+  slides: [
+    chartSlide,
+    {
+      finding: 'S01-02', sentence: { en: 'Return a borrowed kite late and pay up to' }, number: { en: 'S$5,000' }, after: { en: 'in fines.' },
+      explanation: { en: 'Stealing the same kite carries a fine of up to S$1,000.' },
+      diagram: choices,
+      compare: { title: { en: 'Highest fine' }, unit: { en: 'Singapore dollars' }, rows: [
+        { label: { en: 'Returning it late' }, value: 5000, display: { en: 'S$5,000' }, loss: true },
+        { label: { en: 'Stealing it' }, value: 1000, display: { en: 'S$1,000' } },
+        { label: { en: 'Giving it away' }, value: 0, display: { en: 'S$0' } },
+      ], note: { en: 'For a first offence.' } },
+    },
+    { finding: 'S01-03' },
+    { finding: 'S01-07', sentence: { en: 'Whistle at a songbird and face up to' }, number: { en: '18 months' }, after: { en: 'in jail.' }, diagram: songbirds },
+  ],
+  featured: ['S01-04', 'S01-05', 'S01-06'],
+});
+// Start dates of newer Acts, one of each kind.
+const start = (status, findings, more = {}) => ({ status, date: '2025-03-01', sections: null, source: 'https://www.egazette.gov.sg/', source_kind: 'official', checked: '2026-12-22', findings, ...more });
+put('commencement.json', {
+  '2024/001-sample-kite-act': start('in force', ['S01-01', 'S01-02']),
+  '2024/002-sample-lantern-act': start('partly in force', ['S01-03', 'S01-04', 'S01-05'], { sections: 'ss 1 and 2 (S01-03): 2025-03-01. s 9 (S01-04) is in no list we saw', source_kind: 'search snippet' }),
+  '2025/003-sample-songbird-act': start('not in force', ['S01-06'], { date: null, sections: 'Expected in 2027' }),
+  '2026/004-sample-umbrella-act': start('unknown', ['S01-07', 'S01-05'], { date: null, source: null, source_kind: null }),
 });

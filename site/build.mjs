@@ -71,6 +71,7 @@ for (const name of ['acts', 'amendments', 'findings']) {
 
 const { pages, urls } = makeSite({
   sample, acts, findings, lean, ui, translated, assets, downloads,
+  starts: readJson(path.join(DATA, 'commencement.json'), {}),
   amendments: readJson(path.join(DATA, 'amendments.json'), null),
   hero: readJson(arg('--hero') ?? path.join(DATA, 'hero.json'), {}),
 });

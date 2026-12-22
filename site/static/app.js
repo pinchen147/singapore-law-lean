@@ -17,12 +17,11 @@ copy?.addEventListener('click', async () => {
   setTimeout(() => { before.hidden = false; after.hidden = true; }, 2000);
 });
 
-// ---- chart ----
-const card = $('#chart');
-if (card) {
-  const c = JSON.parse($('#chart-data').textContent);
-  const slider = $('#slider'), svg = $('.plot', card), cursor = $('#cursor'), dot = $('#dot');
-  const cells = $$('.readouts dd', card), tabs = $$('[data-scenario]', card);
+// ---- charts ----
+for (const card of $$('.chart')) {
+  const c = JSON.parse($('script', card).textContent);
+  const slider = $('.slider input', card), svg = $('.plot', card), cursor = $('.cursor', card), dot = $('.dot', card);
+  const cells = $$('.readouts dd', card), days = $$('.strip rect', card), tabs = $$('[data-scenario]', card);
   let now = 0;
   const show = (n, r) => {
     const d = r.decimals ?? (Number.isInteger(n) ? 0 : 2);
@@ -30,14 +29,19 @@ if (card) {
   };
   const X = (v) => 1.5 + ((v - c.x0) / (c.x1 - c.x0 || 1)) * 97;
   const draw = () => {
-    const p = c.scenarios[now].points[slider.value];
+    const { points, y0, y1 } = c.scenarios[now], p = points[slider.value];
     cursor.setAttribute('x1', `${X(p[0])}%`); cursor.setAttribute('x2', `${X(p[0])}%`);
     dot.setAttribute('cx', `${X(p[0])}%`);
-    dot.setAttribute('cy', c.TOP + (1 - (p[c.plot] - c.y0) / (c.y1 - c.y0)) * c.H);
+    dot.setAttribute('cy', c.TOP + (1 - (p[c.plot] - y0) / (y1 - y0)) * c.H);
     c.readouts.forEach((r, i) => {
       cells[i].textContent = show(p[r.column], r);
-      cells[i].classList.toggle('loss', !!r.signed && p[r.column] < 0);
+      cells[i].classList.toggle('loss', r.signed ? p[r.column] < 0 : !!r.loss && p[r.column] > 0);
     });
+    if (days.length) {
+      const lost = p[c.strip];
+      days.forEach((d, i) => { d.classList.toggle('on', i < p[0]); d.classList.toggle('lost', i < lost); });
+      $('.strip strong', card).textContent = lost.toLocaleString('en-SG');
+    }
     slider.setAttribute('aria-valuetext', cells.map((d) => `${d.previousElementSibling.textContent}: ${d.textContent}`).join(', '));
   };
   slider.addEventListener('input', draw);
@@ -61,6 +65,70 @@ if (card) {
   svg.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse' || e.buttons) point(e); });
   svg.addEventListener('pointerdown', point);
   draw();
+}
+
+// ---- diagrams ----
+for (const card of $$('.diagram')) {
+  const c = JSON.parse($('script', card).textContent), radios = $$('input', card), items = $$('.it', card);
+  const steps = $$('[data-by]', card), moves = $('.moves', card), status = $('[role=status]', card);
+  let n = +c.start || 0;
+  const draw = (tell) => {
+    const on = radios.filter((r) => r.checked), s = c.states[radios.length ? on.map((r) => r.value).join() : n];
+    card.classList.toggle('bad', s.bad);
+    for (const box of $$('[data-stack]', card)) [...box.children].forEach((x, i) => x.classList.toggle('off', i !== s[box.dataset.stack]));
+    $('.term .fill', card).setAttribute('width', `${s.share}%`);
+    if (moves) moves.style.transform = `translateX(${radios.indexOf(on[0]) * 100}%)`;
+    items.forEach((x, i) => x.classList.toggle('in', i < n));
+    if (items.length) $('[data-count]', card).textContent = n;
+    for (const b of steps) b.setAttribute('aria-disabled', n + +b.dataset.by < c.min || n + +b.dataset.by > c.max);
+    const seen = (box) => [...box.children].find((x) => !x.classList.contains('off')).textContent;
+    if (tell) status.textContent = `${items.length ? `${$('.step p', card).textContent}. ` : ''}${$$('[data-stack]', card).map((b) => `${b.closest('dd') ? `${b.closest('dd').previousElementSibling.textContent}: ` : ''}${seen(b)}`).join('. ')}.`;
+  };
+  for (const r of radios) r.addEventListener('change', () => draw(true));
+  for (const b of steps) b.addEventListener('click', () => { if (b.getAttribute('aria-disabled') === 'true') return; n += +b.dataset.by; draw(true); });
+  draw();
+}
+
+// ---- hero: several findings in turn ----
+const hero = $('#hero');
+if (hero) {
+  const slides = $$('.slide', hero), dots = $$('.dots button', hero), still = matchMedia('(prefers-reduced-motion: reduce)');
+  let now = 0, timer = 0, stopped = still.matches, hover = false, focus = false;
+  const show = (i) => {
+    now = (i + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle('on', k === now));
+    dots.forEach((d, k) => (k === now ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+  };
+  const plan = () => {
+    clearTimeout(timer);
+    hero.classList.toggle('playing', !stopped);
+    if (!stopped && !hover && !focus && !document.hidden) timer = setTimeout(() => { show(now + 1); plan(); }, +hero.dataset.every);
+  };
+  const stop = () => { stopped = true; plan(); };
+  // Only a change the reader asked for is announced.
+  const go = (i) => { stop(); show(i); $('#hero-status').replaceChildren(dots[now].firstElementChild.cloneNode(true)); };
+  $('#hero-prev').addEventListener('click', () => go(now - 1));
+  $('#hero-next').addEventListener('click', () => go(now + 1));
+  dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+  $('#hero-play').addEventListener('click', () => { stopped = !stopped; focus = hover = false; plan(); });
+  const box = $('.slides', hero);
+  for (const type of ['input', 'click', 'pointerdown']) box.addEventListener(type, stop);
+  hero.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hover = true; plan(); } });
+  hero.addEventListener('pointerleave', () => { hover = false; plan(); });
+  hero.addEventListener('focusin', (e) => { focus = e.target.matches(':focus-visible'); plan(); });
+  hero.addEventListener('focusout', () => { focus = false; plan(); });
+  document.addEventListener('visibilitychange', plan);
+  still.addEventListener('change', () => { if (still.matches) stop(); });
+  // Swipe sideways, except where a sideways drag already means something.
+  let from = null;
+  box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll') ? null : e.touches[0]; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (!from) return;
+    const x = e.changedTouches[0].clientX - from.clientX, y = e.changedTouches[0].clientY - from.clientY;
+    from = null;
+    if (Math.abs(x) > 45 && Math.abs(x) > 2 * Math.abs(y)) go(now + (x < 0 ? 1 : -1));
+  });
+  plan();
 }
 
 // A set of buttons where exactly one is pressed.
@@ -97,6 +165,7 @@ if (rows.length) {
       const res = await fetch(d.dataset.src);
       if (!res.ok) throw new Error(res.status);
       const part = new DOMParser().parseFromString(await res.text(), 'text/html').querySelector('.detail');
+      part.querySelector('.lead')?.remove();
       for (const h of part.querySelectorAll('h2')) { const h4 = document.createElement('h4'); h4.append(...h.childNodes); h.replaceWith(h4); }
       slot.replaceChildren(document.adoptNode(part));
     } catch {

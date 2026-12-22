@@ -9,7 +9,8 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { launch, freePort } from './chrome.mjs';
 import { serve } from './server.mjs';
-import { LANGS } from '../templates.mjs';
+import { LANGS, esc } from '../templates.mjs';
+import { chartCard, format } from '../chart.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), SITE = path.dirname(HERE), TMP = path.join(HERE, '.tmp');
 const real = process.argv.includes('--real'), quick = process.argv.includes('--quick');
@@ -62,12 +63,33 @@ fs.writeFileSync(path.join(TMP, 'hero.json'), JSON.stringify(spread(hero)));
 fs.writeFileSync(path.join(TMP, 'no-hero.json'), '{}');
 const stress = build('stress', '--sample', '--i18n', fake, '--hero', path.join(TMP, 'hero.json'));
 const plain = build('plain', '--sample', '--hero', path.join(TMP, 'no-hero.json'));
+// The older hero.json, one slide with no list around it.
+fs.writeFileSync(path.join(TMP, 'one-hero.json'), JSON.stringify({ ...hero.slides[0], featured: hero.featured }));
+const single = fs.readFileSync(path.join(build('single', '--sample', '--hero', path.join(TMP, 'one-hero.json')), 'index.html'), 'utf8');
+if (!single.includes('class="slide on"') || !single.includes('class="card chart"') || single.includes('id="hero-next"')) fail('hero', 'single', 'the older hero.json shape does not work');
 const nothing = path.join(TMP, 'nothing'); // A copy of the builder with no data folder beside it.
 fs.mkdirSync(path.join(nothing, 'i18n'), { recursive: true });
 fs.copyFileSync(path.join(I18N, 'ui.en.json'), path.join(nothing, 'i18n/ui.en.json'));
-for (const f of ['build.mjs', 'templates.mjs', 'chart.mjs', 'topics.mjs', 'static']) fs.cpSync(path.join(SITE, f), path.join(nothing, 'site', f), { recursive: true });
+for (const f of ['build.mjs', 'templates.mjs', 'chart.mjs', 'diagram.mjs', 'start.mjs', 'topics.mjs', 'static']) fs.cpSync(path.join(SITE, f), path.join(nothing, 'site', f), { recursive: true });
 execFileSync('node', [path.join(nothing, 'site/build.mjs')]);
 const empty = path.join(nothing, 'site/out');
+
+// ---- the numbers behind the hero: data/hero.json must be what Lean calculates ----------------------
+if (real) try { console.log(execFileSync('node', [path.join(SITE, 'hero.mjs'), '--check'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()); } catch (e) { fail('Lean', 'data/hero.json', (e.stdout?.trim() || e.stderr?.trim().split('\n').find((l) => /Error/.test(l)) || e.message).slice(0, 200)); }
+// What each slide must show in English for every state its controls can reach, in the order of the controls.
+const heroData = real ? JSON.parse(fs.readFileSync(path.join(SITE, '../data/hero.json'), 'utf8')) : hero;
+const term = (m) => (m === 0 ? 'None' : m % 12 ? `Up to ${m} month${m === 1 ? '' : 's'}` : `Up to ${m / 12} year${m === 12 ? '' : 's'}`);
+const expected = heroData.slides.map((s) => {
+  if (s.chart) return { finding: s.finding, chart: s.chart.scenarios.map((c) => c.points.map((p) => s.chart.readouts.map((r) => format(p[r.column], r)))), strip: s.chart.strip && s.chart.scenarios.map((c) => c.points.map((p) => p[s.chart.strip.column])) };
+  if (!s.diagram) return { finding: s.finding };
+  const d = s.diagram, all = Object.entries(d.states);
+  if (!all.some(([, x]) => x.bad) || all.every(([, x]) => x.bad)) fail('diagram', s.finding, 'has only one side');
+  if (d.states[d.stepper ? d.stepper.start : d.choices.map((c) => c.start).join()].bad) fail('diagram', s.finding, 'does not start on the safe side');
+  const wanted = d.stepper ? d.stepper.max - (d.stepper.min ?? 0) + 1 : d.choices.reduce((n, c) => n * c.options.length, 1);
+  const states = Object.fromEntries(all.filter(([k]) => !d.stepper || (+k >= (d.stepper.min ?? 0) && +k <= d.stepper.max)).map(([k, x]) => [k, { bad: x.bad, verdict: (d.verdicts?.[k] ?? (x.bad ? d.bad : d.safe)).en, jail: term(x.jail), fine: x.fine ? `Up to ${format(x.fine, { prefix: 'S$' })}` : 'None', share: x.jail / Math.max(...all.map(([, y]) => y.jail)) }]));
+  if (Object.keys(states).length !== wanted) fail('diagram', s.finding, `has ${Object.keys(states).length} outcomes for ${wanted} settings`);
+  return { finding: s.finding, states };
+});
 
 // ---- HTML checks on every file ------------------------------------------------------------------
 const pagesOf = (root) => fs.readdirSync(root, { recursive: true }).filter((f) => f.endsWith('index.html')).map((f) => `/${f.slice(0, -10)}`).sort();
@@ -104,8 +126,39 @@ function checkHtml(root) {
   }
   return pages;
 }
+// Charts with awkward shapes, each on a page of its own in the "plain" build.
+const awkward = (() => {
+  const en = (s) => ({ en: s }), xs = Array.from({ length: 21 }, (_, i) => i * 50);
+  const make = (ys, more = {}, prefix = 'S$') => ({ title: en('Test'), plot: 1, readouts: [{ label: en('Input'), column: 0, prefix }, { label: en('Result'), column: 1, prefix, signed: true }], scenarios: [{ label: en('One'), points: xs.map((x, i) => [x, ys(i, x)]), ...more }] });
+  const step = (at, by, slope = 10) => make((i) => i * slope + (i > at ? by : 0), { drop: [at, at + 1], marks: [{ point: at, label: en('Limit') }] });
+  const long = make((i) => i, { marks: [{ point: 9, label: en('First long name') }, { point: 10, label: en('Second long name') }, { point: 11, label: en('Third long name') }] });
+  const big = make((i) => i * 1e6 - (i > 10 ? 7654321.5 : 0), { drop: [10, 11], marks: [{ point: 10, label: { en: 'Limit', ta: FILL.ta.slice(0, 14) } }] });
+  big.scenarios[0].points = big.scenarios[0].points.map(([x, y]) => [x * 1e5, y]);
+  return { 'small-drop': step(10, -1), 'left-edge': step(0, -150), 'right-edge': step(19, -150), upward: step(10, 150), 'upward-left': step(0, 150), 'upward-right': step(19, 150), falling: step(10, -150, -10), 'all-negative': make((i) => -500 - i, { drop: [4, 5] }), flat: make(() => 0), 'three-names': long, 'big-numbers': big, decimals: make((i) => i / 100, { drop: [10, 11] }, '') };
+})();
+const chartPages = Object.entries(awkward).map(([name, chart]) => {
+  const words = { t: (k) => esc(enUi[k]), raw: (k, v = {}) => enUi[k].replace(/\{(\w+)\}/g, (_, x) => v[x]), la: () => '', esc, pick: (v) => ({ text: (name === 'big-numbers' && v?.ta) || (v?.en ?? v ?? ''), attr: '' }) };
+  const home = fs.readFileSync(path.join(plain, 'index.html'), 'utf8'), dir = path.join(plain, 'test-chart', name);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), home.replace(/<main[\s\S]*<\/main>/, () => `<main id="main"><div class="wrap"><h1>${name}</h1>${chartCard(chart, words)}</div></main>`));
+  return `/test-chart/${name}/`;
+});
+
+// A page we only saw in a search result must not be linked, and every newer Act must be named with its status.
+{
+  const starts = JSON.parse(fs.readFileSync(path.join(SITE, real ? '../data/commencement.json' : 'sample/commencement.json'), 'utf8'));
+  const SAY = { 'in force': /In force since \d/, 'partly in force': /Partly in force/, 'not in force': /Not started/, unknown: /No start notice found/ };
+  for (const [act, x] of Object.entries(starts)) for (const id of x.findings) {
+    const p = `/findings/${id.toLowerCase()}/`, file = path.join(main, p, 'index.html');
+    if (!fs.existsSync(file)) { fail('start date', p, 'names a finding that does not exist'); continue; }
+    const h = fs.readFileSync(file, 'utf8');
+    if (!SAY[x.status].test(h)) fail('start date', p, `does not show "${x.status}"`);
+    if (x.source_kind === 'official' ? !h.includes(`href="${esc(x.source)}"`) : x.source && h.includes(`href="${esc(x.source)}"`)) fail('start date', p, x.source_kind === 'official' ? `no source link for ${act}` : `links ${x.source}, which nobody opened`);
+    if (x.source && x.source_kind !== 'official' && !h.includes('Seen in a search result, not opened')) fail('start date', p, 'does not say the source was not opened');
+  }
+}
 const mainPages = checkHtml(main), stressPages = checkHtml(stress);
-for (const root of [plain, empty]) checkHtml(root);
+for (const root of [empty]) checkHtml(root);
 
 // ---- browser ------------------------------------------------------------------------------------
 const LAYOUT = `(() => {
@@ -118,10 +171,46 @@ const LAYOUT = `(() => {
     if (r.width && (r.right > w + 1 || r.left < -1)) out.push(name(e) + ' leaves the screen');
     if (!e.closest('svg') && getComputedStyle(e).display !== 'inline' && e.scrollWidth > e.clientWidth + 2 && e.clientWidth && !['INPUT', 'SELECT'].includes(e.tagName)) out.push(name(e) + ' text overflows its box');
   }
-  const keys = [...document.querySelectorAll('.plot g:not(.off) .key')].map((t) => t.getBoundingClientRect());
-  keys.forEach((a, i) => keys.slice(i + 1).forEach((b) => { if (a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom) out.push('chart labels overlap'); }));
   return [...new Set(out)];
 })()`;
+// Chart text must not touch other chart text, the data, or the slider's dot, in any scenario at any slider position.
+const CHART = `(() => {
+  const out = new Set();
+  const hit = (a, b, gap = 0) => a.left < b.right + gap && b.left < a.right + gap && a.top < b.bottom + gap && b.top < a.bottom + gap;
+  for (const card of document.querySelectorAll('.chart')) {
+  const slider = card.querySelector('input'), tabs = [...card.querySelectorAll('[data-scenario]')], frame = card.getBoundingClientRect();
+  const move = (v) => { slider.value = v; slider.dispatchEvent(new Event('input')); };
+  for (const tab of tabs.length ? tabs : [null]) {
+    tab?.click();
+    const keep = slider.value, texts = [...card.querySelectorAll('.plot text, .scale text')].filter((t) => !t.closest('.off')).map((t) => ({ t: t.textContent, r: t.getBoundingClientRect() }));
+    texts.forEach((a, i) => { if (a.r.left < frame.left || a.r.right > frame.right) out.add('chart text leaves the card: ' + a.t); texts.slice(i + 1).forEach((b) => { if (hit(a.r, b.r, 1)) out.add('chart text overlaps: ' + a.t + ' / ' + b.t); }); });
+    const near = (r, what) => { for (const x of texts) if (hit(x.r, r)) out.add('chart text touches ' + what + ': ' + x.t); };
+    for (const l of card.querySelectorAll('g:not(.off) .line')) {
+      const m = l.getScreenCTM(), n = l.getTotalLength();
+      for (let i = 0; i <= 400; i++) { const p = l.getPointAtLength((n * i) / 400).matrixTransform(m); near({ left: p.x - 1.5, right: p.x + 1.5, top: p.y - 1.5, bottom: p.y + 1.5 }, 'the line'); }
+    }
+    for (const e of card.querySelectorAll('g:not(.off) :is(.drop, .end, .guide)')) near(e.getBoundingClientRect(), 'a point, drop or guide');
+    for (let v = 0; v <= +slider.max; v++) { move(v); near(card.querySelector('.dot').getBoundingClientRect(), 'the dot'); near(card.querySelector('.cursor').getBoundingClientRect(), 'the cursor'); }
+    move(keep);
+  }
+  }
+  return [...out];
+})()`;
+// The hero must be equally tall on every slide, with its controls in the same place.
+const HEIGHT = `(() => {
+  const hero = document.querySelector('#hero'); if (!hero) return [];
+  const seen = new Set();
+  for (const d of hero.querySelectorAll('.dots button')) { d.click(); const r = hero.getBoundingClientRect(), c = hero.querySelector('.controls').getBoundingClientRect(); seen.add([r.height, c.top - r.top, c.height].map(Math.round).join()); }
+  hero.querySelector('.dots button').click();
+  return seen.size > 1 ? ['the hero changes height between slides: ' + [...seen].join(' / ')] : [];
+})()`;
+const CONTRAST = "axe.run('.slides', {runOnly:{type:'rule',values:['color-contrast']}}).then((r) => r.violations.flatMap((v) => v.nodes.map((n) => n.target.join(' '))))";
+const slidesCheck = async (t, page, note) => {
+  for (const x of await t.run(HEIGHT)) fail(`hero height${note}`, page, x);
+  const n = await t.run("document.querySelectorAll('.dots button').length");
+  for (let i = 1; i < n; i++) { await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`); for (const x of await t.run(CONTRAST)) fail(`contrast on slide ${i + 1}${note}`, page, x); }
+  if (n) await t.run("document.querySelector('.dots button').click(); new Promise((r) => setTimeout(r, 450))");
+};
 const axeRun = (rules) => `axe.run(document, ${rules ? `{runOnly:{type:'rule',values:${JSON.stringify(rules)}}}` : "{runOnly:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice']}"}).then((r) => r.violations.map((v) => v.id + ' at ' + v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' | ')))`;
 // The biggest shift is measured from the first paint, at phone width.
 const SHIFT = `new Promise((r) => { let s = 0; const o = new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) s += e.value; }); o.observe({ type: 'layout-shift', buffered: true }); setTimeout(() => r(s), 30); })`;
@@ -134,11 +223,17 @@ async function visit(t, origin, url, label) {
   const shift = await t.run(SHIFT);
   if (shift > 0.01) fail('layout shift', page, `more than 0.01 (${shift.toFixed(3)})`);
   for (const x of await t.run(LAYOUT)) fail('overflow at 360', page, x);
+  // The bars that replace a diagram without JavaScript, shown for a moment.
+  for (const x of await t.run(`(() => { const all = document.querySelectorAll('.nojs'); if (!all.length) return []; const set = (n, v) => { for (const e of all) { e.classList.toggle('nojs', !v); e.previousElementSibling.hidden = v; } }; set(0, true); const out = ${LAYOUT}; set(0, false); return out; })()`)) fail('overflow at 360 without JavaScript', page, x);
+  for (const x of await t.run(CHART)) fail('chart at 360', page, x);
   await t.run(AXE);
   for (const x of await t.run(axeRun())) fail('accessibility', page, x);
+  await slidesCheck(t, page, ' at 360');
   await t.size(1280, 900);
+  for (const x of await t.run(CHART)) fail('chart at 1280', page, x);
   for (const x of await t.run(LAYOUT)) fail('overflow at 1280', page, x);
   await t.scheme('dark');
+  await slidesCheck(t, page, ' at 1280, dark');
   for (const x of await t.run(axeRun(['color-contrast']))) fail('accessibility, dark', page, x);
   for (const x of t.errors) fail('console', page, x);
   for (const x of t.requests) if (!x.startsWith(origin) && !x.startsWith('data:')) fail('third party', page, x);
@@ -146,8 +241,8 @@ async function visit(t, origin, url, label) {
 
 // Uses the home page as a reader would. Each step returns true when it worked.
 const JOURNEY = {
-  'chart: slider changes the readouts': `(() => { const s = document.querySelector('#slider'), d = () => document.querySelector('.readouts').textContent, a = d(); s.value = 2; s.dispatchEvent(new Event('input')); return d() !== a && s.getAttribute('aria-valuetext').length > 5; })()`,
-  'chart: a scenario tab changes the drawing': `(() => { const b = document.querySelectorAll('[data-scenario]')[1]; b.click(); return b.getAttribute('aria-pressed') === 'true' && document.querySelectorAll('.plot g.off').length === 2 && !document.querySelector('[data-layer="1"]').matches('.off'); })()`,
+  'chart: slider changes the readouts': `(() => { const s = document.querySelector('.on .slider input'), d = () => document.querySelector('.on .readouts').textContent, a = d(); s.value = 2; s.dispatchEvent(new Event('input')); return d() !== a && s.getAttribute('aria-valuetext').length > 5; })()`,
+  'chart: a scenario tab changes the drawing': `(() => { const b = document.querySelectorAll('.on [data-scenario]')[1]; b.click(); return b.getAttribute('aria-pressed') === 'true' && document.querySelectorAll('.on .plot g.off').length === 2 && !document.querySelector('.on [data-layer="1"]').matches('.off'); })()`,
   'findings: 12 rows, then all of them': `(() => { const n = () => [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden).length, a = n(); document.querySelector('#more').click(); return a === 12 && n() === document.querySelectorAll('#rows > li').length; })()`,
   'findings: kind filter': `(() => { const b = document.querySelector('button[data-kind=gap]'); b.click(); const n = [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden); return n.length === +b.querySelector('span:last-child').textContent && n.every((r) => r.dataset.kind === 'gap'); })()`,
   'findings: search with no result says so': `(() => { const i = document.querySelector('#find'); i.value = 'zzzz'; i.dispatchEvent(new Event('input')); const ok = !document.querySelector('#rows-none').hidden; i.value = ''; i.dispatchEvent(new Event('input')); document.querySelector('button[data-kind=""]').click(); return ok && document.querySelector('#rows-none').hidden; })()`,
@@ -158,6 +253,123 @@ const JOURNEY = {
   'language: the picker keeps the place on the page': `(() => { location.hash = 'acts'; const a = document.querySelector('.lang a[hreflang=ta]'); a.addEventListener('click', (e) => e.preventDefault()); a.click(); return a.getAttribute('href').endsWith('/ta/#acts') || a.href.endsWith('/ta/#acts'); })()`,
 };
 
+// The rotating hero. `at` gives the current slide; the wait between slides is shortened by quick().
+const TOUR = `(async () => {
+  const bad = [], hero = document.querySelector('#hero'), $ = (q) => hero.querySelector(q), dots = [...hero.querySelectorAll('.dots button')];
+  const at = () => [...hero.querySelectorAll('.slide')].findIndex((s) => s.classList.contains('on')), wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const check = (ok, what) => { if (!ok) bad.push(what); };
+  const enter = () => hero.dispatchEvent(new PointerEvent('pointerenter', { pointerType: 'mouse' })), leave = () => hero.dispatchEvent(new PointerEvent('pointerleave', { pointerType: 'mouse' }));
+  const status = () => document.querySelector('#hero-status').textContent, play = $('#hero-play');
+  const moves = async () => { const a = at(); await wait(330); return at() !== a; };
+  const restart = () => { if (hero.classList.contains('playing')) play.click(); play.click(); };
+  await wait(5500); check(at() === 0, 'moved on too early');
+  await wait(2200); check(at() === 1, 'did not move on after 7 seconds');
+  check(status() === '', 'an automatic change was announced');
+  check(dots.filter((d) => d.getAttribute('aria-current')).length === 1 && dots[1].getAttribute('aria-current') === 'true', 'the current dot is not marked');
+  hero.dataset.every = '200'; restart(); check(await moves(), 'play does not start it again');
+  enter(); check(!(await moves()), 'does not pause on hover'); leave(); check(await moves(), 'does not go on after hover');
+  Object.defineProperty(document, 'hidden', { value: true, configurable: true }); document.dispatchEvent(new Event('visibilitychange'));
+  check(!(await moves()), 'does not pause in a hidden tab');
+  delete document.hidden; document.dispatchEvent(new Event('visibilitychange')); check(await moves(), 'does not go on in a visible tab');
+  play.click(); check(!(await moves()) && !hero.classList.contains('playing'), 'the pause button does not pause');
+  const uses = {
+    'a dot': () => dots[2].click(), 'the next arrow': () => $('#hero-next').click(), 'the previous arrow': () => $('#hero-prev').click(),
+    'the slider': () => { const s = $('.slider input'); s.value = 3; s.dispatchEvent(new Event('input', { bubbles: true })); },
+    'a scenario tab': () => $('[data-scenario="1"]').click(),
+  };
+  for (const [name, use] of Object.entries(uses)) { restart(); use(); leave(); check(!(await moves()), 'does not stop for good after ' + name); }
+  dots[3].click(); check(at() === 3 && status() === dots[3].textContent, 'a dot does not open and announce its slide');
+  $('#hero-next').click(); check(at() === 0, 'next does not wrap round');
+  $('#hero-prev').click(); check(at() === 3, 'previous does not wrap round');
+  const swipe = (dx, dy, target = $('.on .headline')) => { const T = (x, y) => new Touch({ identifier: 1, target, clientX: x, clientY: y }); target.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [T(200, 200)], changedTouches: [T(200, 200)] })); target.dispatchEvent(new TouchEvent('touchend', { bubbles: true, changedTouches: [T(200 + dx, 200 + dy)] })); };
+  swipe(-90, 5); check(at() === 0, 'a swipe left does not open the next slide');
+  swipe(90, 5); check(at() === 3, 'a swipe right does not open the previous slide');
+  swipe(-60, 200); check(at() === 3, 'scrolling down changes the slide');
+  for (const b of hero.querySelectorAll('.controls button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim(), 'a control has no name'); }
+  return bad;
+})()`;
+// Moves every control of one card through every setting, as a reader would, and compares what the page shows with Lean.
+const DRIVE = (want, sel, english) => `(async () => {
+  const want = ${JSON.stringify(want)}, english = ${english}, bad = new Set(), root = document.querySelector(${JSON.stringify(sel)}), card = root?.querySelector('.chart, .diagram');
+  if (!card) return ['the card is missing'];
+  const check = (ok, what) => { if (!ok) bad.add(what); }, same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const box = document.querySelector('.slides') ?? card, tall = box.getBoundingClientRect().height;
+  const still = () => check(Math.abs(box.getBoundingClientRect().height - tall) < 1, 'the height changes while a control is used');
+  // The point a finger would touch must belong to the control.
+  const press = (el) => { el.scrollIntoView({ block: 'center' }); const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); check(el === hit || el.contains(hit) || hit?.closest('label') === el, 'something covers a control'); check(r.height >= 36 && r.width >= 36, 'a control is too small'); el.click(); };
+  if (want.chart) {
+    const s = card.querySelector('.slider input'), tabs = card.querySelectorAll('[data-scenario]');
+    want.chart.forEach((points, k) => {
+      if (tabs.length) press(tabs[k]);
+      check(+s.max === points.length - 1, 'the slider has the wrong length');
+      points.forEach((cells, v) => {
+        s.value = v; s.dispatchEvent(new Event('input', { bubbles: true }));
+        check(same([...card.querySelectorAll('.readouts dd')].map((d) => d.textContent), cells), 'tab ' + k + ', position ' + v + ' does not show ' + cells.join(' | '));
+        check(cells.every((c) => s.getAttribute('aria-valuetext').includes(c)), 'the slider does not announce ' + cells.join(' | '));
+        if (want.strip) check(card.querySelectorAll('.strip .lost').length === want.strip[k][v] && card.querySelector('.strip strong').textContent === String(want.strip[k][v]), 'the strip is wrong at ' + cells[0]);
+      });
+      still();
+    });
+    return [...bad];
+  }
+  const status = card.querySelector('[role=status]'), shown = (n) => [...card.querySelectorAll('[data-stack=' + n + '] > *')].filter((x) => getComputedStyle(x).visibility === 'visible').map((x) => x.textContent).join();
+  check(status.textContent === '', 'something is announced before the reader does anything');
+  const compare = (key) => {
+    const w = want.states[key], got = { verdict: shown('verdict'), jail: shown('jail'), fine: shown('fine') };
+    if (!w) return bad.add('no outcome for ' + key);
+    check(card.classList.contains('bad') === w.bad, key + ': wrong side of the line');
+    check(Math.abs(parseFloat(card.querySelector('.term .fill').getAttribute('width')) - w.share * 100) < .01, key + ': wrong bar');
+    if (english) for (const n in got) check(got[n] === w[n], key + ': shows ' + got[n] + ' for ' + w[n]);
+    check(Object.values(got).every((x) => x && status.textContent.includes(x)), key + ': is not announced');
+    still();
+  };
+  const radios = [...card.querySelectorAll('input')];
+  if (radios.length) {
+    const sets = [...card.querySelectorAll('fieldset')].map((f) => [...f.querySelectorAll('input')]), seen = new Set();
+    // Every combination, ending with every first option so that the last choice is always a real change.
+    const walk = (i) => { if (i === sets.length) { const key = radios.filter((r) => r.checked).map((r) => r.value).join(); if (status.textContent) { seen.add(key); compare(key); } return; } for (const r of [...sets[i]].reverse()) { press(r.closest('label')); walk(i + 1); } };
+    walk(0); walk(0);
+    check(seen.size === Object.keys(want.states).length, 'only ' + seen.size + ' settings can be reached');
+    const m = card.querySelector('.moves');
+    if (m) for (const r of radios) { r.click(); await new Promise((d) => setTimeout(d, 350)); const a = m.getBoundingClientRect(), b = r.closest('label').getBoundingClientRect(); check(Math.abs(a.left + a.width / 2 - b.left - b.width / 2) < 3, 'the kidney is not on ' + r.value); }
+  } else {
+    const [less, more] = card.querySelectorAll('[data-by]'), keys = Object.keys(want.states).map(Number).sort((a, b) => a - b), n = () => +card.querySelector('[data-count]').textContent;
+    for (let i = 0; i < 100 && n() > keys[0]; i++) press(less);
+    press(less); check(n() === keys[0] && less.getAttribute('aria-disabled') === 'true', 'goes below its lowest number');
+    for (const k of keys) { if (k > keys[0]) { press(more); compare(String(k)); } check(n() === k && card.querySelectorAll('.it.in').length === k, 'shows the wrong number of items at ' + k); }
+    press(more); check(n() === keys.at(-1) && more.getAttribute('aria-disabled') === 'true', 'goes above its highest number');
+    press(less); press(less); compare(String(keys.at(-1) - 2));
+  }
+  return [...bad];
+})()`;
+const drive = async (t, origin) => {
+  const key = async (k, code) => { for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: k, code: k === ' ' ? 'Space' : k, windowsVirtualKeyCode: code, ...(k === ' ' && type === 'keyDown' ? { text: ' ' } : {}) }); };
+  for (const [size, scheme] of [[360, 'light'], [1280, 'dark']]) for (const lang of ['', 'ta/']) {
+    await t.scheme(scheme, 'no-preference'); await t.size(size, 900);
+    for (const [i, want] of expected.entries()) {
+      if (!want.chart && !want.states) continue;
+      const page = `/${lang} slide ${i + 1} (${want.finding}) at ${size}`;
+      await t.go(`${origin}/${lang}`);
+      await t.run(`document.querySelectorAll('.dots button')[${i}].click(); document.querySelector('#hero-play').click(); new Promise((r) => setTimeout(r, 450))`);
+      if (!(await t.run("document.querySelector('#hero').classList.contains('playing')"))) fail('diagram', page, 'could not start the rotation');
+      // Keyboard first: one key from the starting position must cross the line and stop the rotation.
+      const before = await t.run("document.querySelector('.on .readouts').innerText");
+      await t.send('Page.bringToFront');
+      await t.run("(document.querySelector('.on .slider input') ?? document.querySelector('.on .add') ?? document.querySelector('.on input')).focus()");
+      await (want.chart || !(await t.run("!!document.querySelector('.on .add')")) ? key('ArrowRight', 39) : key(' ', 32));
+      if ((await t.run("document.querySelector('.on .readouts').innerText")) === before) fail('diagram', page, 'one key press changes nothing');
+      if (await t.run("document.querySelector('#hero').classList.contains('playing')")) fail('diagram', page, 'using it does not stop the rotation');
+      await t.go(`${origin}/${lang}`);
+      await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
+      for (const x of await t.run(DRIVE(want, '.slide.on', true))) fail('diagram', page, x);
+      await t.run(AXE);
+      for (const x of await t.run(CONTRAST)) fail('contrast after the flip', page, x);
+      await t.go(`${origin}/${lang}findings/${want.finding.toLowerCase()}/`);
+      for (const x of await t.run(DRIVE(want, '.detail', true))) fail('diagram', `${page}, own page`, x);
+    }
+    for (const x of t.errors) fail('console', `/${lang} diagrams`, x);
+  }
+};
 let chrome, servers = [], visited = 0;
 const cleanup = async () => {
   if (chrome) {
@@ -185,6 +397,7 @@ try {
   const queue = [
     ...(quick ? firstOf(mainPages) : mainPages).map((p) => [a.origin, p, '']),
     ...firstOf(stressPages).filter((p) => langOf(p).code !== 'en').map((p) => [b.origin, p, 'stress']),
+    ...chartPages.map((p) => [c.origin, p, 'chart']),
     [c.origin, '/', 'no hero'], [c.origin, '/ta/', 'no hero'], [d.origin, '/', 'no data'], [d.origin, '/ms/', 'no data'],
   ];
   const total = queue.length;
@@ -197,6 +410,7 @@ try {
   }));
 
   const t = await chrome.tab();
+  await drive(t, a.origin);
   if (!real) {
     await t.scheme('light'); await t.size(1280);
     await t.go(`${a.origin}/`);
@@ -204,6 +418,16 @@ try {
     await t.run(AXE);
     for (const x of await t.run(axeRun())) fail('accessibility', '/ with a row open', x);
     for (const x of t.errors) fail('console', '/ journey', x);
+    await t.scheme('light', 'no-preference'); await t.go(`${a.origin}/`);
+    for (const x of await t.run(TOUR)) fail('hero', '/', x);
+    await t.go(`${a.origin}/`);
+    await t.run("document.querySelector('#hero').dataset.every = '200'; 1");
+    await t.send('Page.bringToFront');
+    for (let i = 0; i < 60 && !(await t.run("document.querySelector('#hero').contains(document.activeElement)")); i++) for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+    const IDLE = "new Promise((r) => { const at = () => [...document.querySelectorAll('.slide')].findIndex((s) => s.classList.contains('on')), a = at(); setTimeout(() => r(at() === a), 7600); })";
+    if (!(await t.run("document.querySelector('#hero').contains(document.activeElement)")) || !(await t.run(IDLE))) fail('hero', '/', 'does not pause on keyboard focus');
+    await t.scheme('light'); await t.go(`${a.origin}/`);
+    if (!(await t.run(IDLE))) fail('hero', '/', 'moves by itself with reduced motion');
     // Without JavaScript every Act and finding must still be there, and the script-only controls must not.
     await t.send('Emulation.setScriptExecutionDisabled', { value: true });
     await t.go(`${a.origin}/`);
@@ -213,6 +437,7 @@ try {
     if (seen !== rows || rows !== mainPages.filter((p) => p.startsWith('/acts/')).length) fail('no JavaScript', '/', `only ${seen} Acts are visible`);
     const [shown, every] = await boxes('#rows > li');
     if (shown !== every || !every) fail('no JavaScript', '/', `only ${shown} findings are visible`);
+    if ((await boxes('.slides > .slide'))[0] !== 1 || (await boxes('.others a'))[0] !== 3) fail('no JavaScript', '/', 'needs one slide and links to the others');
     if ((await boxes('.js'))[0]) fail('no JavaScript', '/', 'controls that need JavaScript are visible');
     await t.send('Emulation.setScriptExecutionDisabled', { value: false });
   }
@@ -220,12 +445,16 @@ try {
   if (shots) {
     fs.mkdirSync(shots, { recursive: true });
     const finding = mainPages.find((p) => p.startsWith('/findings/')), act = mainPages.find((p) => p.startsWith('/acts/kite-string')) ?? mainPages.find((p) => p.startsWith('/acts/'));
-    for (const [name, origin, url] of [['home', a.origin, '/'], ['finding', a.origin, finding], ['act', a.origin, act], ['plain', c.origin, '/'], ['empty', d.origin, '/'], ['stress-ta', b.origin, '/ta/'], ['stress-ms', b.origin, '/ms/'], ['stress-zh', b.origin, '/zh-hans/']]) {
+    for (const [name, origin, url] of [['home', a.origin, '/'], ['finding', a.origin, finding], ['act', a.origin, act], ...(real ? [] : [['plain', c.origin, '/'], ['empty', d.origin, '/'], ['chart-three-names', c.origin, chartPages[9]], ['stress-ta', b.origin, '/ta/'], ['stress-ms', b.origin, '/ms/']])]) {
       if (!url) continue;
       for (const [size, w, h] of [['phone', 390, 844], ['desktop', 1440, 960]]) for (const scheme of name.startsWith('stress') ? ['light'] : ['light', 'dark']) {
         await t.scheme(scheme); await t.size(w, h); await t.go(origin + url);
         await t.shot(path.join(shots, `${name}-${size}-${scheme}.png`));
         await t.shot(path.join(shots, `${name}-${size}-${scheme}-full.png`), true);
+        for (let i = 1, n = await t.run("document.querySelectorAll('.dots button').length"); i < n; i++) {
+          await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 500))`);
+          await t.shot(path.join(shots, `${name}-slide${i + 1}-${size}-${scheme}.png`), size === 'phone');
+        }
       }
     }
   }

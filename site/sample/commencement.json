@@ -1,0 +1,50 @@
+{
+ "2024/001-sample-kite-act": {
+  "status": "in force",
+  "date": "2025-03-01",
+  "sections": null,
+  "source": "https://www.egazette.gov.sg/",
+  "source_kind": "official",
+  "checked": "2026-12-22",
+  "findings": [
+   "S01-01",
+   "S01-02"
+  ]
+ },
+ "2024/002-sample-lantern-act": {
+  "status": "partly in force",
+  "date": "2025-03-01",
+  "sections": "ss 1 and 2 (S01-03): 2025-03-01. s 9 (S01-04) is in no list we saw",
+  "source": "https://www.egazette.gov.sg/",
+  "source_kind": "search snippet",
+  "checked": "2026-12-22",
+  "findings": [
+   "S01-03",
+   "S01-04",
+   "S01-05"
+  ]
+ },
+ "2025/003-sample-songbird-act": {
+  "status": "not in force",
+  "date": null,
+  "sections": "Expected in 2027",
+  "source": "https://www.egazette.gov.sg/",
+  "source_kind": "official",
+  "checked": "2026-12-22",
+  "findings": [
+   "S01-06"
+  ]
+ },
+ "2026/004-sample-umbrella-act": {
+  "status": "unknown",
+  "date": null,
+  "sections": null,
+  "source": null,
+  "source_kind": null,
+  "checked": "2026-12-22",
+  "findings": [
+   "S01-07",
+   "S01-05"
+  ]
+ }
+}

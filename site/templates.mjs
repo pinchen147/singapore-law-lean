@@ -1,6 +1,8 @@
 // Turns the data into HTML. Pure: no file access here.
 import { TOPICS, topicsOf } from './topics.mjs';
-import { chartCard } from './chart.mjs';
+import { chartCard, compareCard } from './chart.mjs';
+import { diagramCard } from './diagram.mjs';
+import { startOf } from './start.mjs';
 
 const SITE = 'https://singapore-law-lean.pinchen.me';
 const REPO = 'https://github.com/pinchen147/singapore-law-lean';
@@ -36,6 +38,13 @@ function leanHtml(code) {
 
 // Our own sentences say S$. Quotes from an Act keep the plain $ of the original.
 const sgd = (s) => (typeof s === 'string' ? s.replace(/(?<![A-Za-z])\$(?=\d)/g, 'S$') : s);
+// Reads the free text of `current`: which of six things does it say about the words this finding rests on?
+export function stateOf(current) {
+  if (/^unknown\b/i.test(current)) return 'unknown';
+  if (/^(changed( since 2021)?: )?(new|created|enacted)\b/i.test(current)) return /No start date is given|; start date not in|start date of Part|date to be notified/i.test(current) ? 'waiting' : 'new';
+  if (/^unchanged\b/i.test(current) || /^changed since 2021, but not on\b/i.test(current)) return 'same';
+  return !/, in force \d/i.test(current) && /start date[^.]*\bnot in\b|date set by Gazette notice, which is not in/i.test(current) ? 'later' : 'changed';
+}
 const PROSE = ['title', 'summary', 'example', 'caveat', 'current'];
 function localise(f) {
   const out = { ...f };
@@ -45,7 +54,7 @@ function localise(f) {
 }
 
 export function makeSite(data) {
-  const { sample, ui, translated, assets, downloads, amendments, lean, hero } = data;
+  const { sample, ui, translated, assets, downloads, amendments, lean, hero, starts = {} } = data;
   const acts = [...data.acts].sort(byName);
   const findings = data.findings.map(localise).sort((a, b) => (b.wow ?? 0) - (a.wow ?? 0));
   const actById = new Map(acts.map((a) => [a.id, a]));
@@ -54,7 +63,28 @@ export function makeSite(data) {
     findingsOf.set(id, [...(findingsOf.get(id) ?? []), f]);
   const broken = (a) => a.broken?.length ?? 0;
   const changes = (id) => amendments?.[id] ?? [];
-  const heroFinding = findings.find((f) => f.id === hero.finding) ?? (hero.finding ? null : findings[0]) ?? null;
+  // hero.json is {slides: [...]}, or one slide on its own. A slide whose finding is gone is left out.
+  const slides = (hero.slides ?? [hero]).map((x) => ({ ...x, f: findings.find((f) => f.id === x.finding) })).filter((x) => x.f);
+  if (!slides.length && findings.length) slides.push({ f: findings[0] });
+  // The newer Acts behind a finding: when each started, and what that says about the words the finding rests on.
+  const laterNames = new Map(Object.values(amendments ?? {}).flat().map((x) => [x.act, x.name]));
+  const law = new Map(findings.map((f) => {
+    const quoted = f.provisions ?? [];
+    const list = Object.entries(starts).filter(([, x]) => x.findings?.includes(f.id)).map(([id, x]) => {
+      const own = quoted.filter((p) => p.act === id);
+      const name = laterNames.get(id) || own.map((p) => cite(p.label).act).find(Boolean) || id.replace(/^\d+\/\d+-/, '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase()) + ` ${id.slice(0, 4)}`;
+      return { ...x, name, quoted: own.length > 0, start: startOf(x, f.id, own.map((p) => +(/^section-0*(\d+)/.exec(p.file)?.[1] ?? 0)).filter(Boolean)) };
+    });
+    let state = f.current ? stateOf(f.current) : '';
+    const main = list.some((x) => x.quoted) ? list.filter((x) => x.quoted) : list;
+    if (main.length && state !== 'same' && state !== 'unknown') {
+      const fresh = state === 'new' || state === 'waiting';
+      if (main.every((x) => ['on', 'in'].includes(x.start))) state = fresh ? 'new' : 'changed';
+      else if (main.some((x) => ['out', 'not', 'none'].includes(x.start))) state = fresh ? 'waiting' : main.some((x) => ['on', 'in'].includes(x.start)) ? 'changed' : 'later';
+      else if (state === 'later' && main.some((x) => ['on', 'in'].includes(x.start))) state = 'changed';
+    }
+    return [f, { state, list, top: state === 'same' ? list.filter((x) => x.quoted) : main }];
+  }));
   const totals = {
     sections: acts.reduce((n, a) => n + (a.sections ?? 0), 0),
     refs: acts.reduce((n, a) => n + (a.refs ?? 0), 0),
@@ -87,6 +117,7 @@ export function makeSite(data) {
     };
     const el = (name, v, cls = '') => `<${name}${cls && ` class="${cls}"`}${v.attr}>${esc(v.text)}</${name}>`;
 
+    const words = { t, pick, raw, la, esc };
     const kindName = (k) => (ui.en[`kind.${k}`] ? t(`kind.${k}`) : en(k));
     const where = (w) => {
       const m = /^(section|article|schedule)-0*(\d+)([a-z]*)$/.exec(w);
@@ -94,7 +125,7 @@ export function makeSite(data) {
     };
     const actLink = (id, name) => (actById.has(id) ? `<a href="${base}acts/${id}/"${enAttr}>${esc(name)}</a>` : en(name));
     const findingUrl = (f) => `${base}findings/${slug(f.id)}/`;
-    const plate = (f) => { const p = f.provisions?.[0]; if (!p) return ''; const c = cite(p.label); return `<span class="cite"${enAttr}><span class="plate">${esc(c.place)}</span> <span>${esc(c.act)}</span></span>`; };
+    const plate = (f) => { const p = f.provisions?.[0]; if (!p) return ''; const c = cite(p.label); return `<span class="cite"${enAttr}><span class="plate">${esc(c.place.replace(/, before .*$/, ''))}</span> <span>${esc(c.act)}</span></span>`; };
 
     const page = (rel, { title, titleAttr = '', desc, descAttr = '', body, cls = '', index = true }) => {
       const full = rel === '' ? title : `${title} | ${raw('site.name')}`;
@@ -162,17 +193,35 @@ ${body}
     // A theorem is recorded as "name: meaning".
     const theorems = (f) => `<ul class="theorems">${f.theorems.map((x) => { const m = /^([\w.']+):\s*([\s\S]+)$/.exec(x); return m ? `<li>${en(m[2][0].toUpperCase() + m[2].slice(1))}<br><code>${esc(m[1])}</code></li>` : `<li>${en(x)}</li>`; }).join('')}</ul>`;
 
-    const detail = (f) => {
+    const day = (iso, key) => new Intl.DateTimeFormat(missing(key) || code === 'en' ? 'en-SG' : tag, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
+    // Only pages we opened are linked. The rest are named as what they are.
+    const source = (x) => (!x.source ? '' : x.source_kind === 'official' ? ` <a href="${esc(x.source)}">${t('start.source', { host: new URL(x.source).hostname.replace(/^www\./, '') })}</a>` : ` <span class="soft">${t('start.unopened')}</span>`);
+    const started = (x) => `${en(x.name)}: <strong>${t(`start.${x.start}`, { date: x.date ? day(x.date, `start.${x.start}`) : '' })}</strong>`;
+    const status = (f) => {
+      const { state, top } = law.get(f);
+      return state ? `<div class="state${state === 'same' ? '' : ' warn'}"><p>${t('finding.now')} <strong>${t(`finding.state.${state}`)}</strong></p>${top.map((x) => `<p class="start ${x.start}">${started(x)}.${source(x)}</p>`).join('')}</div>` : '';
+    };
+    const stillLaw = (f) => {
+      const { state, list } = law.get(f), stale = list.length && /start(s| date)|came into force|not in (our|the) (files|text)/i.test(f.current);
+      const own = /^(unchanged( since 2021)?|changed|unknown)$/i.test(f.current) ? '' : `<p>${stale ? `${t('finding.now.before')} ` : ''}${en(f.current)}</p>`;
+      return `<p>${t(`finding.now.${state}`)}</p>${list.length ? `<p>${t('start.title', { date: day(list[0].checked, 'start.title') })}</p><ul>${list.map((x) => `<li>${started(x)}.${x.sections ? ` ${en(x.sections.replace(/\.$/, ''))}.` : ''}${source(x)}</li>`).join('')}</ul>` : ''}${own}`;
+    };
+
+    const detail = (f, lead = '', chart = '') => {
       const example = field(f, 'example'), caveat = field(f, 'caveat');
       const conditions = translated[code]?.[f.id]?.assumptions;
-      const state = /^(unchanged|changed|unknown)\b/i.exec(f.current ?? '')?.[1].toLowerCase();
       const part = (key, body, note) => `<section class="part"><h2>${t(key)}</h2>${note ? `<p class="note">${t(note)}</p>` : ''}<div>${body}</div></section>`;
-      return `<div class="detail">
+      const given = f.assumptions?.length ? part('finding.conditions', `<ul>${(conditions ?? f.assumptions).map((a) => `<li>${conditions ? esc(sgd(a)) : en(a)}</li>`).join('')}</ul>`, 'finding.conditions.note') : '';
+      // Left: what happens and when. Right: the words behind it. On a phone they follow one another.
+      return `<div class="detail"><div>${lead && `<div class="lead">${lead}${chart}</div>`}
 ${example.text ? part('finding.numbers', el('p', example)) : ''}
-${f.assumptions?.length ? part('finding.conditions', `<ul>${(conditions ?? f.assumptions).map((a) => `<li>${conditions ? esc(sgd(a)) : en(a)}</li>`).join('')}</ul>`, 'finding.conditions.note') : ''}
+${chart ? '' : given}
+</div><div>
+${chart ? given : ''}
 ${f.provisions?.length ? part('finding.words', quotes(f), 'finding.words.note') : ''}
 ${caveat.text ? part('finding.caveat', el('p', caveat)) : ''}
-${f.current ? part('finding.now', state ? `<p>${t(`finding.now.${state}`)}</p>${/^(unchanged since 2021|changed|unknown)$/i.test(f.current) ? '' : `<p>${en(f.current)}</p>`}` : `<p>${en(f.current)}</p>`) : ''}
+${f.current ? part('finding.now', stillLaw(f)) : ''}
+</div>
 ${f.theorems?.length ? part('finding.theorems', theorems(f), 'finding.theorems.note') : ''}
 </div>`;
     };
@@ -180,17 +229,30 @@ ${f.theorems?.length ? part('finding.theorems', theorems(f), 'finding.theorems.n
     const brokenList = (list) => `<ul class="broken">${list.map((b) => `<li><p><span>${t('refs.where')} <strong>${where(b.where)}</strong></span> <span>${t('refs.points')} <span class="plate lost"${enAttr}>${esc(b.cites)}</span></span></p>${b.quote ? `<blockquote lang="en">${esc(b.quote)}</blockquote>` : ''}</li>`).join('')}</ul>`;
 
     // ---- home ----------------------------------------------------------------------------------
-    const sentence = pick(hero.sentence), number = pick(hero.number), after = pick(hero.after);
+    const card = (x, id) => (x?.diagram?.states ? `<div class="figure">${diagramCard(x.diagram, words, id)}${x.compare ? `<div class="nojs figure">${compareCard(x.compare, words)}</div>` : ''}</div>` : x?.chart ? chartCard(x.chart, words, id) : x?.compare ? compareCard(x.compare, words) : '');
+    const slideHtml = (x, i) => {
+      const { f } = x, number = pick(x.number), after = pick(x.after), title = field(f, 'title'), H = i ? 'h2' : 'h1';
+      const headline = number.text
+        ? `<${H} class="headline">${el('span', pick(x.sentence), 'say')} ${el('strong', number, `big${number.text.length > 9 ? ' long' : ''}`)} ${after.text ? el('span', after, 'say') : ''}</${H}>`
+        : `<${H} class="headline words"${title.attr}>${esc(title.text)}</${H}>`;
+      return `<div class="slide${i ? '' : ' on'}">
+<div class="what">${plate(x.cite ? { provisions: [{ label: x.cite }] } : f)}${headline}</div>
+<div class="more">${el('p', x.explanation ? pick(x.explanation) : field(f, 'summary'), 'lede')}<p><a class="go" href="${findingUrl(f)}">${t(f.lean ? 'hero.link' : 'hero.link.words')}</a></p></div>
+${card(x, `chart${i + 1}`) || `<div class="card"><h2>${t('hero.words')}</h2><div class="quotes">${quotes(f, 2)}</div></div>`}
+</div>`;
+    };
+    const icon = (d, cls = '') => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"${cls && ` class="${cls}"`}><path d="${d}"/></svg>`;
     const heroHtml = () => {
-      const f = heroFinding;
-      if (!f) return `<section class="hero wrap plain"><div><h1>${t('hero.empty.title')}</h1><p class="lede">${t('hero.empty.text')}</p></div></section>`;
-      const explain = hero.explanation ? pick(hero.explanation) : field(f, 'summary');
-      const h1 = number.text
-        ? `<h1>${el('span', sentence, 'say')} ${el('strong', number, 'big')} ${after.text ? el('span', after, 'say') : ''}</h1>`
-        : `<h1 class="words"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h1>`;
-      return `<section class="hero wrap">
-<div>${plate(f)}${h1}${el('p', explain, 'lede')}<p><a class="go" href="${findingUrl(f)}">${t('hero.link')}</a></p></div>
-${hero.chart ? chartCard(hero.chart, { t, pick, raw, la, esc }) : `<div class="card"><h2>${t('hero.words')}</h2>${quotes(f, 2)}</div>`}
+      if (!slides.length) return `<section class="hero wrap plain"><h1 class="headline">${t('hero.empty.title')}</h1><p class="lede">${t('hero.empty.text')}</p></section>`;
+      if (slides.length === 1) return `<section class="hero wrap">${slideHtml(slides[0], 0)}</section>`;
+      return `<section class="hero wrap" id="hero" data-every="7000" aria-labelledby="hero-label"><span class="vh" id="hero-label">${t('hero.label')}</span>
+<div class="slides">${slides.map(slideHtml).join('\n')}</div>
+<div class="controls js"><button type="button" id="hero-prev"><span class="vh">${t('finding.previous')}</span>${icon('M15 5l-7 7 7 7')}</button>
+<div class="dots" role="group" aria-labelledby="dots-label"><span class="vh" id="dots-label">${t('hero.choose')}</span>${slides.map(({ f }, i) => `<button type="button"${i ? '' : ' aria-current="true"'}>${el('span', field(f, 'title'), 'vh')}</button>`).join('')}</div>
+<button type="button" id="hero-next"><span class="vh">${t('finding.next')}</span>${icon('M9 5l7 7-7 7')}</button>
+<button type="button" id="hero-play"><span class="when-on">${icon('M8 5v14M16 5v14')} ${t('hero.pause')}</span><span class="when-off">${icon('M8 5l11 7-11 7z', 'solid')} ${t('hero.play')}</span></button></div>
+<p class="vh" role="status" id="hero-status"></p>
+<div class="others"><p>${t('hero.others')}</p><ul>${slides.slice(1).map(({ f }) => `<li><a href="${findingUrl(f)}"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</a></li>`).join('')}</ul></div>
 </section>`;
     };
 
@@ -199,7 +261,7 @@ ${hero.chart ? chartCard(hero.chart, { t, pick, raw, la, esc }) : `<div class="c
     const featured = (hero.featured ?? []).map((id) => findings.find((f) => f.id === id)).filter(Boolean);
     for (const f of findings) {
       if (featured.length >= 3) break;
-      if (f !== heroFinding && !featured.includes(f) && !featured.some((g) => g.kind === f.kind)) featured.push(f);
+      if (!slides.some((x) => x.f === f) && !featured.includes(f) && !featured.some((g) => g.kind === f.kind)) featured.push(f);
     }
     const kinds = [...new Set([...KINDS, ...findings.map((f) => f.kind)])].filter((k) => findings.some((f) => f.kind === k));
     const chip = (group, value, label, count) => `<button type="button" data-${group}="${esc(value)}" aria-pressed="${value === ''}">${label}${count == null ? '' : ` <span>${num(count)}</span>`}</button>`;
@@ -275,10 +337,9 @@ ${methodHtml}`,
         title: title.text, titleAttr: title.attr, desc: summary.text, descAttr: summary.attr,
         body: `<article class="sheet wrap">
 <p><a href="${base}#findings">${t('finding.back')}</a></p>
-<header><p class="kind">${kindName(f.kind)}</p>${el('h1', title)}${plate(f)}${el('p', summary, 'lede')}
-<p class="js"><button type="button" id="copy"><span>${t('finding.copy')}</span><span hidden>${t('finding.copied')}</span></button></p></header>
-${f === heroFinding && hero.chart ? chartCard(hero.chart, { t, pick, raw, la, esc }) : ''}
-${detail(f)}
+<header><p class="kind">${kindName(f.kind)}</p>${el('h1', title)}${plate(f)}${status(f)}</header>
+${detail(f, `${el('p', summary, 'lede')}
+<p class="js"><button type="button" id="copy"><span>${t('finding.copy')}</span><span hidden>${t('finding.copied')}</span></button></p>`, card(slides.find((x) => x.f === f), 'chart'))}
 <section class="part" id="proof"><h2>${t('finding.proof')}</h2><div>${lean[f.lean]
           ? `<pre class="lean" lang="en" tabindex="0"><code>${leanHtml(lean[f.lean])}</code></pre><p><a href="${REPO}/blob/main/cases/${esc(f.lean)}.lean">${t('finding.proof.file')}</a></p>`
           : f.lean ? `<p><a href="${REPO}/blob/main/cases/${esc(f.lean)}.lean">${t('finding.proof.file')}</a></p>` : `<p>${t('finding.proof.none')}</p>`}</div></section>
