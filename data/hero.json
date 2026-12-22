@@ -3,41 +3,81 @@
   {
    "finding": "B12-01",
    "sentence": {
-    "en": "Sell a candy cigarette and face up to"
+    "en": "Sell a candy cigarette and face up to",
+    "zh-hans": "卖香烟糖，可被判处",
+    "zh-hant": "賣一支香煙糖，最高可判",
+    "ms": "Jual gula-gula rokok dan anda boleh dihukum hingga",
+    "ta": "ஒரு சிகரெட் மிட்டாய் விற்றால்"
    },
    "number": {
-    "en": "3 years"
+    "en": "3 years",
+    "zh-hans": "最高3年",
+    "zh-hant": "3年",
+    "ms": "3 tahun",
+    "ta": "3 ஆண்டு வரை"
    },
    "after": {
-    "en": "in jail."
+    "en": "in jail.",
+    "zh-hans": "监禁。",
+    "zh-hant": "監禁。",
+    "ms": "penjara.",
+    "ta": "சிறைத்தண்டனை விதிக்கப்படலாம்."
    },
    "explanation": {
-    "en": "That is for a first offence, since 1 May 2026. Selling a child real cigarettes can bring a first offender a fine of up to S$5,000, but no jail. Before 1 May 2026, the longest jail term for the candy was 6 months."
+    "en": "That is for a first offence, since 1 May 2026. Selling a child real cigarettes can bring a first offender a fine of up to S$5,000, but no jail. Before 1 May 2026, the longest jail term for the candy was 6 months.",
+    "zh-hans": "这是2026年5月1日起对初犯的刑罚。把真香烟卖给孩子，初犯最高可被罚款S$5,000，但不会坐牢。2026年5月1日之前，卖香烟糖的最高刑期是6个月。",
+    "zh-hant": "這是初犯的刑罰，自2026年5月1日起適用。把真香煙賣給小孩，初犯最高可罰款S$5,000，但不會被判監禁。2026年5月1日以前，賣香煙糖的最高刑期是6個月。",
+    "ms": "Itu bagi kesalahan pertama, sejak 1 Mei 2026. Menjual rokok sebenar kepada kanak-kanak boleh menyebabkan pesalah kali pertama didenda hingga S$5,000, tetapi tidak dipenjara. Sebelum 1 Mei 2026, tempoh penjara paling lama bagi gula-gula itu ialah 6 bulan.",
+    "ta": "இது முதல் முறை குற்றத்திற்கான தண்டனை; 1 மே 2026 முதல் நடப்பில் உள்ளது. சிறுவருக்கு உண்மையான சிகரெட் விற்றால், முதல் முறை குற்றவாளிக்கு S$5,000 வரை அபராதம் விதிக்கப்படலாம்; ஆனால் சிறை இல்லை. 1 மே 2026-க்கு முன், மிட்டாய்க்கான மிக நீண்ட சிறைத்தண்டனை 6 மாதங்களாக இருந்தது."
    },
    "compare": {
     "title": {
-     "en": "Longest jail term for a first offence"
+     "en": "Longest jail term for a first offence",
+     "zh-hans": "初犯的最高刑期",
+     "zh-hant": "初犯的最高刑期",
+     "ms": "Tempoh penjara paling lama bagi kesalahan pertama",
+     "ta": "முதல் முறை குற்றத்திற்கான மிக நீண்ட சிறைத்தண்டனை"
     },
     "unit": {
-     "en": "years"
+     "en": "years",
+     "zh-hans": "年",
+     "zh-hant": "年",
+     "ms": "tahun",
+     "ta": "ஆண்டுகள்"
     },
     "rows": [
      {
       "label": {
-       "en": "Real cigarettes, sold to a child"
+       "en": "Real cigarettes, sold to a child",
+       "zh-hans": "真香烟，卖给孩子",
+       "zh-hant": "真香煙，賣給小孩",
+       "ms": "Rokok sebenar, dijual kepada kanak-kanak",
+       "ta": "உண்மையான சிகரெட், சிறுவருக்கு விற்றால்"
       },
       "value": 0,
       "display": {
-       "en": "None"
+       "en": "None",
+       "zh-hans": "无",
+       "zh-hant": "無",
+       "ms": "Tiada",
+       "ta": "இல்லை"
       }
      },
      {
       "label": {
-       "en": "Candy cigarettes, sold to anyone"
+       "en": "Candy cigarettes, sold to anyone",
+       "zh-hans": "香烟糖，卖给任何人",
+       "zh-hant": "香煙糖，賣給任何人",
+       "ms": "Gula-gula rokok, dijual kepada sesiapa sahaja",
+       "ta": "சிகரெட் மிட்டாய், யாருக்கு விற்றாலும்"
       },
       "value": 3,
       "display": {
-       "en": "Up to 3 years"
+       "en": "Up to 3 years",
+       "zh-hans": "最高3年",
+       "zh-hant": "最高3年",
+       "ms": "Hingga 3 tahun",
+       "ta": "3 ஆண்டுகள் வரை"
       },
       "loss": true
      }
@@ -45,26 +85,42 @@
    },
    "diagram": {
     "title": {
-     "en": "What does the shop sell, and to whom?"
+     "en": "What does the shop sell, and to whom?",
+     "zh-hans": "商店卖什么？卖给谁？",
+     "zh-hant": "商店賣什麼？賣給誰？",
+     "ms": "Apa yang dijual kedai itu, dan kepada siapa?",
+     "ta": "கடை எதை, யாருக்கு விற்கிறது?"
     },
     "choices": [
      {
       "label": {
-       "en": "What is sold"
+       "en": "What is sold",
+       "zh-hans": "卖什么",
+       "zh-hant": "賣什麼",
+       "ms": "Apa yang dijual",
+       "ta": "விற்கப்படும் பொருள்"
       },
       "start": "real",
       "options": [
        {
         "value": "real",
         "label": {
-         "en": "Real cigarettes"
+         "en": "Real cigarettes",
+         "zh-hans": "真香烟",
+         "zh-hant": "真香煙",
+         "ms": "Rokok sebenar",
+         "ta": "உண்மையான சிகரெட்"
         },
         "art": "real"
        },
        {
         "value": "candy",
         "label": {
-         "en": "Candy cigarettes"
+         "en": "Candy cigarettes",
+         "zh-hans": "香烟糖",
+         "zh-hant": "香煙糖",
+         "ms": "Gula-gula rokok",
+         "ta": "சிகரெட் மிட்டாய்"
         },
         "art": "candy"
        }
@@ -72,21 +128,33 @@
      },
      {
       "label": {
-       "en": "Who buys"
+       "en": "Who buys",
+       "zh-hans": "谁来买",
+       "zh-hant": "誰來買",
+       "ms": "Siapa pembelinya",
+       "ta": "வாங்குபவர்"
       },
       "start": "child",
       "options": [
        {
         "value": "child",
         "label": {
-         "en": "A child"
+         "en": "A child",
+         "zh-hans": "孩子",
+         "zh-hant": "小孩",
+         "ms": "Kanak-kanak",
+         "ta": "சிறுவர்"
         },
         "art": "child"
        },
        {
         "value": "adult",
         "label": {
-         "en": "An adult"
+         "en": "An adult",
+         "zh-hans": "成年人",
+         "zh-hant": "成年人",
+         "ms": "Orang dewasa",
+         "ta": "பெரியவர்"
         },
         "art": "person"
        }
@@ -94,13 +162,25 @@
      }
     ],
     "safe": {
-     "en": "An offence, but no jail"
+     "en": "An offence, but no jail",
+     "zh-hans": "属于犯罪，但不会坐牢",
+     "zh-hant": "屬於犯罪，但不會被判監禁",
+     "ms": "Satu kesalahan, tetapi tiada hukuman penjara",
+     "ta": "குற்றம், ஆனால் சிறை இல்லை"
     },
     "bad": {
-     "en": "Jail is possible, whoever buys"
+     "en": "Jail is possible, whoever buys",
+     "zh-hans": "不论谁买，卖的人都可能坐牢",
+     "zh-hant": "不論誰買，都可能被判監禁",
+     "ms": "Boleh dipenjara, tidak kira siapa pembelinya",
+     "ta": "யார் வாங்கினாலும், சிறைத்தண்டனை விதிக்கப்படலாம்"
     },
     "note": {
-     "en": "First offence, licensed shop. The candy figures apply since 1 May 2026."
+     "en": "First offence, licensed shop. The candy figures apply since 1 May 2026.",
+     "zh-hans": "以领有执照的商店初犯计算。香烟糖的数字自2026年5月1日起适用。",
+     "zh-hant": "初犯，領有執照的商店。香煙糖的刑期自2026年5月1日起適用。",
+     "ms": "Kesalahan pertama, kedai berlesen. Angka bagi gula-gula rokok terpakai sejak 1 Mei 2026.",
+     "ta": "முதல் முறை குற்றம், உரிமம் பெற்ற கடை. மிட்டாய்க்கான தண்டனை அளவுகள் 1 மே 2026 முதல் பொருந்தும்."
     },
     "states": {
      "real,child": {
@@ -126,7 +206,11 @@
     },
     "verdicts": {
      "real,adult": {
-      "en": "No offence under the two rules compared"
+      "en": "No offence under the two rules compared",
+      "zh-hans": "在所比较的两条规则下，不算犯罪",
+      "zh-hant": "按這裡比較的兩條規則，不算犯罪",
+      "ms": "Tiada kesalahan di bawah dua peraturan yang dibandingkan",
+      "ta": "ஒப்பிடப்பட்ட இரண்டு விதிகளின்கீழ் குற்றம் இல்லை"
      }
     }
    },
@@ -135,32 +219,60 @@
   {
    "finding": "B01-01",
    "sentence": {
-    "en": "At S$1,000 a day, work one more day in Singapore and pay"
+    "en": "At S$1,000 a day, work one more day in Singapore and pay",
+    "zh-hans": "日薪S$1,000，在新加坡多工作一天，就要缴",
+    "zh-hant": "日薪S$1,000，在新加坡多做一天，就要繳",
+    "ms": "Dengan gaji S$1,000 sehari, bekerja sehari lagi di Singapura bermakna anda perlu membayar",
+    "ta": "நாளுக்கு S$1,000 சம்பளத்தில், சிங்கப்பூரில் இன்னும் ஒரு நாள் வேலை செய்தால்"
    },
    "number": {
-    "en": "S$9,150"
+    "en": "S$9,150",
+    "zh-hans": "S$9,150",
+    "zh-hant": "S$9,150",
+    "ms": "S$9,150",
+    "ta": "S$9,150"
    },
    "after": {
-    "en": "in tax."
+    "en": "in tax.",
+    "zh-hans": "的税。",
+    "zh-hant": "的稅。",
+    "ms": "sebagai cukai.",
+    "ta": "வரி."
    },
    "explanation": {
-    "en": "A visitor who is not a tax resident pays no income tax on up to 60 days’ work here in a year. On day 61, every dollar since day 1 is taxed. Stopping anywhere from day 61 to day 70 leaves them with less than stopping at day 60. Directors, entertainers and professionals have other rules, and a tax treaty can change this."
+    "en": "A visitor who is not a tax resident pays no income tax on up to 60 days’ work here in a year. On day 61, every dollar since day 1 is taxed. Stopping anywhere from day 61 to day 70 leaves them with less than stopping at day 60. Directors, entertainers and professionals have other rules, and a tax treaty can change this.",
+    "zh-hans": "访客如果不是纳税居民，一年内在这里工作不超过60天，这笔收入不用缴所得税。到了第61天，从第1天起赚的每一元都要缴税。只要是在第61天至第70天之间停止工作，到手的钱都比只做60天少。董事、演艺人员和专业人士另有规定，税务协定也可能改变结果。",
+    "zh-hant": "非納稅居民的訪客，一年內在新加坡工作不超過60天，這筆收入不用繳所得稅。到了第61天，從第1天起賺的每一元都要課稅。做到第61天至第70天之間任何一天就結束，到手的錢都比只做60天還少。董事、演藝人員和專業人士另有規則，稅務協定也可能改變結果。",
+    "ms": "Pelawat yang bukan pemastautin cukai tidak perlu membayar cukai pendapatan jika bekerja di sini hingga 60 hari dalam setahun. Pada hari ke-61, setiap dolar yang diperoleh sejak hari pertama dikenakan cukai. Jika dia berhenti pada mana-mana hari dari hari ke-61 hingga hari ke-70, gaji bersihnya lebih rendah daripada jika dia berhenti pada hari ke-60. Pengarah, penghibur dan golongan profesional tertakluk pada peraturan lain, dan perjanjian cukai boleh mengubah hasil ini.",
+    "ta": "வரி நோக்கத்திற்கான சிங்கப்பூர்வாசி அல்லாத வருகையாளர், ஓர் ஆண்டில் இங்கு 60 நாள்கள் வரை செய்யும் வேலைக்கு வருமான வரி செலுத்த வேண்டியதில்லை. 61ஆம் நாளில், முதல் நாளிலிருந்து சம்பாதித்த ஒவ்வொரு வெள்ளிக்கும் வரி விதிக்கப்படும். 61ஆம் நாள் முதல் 70ஆம் நாள் வரை எந்த நாளில் வேலையை நிறுத்தினாலும், 60ஆம் நாளில் நிறுத்தியிருந்தால் கிடைப்பதைவிடக் குறைவாகவே கையில் மிஞ்சும். இயக்குநர்கள், கேளிக்கைக் கலைஞர்கள், நிபுணத்துவத் தொழிலர்கள் ஆகியோருக்கு வேறு விதிகள் உண்டு. வரி உடன்பாடும் இதை மாற்றக்கூடும்."
    },
    "chart": {
     "title": {
-     "en": "Take-home pay after tax"
+     "en": "Take-home pay after tax",
+     "zh-hans": "税后实得工资",
+     "zh-hant": "稅後實得工資",
+     "ms": "Gaji bersih selepas cukai",
+     "ta": "வரி போகக் கையில் கிடைக்கும் சம்பளம்"
     },
     "plot": 3,
     "readouts": [
      {
       "label": {
-       "en": "Days worked"
+       "en": "Days worked",
+       "zh-hans": "工作天数",
+       "zh-hant": "工作天數",
+       "ms": "Bilangan hari bekerja",
+       "ta": "வேலை செய்த நாள்கள்"
       },
       "column": 0
      },
      {
       "label": {
-       "en": "Tax"
+       "en": "Tax",
+       "zh-hans": "税款",
+       "zh-hant": "稅款",
+       "ms": "Cukai",
+       "ta": "வரி"
       },
       "column": 1,
       "prefix": "S$",
@@ -168,7 +280,11 @@
      },
      {
       "label": {
-       "en": "Compared with 60 days"
+       "en": "Compared with 60 days",
+       "zh-hans": "与工作60天相比",
+       "zh-hant": "與60天相比",
+       "ms": "Berbanding 60 hari",
+       "ta": "60 நாள்களுடன் ஒப்பிடுகையில்"
       },
       "column": 3,
       "prefix": "S$",
@@ -178,10 +294,18 @@
     "scenarios": [
      {
       "label": {
-       "en": "S$1,000 a day"
+       "en": "S$1,000 a day",
+       "zh-hans": "日薪S$1,000",
+       "zh-hant": "日薪S$1,000",
+       "ms": "S$1,000 sehari",
+       "ta": "நாளுக்கு S$1,000"
       },
       "note": {
-       "en": "Compared with stopping after 60 days, at S$1,000 a day."
+       "en": "Compared with stopping after 60 days, at S$1,000 a day.",
+       "zh-hans": "以日薪S$1,000计算，与只工作60天相比。",
+       "zh-hant": "與只做60天相比，以日薪S$1,000計算。",
+       "ms": "Berbanding berhenti selepas 60 hari, dengan gaji S$1,000 sehari.",
+       "ta": "நாளுக்கு S$1,000 சம்பளத்தில், 60 நாள்களுக்குப் பிறகு நிறுத்துவதுடன் ஒப்பிடப்பட்டுள்ளது."
       },
       "points": [
        [
@@ -476,7 +600,11 @@
        {
         "point": 20,
         "label": {
-         "en": "60 days"
+         "en": "60 days",
+         "zh-hans": "60天",
+         "zh-hant": "60天",
+         "ms": "60 hari",
+         "ta": "60 நாள்கள்"
         }
        }
       ],
@@ -488,10 +616,18 @@
      },
      {
       "label": {
-       "en": "S$500 a day"
+       "en": "S$500 a day",
+       "zh-hans": "日薪S$500",
+       "zh-hant": "日薪S$500",
+       "ms": "S$500 sehari",
+       "ta": "நாளுக்கு S$500"
       },
       "note": {
-       "en": "Compared with stopping after 60 days, at S$500 a day."
+       "en": "Compared with stopping after 60 days, at S$500 a day.",
+       "zh-hans": "以日薪S$500计算，与只工作60天相比。",
+       "zh-hant": "與只做60天相比，以日薪S$500計算。",
+       "ms": "Berbanding berhenti selepas 60 hari, dengan gaji S$500 sehari.",
+       "ta": "நாளுக்கு S$500 சம்பளத்தில், 60 நாள்களுக்குப் பிறகு நிறுத்துவதுடன் ஒப்பிடப்பட்டுள்ளது."
       },
       "points": [
        [
@@ -786,7 +922,11 @@
        {
         "point": 20,
         "label": {
-         "en": "60 days"
+         "en": "60 days",
+         "zh-hans": "60天",
+         "zh-hant": "60天",
+         "ms": "60 hari",
+         "ta": "60 நாள்கள்"
         }
        }
       ],
@@ -798,10 +938,18 @@
      },
      {
       "label": {
-       "en": "S$2,000 a day"
+       "en": "S$2,000 a day",
+       "zh-hans": "日薪S$2,000",
+       "zh-hant": "日薪S$2,000",
+       "ms": "S$2,000 sehari",
+       "ta": "நாளுக்கு S$2,000"
       },
       "note": {
-       "en": "Compared with stopping after 60 days, at S$2,000 a day."
+       "en": "Compared with stopping after 60 days, at S$2,000 a day.",
+       "zh-hans": "以日薪S$2,000计算，与只工作60天相比。",
+       "zh-hant": "與只做60天相比，以日薪S$2,000計算。",
+       "ms": "Berbanding berhenti selepas 60 hari, dengan gaji S$2,000 sehari.",
+       "ta": "நாளுக்கு S$2,000 சம்பளத்தில், 60 நாள்களுக்குப் பிறகு நிறுத்துவதுடன் ஒப்பிடப்பட்டுள்ளது."
       },
       "points": [
        [
@@ -1096,7 +1244,11 @@
        {
         "point": 20,
         "label": {
-         "en": "60 days"
+         "en": "60 days",
+         "zh-hans": "60天",
+         "zh-hant": "60天",
+         "ms": "60 hari",
+         "ta": "60 நாள்கள்"
         }
        }
       ],
@@ -1110,7 +1262,11 @@
     "own_scale": true,
     "strip": {
      "label": {
-      "en": "Days taxed"
+      "en": "Days taxed",
+      "zh-hans": "要缴税的天数",
+      "zh-hant": "課稅天數",
+      "ms": "Hari yang dikenakan cukai",
+      "ta": "வரி விதிக்கப்படும் நாள்கள்"
      },
      "column": 4,
      "cells": 80
@@ -1120,41 +1276,81 @@
   {
    "finding": "B15-02",
    "sentence": {
-    "en": "Buy a kidney to save your child and face up to"
+    "en": "Buy a kidney to save your child and face up to",
+    "zh-hans": "买肾救孩子，可被判处",
+    "zh-hant": "買腎救自己的子女，最高可判",
+    "ms": "Beli buah pinggang untuk menyelamatkan anak anda dan anda boleh dihukum hingga",
+    "ta": "உங்கள் பிள்ளையைக் காப்பாற்றச் சிறுநீரகம் வாங்கினால்"
    },
    "number": {
-    "en": "10 years"
+    "en": "10 years",
+    "zh-hans": "最高10年",
+    "zh-hant": "10年",
+    "ms": "10 tahun",
+    "ta": "10 ஆண்டு வரை"
    },
    "after": {
-    "en": "in jail."
+    "en": "in jail.",
+    "zh-hans": "监禁。",
+    "zh-hant": "監禁。",
+    "ms": "penjara.",
+    "ta": "சிறைத்தண்டனை விதிக்கப்படலாம்."
    },
    "explanation": {
-    "en": "Buy the same kidney to save yourself and you face up to 1 year. The lighter penalty applies only when the organ is for the buyer’s own body."
+    "en": "Buy the same kidney to save yourself and you face up to 1 year. The lighter penalty applies only when the organ is for the buyer’s own body.",
+    "zh-hans": "买同一颗肾救自己，最高可被判监禁1年。只有器官用在买方自己身上，才适用较轻的刑罚。",
+    "zh-hant": "買同一顆腎救自己，最高可判1年。只有器官用於買家自己的身體，才適用較輕的刑罰。",
+    "ms": "Beli buah pinggang yang sama untuk menyelamatkan diri sendiri dan anda boleh dipenjara hingga 1 tahun. Hukuman yang lebih ringan terpakai hanya apabila organ itu untuk tubuh pembeli sendiri.",
+    "ta": "அதே சிறுநீரகத்தை உங்களைக் காப்பாற்றிக்கொள்ள வாங்கினால், 1 ஆண்டு வரை சிறைத்தண்டனை விதிக்கப்படலாம். வாங்குபவரின் சொந்த உடலுக்கான உறுப்பாக இருந்தால் மட்டுமே குறைந்த தண்டனை பொருந்தும்."
    },
    "compare": {
     "title": {
-     "en": "Longest jail term for buying a kidney"
+     "en": "Longest jail term for buying a kidney",
+     "zh-hans": "买肾的最高刑期",
+     "zh-hant": "買腎的最高刑期",
+     "ms": "Tempoh penjara paling lama kerana membeli buah pinggang",
+     "ta": "சிறுநீரகம் வாங்குவதற்கான மிக நீண்ட சிறைத்தண்டனை"
     },
     "unit": {
-     "en": "years"
+     "en": "years",
+     "zh-hans": "年",
+     "zh-hant": "年",
+     "ms": "tahun",
+     "ta": "ஆண்டுகள்"
     },
     "rows": [
      {
       "label": {
-       "en": "For yourself"
+       "en": "For yourself",
+       "zh-hans": "给自己",
+       "zh-hant": "為自己",
+       "ms": "Untuk diri sendiri",
+       "ta": "உங்களுக்காக"
       },
       "value": 1,
       "display": {
-       "en": "Up to 1 year"
+       "en": "Up to 1 year",
+       "zh-hans": "最高1年",
+       "zh-hant": "最高1年",
+       "ms": "Hingga 1 tahun",
+       "ta": "1 ஆண்டு வரை"
       }
      },
      {
       "label": {
-       "en": "For your child"
+       "en": "For your child",
+       "zh-hans": "给孩子",
+       "zh-hant": "為子女",
+       "ms": "Untuk anak anda",
+       "ta": "உங்கள் பிள்ளைக்காக"
       },
       "value": 10,
       "display": {
-       "en": "Up to 10 years"
+       "en": "Up to 10 years",
+       "zh-hans": "最高10年",
+       "zh-hant": "最高10年",
+       "ms": "Hingga 10 tahun",
+       "ta": "10 ஆண்டுகள் வரை"
       },
       "loss": true
      }
@@ -1162,40 +1358,64 @@
    },
    "diagram": {
     "title": {
-     "en": "Who is the kidney for?"
+     "en": "Who is the kidney for?",
+     "zh-hans": "这颗肾给谁？",
+     "zh-hant": "這顆腎給誰？",
+     "ms": "Untuk siapakah buah pinggang itu?",
+     "ta": "சிறுநீரகம் யாருக்கு?"
     },
     "choices": [
      {
       "label": {
-       "en": "Who is the kidney for?"
+       "en": "Who is the kidney for?",
+       "zh-hans": "这颗肾给谁？",
+       "zh-hant": "這顆腎給誰？",
+       "ms": "Untuk siapakah buah pinggang itu?",
+       "ta": "சிறுநீரகம் யாருக்கு?"
       },
       "start": "buyer",
       "options": [
        {
         "value": "buyer",
         "label": {
-         "en": "Yourself"
+         "en": "Yourself",
+         "zh-hans": "自己",
+         "zh-hant": "自己",
+         "ms": "Diri sendiri",
+         "ta": "உங்களுக்கு"
         },
         "art": "self"
        },
        {
         "value": "child",
         "label": {
-         "en": "Your child"
+         "en": "Your child",
+         "zh-hans": "孩子",
+         "zh-hant": "子女",
+         "ms": "Anak anda",
+         "ta": "உங்கள் பிள்ளைக்கு"
         },
         "art": "child"
        },
        {
         "value": "spouse",
         "label": {
-         "en": "Your spouse"
+         "en": "Your spouse",
+         "zh-hans": "配偶",
+         "zh-hant": "配偶",
+         "ms": "Suami atau isteri",
+         "ta": "உங்கள் வாழ்க்கைத்துணைக்கு"
         },
         "art": "spouse"
        },
        {
         "value": "friend",
         "label": {
-         "en": "A friend"
+         "en": "A friend",
+         "zh-hans": "朋友",
+         "zh-hant": "朋友",
+         "ms": "Kawan",
+         "ta": "நண்பருக்கு"
         },
         "art": "friend"
        }
@@ -1204,13 +1424,25 @@
      }
     ],
     "safe": {
-     "en": "The lighter offence"
+     "en": "The lighter offence",
+     "zh-hans": "较轻的罪行",
+     "zh-hant": "較輕的罪行",
+     "ms": "Kesalahan yang lebih ringan",
+     "ta": "தண்டனை குறைவான குற்றம்"
     },
     "bad": {
-     "en": "The heavier offence"
+     "en": "The heavier offence",
+     "zh-hans": "较重的罪行",
+     "zh-hant": "較重的罪行",
+     "ms": "Kesalahan yang lebih berat",
+     "ta": "தண்டனை கடுமையான குற்றம்"
     },
     "note": {
-     "en": "For paying a donor more than the costs the Act allows. Approved donor swaps are different."
+     "en": "For paying a donor more than the costs the Act allows. Approved donor swaps are different.",
+     "zh-hans": "适用于付给捐赠者的钱超出法令允许的费用。经批准的捐赠者互换安排，另当别论。",
+     "zh-hant": "以上刑罰，適用於付給捐贈者的錢超出法令容許的費用。經批准的捐贈者交換配對，則另作別論。",
+     "ms": "Bagi perbuatan membayar penderma lebih daripada kos yang dibenarkan Akta. Lain halnya dengan pertukaran penderma yang diluluskan.",
+     "ta": "உறுப்பு தானம் செய்பவருக்கு, சட்டம் அனுமதிக்கும் செலவுகளைவிட அதிகமாகப் பணம் கொடுப்பதற்கான தண்டனை இது. அங்கீகரிக்கப்பட்ட உறுப்புதானப் பரிமாற்றங்களுக்கு விதிகள் வேறு."
     },
     "states": {
      "buyer": {
@@ -1239,41 +1471,81 @@
   {
    "finding": "B27-03",
    "sentence": {
-    "en": "Hand-deliver a fourth letter for a friend and, as written, face up to"
+    "en": "Hand-deliver a fourth letter for a friend and, as written, face up to",
+    "zh-hans": "替朋友亲手送第四封信，按条文字面解读，可被判处",
+    "zh-hant": "替朋友親手送第4封信，按條文字面，最高可判",
+    "ms": "Hantar sendiri surat keempat bagi pihak kawan dan, seperti yang tertulis dalam Akta, anda boleh dihukum hingga",
+    "ta": "நண்பருக்காக நான்காவது கடிதத்தை நேரில் கொண்டுசென்று கொடுத்தால், சட்டத்தில் எழுதியுள்ளபடி"
    },
    "number": {
-    "en": "3 years"
+    "en": "3 years",
+    "zh-hans": "最高3年",
+    "zh-hant": "3年",
+    "ms": "3 tahun",
+    "ta": "3 ஆண்டு வரை"
    },
    "after": {
-    "en": "in jail."
+    "en": "in jail.",
+    "zh-hans": "监禁。",
+    "zh-hant": "監禁。",
+    "ms": "penjara.",
+    "ta": "சிறைத்தண்டனை விதிக்கப்படலாம்."
    },
    "explanation": {
-    "en": "Carrying letters is a licensed business in Singapore. The Act excuses up to 3 letters delivered for free, which looks like it covers a friend. It can also be read to cover only the sender. An order or a licence could change this, and we could not check for one."
+    "en": "Carrying letters is a licensed business in Singapore. The Act excuses up to 3 letters delivered for free, which looks like it covers a friend. It can also be read to cover only the sender. An order or a licence could change this, and we could not check for one.",
+    "zh-hans": "在新加坡，递送信件是须持执照经营的业务。法令豁免最多3封免费递送的信，看来涵盖替朋友送信的人。但这项豁免也可以解读为只涵盖寄信人自己。部长命令或执照可能改变这一点，但我们无法查核有没有这样的命令或执照。",
+    "zh-hant": "在新加坡，遞送信件是須領執照的業務。法令豁免最多3封免費遞送的信，看來涵蓋幫忙的朋友，但也可以解讀為只涵蓋寄件人自己。命令或執照可能改變這個結果，而我們無法查核有沒有這樣的命令或執照。",
+    "ms": "Di Singapura, penghantaran surat ialah perniagaan berlesen. Akta mengecualikan hingga 3 pucuk surat yang dihantar secara percuma, dan pengecualian ini nampaknya meliputi kawan. Ia juga boleh ditafsirkan sebagai meliputi pengirim sahaja. Sesuatu perintah atau lesen boleh mengubah hal ini, dan kami tidak dapat menyemak sama ada perintah atau lesen begitu wujud.",
+    "ta": "சிங்கப்பூரில் கடிதங்களைக் கொண்டுசெல்வது உரிமம் தேவைப்படும் தொழில். இலவசமாகக் கொண்டுசென்று கொடுத்தால், 3 கடிதங்கள் வரை சட்டம் விதிவிலக்கு அளிக்கிறது. அது நண்பருக்கும் பொருந்துவதுபோல் தெரிகிறது. கடிதத்தை அனுப்புபவருக்கு மட்டுமே பொருந்தும் என்றும் அதைப் பொருள்கொள்ளலாம். ஓர் ஆணையோ உரிமமோ இதை மாற்றக்கூடும்; அப்படி ஒன்று இருக்கிறதா என்று எங்களால் சரிபார்க்க முடியவில்லை."
    },
    "compare": {
     "title": {
-     "en": "Longest jail term for delivering a friend’s letters"
+     "en": "Longest jail term for delivering a friend’s letters",
+     "zh-hans": "替朋友送信的最高刑期",
+     "zh-hant": "替朋友送信的最高刑期",
+     "ms": "Tempoh penjara paling lama kerana menghantar surat kawan",
+     "ta": "நண்பரின் கடிதங்களைக் கொண்டுசென்று கொடுப்பதற்கான மிக நீண்ட சிறைத்தண்டனை"
     },
     "unit": {
-     "en": "years"
+     "en": "years",
+     "zh-hans": "年",
+     "zh-hant": "年",
+     "ms": "tahun",
+     "ta": "ஆண்டுகள்"
     },
     "rows": [
      {
       "label": {
-       "en": "3 letters: looks allowed"
+       "en": "3 letters: looks allowed",
+       "zh-hans": "3封信：看来允许",
+       "zh-hant": "3封信：看來可以",
+       "ms": "3 pucuk surat: nampaknya dibenarkan",
+       "ta": "3 கடிதங்கள்: அனுமதி உள்ளதுபோல் தெரிகிறது"
       },
       "value": 0,
       "display": {
-       "en": "None"
+       "en": "None",
+       "zh-hans": "无",
+       "zh-hant": "無",
+       "ms": "Tiada",
+       "ta": "இல்லை"
       }
      },
      {
       "label": {
-       "en": "4 letters: looks like a crime"
+       "en": "4 letters: looks like a crime",
+       "zh-hans": "4封信：看来属于犯罪",
+       "zh-hant": "4封信：看來屬於犯罪",
+       "ms": "4 pucuk surat: nampaknya satu jenayah",
+       "ta": "4 கடிதங்கள்: குற்றம்போல் தெரிகிறது"
       },
       "value": 3,
       "display": {
-       "en": "Up to 3 years"
+       "en": "Up to 3 years",
+       "zh-hans": "最高3年",
+       "zh-hant": "最高3年",
+       "ms": "Hingga 3 tahun",
+       "ta": "3 ஆண்டுகள் வரை"
       },
       "loss": true
      }
@@ -1281,17 +1553,33 @@
    },
    "diagram": {
     "title": {
-     "en": "Letters your friend asks you to deliver"
+     "en": "Letters your friend asks you to deliver",
+     "zh-hans": "朋友托你送的信",
+     "zh-hant": "朋友託你送的信",
+     "ms": "Surat yang kawan anda minta anda hantar",
+     "ta": "நண்பர் உங்களிடம் கொடுத்தனுப்பும் கடிதங்கள்"
     },
     "stepper": {
      "label": {
-      "en": "Letters"
+      "en": "Letters",
+      "zh-hans": "封信",
+      "zh-hant": "封信",
+      "ms": "pucuk surat",
+      "ta": "கடிதங்கள்"
      },
      "add": {
-      "en": "Add a letter"
+      "en": "Add a letter",
+      "zh-hans": "加一封",
+      "zh-hant": "加一封",
+      "ms": "Tambah sepucuk",
+      "ta": "கடிதம் சேர்க்க"
      },
      "remove": {
-      "en": "Take one away"
+      "en": "Take one away",
+      "zh-hans": "减一封",
+      "zh-hant": "減一封",
+      "ms": "Kurangkan sepucuk",
+      "ta": "ஒன்றைக் குறைக்க"
      },
      "art": "letter",
      "max": 8,
@@ -1300,13 +1588,25 @@
      "min": 1
     },
     "safe": {
-     "en": "Looks allowed"
+     "en": "Looks allowed",
+     "zh-hans": "看来允许",
+     "zh-hant": "看來可以",
+     "ms": "Nampaknya dibenarkan",
+     "ta": "அனுமதி உள்ளதுபோல் தெரிகிறது"
     },
     "bad": {
-     "en": "Looks like a crime"
+     "en": "Looks like a crime",
+     "zh-hans": "看来属于犯罪",
+     "zh-hant": "看來屬於犯罪",
+     "ms": "Nampaknya satu jenayah",
+     "ta": "குற்றம்போல் தெரிகிறது"
     },
     "note": {
-     "en": "One errand, unpaid, for one sender. If the exception covers only the sender, even one letter looks like a crime."
+     "en": "One errand, unpaid, for one sender. If the exception covers only the sender, even one letter looks like a crime.",
+     "zh-hans": "以跑一趟、不收钱、替一名寄信人送信计算。如果豁免只涵盖寄信人自己，那么连送一封信看来也属于犯罪。",
+     "zh-hant": "只跑一趟，不收錢，只替一名寄件人送。如果豁免只涵蓋寄件人自己，連送1封信看來也屬於犯罪。",
+     "ms": "Satu penghantaran, tanpa bayaran, untuk seorang pengirim. Jika pengecualian itu meliputi pengirim sahaja, sepucuk surat pun nampaknya satu jenayah.",
+     "ta": "ஒரே அனுப்புநருக்காக, ஊதியமின்றி, ஒரு முறை செய்யும் உதவி. விதிவிலக்கு அனுப்புநருக்கு மட்டுமே பொருந்தும் என்றால், ஒரு கடிதம்கூடக் குற்றம்போல் தெரிகிறது."
     },
     "states": {
      "0": {
@@ -1360,32 +1660,60 @@
   {
    "finding": "B23-04",
    "sentence": {
-    "en": "One more tonne of carbon can cost a factory"
+    "en": "One more tonne of carbon can cost a factory",
+    "zh-hans": "多排放一吨碳，工厂可能要多缴",
+    "zh-hant": "多排1公噸碳，一家工廠可能要多繳",
+    "ms": "Satu tan lagi karbon boleh menyebabkan sebuah kilang perlu membayar",
+    "ta": "இன்னும் ஒரே ஒரு டன் கரிமத்தால் ஒரு தொழிற்சாலைக்கு வரக்கூடியது"
    },
    "number": {
-    "en": "S$1,125,000"
+    "en": "S$1,125,000",
+    "zh-hans": "S$1,125,000",
+    "zh-hant": "S$1,125,000",
+    "ms": "S$1,125,000",
+    "ta": "S$1,125,000"
    },
    "after": {
-    "en": "in tax."
+    "en": "in tax.",
+    "zh-hans": "的税。",
+    "zh-hant": "的稅。",
+    "ms": "sebagai cukai.",
+    "ta": "வரி."
    },
    "explanation": {
-    "en": "At 24,999 tonnes a year, a factory pays no carbon tax. At 25,000, it pays for every tonne from the first, at the 2026 rate of S$45. This is for a facility already registered as taxable, and government allowances can cut the bill."
+    "en": "At 24,999 tonnes a year, a factory pays no carbon tax. At 25,000, it pays for every tonne from the first, at the 2026 rate of S$45. This is for a facility already registered as taxable, and government allowances can cut the bill.",
+    "zh-hans": "一年排放24,999吨，工厂不用缴碳税。到了25,000吨，从第一吨起，每吨都要缴税，2026年的税率是每吨S$45。这里指已登记为应税的设施；政府给予的排放配额可以减少税额。",
+    "zh-hant": "一年排放24,999公噸，工廠不用繳碳稅。到了25,000公噸，就要從第1公噸起，每公噸都按2026年的稅率S$45繳稅。這裡說的是已登記為應課稅的設施；政府給予的配額可以減少稅款。",
+    "ms": "Jika pelepasannya 24,999 tan setahun, sebuah kilang tidak membayar cukai karbon. Jika 25,000 tan, ia membayar untuk setiap tan, bermula dengan yang pertama, pada kadar 2026 sebanyak S$45. Ini bagi kemudahan yang sudah didaftarkan sebagai boleh dikenakan cukai, dan elaun pemerintah boleh mengurangkan bilnya.",
+    "ta": "ஆண்டுக்கு 24,999 டன் வெளியேற்றும் தொழிற்சாலை கரிம வரி செலுத்துவதில்லை. 25,000 டன்னை எட்டினால், முதல் டன்னிலிருந்து ஒவ்வொரு டன்னுக்கும் வரி செலுத்தும்; 2026ஆம் ஆண்டின் வரி விகிதம் டன்னுக்கு S$45. இது, வரிக்குரியதாக ஏற்கெனவே பதிவுசெய்யப்பட்ட தொழிற்கூடத்திற்குப் பொருந்தும். அரசாங்கம் வழங்கும் ஒதுக்கீட்டுச் சலுகைகள் வரியைக் குறைக்கலாம்."
    },
    "chart": {
     "title": {
-     "en": "Carbon tax for one factory"
+     "en": "Carbon tax for one factory",
+     "zh-hans": "一家工厂的碳税",
+     "zh-hant": "一家工廠的碳稅",
+     "ms": "Cukai karbon bagi sebuah kilang",
+     "ta": "ஒரு தொழிற்சாலைக்கான கரிம வரி"
     },
     "plot": 1,
     "readouts": [
      {
       "label": {
-       "en": "Tonnes in the year"
+       "en": "Tonnes in the year",
+       "zh-hans": "全年排放吨数",
+       "zh-hant": "全年公噸數",
+       "ms": "Tan dalam setahun",
+       "ta": "ஆண்டில் வெளியேற்றிய டன்"
       },
       "column": 0
      },
      {
       "label": {
-       "en": "Carbon tax"
+       "en": "Carbon tax",
+       "zh-hans": "碳税",
+       "zh-hant": "碳稅",
+       "ms": "Cukai karbon",
+       "ta": "கரிம வரி"
       },
       "column": 1,
       "prefix": "S$",
@@ -1393,7 +1721,11 @@
      },
      {
       "label": {
-       "en": "Added by the last tonne"
+       "en": "Added by the last tonne",
+       "zh-hans": "最后一吨增加的税",
+       "zh-hant": "最後1公噸增加的稅",
+       "ms": "Tambahan akibat tan terakhir",
+       "ta": "கடைசி டன்னால் கூடிய வரி"
       },
       "column": 2,
       "prefix": "S$"
@@ -1402,16 +1734,28 @@
     "scenarios": [
      {
       "label": {
-       "en": "2026"
+       "en": "2026",
+       "zh-hans": "2026年",
+       "zh-hant": "2026年",
+       "ms": "2026",
+       "ta": "2026"
       },
       "note": {
-       "en": "S$45 a tonne from 2026, for a registered facility with no allowance."
+       "en": "S$45 a tonne from 2026, for a registered facility with no allowance.",
+       "zh-hans": "2026年起每吨S$45，以已登记、没有配额的设施计算。",
+       "zh-hant": "2026年起每公噸S$45，適用於已登記而沒有配額的設施。",
+       "ms": "S$45 bagi setiap tan mulai 2026, untuk kemudahan berdaftar tanpa elaun.",
+       "ta": "2026 முதல் டன்னுக்கு S$45; ஒதுக்கீட்டுச் சலுகை இல்லாத, பதிவுசெய்யப்பட்ட தொழிற்கூடத்திற்கு."
       },
       "marks": [
        {
         "point": 10,
         "label": {
-         "en": "25,000 tonnes"
+         "en": "25,000 tonnes",
+         "zh-hans": "25,000吨",
+         "zh-hant": "25,000公噸",
+         "ms": "25,000 tan",
+         "ta": "25,000 டன்"
         }
        }
       ],
@@ -1525,16 +1869,28 @@
      },
      {
       "label": {
-       "en": "2024–25"
+       "en": "2024–25",
+       "zh-hans": "2024–25年",
+       "zh-hant": "2024–25年",
+       "ms": "2024–25",
+       "ta": "2024–25"
       },
       "note": {
-       "en": "S$25 a tonne in 2024 and 2025, for a registered facility with no allowance."
+       "en": "S$25 a tonne in 2024 and 2025, for a registered facility with no allowance.",
+       "zh-hans": "2024年和2025年每吨S$25，以已登记、没有配额的设施计算。",
+       "zh-hant": "2024年和2025年每公噸S$25，適用於已登記而沒有配額的設施。",
+       "ms": "S$25 bagi setiap tan pada 2024 dan 2025, untuk kemudahan berdaftar tanpa elaun.",
+       "ta": "2024, 2025ஆம் ஆண்டுகளில் டன்னுக்கு S$25; ஒதுக்கீட்டுச் சலுகை இல்லாத, பதிவுசெய்யப்பட்ட தொழிற்கூடத்திற்கு."
       },
       "marks": [
        {
         "point": 10,
         "label": {
-         "en": "25,000 tonnes"
+         "en": "25,000 tonnes",
+         "zh-hans": "25,000吨",
+         "zh-hant": "25,000公噸",
+         "ms": "25,000 tan",
+         "ta": "25,000 டன்"
         }
        }
       ],
@@ -1648,16 +2004,28 @@
      },
      {
       "label": {
-       "en": "2023"
+       "en": "2023",
+       "zh-hans": "2023年",
+       "zh-hant": "2023年",
+       "ms": "2023",
+       "ta": "2023"
       },
       "note": {
-       "en": "S$5 a tonne up to 2023, for a registered facility."
+       "en": "S$5 a tonne up to 2023, for a registered facility.",
+       "zh-hans": "2023年及之前每吨S$5，以已登记的设施计算。",
+       "zh-hant": "2023年及以前每公噸S$5，適用於已登記的設施。",
+       "ms": "S$5 bagi setiap tan hingga 2023, untuk kemudahan berdaftar.",
+       "ta": "2023 வரை டன்னுக்கு S$5; பதிவுசெய்யப்பட்ட தொழிற்கூடத்திற்கு."
       },
       "marks": [
        {
         "point": 10,
         "label": {
-         "en": "25,000 tonnes"
+         "en": "25,000 tonnes",
+         "zh-hans": "25,000吨",
+         "zh-hant": "25,000公噸",
+         "ms": "25,000 tan",
+         "ta": "25,000 டன்"
         }
        }
       ],
@@ -1775,41 +2143,81 @@
   {
    "finding": "B09-01",
    "sentence": {
-    "en": "Bring in a 31st egg and, under a new law, face up to"
+    "en": "Bring in a 31st egg and, under a new law, face up to",
+    "zh-hans": "带第31个蛋入境，按一项新法令，可被判处",
+    "zh-hant": "帶第31顆蛋入境，按一項新法，最高可判",
+    "ms": "Bawa masuk telur ke-31 dan, di bawah sebuah undang-undang baharu, anda boleh dihukum hingga",
+    "ta": "சிங்கப்பூருக்குள் 31ஆவது முட்டையைக் கொண்டுவந்தால், ஒரு புதிய சட்டத்தின்கீழ்"
    },
    "number": {
-    "en": "3 months"
+    "en": "3 months",
+    "zh-hans": "最高3个月",
+    "zh-hant": "3個月",
+    "ms": "3 bulan",
+    "ta": "3 மாதம் வரை"
    },
    "after": {
-    "en": "in jail."
+    "en": "in jail.",
+    "zh-hans": "监禁。",
+    "zh-hant": "監禁。",
+    "ms": "penjara.",
+    "ta": "சிறைத்தண்டனை விதிக்கப்படலாம்."
    },
    "explanation": {
-    "en": "Under a 2025 Act, a 31st egg makes the whole load an unlicensed import. The import part of that Act has not started, as far as we could find. Today’s limit is also 30 eggs a person, but we have not checked today’s penalty."
+    "en": "Under a 2025 Act, a 31st egg makes the whole load an unlicensed import. The import part of that Act has not started, as far as we could find. Today’s limit is also 30 eggs a person, but we have not checked today’s penalty.",
+    "zh-hans": "根据2025年的一项法令，带到第31个蛋，整批都算无执照进口。据我们所能查到的资料，该法令的进口部分尚未生效。现行限额也是每人30个蛋，但我们没有查核现行刑罚。",
+    "zh-hant": "按2025年的一部法令，帶到第31顆蛋，整批都算無許可證進口。據我們所能查到的，該法令的進口部分尚未生效。現行上限也是每人30顆蛋，但我們沒有查核現行的刑罰。",
+    "ms": "Di bawah Akta yang diluluskan pada 2025, telur ke-31 menjadikan seluruh bawaan itu import tanpa lesen. Setakat carian kami, bahagian import dalam Akta itu belum berkuat kuasa. Had sekarang juga 30 biji telur bagi setiap orang, tetapi kami belum menyemak hukuman sekarang.",
+    "ta": "2025ஆம் ஆண்டுச் சட்டம் ஒன்றின்கீழ், 31ஆவது முட்டை சேர்ந்தால், கொண்டுவரும் முட்டைகள் அனைத்துமே உரிமமில்லா இறக்குமதி ஆகிவிடும். நாங்கள் கண்டறிந்தவரை, அந்தச் சட்டத்தின் இறக்குமதிப் பகுதி இன்னும் நடப்புக்கு வரவில்லை. இன்றைய வரம்பும் ஒருவருக்கு 30 முட்டைகள்தான். ஆனால் இன்றைய தண்டனையை நாங்கள் சரிபார்க்கவில்லை."
    },
    "compare": {
     "title": {
-     "en": "Longest jail term for eggs in your luggage, under the new law"
+     "en": "Longest jail term for eggs in your luggage, under the new law",
+     "zh-hans": "按新法令，行李中带蛋的最高刑期",
+     "zh-hant": "按新法，行李中帶蛋的最高刑期",
+     "ms": "Tempoh penjara paling lama kerana telur dalam bagasi anda, di bawah undang-undang baharu",
+     "ta": "புதிய சட்டத்தின்கீழ், பயணப் பையில் உள்ள முட்டைகளுக்கான மிக நீண்ட சிறைத்தண்டனை"
     },
     "unit": {
-     "en": "months"
+     "en": "months",
+     "zh-hans": "个月",
+     "zh-hant": "個月",
+     "ms": "bulan",
+     "ta": "மாதங்கள்"
     },
     "rows": [
      {
       "label": {
-       "en": "30 eggs"
+       "en": "30 eggs",
+       "zh-hans": "30个蛋",
+       "zh-hant": "30顆蛋",
+       "ms": "30 biji telur",
+       "ta": "30 முட்டைகள்"
       },
       "value": 0,
       "display": {
-       "en": "None"
+       "en": "None",
+       "zh-hans": "无",
+       "zh-hant": "無",
+       "ms": "Tiada",
+       "ta": "இல்லை"
       }
      },
      {
       "label": {
-       "en": "31 eggs"
+       "en": "31 eggs",
+       "zh-hans": "31个蛋",
+       "zh-hant": "31顆蛋",
+       "ms": "31 biji telur",
+       "ta": "31 முட்டைகள்"
       },
       "value": 3,
       "display": {
-       "en": "Up to 3 months"
+       "en": "Up to 3 months",
+       "zh-hans": "最高3个月",
+       "zh-hant": "最高3個月",
+       "ms": "Hingga 3 bulan",
+       "ta": "3 மாதங்கள் வரை"
       },
       "loss": true
      }
@@ -1817,17 +2225,33 @@
    },
    "diagram": {
     "title": {
-     "en": "Eggs in one traveller’s luggage, under the new law"
+     "en": "Eggs in one traveller’s luggage, under the new law",
+     "zh-hans": "一名旅客行李中的蛋（按新法令）",
+     "zh-hant": "按新法，一名旅客行李中的蛋",
+     "ms": "Telur dalam bagasi seorang pengembara, di bawah undang-undang baharu",
+     "ta": "புதிய சட்டத்தின்கீழ், ஒரு பயணியின் பையில் உள்ள முட்டைகள்"
     },
     "stepper": {
      "label": {
-      "en": "Eggs"
+      "en": "Eggs",
+      "zh-hans": "个蛋",
+      "zh-hant": "顆蛋",
+      "ms": "biji telur",
+      "ta": "முட்டைகள்"
      },
      "add": {
-      "en": "Add an egg"
+      "en": "Add an egg",
+      "zh-hans": "加一个",
+      "zh-hant": "加一顆",
+      "ms": "Tambah sebiji",
+      "ta": "முட்டை சேர்க்க"
      },
      "remove": {
-      "en": "Take one out"
+      "en": "Take one out",
+      "zh-hans": "拿走一个",
+      "zh-hant": "減一顆",
+      "ms": "Keluarkan sebiji",
+      "ta": "ஒன்றை நீக்க"
      },
      "art": "egg",
      "max": 40,
@@ -1836,13 +2260,25 @@
      "start": 30
     },
     "safe": {
-     "en": "Allowed without a licence"
+     "en": "Allowed without a licence",
+     "zh-hans": "无须执照即可携带",
+     "zh-hant": "無須許可證，可以攜帶",
+     "ms": "Dibenarkan tanpa lesen",
+     "ta": "உரிமமின்றி அனுமதி உண்டு"
     },
     "bad": {
-     "en": "The whole load is an unlicensed import"
+     "en": "The whole load is an unlicensed import",
+     "zh-hans": "整批都算无执照进口",
+     "zh-hant": "整批都算無許可證進口",
+     "ms": "Seluruh bawaan itu ialah import tanpa lesen",
+     "ta": "முட்டைகள் அனைத்துமே உரிமமில்லா இறக்குமதி"
     },
     "note": {
-     "en": "All the food together must also weigh 15 kg or less. This part of the 2025 Act has not started, as far as we could find."
+     "en": "All the food together must also weigh 15 kg or less. This part of the 2025 Act has not started, as far as we could find.",
+     "zh-hans": "所有食品加起来也不得超过15公斤。据我们所能查到的资料，2025年法令的这个部分尚未生效。",
+     "zh-hant": "所有食品合計也不得超過15公斤。據我們所能查到的，2025年法令的這一部分尚未生效。",
+     "ms": "Jumlah berat semua makanan juga mesti 15 kg atau kurang. Setakat carian kami, bahagian ini dalam Akta 2025 belum berkuat kuasa.",
+     "ta": "எல்லா உணவுப் பொருள்களின் மொத்த எடையும் 15 கிலோகிராம் அல்லது அதற்குக் குறைவாக இருக்க வேண்டும். நாங்கள் கண்டறிந்தவரை, 2025ஆம் ஆண்டுச் சட்டத்தின் இந்தப் பகுதி இன்னும் நடப்புக்கு வரவில்லை."
     },
     "states": {
      "0": {
