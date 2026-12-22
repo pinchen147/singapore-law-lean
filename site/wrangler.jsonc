@@ -1,0 +1,22 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "singapore-law-lean",
+  // No "main": Cloudflare serves the files directly, without a Worker script.
+  "compatibility_date": "2026-12-22",
+
+  // Not a credential: it appears in every dashboard URL.
+  "account_id": "a93074f929f345d86d9f8a8069ae4613",
+
+  // The zone is on this account, so Cloudflare adds the DNS record and certificate.
+  "routes": [{ "pattern": "singapore-law-lean.pinchen.me", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+
+  "assets": {
+    "directory": "./out",
+    // Pages are <path>/index.html and are served at <path>/.
+    "html_handling": "auto-trailing-slash",
+    // The nearest 404.html, so each language has its own.
+    "not_found_handling": "404-page"
+  }
+}

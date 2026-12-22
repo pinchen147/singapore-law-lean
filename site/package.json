@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "sample": "node build.mjs --sample",
+    "test": "node test/run.mjs"
+  },
+  "devDependencies": { "axe-core": "4.14.1" }
+}

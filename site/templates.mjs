@@ -1,0 +1,314 @@
+// Turns the data into HTML. Pure: no file access here.
+import { TOPICS, topicsOf } from './topics.mjs';
+import { chartCard } from './chart.mjs';
+
+const SITE = 'https://singapore-law-lean.pinchen.me';
+const REPO = 'https://github.com/pinchen147/singapore-law-lean';
+export const LANGS = [
+  { code: 'en', tag: 'en', name: 'English' },
+  { code: 'zh-hans', tag: 'zh-Hans', name: '简体中文' },
+  { code: 'zh-hant', tag: 'zh-Hant', name: '繁體中文' },
+  { code: 'ms', tag: 'ms', name: 'Bahasa Melayu' },
+  { code: 'ta', tag: 'ta', name: 'தமிழ்' },
+];
+// Our mark: the end wall of an HDB block with § where the block number goes, corridors beside it, one cut short.
+const MARK = '<svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path class="m1" d="M3 2h22v36H3zM27 2h10v4H27zM27 10h10v4H27zM27 26h10v4H27zM27 34h10v4H27z"/><path class="m2" d="M27 18h5v4h-5z"/><path class="m3" d="M17.9 12.3C17 8.6 10.2 8.7 10.2 12.7c0 4.2 8.3 4.6 8.3 9.2 0 2-1.6 3.2-3.2 3.5M10.1 27.7c.9 3.7 7.7 3.6 7.7-.4 0-4.2-8.3-4.6-8.3-9.2 0-2 1.6-3.2 3.2-3.5"/></svg>';
+const KINDS = ['cliff', 'penalty', 'contradiction', 'gap', 'order', 'reference', 'oddity'];
+const PAGE = 20, FIRST = 12; // Rows shown before paging, or before "Show all". style.css repeats both numbers.
+
+export const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const num = (n) => Number(n).toLocaleString('en-SG');
+const slug = (id) => id.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const byName = (a, b) => a.name.localeCompare(b.name, 'en');
+
+// "Income Tax Act 1947, s 10(2)(a)" -> the Act, and "section 10(2)(a)".
+function cite(label) {
+  const m = /^(.*?\b(?:Act|Code|Charter|Constitution|Ordinance)\b[^,]*),\s*(.+)$/.exec(label);
+  const spell = (s) => s.replace(/\bss (?=\d)/g, 'sections ').replace(/\bs (?=\d)/g, 'section ').replace(/\bpara (?=\d)/g, 'paragraph ');
+  return m ? { act: m[1], place: spell(m[2]) } : { act: '', place: spell(label) };
+}
+
+const KEYWORDS = /\b(namespace|end|def|theorem|lemma|example|structure|inductive|instance|where|if|then|else|match|with|fun|let|in|by|have|show|from|at|open|abbrev|deriving|Prop|Type)\b/g;
+function leanHtml(code) {
+  return code.split(/(\/-[\s\S]*?-\/|--[^\n]*)/).map((part, i) =>
+    i % 2 ? `<i>${esc(part)}</i>` : esc(part).replace(KEYWORDS, '<b>$1</b>')).join('');
+}
+
+// Our own sentences say S$. Quotes from an Act keep the plain $ of the original.
+const sgd = (s) => (typeof s === 'string' ? s.replace(/(?<![A-Za-z])\$(?=\d)/g, 'S$') : s);
+const PROSE = ['title', 'summary', 'example', 'caveat', 'current'];
+function localise(f) {
+  const out = { ...f };
+  for (const k of PROSE) out[k] = sgd(f[k]);
+  for (const k of ['assumptions', 'theorems']) if (f[k]) out[k] = f[k].map(sgd);
+  return out;
+}
+
+export function makeSite(data) {
+  const { sample, ui, translated, assets, downloads, amendments, lean, hero } = data;
+  const acts = [...data.acts].sort(byName);
+  const findings = data.findings.map(localise).sort((a, b) => (b.wow ?? 0) - (a.wow ?? 0));
+  const actById = new Map(acts.map((a) => [a.id, a]));
+  const findingsOf = new Map();
+  for (const f of findings) for (const id of new Set((f.provisions ?? []).map((p) => p.act)))
+    findingsOf.set(id, [...(findingsOf.get(id) ?? []), f]);
+  const broken = (a) => a.broken?.length ?? 0;
+  const changes = (id) => amendments?.[id] ?? [];
+  const heroFinding = findings.find((f) => f.id === hero.finding) ?? (hero.finding ? null : findings[0]) ?? null;
+  const totals = {
+    sections: acts.reduce((n, a) => n + (a.sections ?? 0), 0),
+    refs: acts.reduce((n, a) => n + (a.refs ?? 0), 0),
+    broken: acts.reduce((n, a) => n + broken(a), 0),
+    theorems: findings.reduce((n, f) => n + (f.theorems?.length ?? 0), 0),
+  };
+  const pages = [], urls = [];
+
+  for (const { code, tag } of LANGS) {
+    const base = code === 'en' ? '/' : `/${code}/`;
+    const strings = ui[code];
+
+    // Text lookup. raw() gives the text, la() the lang attribute for a fallback, t() both together.
+    const missing = (key) => code !== 'en' && !strings[key];
+    const raw = (key, vars = {}) => {
+      const text = strings[key] || ui.en[key];
+      if (!text) throw new Error(`ui.en.json has no "${key}"`);
+      return text.replace(/\{(\w+)\}/g, (m, k) => vars[k] ?? m);
+    };
+    const la = (key) => (missing(key) ? ' lang="en"' : '');
+    const t = (key, vars) => (missing(key) ? `<span lang="en">${esc(raw(key, vars))}</span>` : esc(raw(key, vars)));
+    const enAttr = code === 'en' ? '' : ' lang="en"';
+    const en = (text) => (code === 'en' ? esc(text) : `<span lang="en">${esc(text)}</span>`);
+    // A field that translators may supply, by finding.
+    const field = (f, key) => { const v = translated[code]?.[f.id]?.[key]; return v ? { text: sgd(v), attr: '' } : { text: f[key] ?? '', attr: enAttr }; };
+    // A map of languages from hero.json, or a plain English string.
+    const pick = (v) => {
+      if (v == null || typeof v !== 'object') return { text: v ?? '', attr: enAttr };
+      return v[code] ? { text: v[code], attr: '' } : { text: v.en ?? '', attr: enAttr };
+    };
+    const el = (name, v, cls = '') => `<${name}${cls && ` class="${cls}"`}${v.attr}>${esc(v.text)}</${name}>`;
+
+    const kindName = (k) => (ui.en[`kind.${k}`] ? t(`kind.${k}`) : en(k));
+    const where = (w) => {
+      const m = /^(section|article|schedule)-0*(\d+)([a-z]*)$/.exec(w);
+      return m ? t(`where.${m[1]}`, { n: m[2] + m[3].toUpperCase() }) : en(w);
+    };
+    const actLink = (id, name) => (actById.has(id) ? `<a href="${base}acts/${id}/"${enAttr}>${esc(name)}</a>` : en(name));
+    const findingUrl = (f) => `${base}findings/${slug(f.id)}/`;
+    const plate = (f) => { const p = f.provisions?.[0]; if (!p) return ''; const c = cite(p.label); return `<span class="cite"${enAttr}><span class="plate">${esc(c.place)}</span> <span>${esc(c.act)}</span></span>`; };
+
+    const page = (rel, { title, titleAttr = '', desc, descAttr = '', body, cls = '', index = true }) => {
+      const full = rel === '' ? title : `${title} | ${raw('site.name')}`;
+      const href = (l) => (l.code === 'en' ? '/' : `/${l.code}/`) + (index ? rel : '');
+      const here = LANGS.find((l) => l.code === code);
+      const alternates = index ? `<link rel="canonical" href="${SITE}${base}${rel}">
+${LANGS.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}${href(l)}">`).join('\n')}
+<link rel="alternate" hreflang="x-default" href="${SITE}/${rel}">
+<meta property="og:url" content="${SITE}${base}${rel}">` : '';
+      const html = `<!doctype html>
+<html lang="${tag}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title${titleAttr}>${esc(full)}</title>
+<meta name="description"${descAttr} content="${esc(desc)}">
+${sample || !index ? '<meta name="robots" content="noindex">\n' : ''}${alternates}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${esc(raw('site.name'))}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+${assets['share.png'] ? `<meta property="og:image" content="${SITE}${assets['share.png']}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
+<link rel="icon" href="${assets['mark.svg']}" type="image/svg+xml">
+<link rel="preload" href="${assets['anek-latin.woff2']}" as="font" type="font/woff2" crossorigin>
+${code === 'ta' ? `<link rel="preload" href="${assets['anek-tamil.woff2']}" as="font" type="font/woff2" crossorigin>\n` : ''}<link rel="stylesheet" href="${assets['style.css']}">
+<script src="${assets['app.js']}" type="module"></script>
+</head>
+<body${cls && ` class="${cls}"`}>
+<a class="skip" href="#main">${t('skip')}</a>
+${sample ? `<aside class="sample"><strong>SAMPLE</strong> ${t('sample.banner')}</aside>` : ''}
+<header class="top wrap">
+<a class="brand" href="${base}">${MARK}<span${la('site.name')}>${esc(raw('site.name'))}</span></a>
+<nav aria-labelledby="nav-label"><span class="vh" id="nav-label">${t('nav.label')}</span>
+<a href="${base}#findings">${t('nav.findings')}</a>
+<a href="${base}#references">${t('nav.references')}</a>
+<a href="${base}#acts">${t('nav.acts')}</a>
+<a href="${base}#method">${t('nav.method')}</a>
+<a href="${REPO}">${t('nav.source')}</a>
+</nav>
+<details class="lang"><summary><span class="vh">${t('lang.label')}: </span>${here.name}</summary>
+<ul>${LANGS.map((l) => `<li><a href="${href(l)}" lang="${l.tag}" hreflang="${l.tag}"${l.code === code ? ' aria-current="true"' : ''}>${l.name}</a></li>`).join('')}</ul></details>
+</header>
+<main id="main" tabindex="-1">
+${body}
+</main>
+<footer class="wrap">
+<p>${t('footer.copyright')} ${t('footer.gazette')}</p>
+<p>${t('footer.independent')} ${t('footer.advice')}</p>
+<p><a href="https://www.egazette.gov.sg">egazette.gov.sg</a> <a href="${REPO}">github.com/pinchen147/singapore-law-lean</a></p>
+</footer>
+</body>
+</html>
+`;
+      pages.push([`${base.slice(1)}${rel === '404' ? '404.html' : `${rel}index.html`}`, html]);
+      if (index) urls.push(base + rel);
+    };
+
+    // ---- shared pieces -------------------------------------------------------------------------
+    const quotes = (f, limit = Infinity) => (f.provisions ?? []).slice(0, limit).map((p) => {
+      const c = cite(p.label);
+      return `<figure class="law"><blockquote lang="en">${esc(p.quote)}</blockquote><figcaption><span class="plate"${enAttr}>${esc(c.place)}</span> ${c.act ? actLink(p.act, c.act) : ''}</figcaption></figure>`;
+    }).join('\n');
+
+    // A theorem is recorded as "name: meaning".
+    const theorems = (f) => `<ul class="theorems">${f.theorems.map((x) => { const m = /^([\w.']+):\s*([\s\S]+)$/.exec(x); return m ? `<li>${en(m[2][0].toUpperCase() + m[2].slice(1))}<br><code>${esc(m[1])}</code></li>` : `<li>${en(x)}</li>`; }).join('')}</ul>`;
+
+    const detail = (f) => {
+      const example = field(f, 'example'), caveat = field(f, 'caveat');
+      const conditions = translated[code]?.[f.id]?.assumptions;
+      const state = /^(unchanged|changed|unknown)\b/i.exec(f.current ?? '')?.[1].toLowerCase();
+      const part = (key, body, note) => `<section class="part"><h2>${t(key)}</h2>${note ? `<p class="note">${t(note)}</p>` : ''}<div>${body}</div></section>`;
+      return `<div class="detail">
+${example.text ? part('finding.numbers', el('p', example)) : ''}
+${f.assumptions?.length ? part('finding.conditions', `<ul>${(conditions ?? f.assumptions).map((a) => `<li>${conditions ? esc(sgd(a)) : en(a)}</li>`).join('')}</ul>`, 'finding.conditions.note') : ''}
+${f.provisions?.length ? part('finding.words', quotes(f), 'finding.words.note') : ''}
+${caveat.text ? part('finding.caveat', el('p', caveat)) : ''}
+${f.current ? part('finding.now', state ? `<p>${t(`finding.now.${state}`)}</p>${/^(unchanged since 2021|changed|unknown)$/i.test(f.current) ? '' : `<p>${en(f.current)}</p>`}` : `<p>${en(f.current)}</p>`) : ''}
+${f.theorems?.length ? part('finding.theorems', theorems(f), 'finding.theorems.note') : ''}
+</div>`;
+    };
+
+    const brokenList = (list) => `<ul class="broken">${list.map((b) => `<li><p><span>${t('refs.where')} <strong>${where(b.where)}</strong></span> <span>${t('refs.points')} <span class="plate lost"${enAttr}>${esc(b.cites)}</span></span></p>${b.quote ? `<blockquote lang="en">${esc(b.quote)}</blockquote>` : ''}</li>`).join('')}</ul>`;
+
+    // ---- home ----------------------------------------------------------------------------------
+    const sentence = pick(hero.sentence), number = pick(hero.number), after = pick(hero.after);
+    const heroHtml = () => {
+      const f = heroFinding;
+      if (!f) return `<section class="hero wrap plain"><div><h1>${t('hero.empty.title')}</h1><p class="lede">${t('hero.empty.text')}</p></div></section>`;
+      const explain = hero.explanation ? pick(hero.explanation) : field(f, 'summary');
+      const h1 = number.text
+        ? `<h1>${el('span', sentence, 'say')} ${el('strong', number, 'big')} ${after.text ? el('span', after, 'say') : ''}</h1>`
+        : `<h1 class="words"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h1>`;
+      return `<section class="hero wrap">
+<div>${plate(f)}${h1}${el('p', explain, 'lede')}<p><a class="go" href="${findingUrl(f)}">${t('hero.link')}</a></p></div>
+${hero.chart ? chartCard(hero.chart, { t, pick, raw, la, esc }) : `<div class="card"><h2>${t('hero.words')}</h2>${quotes(f, 2)}</div>`}
+</section>`;
+    };
+
+    const total = (key, n, href, ready) => `<li><a href="#${href}"><strong>${ready ? num(n) : '–'}</strong> <span>${t(`totals.${key}`)}</span>${ready ? '' : ` <span class="vh">${t('totals.pending')}</span>`}</a></li>`;
+
+    const featured = (hero.featured ?? []).map((id) => findings.find((f) => f.id === id)).filter(Boolean);
+    for (const f of findings) {
+      if (featured.length >= 3) break;
+      if (f !== heroFinding && !featured.includes(f) && !featured.some((g) => g.kind === f.kind)) featured.push(f);
+    }
+    const kinds = [...new Set([...KINDS, ...findings.map((f) => f.kind)])].filter((k) => findings.some((f) => f.kind === k));
+    const chip = (group, value, label, count) => `<button type="button" data-${group}="${esc(value)}" aria-pressed="${value === ''}">${label}${count == null ? '' : ` <span>${num(count)}</span>`}</button>`;
+    const search = (id, key) => `<p class="search"><label for="${id}">${t(key)}</label><input id="${id}" type="search" autocomplete="off"></p>`;
+
+    const row = (f) => `<li data-kind="${esc(f.kind)}"><details data-src="${findingUrl(f)}"><summary><span class="kind">${kindName(f.kind)}</span>${el('strong', field(f, 'title'))}${plate(f)}</summary>
+<div class="open">${el('p', field(f, 'summary'))}<div class="slot"></div><p><a href="${findingUrl(f)}">${t('findings.open')}</a></p></div></details></li>`;
+
+    const findingsHtml = `<section id="findings" class="block wrap">
+<h2>${t('findings.title')}</h2><p class="lede">${t('findings.intro')}</p>
+${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<ul class="three">${featured.map((f) => `<li><p class="kind">${kindName(f.kind)}</p><h3${field(f, 'title').attr}><a href="${findingUrl(f)}">${esc(field(f, 'title').text)}</a></h3>${el('p', field(f, 'summary'))}</li>`).join('')}</ul>
+<h3>${t('findings.all')}</h3>
+<div class="bar js"><div class="chips" role="group" aria-labelledby="kind-label"><span class="vh" id="kind-label">${t('findings.filter')}</span>${chip('kind', '', t('filter.all'), findings.length)}${kinds.map((k) => chip('kind', k, kindName(k), findings.filter((f) => f.kind === k).length)).join('')}</div>${search('find', 'findings.search')}</div>
+<ul class="rows" id="rows" data-first="${FIRST}">${findings.map(row).join('\n')}</ul>
+${findings.length > FIRST ? `<p class="js"><button type="button" id="more" class="btn">${t('findings.more', { n: num(findings.length) })}</button></p>` : ''}
+<p class="none" id="rows-none" role="status" hidden>${t('findings.none')}</p>
+<template id="loading">${t('findings.loading')}</template><template id="failed">${t('findings.failed')}</template>`}
+</section>`;
+
+    const worst = acts.filter(broken).sort((a, b) => broken(b) - broken(a));
+    const refsHtml = `<section id="references" class="block wrap">
+<h2>${t('refs.title')}</h2><p class="lede">${t('refs.intro')}</p>
+${!acts.length ? `<p class="none">${t('refs.empty')}</p>` : !worst.length ? `<p class="none">${t('refs.clean')}</p>` : `<p class="count">${t('refs.count', { broken: num(totals.broken), total: num(totals.refs), acts: num(worst.length) })}</p>
+<p>${t('refs.caution')}</p>
+<h3>${t('refs.most')}</h3>
+<ul class="rows">${worst.slice(0, 8).map((a) => `<li><details><summary><strong${enAttr}>${esc(a.name)}</strong><span class="n">${num(broken(a))}</span></summary><div class="open">${brokenList(a.broken.slice(0, 4))}<p><a href="${base}acts/${a.id}/#broken">${t('refs.more', { n: num(broken(a)) })}</a></p></div></details></li>`).join('\n')}</ul>
+<p class="js"><a href="#acts" data-sort-acts="broken">${t('refs.all')}</a></p>`}
+</section>`;
+
+    const COLS = ['sections', 'refs', 'broken', 'findings', 'changed'];
+    const topics = TOPICS.filter((x) => acts.some((a) => topicsOf(a.id).includes(x)));
+    const actRow = (a) => {
+      const v = [a.sections ?? 0, a.refs ?? 0, broken(a), findingsOf.get(a.id)?.length ?? 0, changes(a.id).length];
+      return `<tr data-t="${topicsOf(a.id).join(' ')}"><th scope="row"><a href="${base}acts/${a.id}/"${enAttr}>${esc(a.name)}</a></th>${v.map((n, i) => `<td${n ? '' : ' class="z"'}>${COLS[i] === 'changed' && !amendments ? '–' : num(n)}</td>`).join('')}</tr>`;
+    };
+    const actsHtml = `<section id="acts" class="block wrap">
+<h2>${t('acts.title')}</h2><p class="lede">${t('acts.intro')}</p>
+${!acts.length ? `<p class="none">${t('acts.empty')}</p>` : `<div class="bar js"><div class="chips" role="group" aria-labelledby="topic-label"><span class="vh" id="topic-label">${t('acts.filter')}</span>${chip('topic', '', t('filter.all'))}${topics.map((x) => chip('topic', x, t(`topic.${x}`))).join('')}</div>${search('look', 'acts.search')}
+<p class="sort"><label for="sort">${t('acts.sort')}</label><select id="sort">${['name', ...COLS].map((c) => `<option value="${c}"${la(`acts.${c}`)}>${esc(raw(`acts.${c}`))}</option>`).join('')}</select></p></div>
+<table id="table" data-size="${PAGE}" data-show="broken"><thead><tr>${['name', ...COLS].map((c) => `<th scope="col"${c === 'name' ? ' aria-sort="ascending"' : ''}><button type="button" data-col="${c}">${t(`acts.${c}`)}</button></th>`).join('')}</tr></thead>
+<tbody>${acts.map(actRow).join('\n')}</tbody></table>
+<p class="none" id="acts-none" hidden>${t('acts.none')}</p>
+<div class="pager js"><p role="status"><span id="acts-shown"${la('acts.shown')} data-text="${esc(raw('acts.shown'))}">${esc(raw('acts.shown', { n: num(acts.length) }))}</span></p><button type="button" id="prev" disabled>${t('acts.previous')}</button><span id="acts-page"${la('acts.page')} data-text="${esc(raw('acts.page'))}">${esc(raw('acts.page', { page: 1, pages: Math.ceil(acts.length / PAGE) }))}</span><button type="button" id="next"${acts.length > PAGE ? '' : ' disabled'}>${t('acts.next')}</button></div>`}
+</section>`;
+
+    const downloadLinks = Object.entries(downloads).map(([k, href]) => `<li><a href="${href}" download>${t(`method.data.${k}`)}</a></li>`).join('');
+    const methodHtml = `<section id="method" class="block wrap">
+<h2>${t('method.title')}</h2><p class="lede">${t('method.intro')}</p>
+<div class="four">${['which', 'refs', 'rules', 'open'].map((k) => `<div><h3>${t(`method.${k}`)}</h3><p>${t(`method.${k}.text`)}</p></div>`).join('')}</div>
+<ul class="rows"><li><details><summary><strong>${t('method.data')}</strong></summary><div class="open"><p>${t('method.data.text')}</p>${downloadLinks ? `<ul>${downloadLinks}</ul>` : `<p>${t('method.data.none')}</p>`}</div></details></li>
+<li><details><summary><strong>${t('method.check')}</strong></summary><div class="open"><ol><li>${t('method.check.1')}<pre tabindex="0"><code>curl -sSf https://elan.lean-lang.org/elan-init.sh | sh</code></pre></li><li>${t('method.check.2')}<pre tabindex="0"><code>git clone ${REPO}.git
+cd singapore-law-lean</code></pre></li><li>${t('method.check.3')}<pre tabindex="0"><code>./check.sh cases/*.lean</code></pre></li></ol></div></details></li></ul>
+<h3>${t('method.sources')}</h3>
+<ul class="sources"><li><a href="https://www.egazette.gov.sg">${t('source.egazette')}</a></li><li><a href="https://github.com/lexifina/singapore-law">${t('source.collection')}</a></li><li><a href="https://lean-lang.org">${t('source.lean')}</a></li><li><a href="${REPO}">${t('source.repo')}</a></li></ul>
+</section>`;
+
+    page('', {
+      title: raw('site.name'), titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home',
+      body: `${heroHtml()}
+<ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'acts', acts.length)}${total('sections', totals.sections, 'acts', acts.length)}${total('refs', totals.refs, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>
+${findingsHtml}
+${refsHtml}
+${actsHtml}
+${methodHtml}`,
+    });
+
+    // ---- findings ------------------------------------------------------------------------------
+    findings.forEach((f, i) => {
+      const title = field(f, 'title'), summary = field(f, 'summary');
+      const prev = findings[i - 1], next = findings[i + 1];
+      const step = (g, key) => (g ? `<a href="${findingUrl(g)}"><span>${t(key)}</span> ${el('strong', field(g, 'title'))}</a>` : '<span></span>');
+      page(`findings/${slug(f.id)}/`, {
+        title: title.text, titleAttr: title.attr, desc: summary.text, descAttr: summary.attr,
+        body: `<article class="sheet wrap">
+<p><a href="${base}#findings">${t('finding.back')}</a></p>
+<header><p class="kind">${kindName(f.kind)}</p>${el('h1', title)}${plate(f)}${el('p', summary, 'lede')}
+<p class="js"><button type="button" id="copy"><span>${t('finding.copy')}</span><span hidden>${t('finding.copied')}</span></button></p></header>
+${f === heroFinding && hero.chart ? chartCard(hero.chart, { t, pick, raw, la, esc }) : ''}
+${detail(f)}
+<section class="part" id="proof"><h2>${t('finding.proof')}</h2><div>${lean[f.lean]
+          ? `<pre class="lean" lang="en" tabindex="0"><code>${leanHtml(lean[f.lean])}</code></pre><p><a href="${REPO}/blob/main/cases/${esc(f.lean)}.lean">${t('finding.proof.file')}</a></p>`
+          : f.lean ? `<p><a href="${REPO}/blob/main/cases/${esc(f.lean)}.lean">${t('finding.proof.file')}</a></p>` : `<p>${t('finding.proof.none')}</p>`}</div></section>
+<nav class="steps" aria-labelledby="steps-label"><span class="vh" id="steps-label">${t('findings.title')}</span>${step(prev, 'finding.previous')}${step(next, 'finding.next')}</nav>
+</article>`,
+      });
+    });
+
+    // ---- Acts ----------------------------------------------------------------------------------
+    for (const a of acts) {
+      const list = findingsOf.get(a.id) ?? [], changed = changes(a.id);
+      const facts = [['sections', a.sections ?? 0], ['refs', a.refs ?? 0], ['broken', broken(a)], ['findings', list.length]];
+      page(`acts/${a.id}/`, {
+        title: a.name, titleAttr: enAttr, desc: raw('site.description'), descAttr: la('site.description'),
+        body: `<article class="sheet wrap">
+<p><a href="${base}#acts">${t('act.back')}</a></p>
+<header><h1${enAttr}>${esc(a.name)}</h1>${a.edition ? `<p class="lede">${t('act.edition', { edition: a.edition })}</p>` : ''}
+<dl class="facts">${facts.map(([k, n]) => `<div><dt>${t(`acts.${k}`)}</dt><dd>${num(n)}</dd></div>`).join('')}</dl></header>
+<section class="part"><h2>${t('act.findings')}</h2><div>${list.length ? `<ul class="links">${list.map((f) => `<li><a href="${findingUrl(f)}"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</a> <span class="kind">${kindName(f.kind)}</span></li>`).join('')}</ul>` : `<p>${t('act.findings.none')}</p>`}</div></section>
+<section class="part" id="broken"><h2>${t('act.broken')}</h2><div>${broken(a) ? `<p class="note">${t('refs.caution')}</p>${brokenList(a.broken)}` : `<p>${t('act.broken.none')}</p>`}</div></section>
+<section class="part"><h2>${t('act.changed')}</h2><div>${!amendments ? `<p>${t('act.changed.pending')}</p>` : changed.length ? `<ul class="links">${changed.map((c) => `<li><strong${enAttr}>${esc(c.name)}</strong>${c.repeals ? ` <span>${t('act.changed.repeals')}</span>` : ''}${c.sections?.length ? `<br>${t('act.changed.sections')}: ${esc(c.sections.join(', '))}` : ''}</li>`).join('')}</ul>` : `<p>${t('act.changed.none')}</p>`}</div></section>
+${a.lean ? `<p><a href="${REPO}/blob/main/${esc(a.lean)}">${t('act.lean')}</a></p>` : ''}
+</article>`,
+      });
+    }
+
+    page('404', {
+      title: raw('404.title'), titleAttr: la('404.title'), desc: raw('404.text'), descAttr: la('404.text'), index: false,
+      body: `<article class="sheet wrap"><header><h1>${t('404.title')}</h1><p class="lede">${t('404.text')}</p><p><a class="go" href="${base}">${t('404.home')}</a></p></header></article>`,
+    });
+  }
+  return { pages, urls };
+}

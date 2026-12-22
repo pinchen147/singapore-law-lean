@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "S01-01",
+  "kind": "cliff",
+  "title": "Rent out one more umbrella and lose S$4,800",
+  "summary": "A stall that rents out 1,000 umbrellas pays no levy. At 1,001, the levy of S$4.80 applies to every umbrella from the first one, not only to the extra one.",
+  "provisions": [
+   {
+    "act": "umbrella-tax-act",
+    "file": "section-007",
+    "label": "Umbrella Tax Act 1948, s 7(1)",
+    "quote": "a levy of $4.80 is payable on each umbrella rented out in the year"
+   },
+   {
+    "act": "umbrella-tax-act",
+    "file": "section-007",
+    "label": "Umbrella Tax Act 1948, s 7(2)(a)",
+    "quote": "No levy is payable by a person who rents out not more than 1,000 umbrellas in the year"
+   }
+  ],
+  "example": "At 1,000 umbrellas, rent of S$12 each brings in S$12,000 and the levy is nil. At 1,001 umbrellas, rent is S$12,012 and the levy is 1,001 × S$4.80 = S$4,804.80. The stall keeps S$7,207.20, which is S$4,792.80 less than before.",
+  "assumptions": [
+   "Each umbrella rents for S$12.",
+   "The stall has no other relief.",
+   "The year is a full calendar year."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "S01_01",
+  "theorems": [
+   "one_more_costs: going from 1,000 to 1,001 umbrellas leaves the stall with S$4,792.80 less.",
+   "levy_is_zero_below: for every count up to 1,000 the levy is zero."
+  ],
+  "wow": 5
+ },
+ {
+  "id": "S01-02",
+  "kind": "penalty",
+  "title": "Losing a borrowed kite is fined more than stealing one",
+  "summary": "Taking a kite carries a fine of up to S$1,000. Returning a borrowed kite late carries a fine of up to S$5,000.",
+  "provisions": [
+   {
+    "act": "kite-offences-act",
+    "file": "section-004",
+    "label": "Kite Offences Act 1959, s 4(1)",
+    "quote": "shall be liable on conviction to a fine not exceeding $1,000"
+   },
+   {
+    "act": "kite-offences-act",
+    "file": "section-009",
+    "label": "Kite Offences Act 1959, s 9(3)",
+    "quote": "shall be liable on conviction to a fine not exceeding $5,000"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "S01_02",
+  "theorems": [
+   "late_exceeds_theft: the highest fine for a late return is greater than the highest fine for theft."
+  ],
+  "wow": 5
+ },
+ {
+  "id": "S01-03",
+  "kind": "contradiction",
+  "title": "A lantern must be lit and unlit at 7 pm",
+  "summary": "One section requires every hung lantern to be lit from 7 pm. Another forbids a lit lantern until after 7 pm.",
+  "provisions": [
+   {
+    "act": "lantern-licensing-act",
+    "file": "section-005",
+    "label": "Lantern (Licensing) Act 1992, s 5",
+    "quote": "must be lit from 7 p.m."
+   },
+   {
+    "act": "lantern-licensing-act",
+    "file": "section-012",
+    "label": "Lantern (Licensing) Act 1992, s 12(2)",
+    "quote": "must not be lit until after 7 p.m."
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "changed",
+  "lean": "",
+  "theorems": [],
+  "wow": 4
+ },
+ {
+  "id": "S01-04",
+  "kind": "gap",
+  "title": "A kopi stall with exactly 20 stools fits no licence",
+  "summary": "Small stalls have fewer than 20 stools. Large stalls have more than 20. The Act says nothing about 20.",
+  "provisions": [
+   {
+    "act": "kopi-stall-licensing-act",
+    "file": "section-003",
+    "label": "Kopi Stall (Licensing) Act 2006, s 3(1)",
+    "quote": "“small stall” means a stall with fewer than 20 stools"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 4
+ },
+ {
+  "id": "S01-05",
+  "kind": "order",
+  "title": "Marry before you open the savings account, or lose the bonus",
+  "summary": "The bonus goes to an account held by a married person on the day it opens. Opening it a day earlier gives nothing.",
+  "provisions": [
+   {
+    "act": "mooncake-savings-scheme-act",
+    "file": "section-014",
+    "label": "Mooncake Savings Scheme Act 1964, s 14ZB(2)(a)(iii)",
+    "quote": "who is married on the date on which the account is opened"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unknown",
+  "lean": "",
+  "theorems": [],
+  "wow": 4
+ },
+ {
+  "id": "S01-06",
+  "kind": "reference",
+  "title": "The appeal section sends you to a section that is not there",
+  "summary": "Section 31 lets a hawker appeal under section 88. The Act ends at section 60.",
+  "provisions": [
+   {
+    "act": "satay-companies-act",
+    "file": "section-031",
+    "label": "Satay Companies Act 1975, s 31(4)",
+    "quote": "may appeal in the manner provided by section 88"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-07",
+  "kind": "oddity",
+  "title": "It is an offence to whistle at a registered songbird",
+  "summary": "The offence has no exception for the owner of the bird, who also has a duty to train it.",
+  "provisions": [
+   {
+    "act": "songbird-offences-act",
+    "file": "section-008",
+    "label": "Songbird Offences Act 1969, s 8",
+    "quote": "Any person who whistles at a registered songbird shall be guilty of an offence"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-08",
+  "kind": "cliff",
+  "title": "Sample result 8: a bicycle bell rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "umbrella-road-traffic-act",
+    "file": "section-003",
+    "label": "Umbrella Road Traffic Act 1987, s 3",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-09",
+  "kind": "penalty",
+  "title": "Sample result 9: a tissue packet rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "kite-employment-act",
+    "file": "section-004",
+    "label": "Kite Employment Act 2007, s 4",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-10",
+  "kind": "contradiction",
+  "title": "Sample result 10: a mooncake rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "lantern-family-provision-act",
+    "file": "section-005",
+    "label": "Lantern Family Provision Act 1953, s 5",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-11",
+  "kind": "gap",
+  "title": "Sample result 11: a satay rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "paper-boat-offences-act",
+    "file": "section-006",
+    "label": "Paper Boat Offences Act 1973, s 6",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-12",
+  "kind": "order",
+  "title": "Sample result 12: a songbird rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "kopi-stall-companies-act",
+    "file": "section-007",
+    "label": "Kopi Stall Companies Act 1993, s 7",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-13",
+  "kind": "reference",
+  "title": "Sample result 13: a pinwheel rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "bubble-tea-licensing-act",
+    "file": "section-008",
+    "label": "Bubble Tea (Licensing) Act 2013, s 8",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-14",
+  "kind": "oddity",
+  "title": "Sample result 14: a rain poncho rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "durian-museum-board-act",
+    "file": "section-009",
+    "label": "Durian Museum Board Act 1959, s 9",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-15",
+  "kind": "cliff",
+  "title": "Sample result 15: a tiffin carrier rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "rubber-band-tax-act",
+    "file": "section-010",
+    "label": "Rubber Band Tax Act 2004, s 10",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-16",
+  "kind": "penalty",
+  "title": "Sample result 16: a marble rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "bicycle-bell-savings-scheme-act",
+    "file": "section-011",
+    "label": "Bicycle Bell Savings Scheme Act 1950, s 11",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-17",
+  "kind": "contradiction",
+  "title": "Sample result 17: a ice kacang rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "tissue-packet-housing-act",
+    "file": "section-012",
+    "label": "Tissue Packet Housing Act 1970, s 12",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-18",
+  "kind": "gap",
+  "title": "Sample result 18: a jigsaw rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "mooncake-road-traffic-act",
+    "file": "section-013",
+    "label": "Mooncake Road Traffic Act 1990, s 13",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-19",
+  "kind": "order",
+  "title": "Sample result 19: a yo-yo rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "satay-employment-act",
+    "file": "section-014",
+    "label": "Satay Employment Act 2010, s 14",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-20",
+  "kind": "reference",
+  "title": "Sample result 20: a clog rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "songbird-family-provision-act",
+    "file": "section-015",
+    "label": "Songbird Family Provision Act 1956, s 15",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-21",
+  "kind": "oddity",
+  "title": "Sample result 21: a wet market trolley rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "pinwheel-offences-act",
+    "file": "section-016",
+    "label": "Pinwheel Offences Act 1976, s 16",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-22",
+  "kind": "cliff",
+  "title": "Sample result 22: a sandcastle rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "rain-poncho-companies-act",
+    "file": "section-017",
+    "label": "Rain Poncho Companies Act 1996, s 17",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-23",
+  "kind": "penalty",
+  "title": "Sample result 23: a karaoke rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "tiffin-carrier-licensing-act",
+    "file": "section-018",
+    "label": "Tiffin Carrier (Licensing) Act 2016, s 18",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-24",
+  "kind": "contradiction",
+  "title": "Sample result 24: a balloon rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "marble-museum-board-act",
+    "file": "section-019",
+    "label": "Marble Museum Board Act 1962, s 19",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-25",
+  "kind": "gap",
+  "title": "Sample result 25: a chapteh rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "jigsaw-tax-act",
+    "file": "section-020",
+    "label": "Jigsaw Tax Act 2007, s 20",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-26",
+  "kind": "order",
+  "title": "Sample result 26: a five stones rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "yo-yo-savings-scheme-act",
+    "file": "section-021",
+    "label": "Yo-yo Savings Scheme Act 1953, s 21",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-27",
+  "kind": "reference",
+  "title": "Sample result 27: a paper fan rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "clog-housing-act",
+    "file": "section-022",
+    "label": "Clog Housing Act 1973, s 22",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-28",
+  "kind": "oddity",
+  "title": "Sample result 28: a cassette tape rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "wet-market-trolley-road-traffic-act",
+    "file": "section-023",
+    "label": "Wet Market Trolley Road Traffic Act 1993, s 23",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-29",
+  "kind": "cliff",
+  "title": "Sample result 29: a teh tarik rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "sandcastle-employment-act",
+    "file": "section-024",
+    "label": "Sandcastle Employment Act 2013, s 24",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-30",
+  "kind": "penalty",
+  "title": "Sample result 30: a picnic mat rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "karaoke-family-provision-act",
+    "file": "section-025",
+    "label": "Karaoke Family Provision Act 1959, s 25",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-31",
+  "kind": "contradiction",
+  "title": "Sample result 31: a whistle rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "balloon-offences-act",
+    "file": "section-026",
+    "label": "Balloon Offences Act 1979, s 26",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-32",
+  "kind": "gap",
+  "title": "Sample result 32: a flip-flop rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "chapteh-companies-act",
+    "file": "section-027",
+    "label": "Chapteh Companies Act 1999, s 27",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-33",
+  "kind": "order",
+  "title": "Sample result 33: a hammock rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "five-stones-licensing-act",
+    "file": "section-028",
+    "label": "Five Stones (Licensing) Act 2019, s 28",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-34",
+  "kind": "reference",
+  "title": "Sample result 34: a doorbell rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "paper-fan-museum-board-act",
+    "file": "section-029",
+    "label": "Paper Fan Museum Board Act 1965, s 29",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-35",
+  "kind": "oddity",
+  "title": "Sample result 35: a birdcage rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "teh-tarik-tax-act",
+    "file": "section-030",
+    "label": "Teh Tarik Tax Act 2010, s 30",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-36",
+  "kind": "cliff",
+  "title": "Sample result 36: a button rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "picnic-mat-savings-scheme-act",
+    "file": "section-031",
+    "label": "Picnic Mat Savings Scheme Act 1956, s 31",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-37",
+  "kind": "penalty",
+  "title": "Sample result 37: a potted plant rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "whistle-housing-act",
+    "file": "section-032",
+    "label": "Whistle Housing Act 1976, s 32",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-38",
+  "kind": "contradiction",
+  "title": "Sample result 38: a snow globe rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "flip-flop-road-traffic-act",
+    "file": "section-033",
+    "label": "Flip-flop Road Traffic Act 1996, s 33",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-39",
+  "kind": "gap",
+  "title": "Sample result 39: a origami rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "hammock-employment-act",
+    "file": "section-034",
+    "label": "Hammock Employment Act 2016, s 34",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-40",
+  "kind": "order",
+  "title": "Sample result 40: a bamboo pole rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "doorbell-family-provision-act",
+    "file": "section-035",
+    "label": "Doorbell Family Provision Act 1962, s 35",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-41",
+  "kind": "reference",
+  "title": "Sample result 41: a roti prata rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "birdcage-offences-act",
+    "file": "section-036",
+    "label": "Birdcage Offences Act 1982, s 36",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-42",
+  "kind": "oddity",
+  "title": "Sample result 42: a fishball rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "button-companies-act",
+    "file": "section-037",
+    "label": "Button Companies Act 2002, s 37",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-43",
+  "kind": "cliff",
+  "title": "Sample result 43: a abacus rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "potted-plant-licensing-act",
+    "file": "section-038",
+    "label": "Potted Plant (Licensing) Act 1948, s 38",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-44",
+  "kind": "penalty",
+  "title": "Sample result 44: a joss paper rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "snow-globe-museum-board-act",
+    "file": "section-039",
+    "label": "Snow Globe Museum Board Act 1968, s 39",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-45",
+  "kind": "contradiction",
+  "title": "Sample result 45: a bookmark rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "bamboo-pole-tax-act",
+    "file": "section-040",
+    "label": "Bamboo Pole Tax Act 2013, s 40",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ },
+ {
+  "id": "S01-46",
+  "kind": "gap",
+  "title": "Sample result 46: a toy train rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "roti-prata-savings-scheme-act",
+    "file": "section-041",
+    "label": "Roti Prata Savings Scheme Act 1959, s 41",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 3
+ },
+ {
+  "id": "S01-47",
+  "kind": "order",
+  "title": "Sample result 47: a garden gnome rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "fishball-housing-act",
+    "file": "section-042",
+    "label": "Fishball Housing Act 1979, s 42",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 1
+ },
+ {
+  "id": "S01-48",
+  "kind": "reference",
+  "title": "Sample result 48: a clothes peg rule that turns on a single day",
+  "summary": "One extra day moves the person from the small charge to the large one, although nothing else about the case has changed.",
+  "provisions": [
+   {
+    "act": "abacus-road-traffic-act",
+    "file": "section-043",
+    "label": "Abacus Road Traffic Act 1999, s 43",
+    "quote": "within 14 days after the date of the notice"
+   }
+  ],
+  "example": "Take the smallest case. On one side of the line the person pays S$500. On the other side the same person pays S$2,000. The difference is S$1,500, for one extra day.",
+  "assumptions": [
+   "The person holds one licence.",
+   "No exemption has been granted."
+  ],
+  "caveat": "The drafters may have wanted a simple line that is easy to enforce.",
+  "current": "unchanged since 2021",
+  "lean": "",
+  "theorems": [],
+  "wow": 2
+ }
+]
