@@ -62,13 +62,13 @@ const hashed = (name, body) => {
 };
 const src = (name) => fs.readFileSync(path.join(HERE, 'static', name));
 hashed('anek-latin.woff2', src('fonts/anek-latin.woff2'));
-hashed('anek-tamil.woff2', src('fonts/anek-tamil.woff2'));
-// The icon stands alone, so it takes its colours from the light theme here.
+for (const f of ['anek-tamil.woff2', 'serif-regular.woff2', 'serif-bold.woff2']) hashed(f, src(`fonts/${f}`));
+// The icon stands alone, so it takes its colours from the theme here.
 const theme = src('theme.css').toString();
 hashed('mark.svg', src('mark.svg').toString().replace(/var\((--[\w-]+)\)/g, (_, k) => new RegExp(`${k}:([^;}]+)`).exec(theme)[1]));
 hashed('app.js', src('app.js'));
 hashed('style.css', (theme + src('style.css')).replace(/url\("([^"]+)"\)/g, (_, n) => `url("${assets[n]}")`));
-write('static/OFL.txt', src('fonts/OFL.txt'));
+for (const f of ['OFL.txt', 'OFL-serif.txt']) write(`static/${f}`, src(`fonts/${f}`));
 if (fs.existsSync(path.join(HERE, 'static/share.png'))) hashed('share.png', src('share.png'));
 
 const downloads = {};

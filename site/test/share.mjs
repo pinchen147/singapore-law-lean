@@ -2,8 +2,9 @@
 import fs from 'node:fs';
 import { launch } from './chrome.mjs';
 const at = (p) => new URL(`../static/${p}`, import.meta.url);
-const font = fs.readFileSync(at('fonts/anek-latin.woff2')).toString('base64'), mark = fs.readFileSync(at('mark.svg'), 'utf8');
-const html = `<style>@font-face{font-family:Anek;src:url(data:font/woff2;base64,${font});font-weight:100 800}body{margin:0;width:1200px;height:630px;box-sizing:border-box;padding:76px 84px;background:#F8FAF9;color:#14231D;font:700 34px/1.2 Anek;display:flex;flex-direction:column;justify-content:space-between}div{display:flex;align-items:center;gap:22px}svg{width:76px}h1{font-size:98px;line-height:1.02;letter-spacing:-.02em;margin:0;font-weight:750}p{margin:0;font-weight:450;color:#52635B}</style><div>${mark}Singapore Law, Checked</div><h1>What do Singapore’s Acts say, word for word?</h1><p>Surprising results, the exact words, and a Lean proof.</p>`;
+const font = (name, file) => `@font-face{font-family:${name};src:url(data:font/woff2;base64,${fs.readFileSync(at(`fonts/${file}.woff2`)).toString('base64')});font-weight:100 800}`;
+const theme = fs.readFileSync(at('theme.css'), 'utf8').match(/:root\{[^}]+\}/)[0], mark = fs.readFileSync(at('mark.svg'), 'utf8');
+const html = `<style>${font('Statute', 'serif-bold')}${font('Anek', 'anek-latin')}${theme}body{margin:0;width:1200px;height:630px;box-sizing:border-box;padding:70px 84px;background:var(--paper);color:var(--ink);font:700 34px/1.2 Statute;display:flex;flex-direction:column;justify-content:space-between}div{display:flex;align-items:center;gap:14px;margin-left:-14px}svg{width:84px}h1{font-size:86px;line-height:1.1;margin:0}b{color:var(--red)}p{margin:0;font-family:Anek;font-weight:450;color:var(--soft)}</style><div>${mark}Singapore Law, Checked</div><h1>What do Singapore’s Acts say, word for word?</h1><p>Surprising results, the exact words, and proofs checked by Lean.</p>`;
 const chrome = await launch();
 try {
   const t = await chrome.tab();

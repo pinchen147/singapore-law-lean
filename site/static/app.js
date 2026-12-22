@@ -1,13 +1,62 @@
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-const fill = (node, vars) => { node.textContent = node.dataset.text.replace(/\{(\w+)\}/g, (_, k) => vars[k]); };
 const count = (n) => n.toLocaleString('en-SG');
 
-// Language menu: keep the place on the page, close on Escape or a click elsewhere.
-const menu = $('.lang');
-for (const a of $$('a', menu)) a.addEventListener('click', () => { a.hash = location.hash; });
-addEventListener('click', (e) => { if (!menu.contains(e.target)) menu.open = false; });
-menu.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus(); } });
+// Menus: arrows, Home, End and first letters move through an open menu. Escape or a click elsewhere closes it.
+for (const menu of $$('.menu')) {
+  const head = $('summary', menu), items = $$('li > *', menu), current = () => Math.max(0, items.findIndex((x) => x.ariaCurrent));
+  const shut = (back) => { menu.open = false; if (back) head.focus(); };
+  addEventListener('click', (e) => { if (!menu.contains(e.target)) shut(); });
+  menu.addEventListener('focusout', (e) => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) shut(); });
+  menu.addEventListener('keydown', (e) => {
+    const at = items.indexOf(document.activeElement), to = (i) => { e.preventDefault(); items[(i + items.length) % items.length].focus(); };
+    if (!menu.open) { if (at < 0 && ['ArrowDown', 'ArrowUp'].includes(e.key)) { menu.open = true; to(current()); } return; }
+    if (e.key === 'Escape') { e.preventDefault(); shut(true); }
+    else if (e.key === 'ArrowDown') to(at < 0 ? current() : at + 1);
+    else if (e.key === 'ArrowUp') to(at < 0 ? current() : at - 1);
+    else if (e.key === 'Home') to(0);
+    else if (e.key === 'End') to(items.length - 1);
+    else if (e.key.length === 1 && e.key !== ' ' && !e.metaKey && !e.ctrlKey) {
+      const next = [...items.slice(at + 1), ...items.slice(0, at + 1)].find((x) => x.textContent.toLowerCase().startsWith(e.key.toLowerCase()));
+      if (next) to(items.indexOf(next));
+    }
+  });
+}
+// Changing the language keeps the place on the page.
+for (const a of $$('.lang a')) a.addEventListener('click', () => { a.hash = location.hash; });
+
+// ---- "What is Lean?" ----
+const lean = $('#lean');
+{
+  const keys = $$('[data-n]', lean), answer = $('.answer', lean), line = $('.line', lean), LIMIT = 4;
+  const say = (what, n) => {
+    const text = $(`[data-say="${what}"]`, lean).content.cloneNode(true), walk = document.createTreeWalker(text, NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) walk.currentNode.data = walk.currentNode.data.replace('{n}', n);
+    answer.replaceChildren(text);
+    answer.classList.toggle('no', what !== 'yes');
+  };
+  const mark = (b) => { b.classList.add(+b.dataset.n < LIMIT ? 'yes' : 'no'); };
+  for (const b of keys) b.addEventListener('click', () => { for (const x of keys) x.setAttribute('aria-pressed', x === b); mark(b); say(+b.dataset.n < LIMIT ? 'yes' : 'no', b.dataset.n); });
+  $('[data-lean=all]', lean).addEventListener('click', () => { line.classList.add('every'); keys.filter((b) => +b.dataset.n >= LIMIT).forEach(mark); say('all'); });
+  $('[data-lean=false]', lean).addEventListener('click', () => { mark(keys[LIMIT - 1]); say('false'); });
+  $('#what').addEventListener('click', () => lean.showModal()); // Closing gives the focus back to the button by itself.
+  $('.x', lean).addEventListener('click', () => lean.close());
+  // The box fills the dialog, so a press on the dialog itself landed outside it.
+  let outside = false;
+  lean.addEventListener('pointerdown', (e) => { outside = e.target === lean; });
+  lean.addEventListener('click', (e) => { if (outside && e.target === lean) lean.close(); });
+}
+
+// The section being read is marked in the row of section names.
+const names = new Map($$('.sections a').map((a) => [$(a.hash), a]));
+if (names.size) {
+  const seen = new IntersectionObserver((list) => {
+    for (const x of list) x.target.dataset.seen = x.isIntersecting ? '1' : '';
+    const now = [...names.keys()].findLast((x) => x.dataset.seen);
+    for (const [x, a] of names) x === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+  }, { rootMargin: '0px 0px -70% 0px' });
+  for (const x of names.keys()) seen.observe(x);
+}
 
 const copy = $('#copy');
 copy?.addEventListener('click', async () => {
@@ -32,6 +81,7 @@ for (const card of $$('.chart')) {
     const { points, y0, y1 } = c.scenarios[now], p = points[slider.value];
     cursor.setAttribute('x1', `${X(p[0])}%`); cursor.setAttribute('x2', `${X(p[0])}%`);
     dot.setAttribute('cx', `${X(p[0])}%`);
+    card.classList.toggle('bad', c.scenarios[now].drop != null && +slider.value >= c.scenarios[now].drop);
     dot.setAttribute('cy', c.TOP + (1 - (p[c.plot] - y0) / (y1 - y0)) * c.H);
     c.readouts.forEach((r, i) => {
       cells[i].textContent = show(p[r.column], r);
@@ -62,8 +112,8 @@ for (const card of $$('.chart')) {
     slider.value = nearest(c.scenarios[now].points, c.x0 + ((share - 1.5) / 97) * (c.x1 - c.x0));
     draw();
   };
-  svg.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse' || e.buttons) point(e); });
-  svg.addEventListener('pointerdown', point);
+  svg.addEventListener('pointermove', (e) => { if (e.buttons) point(e); });
+  svg.addEventListener('pointerdown', (e) => { svg.setPointerCapture(e.pointerId); point(e); });
   draw();
 }
 
@@ -86,18 +136,39 @@ for (const card of $$('.diagram')) {
   };
   for (const r of radios) r.addEventListener('change', () => draw(true));
   for (const b of steps) b.addEventListener('click', () => { if (b.getAttribute('aria-disabled') === 'true') return; n += +b.dataset.by; draw(true); });
+  // The drawing works too: tap an item to add or remove up to it, or drag the kidney to someone.
+  $('.items', card)?.addEventListener('click', (e) => {
+    const i = items.indexOf(e.target.closest('.it'));
+    if (i < 0) return;
+    n = Math.max(c.min, i < n ? i : i + 1); draw(true);
+  });
+  if (moves) {
+    const thing = $('path', moves), at = () => radios.findIndex((r) => r.checked);
+    let from = null;
+    thing.addEventListener('pointerdown', (e) => { from = e.clientX; thing.setPointerCapture(e.pointerId); moves.classList.add('held'); });
+    thing.addEventListener('pointermove', (e) => { if (from != null) moves.style.transform = `translateX(calc(${at() * 100}% + ${e.clientX - from}px))`; });
+    const drop = (e) => {
+      if (from == null) return;
+      const by = Math.round((e.clientX - from) / moves.getBoundingClientRect().width), to = Math.max(0, Math.min(radios.length - 1, at() + by)), moved = to !== at();
+      from = null; moves.classList.remove('held'); radios[to].checked = true; draw(moved);
+    };
+    thing.addEventListener('pointerup', drop); thing.addEventListener('pointercancel', drop);
+  }
   draw();
 }
 
 // ---- hero: several findings in turn ----
 const hero = $('#hero');
 if (hero) {
-  const slides = $$('.slide', hero), dots = $$('.dots button', hero), still = matchMedia('(prefers-reduced-motion: reduce)');
+  const slides = $$('.slide', hero), names = $$('.jump button', hero), dots = $$('.dots button', hero), still = matchMedia('(prefers-reduced-motion: reduce)');
   let now = 0, timer = 0, stopped = still.matches, hover = false, focus = false;
   const show = (i) => {
     now = (i + slides.length) % slides.length;
     slides.forEach((s, k) => s.classList.toggle('on', k === now));
-    dots.forEach((d, k) => (k === now ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+    dots.forEach((d, k) => d.classList.toggle('on', k === now));
+    names.forEach((d, k) => (k === now ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+    const row = names[0].parentNode, d = names[now];
+    row.scrollTo({ left: d.offsetLeft - row.offsetLeft - 24 });
   };
   const plan = () => {
     clearTimeout(timer);
@@ -106,10 +177,8 @@ if (hero) {
   };
   const stop = () => { stopped = true; plan(); };
   // Only a change the reader asked for is announced.
-  const go = (i) => { stop(); show(i); $('#hero-status').replaceChildren(dots[now].firstElementChild.cloneNode(true)); };
-  $('#hero-prev').addEventListener('click', () => go(now - 1));
-  $('#hero-next').addEventListener('click', () => go(now + 1));
-  dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+  const go = (i) => { stop(); show(i); $('#hero-status').replaceChildren(...[...names[now].childNodes].map((x) => x.cloneNode(true))); };
+  for (const row of [names, dots]) row.forEach((d, i) => d.addEventListener('click', () => go(i)));
   $('#hero-play').addEventListener('click', () => { stopped = !stopped; focus = hover = false; plan(); });
   const box = $('.slides', hero);
   for (const type of ['input', 'click', 'pointerdown']) box.addEventListener(type, stop);
@@ -121,7 +190,7 @@ if (hero) {
   still.addEventListener('change', () => { if (still.matches) stop(); });
   // Swipe sideways, except where a sideways drag already means something.
   let from = null;
-  box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll') ? null : e.touches[0]; }, { passive: true });
+  box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll, .moves') ? null : e.touches[0]; }, { passive: true });
   box.addEventListener('touchend', (e) => {
     if (!from) return;
     const x = e.changedTouches[0].clientX - from.clientX, y = e.changedTouches[0].clientY - from.clientY;
@@ -134,27 +203,41 @@ if (hero) {
 // A set of buttons where exactly one is pressed.
 const choose = (buttons, onPick) => { for (const b of buttons) b.addEventListener('click', () => { for (const x of buttons) x.setAttribute('aria-pressed', x === b); onPick(b); }); };
 
-// ---- findings ----
-const rows = $$('#rows > li');
-if (rows.length) {
-  const texts = rows.map((r) => r.textContent.toLowerCase());
-  const box = $('#find'), none = $('#rows-none');
-  let kind = '', open = false;
-  const more = $('#more'), first = +$('#rows').dataset.first;
+// ---- lists: findings and references ----
+for (const list of $$('.list')) {
+  const ul = $('.rows', list), box = $('input', list), none = $('[data-none]', list), more = $('[data-more]', list), first = +list.dataset.first;
+  const chips = $$('[data-kind][aria-pressed]', list);
+  let rows = [], texts = [], kind = $('[aria-pressed=true]', list).dataset.kind, open = false, rest = list.dataset.rest;
+  const read = () => { rows = [...ul.children]; texts = rows.map((r) => r.textContent.toLowerCase()); };
   const apply = () => {
     const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
-    let n = 0;
-    const short = more && !open && !kind && !words.length;
-    rows.forEach((r, i) => { const ok = (!kind || r.dataset.kind === kind) && words.every((w) => texts[i].includes(w)); n += ok; r.hidden = !ok || (short && n > first); });
-    if (more) more.parentNode.hidden = !short;
-    none.hidden = n > 0;
+    const hits = rows.filter((r, i) => (!kind || r.dataset.kind === kind) && words.every((w) => texts[i].includes(w)));
+    const short = open || words.length ? hits.length : first;
+    for (const r of rows) r.hidden = true;
+    hits.forEach((r, i) => { r.hidden = i >= short; });
+    if (more) { more.parentNode.hidden = hits.length <= short; $('span:not([lang])', more).textContent = count(hits.length); }
+    none.hidden = hits.length > 0;
+    return hits;
   };
-  more?.addEventListener('click', () => { open = true; apply(); $('summary', rows[first]).focus(); });
-  apply();
-  $('#rows').classList.add('ready');
+  // References that are no fault are on a page of their own, and are fetched when first asked for.
+  const load = async () => {
+    if (!rest) return;
+    const url = rest; rest = '';
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(res.status);
+      const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+      ul.append(...[...doc.querySelectorAll('#rest > li')].map((x) => document.adoptNode(x)));
+      read();
+    } catch { location.href = url; }
+  };
+  more?.addEventListener('click', () => { const hits = apply(); open = true; apply(); $('summary', hits[first]).focus(); });
+  read(); apply();
+  ul.classList.add('ready');
   box.addEventListener('input', apply);
-  choose($$('[data-kind][aria-pressed]'), (b) => { kind = b.dataset.kind; apply(); });
-
+  choose(chips, async (b) => { kind = b.dataset.kind; open = false; if (rest && kind !== 'fault') await load(); apply(); });
+}
+{
   // The details live on the finding's own page and are fetched when a row is opened.
   for (const d of $$('details[data-src]')) d.addEventListener('toggle', async () => {
     if (!d.open || d.dataset.done) return;
@@ -181,7 +264,7 @@ if (table) {
   const body = table.tBodies[0], size = +table.dataset.size, heads = $$('thead th', table);
   const cols = heads.map((h) => $('button', h).dataset.col);
   const all = [...body.rows].map((tr) => ({ tr, topics: tr.dataset.t.split(' '), v: [...tr.cells].map((c, i) => (i ? +c.textContent.replace(/\D/g, '') : c.textContent)) }));
-  const box = $('#look'), select = $('#sort'), prev = $('#prev'), next = $('#next');
+  const box = $('#look'), sorts = $$('[data-sort]'), prev = $('#prev'), next = $('#next');
   let topic = '', col = 0, down = false, page = 1;
   const draw = () => {
     const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -191,23 +274,22 @@ if (table) {
     page = Math.min(page, pages);
     body.replaceChildren(...hits.slice((page - 1) * size, page * size).map((a) => a.tr));
     heads.forEach((h, i) => (i === col ? h.setAttribute('aria-sort', down ? 'descending' : 'ascending') : h.removeAttribute('aria-sort')));
-    table.dataset.show = col ? cols[col] : 'broken';
-    select.value = cols[col];
+    table.dataset.show = col ? cols[col] : 'findings';
+    for (const b of sorts) b.dataset.sort === cols[col] ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current');
+    $('.sort .now').textContent = sorts[col].textContent;
     table.hidden = !hits.length; $('#acts-none').hidden = hits.length > 0;
     prev.disabled = page === 1; next.disabled = page === pages;
-    fill($('#acts-shown'), { n: count(hits.length) });
-    fill($('#acts-page'), { page, pages });
+    $('#acts-page').textContent = `${page} / ${pages} (${count(hits.length)})`;
   };
   // Numbers start with the largest, names with A.
   const sort = (i, flip) => { down = flip && i === col ? !down : i > 0; col = i; page = 1; draw(); };
   heads.forEach((h, i) => $('button', h).addEventListener('click', () => sort(i, true)));
-  select.addEventListener('change', () => sort(cols.indexOf(select.value)));
+  sorts.forEach((b, i) => b.addEventListener('click', () => { sort(i); const menu = b.closest('.menu'); menu.open = false; $('summary', menu).focus(); }));
   box.addEventListener('input', () => { page = 1; draw(); });
   choose($$('[data-topic]'), (b) => { topic = b.dataset.topic; page = 1; draw(); });
   const turn = (by) => () => { page += by; draw(); if (table.getBoundingClientRect().top < 0) table.scrollIntoView(); };
   prev.addEventListener('click', turn(-1));
   next.addEventListener('click', turn(1));
-  $('[data-sort-acts]')?.addEventListener('click', (e) => sort(cols.indexOf(e.currentTarget.dataset.sortActs)));
   draw();
   table.classList.add('ready');
 }

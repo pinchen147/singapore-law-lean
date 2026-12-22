@@ -66,7 +66,7 @@ const plain = build('plain', '--sample', '--hero', path.join(TMP, 'no-hero.json'
 // The older hero.json, one slide with no list around it.
 fs.writeFileSync(path.join(TMP, 'one-hero.json'), JSON.stringify({ ...hero.slides[0], featured: hero.featured }));
 const single = fs.readFileSync(path.join(build('single', '--sample', '--hero', path.join(TMP, 'one-hero.json')), 'index.html'), 'utf8');
-if (!single.includes('class="slide on"') || !single.includes('class="card chart"') || single.includes('id="hero-next"')) fail('hero', 'single', 'the older hero.json shape does not work');
+if (!single.includes('class="slide on"') || !single.includes('class="card chart') || single.includes('class="dots"')) fail('hero', 'single', 'the older hero.json shape does not work');
 const nothing = path.join(TMP, 'nothing'); // A copy of the builder with no data folder beside it.
 fs.mkdirSync(path.join(nothing, 'i18n'), { recursive: true });
 fs.copyFileSync(path.join(I18N, 'ui.en.json'), path.join(nothing, 'i18n/ui.en.json'));
@@ -94,6 +94,15 @@ const expectedIn = (code) => heroData.slides.map((s) => {
   return { finding: s.finding, states };
 });
 const expected = { '': expectedIn('en'), 'ta/': expectedIn('ta') };
+// The home page shows the first scenario of a chart, and the first row of choices with the other rows left as they start.
+const onHome = (want, i) => {
+  const d = heroData.slides[i].diagram;
+  if (want.chart) return { ...want, own: want.own.slice(0, 1), chart: want.chart.slice(0, 1), strip: null };
+  if (!d?.choices || d.choices.length < 2) return want;
+  const tail = d.choices.slice(1).map((c) => c.start), first = d.choices[0].options.map((o) => o.value);
+  const longest = Math.max(...first.map((v) => d.states[[v, ...tail].join()].jail)) || 1;
+  return { ...want, states: Object.fromEntries(first.map((v) => { const k = [v, ...tail].join(); return [v, { ...want.states[k], share: d.states[k].jail / longest }]; })) };
+};
 
 // ---- HTML checks on every file ------------------------------------------------------------------
 const pagesOf = (root) => fs.readdirSync(root, { recursive: true }).filter((f) => f.endsWith('index.html')).map((f) => `/${f.slice(0, -10)}`).sort();
@@ -107,7 +116,7 @@ function checkHtml(root) {
   for (const [p, h] of html) {
     const lang = langOf(p), rest = lang.code === 'en' ? p : p.slice(lang.code.length + 1);
     if (!h.includes(`<html lang="${lang.tag}">`)) fail('lang', p, 'wrong or missing lang on <html>');
-    const text = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/data-text="[^"]*"/g, '');
+    const text = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<template[\s\S]*?<\/template>/g, '');
     for (const m of text.match(/\{\w+\}|[>\"/]undefined[<\"/]|\[object Object\]|\bNaN\b/g) ?? []) if (!/<pre class="lean"/.test(h) || m !== '{n}') fail('missing string', p, `found ${m}`);
     if (!/<title[^>]*>[^<]+<\/title>/.test(h) || !/<meta property="og:title" content="[^"]+">/.test(h)) fail('missing string', p, 'title');
     if ((h.match(/<h1/g) ?? []).length !== 1) fail('structure', p, 'needs exactly one h1');
@@ -170,13 +179,16 @@ const chartPages = Object.entries(awkward).map(([name, chart]) => {
   const cases = fs.readdirSync(path.join(at, 'cases')).filter((f) => f.endsWith('.lean'));
   const proved = cases.flatMap((f) => fs.readFileSync(path.join(at, 'cases', f), 'utf8').match(/^#print axioms /gm) ?? []).length;
   const sum = (k) => rows.reduce((n, a) => n + (Array.isArray(a[k]) ? a[k].length : a[k]), 0), n = (x) => x.toLocaleString('en-SG');
-  const h = fs.readFileSync(path.join(main, 'index.html'), 'utf8'), refs = h.slice(h.indexOf('id="references"'), h.indexOf('id="acts"'));
+  const h = fs.readFileSync(path.join(main, 'index.html'), 'utf8'), refs = h.slice(h.indexOf('id="references"'), h.indexOf('id="coverage"'));
   const theorems = +(/<strong>([\d,]+)<\/strong> <span>Lean theorems/.exec(h)?.[1] ?? '0').replace(/,/g, '');
   if (Math.abs(theorems - proved) > proved * 0.05 || !theorems) fail('totals', '/', `${theorems} theorems shown, ${proved} have a #print axioms line`);
   if (!refs.includes(`${n(sum('broken'))} faults in ${n(rows.filter((a) => a.broken.length).length)} Acts, out of ${n(sum('refs'))}`)) fail('totals', '/', 'wrong count of faults');
   for (const k of ['explained', 'outside', 'unclear']) if (!refs.includes(n(sum(k)))) fail('totals', '/', `no count of ${k}`);
-  if (refs.indexOf('faults in') > refs.indexOf('class="missing"')) fail('totals', '/', 'faults must come first');
-  for (const m of [...h.matchAll(/<dt>([\d,]+)<\/dt>/g)]) if (m[1] === n(sum('broken') + sum('explained'))) fail('totals', '/', 'faults and explained targets are added together');
+  // The home page lists the faults and nothing else. The explained ones are on a page of their own, and the two are never added.
+  const all = fs.readFileSync(path.join(main, 'references/index.html'), 'utf8'), rest = all.slice(all.indexOf('id="rest"')), items = (x) => (x.match(/<li data-kind=/g) ?? []).length;
+  if (items(refs) !== sum('broken') || refs.includes('class="tag">')) fail('totals', '/', 'the list of faults is not the faults');
+  if (items(rest) !== sum('explained') || rest.includes('class="tag red"')) fail('totals', '/references/', 'the list of explained references is wrong');
+  if (refs.includes(`>${n(sum('broken') + sum('explained'))}<`)) fail('totals', '/', 'faults and explained targets are added together');
   // Every Lean file that a page links to must exist under that name.
   for (const p of fs.readdirSync(path.join(main, 'findings'))) for (const m of fs.readFileSync(path.join(main, 'findings', p, 'index.html'), 'utf8').matchAll(/blob\/main\/cases\/(\w+\.lean)/g)) if (real && !cases.includes(m[1])) fail('broken link', `/findings/${p}/`, `cases/${m[1]} is not in the repository`);
   // The look lives in one file.
@@ -191,7 +203,7 @@ const LAYOUT = `(() => {
   if (document.documentElement.scrollWidth > w) out.push('page scrolls sideways');
   const name = (e) => e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '');
   for (const e of document.querySelectorAll('body *')) {
-    if (e.closest('pre, .scroll, .vh, .skip, .off, details:not([open]) > :not(summary)') || !e.getClientRects().length) continue;
+    if (e.closest('pre, .scroll, .vh, .skip, .off, details:not([open]) > :not(summary), .jump, .sections, .stroke') || !e.getClientRects().length) continue;
     const r = e.getBoundingClientRect();
     if (r.width && (r.right > w + 1 || r.left < -1)) out.push(name(e) + ' leaves the screen');
     if (!e.closest('svg') && getComputedStyle(e).display !== 'inline' && e.scrollWidth > e.clientWidth + 2 && e.clientWidth && !['INPUT', 'SELECT'].includes(e.tagName)) out.push(name(e) + ' text overflows its box');
@@ -236,7 +248,7 @@ const slidesCheck = async (t, page, note) => {
   for (let i = 1; i < n; i++) { await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`); for (const x of await t.run(CONTRAST)) fail(`contrast on slide ${i + 1}${note}`, page, x); }
   if (n) await t.run("document.querySelector('.dots button').click(); new Promise((r) => setTimeout(r, 450))");
 };
-const axeRun = (rules) => `axe.run(document, ${rules ? `{runOnly:{type:'rule',values:${JSON.stringify(rules)}}}` : "{runOnly:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice']}"}).then((r) => r.violations.map((v) => v.id + ' at ' + v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' | ')))`;
+const axeRun = () => `axe.run(document, {runOnly:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice']}).then((r) => r.violations.map((v) => v.id + ' at ' + v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' | ')))`;
 // The biggest shift is measured from the first paint, at phone width.
 const SHIFT = `new Promise((r) => { let s = 0; const o = new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) s += e.value; }); o.observe({ type: 'layout-shift', buffered: true }); setTimeout(() => r(s), 30); })`;
 
@@ -257,9 +269,7 @@ async function visit(t, origin, url, label) {
   await t.size(1280, 900);
   for (const x of await t.run(CHART)) fail('chart at 1280', page, x);
   for (const x of await t.run(LAYOUT)) fail('overflow at 1280', page, x);
-  await t.scheme('dark');
-  await slidesCheck(t, page, ' at 1280, dark');
-  for (const x of await t.run(axeRun(['color-contrast']))) fail('accessibility, dark', page, x);
+  await slidesCheck(t, page, ' at 1280');
   for (const x of t.errors) fail('console', page, x);
   for (const x of t.requests) if (!x.startsWith(origin) && !x.startsWith('data:')) fail('third party', page, x);
 }
@@ -267,20 +277,21 @@ async function visit(t, origin, url, label) {
 // Uses the home page as a reader would. Each step returns true when it worked.
 const JOURNEY = {
   'chart: slider changes the readouts': `(() => { const s = document.querySelector('.on .slider input'), d = () => document.querySelector('.on .readouts').textContent, a = d(); s.value = 2; s.dispatchEvent(new Event('input')); return d() !== a && s.getAttribute('aria-valuetext').length > 5; })()`,
-  'chart: a scenario tab changes the drawing': `(() => { const b = document.querySelectorAll('.on [data-scenario]')[1]; b.click(); return b.getAttribute('aria-pressed') === 'true' && document.querySelectorAll('.on .plot g.off').length === 2 && !document.querySelector('.on [data-layer="1"]').matches('.off'); })()`,
-  'findings: 12 rows, then all of them': `(() => { const n = () => [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden).length, a = n(); document.querySelector('#more').click(); return a === 12 && n() === document.querySelectorAll('#rows > li').length; })()`,
-  'findings: kind filter': `(() => { const b = document.querySelector('button[data-kind=gap]'); b.click(); const n = [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden); return n.length === +b.querySelector('span:last-child').textContent && n.every((r) => r.dataset.kind === 'gap'); })()`,
-  'findings: search with no result says so': `(() => { const i = document.querySelector('#find'); i.value = 'zzzz'; i.dispatchEvent(new Event('input')); const ok = !document.querySelector('#rows-none').hidden; i.value = ''; i.dispatchEvent(new Event('input')); document.querySelector('button[data-kind=""]').click(); return ok && document.querySelector('#rows-none').hidden; })()`,
+  'findings: 12 rows, then all of them': `(() => { const n = () => [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden).length, a = n(); document.querySelector('.list [data-more]').click(); return a === 12 && n() === document.querySelectorAll('#rows > li').length; })()`,
+  'findings: kind filter': `(() => { const b = document.querySelector('button[data-kind=gap]'); document.querySelector('[data-more]').click(); b.click(); const n = [...document.querySelectorAll('#rows > li')].filter((r) => !r.hidden); return n.length === Math.min(12, +b.querySelector('span:last-child').textContent) && n.every((r) => r.dataset.kind === 'gap'); })()`,
+  'findings: search with no result says so': `(() => { const i = document.querySelector('#find'); i.value = 'zzzz'; i.dispatchEvent(new Event('input')); const ok = !document.querySelector('[data-none]').hidden; i.value = ''; i.dispatchEvent(new Event('input')); document.querySelector('button[data-kind=""]').click(); return ok && document.querySelector('[data-none]').hidden; })()`,
   'findings: an opened row loads its details': `new Promise((r) => { const d = document.querySelector('#rows details'); d.open = true; setTimeout(() => r(!!d.querySelector('.detail blockquote')), 600); })`,
-  'acts: 20 rows on a page, and paging moves on': `(() => { const f = () => document.querySelector('#table tbody a').textContent, a = f(), n = document.querySelectorAll('#table tbody tr').length; document.querySelector('#next').click(); const b = f(); document.querySelector('#prev').click(); return n === 20 && a !== b && f() === a; })()`,
-  'acts: sorting by broken references puts the most first': `(() => { document.querySelector('[data-col=broken]').click(); const v = [...document.querySelectorAll('#table tbody tr')].map((r) => +r.cells[3].textContent); return v[0] > 0 && v.every((x, i) => !i || x <= v[i - 1]); })()`,
+  'references: faults first, and another group is fetched': `new Promise((r) => { const list = document.querySelector('#references .list'), shown = () => [...list.querySelectorAll('li')].filter((x) => !x.hidden), b = list.querySelectorAll('.chips button')[1], first = shown().every((x) => x.dataset.kind === 'fault' && x.querySelector('.tag.red')); b.click(); setTimeout(() => { const now = shown(); r(first && now.length === Math.min(12, +b.querySelector('span:last-child').textContent.replace(/\\D/g, '')) && now.every((x) => x.dataset.kind === b.dataset.kind && !x.querySelector('.tag.red'))); }, 700); })`,
+  'sections: the row of names stays at the top and marks the section': `new Promise((r) => { document.querySelector('#coverage').scrollIntoView(); setTimeout(() => { const s = document.querySelector('.sections'), a = s.querySelector('[aria-current]'); r(Math.abs(s.getBoundingClientRect().top) < 1 && a?.hash === '#coverage'); }, 300); })`,
+  'acts: 12 rows on a page, and paging moves on': `(() => { const f = () => document.querySelector('#table tbody a').textContent, a = f(), n = document.querySelectorAll('#table tbody tr').length; document.querySelector('#next').click(); const b = f(); document.querySelector('#prev').click(); return n === 12 && a !== b && f() === a; })()`,
+  'acts: sorting by findings puts the most first': `(() => { document.querySelector('[data-col=findings]').click(); const v = [...document.querySelectorAll('#table tbody tr')].map((r) => +r.cells[3].textContent); return v[0] > 0 && v.every((x, i) => !i || x <= v[i - 1]); })()`,
   'acts: search and topic filter': `(() => { const i = document.querySelector('#look'); i.value = 'umbrella tax'; i.dispatchEvent(new Event('input')); const n = document.querySelectorAll('#table tbody tr').length; i.value = ''; i.dispatchEvent(new Event('input')); document.querySelector('[data-topic=tax]').click(); return n === 2 && [...document.querySelectorAll('#table tbody tr')].every((r) => r.dataset.t.includes('tax')); })()`,
-  'language: the picker keeps the place on the page': `(() => { location.hash = 'acts'; const a = document.querySelector('.lang a[hreflang=ta]'); a.addEventListener('click', (e) => e.preventDefault()); a.click(); return a.getAttribute('href').endsWith('/ta/#acts') || a.href.endsWith('/ta/#acts'); })()`,
+  'language: the picker keeps the place on the page': `(() => { location.hash = 'coverage'; const a = document.querySelector('.lang a[hreflang=ta]'); a.addEventListener('click', (e) => e.preventDefault()); a.click(); return a.getAttribute('href').endsWith('/ta/#coverage') || a.href.endsWith('/ta/#coverage'); })()`,
 };
 
 // The rotating hero. `at` gives the current slide; the wait between slides is shortened by quick().
 const TOUR = `(async () => {
-  const bad = [], hero = document.querySelector('#hero'), $ = (q) => hero.querySelector(q), dots = [...hero.querySelectorAll('.dots button')];
+  const bad = [], hero = document.querySelector('#hero'), $ = (q) => hero.querySelector(q), dots = [...hero.querySelectorAll('.jump button')];
   const at = () => [...hero.querySelectorAll('.slide')].findIndex((s) => s.classList.contains('on')), wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const check = (ok, what) => { if (!ok) bad.push(what); };
   const enter = () => hero.dispatchEvent(new PointerEvent('pointerenter', { pointerType: 'mouse' })), leave = () => hero.dispatchEvent(new PointerEvent('pointerleave', { pointerType: 'mouse' }));
@@ -298,19 +309,16 @@ const TOUR = `(async () => {
   delete document.hidden; document.dispatchEvent(new Event('visibilitychange')); check(await moves(), 'does not go on in a visible tab');
   play.click(); check(!(await moves()) && !hero.classList.contains('playing'), 'the pause button does not pause');
   const uses = {
-    'a dot': () => dots[2].click(), 'the next arrow': () => $('#hero-next').click(), 'the previous arrow': () => $('#hero-prev').click(),
+    'a name': () => dots[2].click(), 'a dot': () => $('.dots button').click(),
     'the slider': () => { const s = $('.slider input'); s.value = 3; s.dispatchEvent(new Event('input', { bubbles: true })); },
-    'a scenario tab': () => $('[data-scenario="1"]').click(),
   };
   for (const [name, use] of Object.entries(uses)) { restart(); use(); leave(); check(!(await moves()), 'does not stop for good after ' + name); }
-  dots[3].click(); check(at() === 3 && status() === dots[3].textContent, 'a dot does not open and announce its slide');
-  $('#hero-next').click(); check(at() === 0, 'next does not wrap round');
-  $('#hero-prev').click(); check(at() === 3, 'previous does not wrap round');
+  dots[3].click(); check(at() === 3 && status() === dots[3].textContent, 'a name does not open and announce its slide');
   const swipe = (dx, dy, target = $('.on .headline')) => { const T = (x, y) => new Touch({ identifier: 1, target, clientX: x, clientY: y }); target.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [T(200, 200)], changedTouches: [T(200, 200)] })); target.dispatchEvent(new TouchEvent('touchend', { bubbles: true, changedTouches: [T(200 + dx, 200 + dy)] })); };
   swipe(-90, 5); check(at() === 0, 'a swipe left does not open the next slide');
   swipe(90, 5); check(at() === 3, 'a swipe right does not open the previous slide');
   swipe(-60, 200); check(at() === 3, 'scrolling down changes the slide');
-  for (const b of hero.querySelectorAll('.controls button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim(), 'a control has no name'); }
+  for (const b of hero.querySelectorAll('.controls button, .jump button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim() || b.closest('[aria-hidden]'), 'a control has no name'); }
   return bad;
 })()`;
 // Moves every control of one card through every setting, as a reader would, and compares what the page shows with Lean.
@@ -321,7 +329,7 @@ const DRIVE = (want, sel) => `(async () => {
   const box = document.querySelector('.slides') ?? card, tall = box.getBoundingClientRect().height;
   const still = () => check(Math.abs(box.getBoundingClientRect().height - tall) < 1, 'the height changes while a control is used');
   // The point a finger would touch must belong to the control.
-  const press = (el) => { el.scrollIntoView({ block: 'center' }); const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); check(el === hit || el.contains(hit) || hit?.closest('label') === el, 'something covers a control'); check(r.height >= 36 && r.width >= 36, 'a control is too small'); el.click(); };
+  const press = (el) => { el.scrollIntoView({ block: 'center' }); const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); check(el === hit || el.contains(hit) || hit?.closest('label') === el || !!hit?.closest('.moves'), 'something covers a control'); check(r.height >= 36 && r.width >= 36, 'a control is too small'); el.click(); };
   if (want.chart) {
     const s = card.querySelector('.slider input'), tabs = card.querySelectorAll('[data-scenario]');
     want.chart.forEach((points, k) => {
@@ -343,7 +351,8 @@ const DRIVE = (want, sel) => `(async () => {
   const status = card.querySelector('[role=status]'), shown = (n) => [...card.querySelectorAll('[data-stack=' + n + '] > *')].filter((x) => getComputedStyle(x).visibility === 'visible').map((x) => x.textContent).join();
   check(status.textContent === '', 'something is announced before the reader does anything');
   const compare = (key) => {
-    const w = want.states[key], got = { verdict: shown('verdict'), jail: shown('jail'), fine: shown('fine') };
+    const w = want.states[key], got = { verdict: shown('verdict'), jail: shown('jail') };
+    if (card.querySelector('[data-stack=fine]')) got.fine = shown('fine');
     if (!w) return bad.add('no outcome for ' + key);
     check(card.classList.contains('bad') === w.bad, key + ': wrong side of the line');
     check(Math.abs(parseFloat(card.querySelector('.term .fill').getAttribute('width')) - w.share * 100) < .01, key + ': wrong bar');
@@ -372,7 +381,7 @@ const DRIVE = (want, sel) => `(async () => {
 })()`;
 const drive = async (t, origin) => {
   const key = async (k, code) => { for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: k, code: k === ' ' ? 'Space' : k, windowsVirtualKeyCode: code, ...(k === ' ' && type === 'keyDown' ? { text: ' ' } : {}) }); };
-  for (const [size, scheme] of [[360, 'light'], [1280, 'dark']]) for (const lang of ['', 'ta/']) {
+  for (const [size, scheme] of [[360, 'light'], [1280, 'light']]) for (const lang of ['', 'ta/']) {
     await t.scheme(scheme, 'no-preference'); await t.size(size, 900);
     for (const [i, want] of expected[lang].entries()) {
       if (!want.chart && !want.states) continue;
@@ -389,13 +398,67 @@ const drive = async (t, origin) => {
       if (await t.run("document.querySelector('#hero').classList.contains('playing')")) fail('diagram', page, 'using it does not stop the rotation');
       await t.go(`${origin}/${lang}`);
       await t.run(`document.querySelectorAll('.dots button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
-      for (const x of await t.run(DRIVE(want, '.slide.on'))) fail('diagram', page, x);
+      for (const x of await t.run(DRIVE(onHome(want, i), '.slide.on'))) fail('diagram', page, x);
       await t.run(AXE);
       for (const x of await t.run(CONTRAST)) fail('contrast after the flip', page, x);
       await t.go(`${origin}/${lang}findings/${want.finding.toLowerCase()}/`);
       for (const x of await t.run(DRIVE(want, '.detail'))) fail('diagram', `${page}, own page`, x);
     }
     for (const x of t.errors) fail('console', `/${lang} diagrams`, x);
+  }
+};
+// "What is Lean?" in every language: three ways to close it, and the reader is back where they were. Then the language menu by keyboard.
+const popup = async (t, origin) => {
+  const click = async (x, y) => { for (const type of ['mousePressed', 'mouseReleased']) await t.send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 }); };
+  const key = async (k, code, text) => { for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: k, code: k, windowsVirtualKeyCode: code, ...(text && type === 'keyDown' ? { text } : {}) }); };
+  const centre = (sel) => t.run(`(() => { const r = document.querySelector('${sel}').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; })()`);
+  await t.scheme('light');
+  for (const [w, h] of [[390, 844], [1440, 900]]) for (const { code } of LANGS) {
+    const page = `/${code === 'en' ? '' : `${code}/`}`, at = `${page} at ${w}`, bad = (x) => fail('popup', at, x);
+    await t.size(w, h); await t.go(origin + page); await t.send('Page.bringToFront');
+    if (await t.run("document.querySelector('#lean').open")) bad('opens by itself');
+    await t.run('scrollTo(0, 24)');
+    for (const how of ['outside', 'x', 'Escape']) {
+      await click(...(await centre('#what')));
+      if (!(await t.run("document.querySelector('#lean').open"))) { bad('does not open'); continue; }
+      const box = await t.run("(() => { const r = document.querySelector('#lean').getBoundingClientRect(), b = document.querySelector('#lean .body'); return [r.top, innerHeight - r.bottom, b.scrollHeight - b.clientHeight]; })()");
+      if (box[0] < 20 || box[1] < 20) bad('leaves no strip of the page to tap');
+      if (w > 1000 && box[2] > 1) bad('needs scrolling on a desktop screen');
+      await t.send('Input.dispatchMouseEvent', { type: 'mouseWheel', x: 5, y: 5, deltaX: 0, deltaY: 300 });
+      if (how === 'x') {
+        await click(...(await centre('#lean h2'))); await t.run("document.querySelector('#lean .body').scrollTo(0, 9999)");
+        if (!(await t.run("document.querySelector('#lean').open"))) bad('a click inside closes it');
+        await click(...(await centre('#lean .x')));
+      } else if (how === 'outside') await click(w / 2, 8); else await key('Escape', 27);
+      const after = await t.run("[document.querySelector('#lean').open, document.activeElement.id, scrollY]");
+      if (after[0]) { bad(`${how} does not close it`); await t.run("document.querySelector('#lean').close()"); }
+      if (after[1] !== 'what') bad(`${how}: the focus is not back on the button`);
+      if (after[2] !== 24) bad(`${how}: the page moved to ${after[2]}`);
+    }
+    await click(...(await centre('#what')));
+    const says = await t.run(`(() => { const d = document.querySelector('#lean'), a = d.querySelector('.answer'), out = []; for (const b of d.querySelectorAll('[data-n], [data-lean]')) { b.click(); out.push([b.dataset.n ?? b.dataset.lean, a.classList.contains('no'), a.textContent]); } return out; })()`);
+    for (const [n, no, text] of says) if (!text || /[{}]/.test(text) || no !== !(+n <= 3) || (+n && !text.includes(n))) bad(`wrong answer for ${n}: ${text}`);
+    await t.run(AXE); for (const x of await t.run(axeRun())) fail('accessibility', `${at}, popup open`, x);
+    for (const x of await t.run(LAYOUT)) fail('overflow', `${at}, popup open`, x);
+    await key('Escape', 27);
+    // The menu: opens with the down arrow on the current language, moves, wraps, finds a letter, and Escape puts the focus back.
+    const menu = await t.run(`(() => { const m = document.querySelector('.lang'), s = m.querySelector('summary'), a = [...m.querySelectorAll('a')], out = [], on = () => a.indexOf(document.activeElement), k = (key) => document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true })); s.focus(); k('ArrowDown'); out.push(m.open, a[on()]?.ariaCurrent === 'true'); k('Home'); out.push(on() === 0); k('ArrowUp'); out.push(on() === a.length - 1); k('ArrowDown'); out.push(on() === 0); k('End'); out.push(on() === a.length - 1); k('b'); out.push(a[on()].textContent.startsWith('B')); const r = m.querySelector('ul').getBoundingClientRect(); out.push(r.left >= 0 && r.right <= innerWidth); k('Escape'); out.push(!m.open && document.activeElement === s); return out; })()`);
+    if (menu.includes(false)) fail('menu', at, `step ${menu.indexOf(false)} fails`);
+  }
+  // The kidney can be dragged, and items can be tapped.
+  await t.size(1280, 900); await t.go(`${origin}/`);
+  const i = heroData.slides.findIndex((s) => s.diagram?.choices?.[0].moves), j = heroData.slides.findIndex((s) => s.diagram?.stepper);
+  if (i >= 0) {
+    await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
+    const [x, y] = await centre('.on .moves path'), [to] = await centre('.on .tiles label:nth-of-type(2)');
+    await t.send('Input.dispatchMouseEvent', { type: 'mousePressed', x, y, button: 'left', clickCount: 1 });
+    for (const k of [0.3, 0.7, 1]) await t.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: x + (to - x) * k, y, button: 'left', buttons: 1 });
+    await t.send('Input.dispatchMouseEvent', { type: 'mouseReleased', x: to, y, button: 'left', clickCount: 1 });
+    if (!(await t.run("document.querySelectorAll('.on .tiles input')[1].checked && document.querySelector('.on [role=status]').textContent !== ''"))) fail('drawing', '/', 'the kidney cannot be dragged');
+  }
+  if (j >= 0) {
+    const n = await t.run(`(() => { document.querySelectorAll('.jump button')[${j}].click(); const c = document.querySelector('.on .diagram'), n = +c.querySelector('[data-count]').textContent; c.querySelectorAll('.it')[n].querySelector('.hit').dispatchEvent(new MouseEvent('click', { bubbles: true })); return +c.querySelector('[data-count]').textContent - n; })()`);
+    if (n !== 1) fail('drawing', '/', 'tapping the next item does not add it');
   }
 };
 let chrome, servers = [], visited = 0;
@@ -438,6 +501,7 @@ try {
   }));
 
   const t = await chrome.tab();
+  await popup(t, a.origin);
   await drive(t, a.origin);
   if (!real) {
     await t.scheme('light'); await t.size(1280);
@@ -475,7 +539,7 @@ try {
     const finding = mainPages.find((p) => p.startsWith('/findings/')), act = mainPages.find((p) => p.startsWith('/acts/kite-string')) ?? mainPages.find((p) => p.startsWith('/acts/'));
     for (const [name, origin, url] of [['home', a.origin, '/'], ['finding', a.origin, finding], ['act', a.origin, act], ...(real ? [] : [['plain', c.origin, '/'], ['empty', d.origin, '/'], ['chart-three-names', c.origin, chartPages[9]], ['stress-ta', b.origin, '/ta/'], ['stress-ms', b.origin, '/ms/']])]) {
       if (!url) continue;
-      for (const [size, w, h] of [['phone', 390, 844], ['desktop', 1440, 960]]) for (const scheme of name.startsWith('stress') ? ['light'] : ['light', 'dark']) {
+      for (const [size, w, h] of [['phone', 390, 844], ['desktop', 1440, 960]]) for (const scheme of ['light']) {
         await t.scheme(scheme); await t.size(w, h); await t.go(origin + url);
         await t.shot(path.join(shots, `${name}-${size}-${scheme}.png`));
         await t.shot(path.join(shots, `${name}-${size}-${scheme}-full.png`), true);

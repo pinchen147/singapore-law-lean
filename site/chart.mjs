@@ -2,7 +2,7 @@
 // Positions are percentages, so the drawing fits any width while its text keeps its size.
 // Text never shares space with data: amounts sit in a column of their own on the left, names of points in a
 // band above the plot, and slider values below it.
-const H = 214, FOOT = 30, ROW = 22;
+const H = 214, FOOT = 36, ROW = 22;
 const NARROW = 200; // The narrowest plot, in px. Labels are placed so that they fit even here.
 const width = (s) => [...s].reduce((n, c) => n + (c > '\u2e80' ? 17 : c > '\u0b80' ? 13 : 9), 0); // Generous estimate, in px.
 
@@ -12,7 +12,7 @@ export const format = (n, r = {}) => {
   return `${n < 0 ? '−' : r.signed && n > 0 ? '+' : ''}${r.prefix ?? ''}${s}${r.suffix ?? ''}`;
 };
 
-// A readout turns pink below zero when it is signed, or above zero when it is marked as a loss.
+// A readout turns red below zero when it is signed, or above zero when it is marked as a loss.
 const isLoss = (n, r) => (r.signed ? n < 0 : !!r.loss && n > 0);
 
 function ticks(lo, hi) {
@@ -23,7 +23,8 @@ function ticks(lo, hi) {
   return out;
 }
 
-export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
+export function chartCard(full, { t, pick, raw, la, esc }, id = 'chart', simple = false) {
+  const chart = simple ? { ...full, scenarios: full.scenarios.slice(0, 1), strip: null } : full; // The home page shows one line and no table.
   const plot = chart.plot ?? 1;
   const readouts = chart.readouts;
   const xr = readouts.find((r) => r.column === 0) ?? {}, yr = readouts.find((r) => r.column === plot) ?? {};
@@ -46,7 +47,7 @@ export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
     const rows = [];
     for (const n of list.sort((p, q) => p.at - q.at)) {
       n.x = X(s.points[n.at][0]);
-      const w = width(n.name?.text ?? '') + width(n.amount ?? '') + (n.name && n.amount ? 8 : 0), px = (n.x / 100) * NARROW;
+      const w = width(n.name?.text ?? '') + width(n.amount ?? '') + (n.name && n.amount ? 8 : 0) + 6, px = (n.x / 100) * NARROW;
       const from = Math.max(0, Math.min(px - w / 2, NARROW - w)); // Centred on its point, moved inwards near an edge.
       n.shift = +(from + w / 2 - px).toFixed(1);
       n.row = rows.findIndex((end) => end + 10 < from);
@@ -58,8 +59,8 @@ export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
   const TOP = Math.max(...names.map((n) => n.rows)) * ROW + 12;
   const height = ({ y0, y1 }) => (v) => +(TOP + (1 - (v - y0) / (y1 - y0)) * H).toFixed(2);
   const steps = ranges.map(({ y0, y1 }) => ticks(y0, y1).map((v) => ({ v, text: format(v, { ...yr, decimals: Number.isInteger(v) ? 0 : undefined }) })));
-  const gutter = Math.max(...steps.flat().map((s) => width(s.text))) + 4;
-  const scale = `<svg class="scale" width="${gutter}" height="${TOP + H + FOOT}" aria-hidden="true">${steps.map((list, i) => `<g data-layer="${i}"${i ? ' class="off"' : ''}>${list.map(({ v, text: s }) => `<text x="${gutter - 10}" y="${height(ranges[i])(v) + 5}" text-anchor="end" class="tick">${esc(s)}</text>`).join('')}</g>`).join('')}</svg>`;
+  const gutter = Math.max(...steps.flat().map((s) => width(s.text))) + 18;
+  const scale = `<svg class="scale" width="${gutter}" height="${TOP + H + FOOT}" aria-hidden="true">${steps.map((list, i) => `<g data-layer="${i}"${i ? ' class="off"' : ''}>${list.map(({ v, text: s }) => `<text x="${gutter - 16}" y="${height(ranges[i])(v) + 5}" text-anchor="end" class="tick">${esc(s)}</text>`).join('')}</g>`).join('')}</svg>`;
 
   const layer = (s, i) => {
     const pts = s.points, [a, b] = s.drop ?? [], { y0, y1 } = ranges[i], Y = height(ranges[i]);
@@ -67,9 +68,17 @@ export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
     const grid = steps[i].map(({ v }) => `<line x1="0" x2="100%" y1="${Y(v)}" y2="${Y(v)}" class="${v === 0 ? 'zero' : 'grid'}"/>`).join('');
     const seg = (list) => list.map((p, j) => `${j ? 'L' : 'M'}${X(p[0])} ${YP(p[plot])}`).join('');
     const line = s.drop ? seg(pts.slice(0, a + 1)) + seg(pts.slice(b)) : seg(pts);
+    // The loss after the drop: down to zero and back, or all of it when the amount itself is the loss.
     const base = YP(Math.max(y0, Math.min(0, y1)));
-    const wash = (list) => (list.length ? `${seg(list)}L${X(list.at(-1)[0])} ${base}L${X(list[0][0])} ${base}Z` : '');
-    const area = s.drop ? wash(pts.slice(0, a + 1)) + wash(pts.slice(b)) : wash(pts);
+    let lost = s.drop ? pts.slice(b) : [];
+    if (yr.signed) {
+      const back = lost.findIndex((p) => p[plot] >= 0);
+      if (back >= 0) {
+        const p = lost[back - 1], q = lost[back], k = p && p[plot] / (p[plot] - q[plot]);
+        lost = p ? [...lost.slice(0, back), Object.assign([], { 0: p[0] + (q[0] - p[0]) * k, [plot]: 0 })] : [];
+      }
+    }
+    const area = lost.length ? `${seg(lost)}L${X(lost.at(-1)[0])} ${base}L${X(lost[0][0])} ${base}Z` : '';
     let extra = '';
     for (const n of names[i].list) {
       const top = n.at === b ? Math.min(Y(pts[a][plot]), Y(pts[b][plot])) : Y(pts[n.at][plot]);
@@ -89,26 +98,26 @@ export function chartCard(chart, { t, pick, raw, la, esc }, id = 'chart') {
   const wide = (v) => width(format(v, xr)), midAt = mid == null ? 0 : (X(mid) / 100) * NARROW;
   const fits = mid != null && midAt - wide(mid) / 2 > wide(x0) + 8 && midAt + wide(mid) / 2 < NARROW - wide(x1) - 8;
   const feet = [[x0, 'start'], ...(fits ? [[mid, 'middle']] : []), [x1, 'end']]
-    .map(([v, a]) => `<text x="${a === 'start' ? 0 : a === 'end' ? 100 : X(v)}%" y="${TOP + H + 22}" text-anchor="${a}" class="tick">${esc(format(v, xr))}</text>`).join('');
+    .map(([v, a]) => `<text x="${a === 'start' ? 0 : a === 'end' ? 100 : X(v)}%" y="${TOP + H + 28}" text-anchor="${a}" class="tick">${esc(format(v, xr))}</text>`).join('');
 
   const table = chart.scenarios.map((s) => `<table><caption${pick(s.label).attr}>${esc(pick(s.label).text)}</caption><thead><tr>${readouts.map((r) => text(r.label, 'th').replace('<th', '<th scope="col"')).join('')}</tr></thead><tbody>${s.points.map((p) => `<tr>${readouts.map((r) => `<td>${esc(format(p[r.column], r))}</td>`).join('')}</tr>`).join('')}</tbody></table>`).join('');
 
   const json = JSON.stringify({
     plot, x0, x1, TOP, H, strip: chart.strip?.column,
     readouts: readouts.map(({ column, prefix, suffix, decimals, signed, loss }) => ({ column, prefix, suffix, decimals, signed, loss })),
-    scenarios: chart.scenarios.map((s, i) => ({ ...ranges[i], points: s.points, start: s.start ?? s.drop?.[1] ?? 0 })),
+    scenarios: chart.scenarios.map((s, i) => ({ ...ranges[i], points: s.points, start: s.start ?? s.drop?.[1] ?? 0, drop: s.drop?.[1] })),
   }).replace(/</g, '\\u003c');
 
-  // One cell for each day (or other unit) up to the end of the slider: filled when used, pink when it counts against you.
+  // One cell for each day (or other unit) up to the end of the slider: filled when used, red when it counts against you.
   const strip = chart.strip && `<div class="strip"><p>${text(chart.strip.label)} <strong>${esc(format(at[chart.strip.column]))}</strong></p><svg width="100%" height="16" aria-hidden="true">${Array.from({ length: x1 }, (_, i) => `<rect x="${+((i * 100) / x1).toFixed(3)}%" width="${+(78 / x1).toFixed(3)}%" height="16" class="${i < at[chart.strip.column] ? 'on lost' : i < at[0] ? 'on' : ''}"/>`).join('')}</svg></div>`;
 
-  return `<div class="card chart">
+  return `<div class="card chart${first.drop && start >= first.drop[1] ? ' bad' : ''}">
 <div class="head">${text(chart.title, 'h2')}${chart.scenarios.length > 1 ? `<div class="tabs js" role="group" aria-labelledby="${id}-tabs"><span class="vh" id="${id}-tabs">${t('chart.scenarios')}</span>${chart.scenarios.map((s, i) => `<button type="button" data-scenario="${i}" aria-pressed="${i === 0}">${text(s.label)}</button>`).join('')}</div>` : ''}</div>
-<div class="notes">${chart.scenarios.map((s, i) => `<p data-note="${i}"${i ? ' class="off"' : ''}>${s.note ? text(s.note) : ''}</p>`).join('')}</div>
-<div class="frame">${scale}<svg class="plot" height="${TOP + H + FOOT}" aria-hidden="true"><line class="cursor" x1="${X(at[0])}%" x2="${X(at[0])}%" y1="${TOP}" y2="${TOP + H}"/>${chart.scenarios.map(layer).join('')}<circle class="dot" r="7" cx="${X(at[0])}%" cy="${height(ranges[0])(at[plot])}"/>${feet}</svg></div>
+${simple ? '' : `<div class="notes">${chart.scenarios.map((s, i) => `<p data-note="${i}"${i ? ' class="off"' : ''}>${s.note ? text(s.note) : ''}</p>`).join('')}</div>`}
+<div class="frame">${scale}<svg class="plot" height="${TOP + H + FOOT}" aria-hidden="true"><line class="cursor" x1="${X(at[0])}%" x2="${X(at[0])}%" y1="${TOP}" y2="${TOP + H}"/>${chart.scenarios.map(layer).join('')}<circle class="dot" r="9" cx="${X(at[0])}%" cy="${height(ranges[0])(at[plot])}"/>${feet}</svg></div>
 <p class="slider js"><label for="${id}-slider"${la('chart.move')}>${esc(raw('chart.move', { label: pick(xr.label).text }))}</label><input id="${id}-slider" type="range" min="0" max="${first.points.length - 1}" value="${start}"></p>
 ${strip || ''}<dl class="readouts">${readouts.map((r) => `<div>${text(r.label, 'dt')}<dd data-column="${r.column}"${isLoss(at[r.column], r) ? ' class="loss"' : ''}>${esc(format(at[r.column], r))}</dd></div>`).join('')}</dl>
-<details class="numbers"><summary>${t('chart.table')}</summary><p>${t('chart.computed')}</p><div class="scroll" tabindex="0" role="group" aria-labelledby="${id}-table"><span class="vh" id="${id}-table">${t('chart.table')}</span>${table}</div></details>
+${simple ? '' : `<details class="numbers"><summary>${t('chart.table')}</summary><p>${t('chart.computed')}</p><div class="scroll" tabindex="0" role="group" aria-labelledby="${id}-table"><span class="vh" id="${id}-table">${t('chart.table')}</span>${table}</div></details>`}
 <script type="application/json">${json}</script>
 </div>`;
 }
