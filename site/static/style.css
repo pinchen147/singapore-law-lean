@@ -332,18 +332,19 @@ dialog:not(.proved) .any,.proved :is(.num,.total,.before){display:none}
 .dare{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
 .dare .no:not([hidden]){padding:.2rem .8rem;background:var(--red);color:var(--paper);border:var(--line) solid var(--night);border-radius:var(--r2);font:700 1.3rem/1.3 var(--serif);transform:rotate(-3deg)}
 /* A finding or a reference, opened over the list */
-#reader{width:min(46rem,100% - 2.5rem);max-height:88dvh}
-#reader[open]{margin-top:6dvh}
-#reader header{display:block;padding:.8rem 1rem 1rem 1.8rem;border-bottom:1px solid var(--rule)}
+#reader{width:min(62rem,100% - 2.5rem);max-height:92dvh}
+#reader[open]{margin-top:4dvh}
+#reader header{display:block;padding:1.1rem 1.4rem 1.2rem 3rem;border-bottom:1px solid var(--rule)}
 .grip{display:flex;align-items:center}
 #reader .body>p{margin-bottom:.8rem}
 #reader-kind{margin-right:auto}
-#reader h2{font-size:1.45rem;line-height:1.25;padding-right:.8rem;margin-top:.2rem}
-#reader .body{padding-top:1.2rem;line-height:1.55}
-#reader .body:focus-visible{outline-offset:-3px}
+#reader h2{font-size:1.8rem;line-height:1.25;padding-right:.8rem;margin-top:.2rem}
+#reader .body{padding:1.6rem 3rem 2.4rem;font-size:1.12rem;line-height:1.6}
+#reader .body :is(p,ul,ol,blockquote){max-width:none}
+#reader .body:focus-visible{outline:0}#reader:has(.body:focus-visible) header{box-shadow:0 2px var(--ink)}
 .x[aria-disabled=true]{opacity:.3;cursor:default}
 .about>*+*{margin-top:1rem}
-@media(max-width:47.99rem){#reader{width:100%;height:100dvh;max-height:none;border:0;border-radius:0}#reader[open]{margin:0}#reader header{padding-left:1.25rem}#reader .body{padding-inline:1.25rem}#reader h2{font-size:1.25rem}}
+@media(max-width:47.99rem){#reader{width:100%;height:100dvh;max-height:none;border:0;border-radius:0}#reader[open]{margin:0}#reader header{padding-left:1.25rem}#reader .body{padding:1.2rem 1.25rem 2rem;font-size:1rem}#reader h2{font-size:1.25rem}}
 @media(max-width:35.99rem){.sum{padding-inline:.4rem}.sum p{gap:.25rem;font-size:1.3rem}.num{gap:0}.num button{width:2.05rem;padding:0}.sum output{min-width:1.15em}.sum .any{font-size:1rem;text-align:center}:lang(ta) .sum .any{font-size:.8rem;min-width:0;overflow-wrap:normal}}
 @media(prefers-reduced-motion:no-preference){
 .sum .a,.sum .b{transition:transform .7s cubic-bezier(.5,0,.3,1.4)}

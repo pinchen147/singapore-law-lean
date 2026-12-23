@@ -576,7 +576,7 @@ const reading = async (t, origin) => {
         b.scrollTop = 400; if (Math.abs(b.scrollTop - 400) > 1 && b.scrollTop + b.clientHeight < b.scrollHeight - 1) out.push('does not scroll freely');
         if (head.getBoundingClientRect().top !== top || scrollY !== y) out.push('the head or the page moves with the text');
         if (r.scrollWidth > r.clientWidth + 1 || b.scrollWidth > b.clientWidth + 1) out.push('runs out sideways');
-        if (innerWidth > 1000 ? box.height > innerHeight * .88 + 1 || Math.abs(box.width - 782) > 2 : box.width < innerWidth - 15 || Math.round(box.height) !== innerHeight) out.push('has the wrong size: ' + Math.round(box.width) + ' x ' + Math.round(box.height));
+        if (innerWidth > 1000 ? box.height > innerHeight * .92 + 1 || Math.abs(box.width - 1054) > 2 : box.width < innerWidth - 15 || Math.round(box.height) !== innerHeight) out.push('has the wrong size: ' + Math.round(box.width) + ' x ' + Math.round(box.height));
         const x = r.querySelector('#reader-close').getBoundingClientRect(), k = r.querySelector('#reader-kind').getBoundingClientRect(); if (Math.abs((x.top + x.bottom) / 2 - (k.top + k.bottom) / 2) > 6) out.push('the X is not on the first line');
         const ids = [...document.querySelectorAll('[id]')].map((e) => e.id); if (new Set(ids).size !== ids.length) out.push('an id is used twice'); return out; })()`);
       for (const x of got) bad(`${how}: ${x}`);
