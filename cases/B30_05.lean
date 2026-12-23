@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 On its words, one more staff shareholder can create 100 reportable "5% controllers" at once.
 Provisions: Digital Infrastructure Act 2026, s 30(1) "5% controller", s 32(1)(h) and s 33(a).
 Assumptions: all listed holders work for the same employer and have no other associates with

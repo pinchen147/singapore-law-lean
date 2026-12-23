@@ -1,52 +1,70 @@
 /-!
-# The path hit-and-run offence covers injured people, not smashed property or killed animals
+# Duties after a public path accident
 
-Provisions: Active Mobility Act 2017, s 23(1) (duties after an accident), s 23(3) (the offence).
-
-Assumptions: only s 23 is modelled; the Act has no general penalty for breach of a duty; other laws are not
-modelled, though Penal Code s 176 may reach a deliberate failure to report to the police; no officer and no owner is at the scene, which paragraphs (e) and (f) require.
+Active Mobility Act 2017, s 23(1) and (3). The accident is due to the
+presence of the driver's vehicle on a public path. Each question concerns
+omitting one requirement in isolation. Other laws are outside the model.
 -/
 namespace B22_06
 
-/-- The duties in s 23(1)(a) to (f). -/
 inductive Duty where
   | stop | assist | giveDetailsToVictim | giveDetailsToOfficer | reportInjury | reportPropertyDamage
 deriving DecidableEq
 
 structure Accident where
-  /-- someone was killed or hurt -/
+  /-- An individual was killed or injured. -/
   personHurt : Bool
-  /-- property, including any animal, was damaged or destroyed -/
+  /-- Property, including an animal, was damaged or destroyed. -/
   propertyDamaged : Bool
-  /-- the driver knew, or ought to have known, that someone was killed or hurt, s 23(3)(b) -/
+  /-- The driver knew or ought reasonably to have known of both the accident and the human harm. -/
   knewPersonHurt : Bool
+  /-- The injured person or a representative is present. -/
+  injuredRecipient : Bool
+  /-- The owner of the damaged property or a representative is present. -/
+  ownerRecipient : Bool
+  /-- A police officer, authorised officer or public path warden is present. -/
+  officer : Bool
+  /-- The circumstances permit compliance with this particular requirement. -/
+  practicable : Duty → Bool
 
-/-- s 23(1): when the duties arise. Paragraphs (e) and (f) have their own triggers. -/
-def owed (a : Accident) : Duty → Bool
-  | .reportInjury => a.personHurt
-  | .reportPropertyDamage => a.propertyDamaged
-  | _ => a.personHurt || a.propertyDamaged
+/-- Section 23(1)(a) to (f), with the common qualification applied to each duty. -/
+def owed (a : Accident) (d : Duty) : Bool :=
+  a.practicable d && (a.personHurt || a.propertyDamaged) &&
+    match d with
+    | .stop | .assist => true
+    | .giveDetailsToVictim =>
+        (a.personHurt && a.injuredRecipient) || (a.propertyDamaged && a.ownerRecipient)
+    | .giveDetailsToOfficer => a.officer
+    | .reportInjury => a.personHurt && !a.officer
+    | .reportPropertyDamage => a.propertyDamaged && !a.ownerRecipient && !a.officer
 
-/-- s 23(3)(c) lists "subsection (1)(a), (b), (c), (d) or (e)". Paragraph (f) is not there. -/
-def listedInOffence : List Duty := [.stop, .assist, .giveDetailsToVictim, .giveDetailsToOfficer, .reportInjury]
+/-- Section 23(3)(c) lists only paragraphs (a) to (e). -/
+def listedInOffence : List Duty :=
+  [.stop, .assist, .giveDetailsToVictim, .giveDetailsToOfficer, .reportInjury]
 
-/-- s 23(3): is breaking duty `d` after accident `a` an offence? -/
+/-- Would omitting this requirement alone constitute the s 23(3) offence? -/
 def offence (a : Accident) (d : Duty) : Bool :=
   a.personHurt && a.knewPersonHurt && owed a d && listedInOffence.contains d
 
-/-- If nobody is hurt, no breach of any duty is an offence. -/
 theorem no_offence_when_nobody_hurt (a : Accident) (d : Duty) (h : a.personHurt = false) :
     offence a d = false := by simp [offence, h]
 
-/-- Failing to report property damage is never an offence under s 23, in any accident. -/
 theorem property_report_never_enforced (a : Accident) : offence a .reportPropertyDamage = false := by
   have : listedInOffence.contains Duty.reportPropertyDamage = false := by decide
   simp only [offence, this, Bool.and_false]
 
-/-- A smashed window or a dead dog: the duty to stop is owed, and riding off is no offence. A hurt child: it is. -/
+def window : Accident := ⟨false, true, false, false, false, false, fun _ => true⟩
+def child : Accident := ⟨true, false, true, true, false, false, fun _ => true⟩
+
 theorem example_cases :
-    owed ⟨false, true, false⟩ .stop = true ∧ offence ⟨false, true, false⟩ .stop = false ∧
-    offence ⟨true, false, true⟩ .stop = true := by decide
+    owed window .stop = true ∧ offence window .stop = false ∧
+    owed window .giveDetailsToVictim = false ∧ owed window .giveDetailsToOfficer = false ∧
+    owed window .reportPropertyDamage = true ∧
+    owed { window with ownerRecipient := true } .reportPropertyDamage = false ∧
+    owed { window with officer := true } .reportPropertyDamage = false ∧
+    offence child .stop = true ∧
+    offence { child with knewPersonHurt := false } .stop = false ∧
+    offence { child with practicable := fun d => d != .stop } .stop = false := by decide
 
 #print axioms no_offence_when_nobody_hurt
 #print axioms property_report_never_enforced

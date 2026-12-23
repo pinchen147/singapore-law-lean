@@ -1,720 +1,754 @@
 [
-  {
-    "id": "B17-01",
-    "title": "Losing your last arm at work can pay less than losing your first",
-    "kind": "order",
-    "summary": "Losing one arm at the shoulder pays 75% of a base sum C. If the worker had already lost the other arm, the Schedule pays the difference between total incapacity (125% of C) and what the first arm paid or would have paid (75% of C). That leaves 50% of C for the injury that takes away the last arm. The two sums add up to the full 125%, so it is harshest where the first arm was never paid for; if it was paid on much lower earnings, the gap can close.",
-    "provisions": [
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-04",
-        "label": "Work Injury Compensation Act 2019, Fourth Schedule, Note 3",
-        "quote": "Loss of remaining arm, leg or eye if one has already been lost, is to be the difference between the compensation for the total incapacity, and compensation already paid or that which would have been paid for the previous loss of limb or eye."
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-04",
-        "label": "Work Injury Compensation Act 2019, Fourth Schedule, item 8",
-        "quote": "8. Loss of arm at shoulder 75"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 2",
-        "quote": "the amount of compensation calculated in accordance with the formula C + 0.25C must be paid in a lump sum"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 3(1)(a)",
-        "quote": "by multiplying C (mentioned in paragraph 2) by the percentage of loss of earning capacity caused by the injury as specified in that Schedule"
-      }
-    ],
-    "assumptions": [
-      "Both workers have the same age and average monthly earnings, so the same C.",
-      "Both arms are lost at or above the elbow (75%).",
-      "The earlier loss is valued on the same C. If it was actually compensated long ago on lower pay, the deduction is smaller and the gap can close.",
-      "Total incapacity compensation includes the extra 0.25C.",
-      "The dollar limits on C are those in the 2021 text; an order may have changed them. The percentages do not depend on them."
-    ],
-    "example": "Age 30 next birthday, earnings $1,000 a month: C = 164 x $1,000 = $164,000. Two-armed worker loses one arm: 0.75 x $164,000 = $123,000. One-armed worker loses the remaining arm: 1.25 x $164,000 - $123,000 = $82,000, which is $41,000 less. The same holds for a leg lost at or above the knee. It does not hold for eyes (50% each): the last eye pays 75% of C.",
-    "innocent": "The Note stops the two losses together paying more than total incapacity, and the two payments do add up to the full 125%. That works if the first arm was compensated. It is harsher where the first arm was lost outside work, because the Note still deducts what 'would have been paid'.",
-    "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It changes only the heading reference of the Fourth Schedule; items and Note 3 are unchanged, and now serve platform workers too.",
-    "wow": 5,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "Note 3 says exactly this, and the arithmetic is right for every base sum C. It turns on the 75% rating: any limb rated above 62.5% behaves this way, while an eye (50%) goes the other way. Caveat: the two payments together still make up the full 125%, so it bites hardest where the first arm was lost outside work and never paid for. If the first arm was paid for on a base of two thirds of today's C or less, the gap disappears.",
-    "current": "changed since 2021, but not on this point: Act 30 of 2024 (Ninth Schedule) changes only headings and references here and applies the same Schedule to platform workers. Act 30 of 2024 has been in force since 1 January 2025.",
-    "lean": "B17_01",
-    "theorems": [
-      "second_pays_less_iff: the last limb pays less than the first exactly when the limb is rated above 62.5%",
-      "arm_gap: for an arm or leg at 75%, the last one pays 25% of C less, for every C",
-      "arm_paid_earlier_iff: if the first arm was paid on an older base, the last arm still pays less exactly when that base was more than two thirds of today's",
-      "eye_pays_more: the last eye pays one and a half times the first",
-      "example_arm: with C = $164,000, first arm $123,000, last arm $82,000"
-    ],
-    "rechecked": "Confirmed the First and Fourth Schedules and the arithmetic; retitled with 'can' because the gap closes if the first arm was paid on two thirds of today's base or less. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-02",
-    "title": "One extra finger joint can add $52,000 to a work injury payout",
-    "kind": "cliff",
-    "summary": "Partial incapacity pays a base sum C times the percentage lost. Total incapacity pays 1.25 times C. So moving from 99% to 100% adds 26% of C, when every earlier point added 1%. With C at $200,000, 99% pays $198,000 and the next step $250,000. To get it, the worker must also be unable to do the jobs he could do before; the extra quarter is a deliberate supplement.",
-    "provisions": [
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 2",
-        "quote": "the amount of compensation calculated in accordance with the formula C + 0.25C must be paid in a lump sum"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 3(1)(a)",
-        "quote": "by multiplying C (mentioned in paragraph 2) by the percentage of loss of earning capacity caused by the injury as specified in that Schedule"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "section-004",
-        "label": "Work Injury Compensation Act 2019, s 4(5)(a)(ii)",
-        "quote": "the aggregate percentage of the loss of earning capacity in respect of such injury or combination of injuries is less than 100%"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-04",
-        "label": "Work Injury Compensation Act 2019, Fourth Schedule, item 16(b), (c)",
-        "quote": "(b) 2 phalanges 11 (c) one phalanx 9"
-      }
-    ],
-    "assumptions": [
-      "C is the same for both workers and lies between the $97,000 floor and $289,000 ceiling.",
-      "All injuries come from the same accident and their percentages are added.",
-      "At 100% or more the worker is also unable to do any job he could do before (s 4(5)(b)(i)).",
-      "The dollar limits are those in the 2021 text; an order may have changed them."
-    ],
-    "example": "C = $200,000. Total deafness (60) + whole thumb (30) + one index finger joint (9) = 99%: pays $198,000. Same injuries but two index finger joints (11) = 101%: pays 1.25 x $200,000 = $250,000. At the ceiling C = $289,000, 99% pays $286,110 and total pays $361,250.",
-    "innocent": "The extra quarter is a deliberate supplement for people who can never work again and may need care. The jump is a side effect of having no taper. Total incapacity also needs real inability to work, not only the arithmetic.",
-    "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It replaces 'employment' with 'work' in s 4(5) and copies the same C + 0.25C rule for platform workers into a new Fifth Schedule. The jump is unchanged.",
-    "wow": 3,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "The two formulas are clear and nothing tapers between them. Caveat: 100% is not enough by itself. Total incapacity also needs the worker to be unable to do his earlier jobs (s 4(5)(b)(i)), so the jump comes only if he meets that test at the higher percentage. The extra quarter is a deliberate supplement.",
-    "current": "changed since 2021, but not on this point: Act 30 of 2024 (Ninth Schedule) replaces \"employment\" with \"work\" in s 4(5), retitles the First Schedule and copies the same rule for platform workers. The dollar limits are those in the 2021 text; the Minister can change them by order (s 81), and orders were not searched. Act 30 of 2024 has been in force since 1 January 2025.",
-    "lean": "B17_02",
-    "theorems": [
-      "ordinary_point: every point up to 99% adds 1% of C",
-      "last_point: the point from 99% to 100% adds 26% of C",
-      "gap_never_filled: no injury below 100% comes within 26% of C of the total sum",
-      "example_joint: C = $200,000, one finger joint gives $198,000, two give $250,000",
-      "example_ceiling: at C = $289,000 the step is $75,140"
-    ],
-    "rechecked": "Confirmed both formulas and the arithmetic; put the inability-to-work condition in the summary and noted that the dollar limits can be changed by order. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-03",
-    "title": "As written, reading the officer's report on your own maintenance case can be criminal",
-    "kind": "penalty",
-    "summary": "In maintenance enforcement cases an officer reports on both sides' finances. Anyone who accesses or uses the report without the written consent of both applicant and respondent commits an offence, with up to $5,000, 2 years' jail or both. The listed exceptions cover officers, banks, helpers and court orders, but not a party using it for her own case. The same Part expects parties to be given interim reports, so a court would very likely read in permission.",
-    "provisions": [
-      {
-        "act": "2023/018-family-justice-reform-act",
-        "file": "section-024",
-        "label": "Women's Charter 1961, s 91S(1)(b) (inserted by Family Justice Reform Act 2023, s 24)",
-        "quote": "accesses, uses or discloses any MEO’s report or any information in an MEO’s report, without the written consent of the applicant and respondent to whom the MEO’s report or the information relates"
-      },
-      {
-        "act": "2023/018-family-justice-reform-act",
-        "file": "section-024",
-        "label": "Women's Charter 1961, s 91S(1), penalty",
-        "quote": "a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years or to both"
-      },
-      {
-        "act": "2023/018-family-justice-reform-act",
-        "file": "section-024",
-        "label": "Women's Charter 1961, s 89(2)",
-        "quote": "the MEO may prepare an interim report containing the information to be provided to the parties"
-      }
-    ],
-    "assumptions": [
-      "The report is not publicly available (s 91S(2)).",
-      "No written consent has been given by the other side.",
-      "Regulations or the Family Justice Rules do not add an exception; subsidiary legislation was not checked."
-    ],
-    "example": "A mother applies to enforce $1,000 a month. The officer gives her the interim report and she uses its figures in her argument. The father has not consented in writing. On the words of s 91S(1)(b) she faces up to 2 years. If he signs a consent and she does too, there is no offence.",
-    "innocent": "A court would very likely read in permission for parties to use a report the Act itself says is to be provided to them. The offence is aimed at leaks of bank and tax data. The literal text simply never says so.",
-    "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 21 of 2023 adds only s 91X after this Part (no application to criminal proceedings). Acts 32 of 2024, 5, 19 and 21 of 2025 and 1 of 2026 do not touch s 91S. Unchanged.",
-    "wow": 3,
-    "confidence": 3,
-    "verdict": "holds with caveat",
-    "reason": "The offence covers anybody who accesses or uses the report without both sides' written consent. The exceptions list six kinds of purpose and a party arguing her own case is not among them, even though s 89(2) expects parties to be given interim reports. Caveats: a court would very likely imply permission; a party taking part in conciliation may be covered by s 91S(3)(d)(ii); and regulations and the Family Justice Rules were not checked.",
-    "current": "changed: s 91S was created by Act 18 of 2023, s 24, in force since 16 January 2025, and is not amended since. Regulations and court rules were not searched.",
-    "lean": "B17_03",
-    "theorems": [
-      "party_not_excused: a party's own use is not on the list of excused purposes",
-      "party_offence_iff: a party using an unpublished report is safe only if both sides consent",
-      "own_consent_not_enough: without the other side's consent it is always an offence",
-      "officer_never: the officer preparing the report never commits it"
-    ],
-    "rechecked": "Confirmed s 91S(1) to (4) and s 89(2); softened the title to \"as written\" and \"can\", and moved the likely implied permission into the summary. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-04",
-    "title": "From age 61, losing an arm at work can pay more than dying",
-    "kind": "order",
-    "summary": "Death pays monthly earnings times a factor from Table A. Loss of an arm pays 75% of monthly earnings times a larger factor from Table B. For middle earners who will be 62 or older on the next birthday, the arm pays more than the life. At $3,000 a month and 66 next birthday, death pays $144,000 and the arm $162,000. Minimum and maximum payouts limit this: at 66 and above it holds for earnings of $1,408 to $4,515 a month under the 2021 limits.",
-    "provisions": [
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 1(1), Table A",
-        "quote": "obtained by multiplying the AME of the deceased employee by the appropriate factor in the second column of Table A"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 1(1), Table A, last row",
-        "quote": "66 and above 48"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 2, Table B, last row",
-        "quote": "66 and above 72"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-01",
-        "label": "Work Injury Compensation Act 2019, First Schedule, para 3(1)(a)",
-        "quote": "by multiplying C (mentioned in paragraph 2) by the percentage of loss of earning capacity caused by the injury as specified in that Schedule"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "schedule-04",
-        "label": "Work Injury Compensation Act 2019, Fourth Schedule, item 8",
-        "quote": "8. Loss of arm at shoulder 75"
-      }
-    ],
-    "assumptions": [
-      "Average monthly earnings are between the limits: $1,408 to $4,515 at 66 and above on the next birthday, $1,102 to $3,187 at 62. Outside the range the $76,000 minimum or the maximums ($225,000 for death, 75% of $289,000 for an arm) reverse or remove the result.",
-      "Medical bills and temporary incapacity pay are ignored.",
-      "The worker claims under this Act and does not sue for damages.",
-      "The dollar limits are those in the 2021 text; an order may have changed them."
-    ],
-    "example": "Age 66 next birthday, earning $3,000 a month. Death: 48 x $3,000 = $144,000. Arm: 0.75 x 72 x $3,000 = $162,000. Total incapacity: 1.25 x 72 x $3,000 = $270,000. At 61 next birthday the two are exactly equal (72 = 0.75 x 96). At 45 next birthday death pays more (103 against 100.5). One younger age also flips, by a hair: 28 next birthday (125.25 against 125). The limits matter: at 66 and $6,000 a month, death pays the $225,000 maximum and the arm $216,750.",
-    "innocent": "A living injured worker has to support himself and bear costs, while a dead worker's payment only replaces support for dependants. Paying more for serious injury than death is common. The change of ranking at 62 comes from Table A falling faster than Table B.",
-    "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It copies the same Tables A and B into a new Fifth Schedule for platform workers. The employee tables are unchanged.",
-    "wow": 4,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "Both tables were checked row by row. From 62 on the next birthday, 75% of the Table B sum beats the Table A sum. Caveat: the reader's claim that this is true 'for every worker' was too wide. The minimums and maximums limit it to middle earners: at 66 and above, average monthly earnings of $1,408 to $4,515; at 62, $1,102 to $3,187. Outside those ranges death pays more or the same.",
-    "current": "changed since 2021, but not on this point: Act 30 of 2024 (Ninth Schedule) only retitles the First Schedule \"for employees\", adjusts a reference in the Fourth, and copies the same tables for platform workers. The dollar limits are those in the 2021 text; the Minister can change them by order (s 81), and orders were not searched. Act 30 of 2024 has been in force since 1 January 2025.",
-    "lean": "B17_04",
-    "theorems": [
-      "uncapped_ages: before the limits, the arm beats the life at 62 and above and at 28, and at no other age",
-      "age66_exact: with the limits, at 66 and above the arm pays more exactly for wages of $1,408 to $4,515 a month",
-      "age62_exact: at 62 the range is $1,102 to $3,187 a month",
-      "example_66: at $3,000 a month, death $144,000, arm $162,000",
-      "example_61: at 61 next birthday both pay $216,000"
-    ],
-    "rechecked": "Recomputed both tables and both earnings ranges; corrected \"unchanged\", since Act 30 of 2024 edits the headings, and flagged that the dollar limits can be changed by order. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-05",
-    "title": "One number in a 1904 pension law breaks the pattern and looks like a misprint",
-    "kind": "oddity",
-    "summary": "The Widows' and Orphans' Pension Act prints long tables of pension factors. In the table for officers aged 58, the entry for a husband of 41 and wife of 30 reads 3.48. The numbers above and below it, and the neighbouring columns, point to 3.43. We checked the text of the 2020 edition, not the official PDF or older editions, and few if any people can still be affected.",
-    "provisions": [
-      {
-        "act": "widows-and-orphans-pension-act",
-        "file": "schedule-01",
-        "label": "Widows' and Orphans' Pension Act 1904, First Schedule, Table B (age 58)",
-        "quote": "This section of Table B is applicable only to the case of Officers who will be aged 58 next birthday, when they complete their period of contribution."
-      }
-    ],
-    "assumptions": [
-      "The tables were meant to run smoothly with age, as nearly all the entries do.",
-      "The 2021 text matches the original printed table; older editions were not checked."
-    ],
-    "example": "Wife aged 30, husband 40, 41, 42, 43: the table reads 3.65, 3.48, 3.21, 3.00. The steps are 0.17, 0.27, 0.21. With 3.43 they are 0.22, 0.22, 0.21. The age 57 table steps 0.23, 0.22, 0.22 and the age 59 table 0.22, 0.21, 0.21. A smoothness test over all 11 sections of Table B gives this entry the largest kink against its neighbours, though a few smaller wobbles exist elsewhere. A yearly contribution of $100 buys a pension of $348 instead of $343.",
-    "innocent": "The $5 per $100 favours the widow and the scheme closed to officers appointed from 2 March 1961, so few or no people are affected. It could also be a digit error in the 2020 edition or in text extraction, so check the official PDF.",
-    "amended": "Searched all 2022-2026 Acts for the Widows' and Orphans' Pension Act. The only hit is a schedule of the Platform Workers Act 2024, which does not amend these tables. Unchanged.",
-    "wow": 2,
-    "confidence": 3,
-    "verdict": "holds with caveat",
-    "reason": "The entry really reads 3.48 and is out of line with the rows above and below and both neighbouring columns. I repeated the scan over all 11 sections, comparing how each entry bends with its neighbours. This is the largest kink of all. Caveats: it is not the only wobble (smaller ones appear at age 55, husband 21, wife 45, and in the wife-65 columns), so the reader's 'only entry' was too strong. The official PDF and older editions were not checked, and very few people can still be affected.",
-    "current": "unchanged since 2021",
-    "lean": "B17_05",
-    "theorems": [
-      "printed_kinks: at husband 41 the neighbouring columns bend by 1 and -1 hundredths, this one by 10",
-      "only_343_fits: 3.43 is the only two-decimal number that bends no more than the neighbouring columns",
-      "steps: the steps down the column are 23, 17, 27, 21; with 3.43 they are 23, 22, 22, 21"
-    ],
-    "rechecked": "Re-read the rows for ages 57, 58 and 59 and confirmed 3.48 is out of line; put the unchecked official PDF into the summary and lowered the score."
-  },
-  {
-    "id": "B17-06",
-    "title": "Missing 24 monthly $100 maintenance payments risks up to 24 months' jail; a $1 million lump sum, six",
-    "kind": "order",
-    "summary": "For unpaid maintenance, the jail limit for breaching the order is one month for each month's worth of arrears, whatever the amount. If the order was for a lump sum, the limit is six months, whatever the amount. These are maximums, and a court can add separate terms of up to 6 months for each failure to prove payment of arrears under a later order.",
-    "provisions": [
-      {
-        "act": "2023/018-family-justice-reform-act",
-        "file": "section-024",
-        "label": "Women's Charter 1961, s 91P(1) (inserted by Family Justice Reform Act 2023, s 24)",
-        "quote": "one month for each month’s worth of maintenance arrears (or any part thereof)"
-      },
-      {
-        "act": "2023/018-family-justice-reform-act",
-        "file": "section-024",
-        "label": "Women's Charter 1961, s 91P(1)(b)",
-        "quote": "in a case where the maintenance order in question requires the payment of maintenance in a lump sum — 6 months"
-      }
-    ],
-    "assumptions": [
-      "These are maximum terms; the court chooses the actual term.",
-      "One maintenance enforcement application, with no show-payment order made. Such an order can add up to 6 months for each failure to prove payment of arrears (s 81(5)(a)).",
-      "The arrears are within any time limit the court applies."
-    ],
-    "example": "Order for $100 a month, 24 months unpaid: owes $2,400, limit 24 months. Order for a $1,000,000 lump sum, wholly unpaid: limit 6 months. Seven missed months of $100 ($700) already carries a higher limit than the million.",
-    "innocent": "Each missed month is a separate breach, while a lump sum is missed once. Judges would weigh the amount and ability to pay when setting the real term.",
-    "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. None amends s 91P; Act 21 of 2023 only adds s 91X. Unchanged.",
-    "wow": 4,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "s 91P(1) sets the two limits exactly this way. Paragraph (b) takes lump sum orders out of the month-by-month count. Caveats: these are ceilings for the breach itself on one application. A show-payment order can add separate terms, up to 6 months for each failure to prove payment of arrears (ss 81(5) and 91O), including for a lump sum.",
-    "current": "changed: s 91P was created by Act 18 of 2023, s 24, in force since 16 January 2025, and is not amended since. The older s 71(1)(b) already set one month for each month's allowance unpaid, but had no separate lump sum rule; it continues for some existing orders (s 45(13)).",
-    "lean": "B17_06",
-    "theorems": [
-      "missed_payments: missing n whole payments carries n months, however small the payment",
-      "seven_beats_any_lump: seven missed payments of any size outrank any unpaid lump sum of any size",
-      "example_terms: $2,400 in 24 payments gives 24 months, a $1,000,000 lump sum gives 6",
-      "example_part_month: $601 owed on $100 a month gives 7 months, $600 gives 6"
-    ],
-    "rechecked": "Confirmed ss 81(5), 91B, 91P and the Act's own illustration; added \"up to\" and the word maintenance to the title, and the extra terms and older rule to the record. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-07",
-    "title": "A Women's Charter refuge rule says 'any woman', then bars everyone from age 21",
-    "kind": "oddity",
-    "summary": "Section 163 of the Women's Charter lets 'any woman or girl' in urgent need of refuge apply for a place of safety. The same section then says no woman or girl may be received after turning 21 or marrying. A married woman of 19 is shut out as well. This covers only places of safety under that section: family violence orders and private shelters are separate.",
-    "provisions": [
-      {
-        "act": "womens-charter",
-        "file": "section-163",
-        "label": "Women's Charter 1961, s 163(1)",
-        "quote": "Any woman or girl may on her own application be received by the Director-General into a place of safety"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-163",
-        "label": "Women's Charter 1961, s 163(4)",
-        "quote": "A woman or girl must not be received under this section into a place of safety, or committed under subsection (1) to the care of a fit individual, after the woman or girl attains 21 years of age or marries."
-      }
-    ],
-    "assumptions": [
-      "Only this section is considered. Shelters run outside the Charter may take anyone."
-    ],
-    "example": "Unmarried, aged 20 years 364 days: may be received. The next day: must not be. Married at 19 and fleeing her husband: must not be received. If already inside, she stops being in care the day she marries (s 163(5)).",
-    "innocent": "Part 11 protects young women from sexual exploitation, and the age limit stops the State holding adults. Adult victims of family violence have Part 7 and voluntary crisis shelters. 'Woman' still covers unmarried women of 18 to 20.",
-    "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 21 of 2023 replaced Part 7 and changed ss 155, 156, 159, 160, 165 and others in Part 11, but left s 163 alone. Unchanged.",
-    "wow": 3,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "s 163(1) says 'any woman or girl' and s 163(4) then bars everybody who is 21 or married. It is a limit written into the same section, so I class it as an oddity, not a contradiction. It matches s 161(1), which stops detention at 21 or marriage. Caveat: only places of safety under this section are closed to them. Family violence protection and private shelters are separate.",
-    "current": "unchanged since 2021",
-    "lean": "B17_07",
-    "theorems": [
-      "received_iff: only unmarried women and girls under 21 can be received",
-      "none_from_21: from 21 a woman may apply but must not be received",
-      "no_married_woman: a married woman is shut out at any age",
-      "examples: unmarried at 20 yes, at 21 no, married at 19 no"
-    ],
-    "rechecked": "Confirmed s 163(1), (4) and (5) and no later change; the old title read as if no refuge takes women over 21, so it now names the Women's Charter rule."
-  },
-  {
-    "id": "B17-08",
-    "title": "As written, arranging sex between two unmarried adults can mean up to seven years",
-    "kind": "oddity",
-    "summary": "The Women's Charter makes it an offence to procure 'any woman or girl' to have sex with any man 'except by way of marriage'. The words need no force, payment, deceit or youth. The penalty is compulsory jail of up to 7 years, plus a possible fine of up to $100,000. The section is headed 'Offences relating to prostitution', and a court may read 'procures' narrowly.",
-    "provisions": [
-      {
-        "act": "womens-charter",
-        "file": "section-140",
-        "label": "Women's Charter 1961, s 140(1)(b)",
-        "quote": "procures any woman or girl to have either within or without Singapore carnal connection except by way of marriage with any male person, or for the purpose of prostitution"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-140",
-        "label": "Women's Charter 1961, s 140(1)(c)",
-        "quote": "by threats or intimidation procures any woman or girl to have carnal connection except by way of marriage"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-140",
-        "label": "Women's Charter 1961, s 140(1A)(a)",
-        "quote": "shall be punished on conviction with imprisonment for a term not exceeding 7 years and shall also be liable on conviction to a fine not exceeding $100,000"
-      }
-    ],
-    "assumptions": [
-      "'Procures' is given an ordinary meaning, such as persuading or arranging.",
-      "Both adults are willing and no money changes hands."
-    ],
-    "example": "A friend persuades a woman of 30 to spend the night with a man she is not married to. The sex itself is not an offence under s 140. The friend's persuasion fits s 140(1)(b). If the couple were married to each other, it would not.",
-    "innocent": "Courts may read 'procures' narrowly, needing influence that overcomes a woman's own will, and the heading is 'Offences relating to prostitution'. Prosecutors would not charge a matchmaker. The point is what the words cover.",
-    "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 21 of 2025, s 75 deletes s 140(2) (caning of male repeat offenders). Section 140(1)(b) and the jail term are unchanged.",
-    "wow": 4,
-    "confidence": 3,
-    "verdict": "holds with caveat",
-    "reason": "The first limb of s 140(1)(b) needs only procuring, a woman, sex with a man, and no marriage. Force, trickery, payment and age are not mentioned. Caveat: a court may read 'procures' narrowly. The heading is about prostitution, and on the wide reading paragraph (c) (threats) would be redundant, which is an argument against it. Title reworded, because merely introducing two people is not procuring sex.",
-    "current": "changed since 2021, but not on this point: Act 21 of 2025, s 75 deletes s 140(2) (caning of male repeat offenders). Section 75 has been in force since 17 August 2026.",
-    "lean": "B17_08",
-    "theorems": [
-      "nothing_else_matters: age, threats, deceit and payment make no difference, only marriage does",
-      "threats_limb_redundant: on this reading every threat case is already covered by (b)",
-      "example_friend: a willing woman of 30 gives up to 7 years for the friend, or nothing if the couple are married"
-    ],
-    "rechecked": "Confirmed s 140(1)(b) and (1A) in full; added \"as written\" and \"up to\" to the title and put the prostitution heading and narrow reading in the summary. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-09",
-    "title": "Encouraging your own child's prostitution risks less than aiding an adult's",
-    "kind": "penalty",
-    "summary": "A parent who causes or encourages the prostitution of a daughter under 18 faces up to 5 years, and a fine alone is allowed. A person who takes a reward for a service that aids a grown woman's prostitution faces up to 7 years, and jail is compulsory.",
-    "provisions": [
-      {
-        "act": "womens-charter",
-        "file": "section-145",
-        "label": "Women's Charter 1961, s 145(1)",
-        "quote": "causes or encourages the prostitution of a girl below 18 years of age"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-145",
-        "label": "Women's Charter 1961, s 145(1A)(a)",
-        "quote": "to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 5 years or to both"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-146",
-        "label": "Women's Charter 1961, s 146(1A)",
-        "quote": "receives or agrees to receive any gratification as an inducement or reward for providing any service, and who by providing that service does or will aid the prostitution of another person"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-146",
-        "label": "Women's Charter 1961, s 146(1B)(a)",
-        "quote": "shall be punished on conviction with imprisonment for a term not exceeding 7 years and shall also be liable on conviction to a fine not exceeding $100,000"
-      }
-    ],
-    "assumptions": [
-      "First offence in both cases.",
-      "The parent only encourages, takes no money and is charged under s 145 alone.",
-      "The helper knows the service aids prostitution."
-    ],
-    "example": "A mother encourages her 16-year-old into prostitution: maximum 5 years, and the court may impose only a fine. A man paid $50 to design an advertisement for a 30-year-old sex worker: maximum 7 years, and the court must impose some jail.",
-    "innocent": "Section 145 also reaches mere neglect (s 145(2)), so it needs a softer range. A parent who procures the girl or takes money can be charged under s 140 or s 146 instead, and Penal Code offences about minors may apply.",
-    "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 20 of 2022 updates only the adoption reference in s 145(4). Act 21 of 2025, s 76 deletes s 146(2) (caning). Maximum terms and fines unchanged.",
-    "wow": 1,
-    "confidence": 3,
-    "verdict": "killed",
-    "reason": "The title fails once other Acts are read. A parent who encourages a daughter under 18 into prostitution can also be charged with ill-treatment under the Children and Young Persons Act 1993, s 6(1), (3) and (6)(b): up to 8 years, more than the 7 years for the paid helper. Section 5(2) of that Act gives encouraging prostitution as an example of emotional abuse. What is left is only a difference between two sections of the Women's Charter, and s 145 is lower because it also covers mere neglect.",
-    "current": "changed since 2021, but not on this point: Act 20 of 2022 updates a reference in s 145(4) and Act 21 of 2025, s 76 deletes s 146(2) (caning). Both start by notification; the dates are not in the texts searched.",
-    "lean": "",
-    "theorems": [],
-    "rechecked": "Killed: the parent also faces up to 8 years under the Children and Young Persons Act 1993, s 6, so she does not risk less than the helper."
-  },
-  {
-    "id": "B17-10",
-    "title": "Defying a transport emergency order: fine up to $5,000. Late shareholding notice: up to $50,000",
-    "kind": "penalty",
-    "summary": "If a train operator, or a bus or rail firm designated as critical, disobeys the Minister's order to act for its essential services, the maximum criminal fine is $5,000. If an investor is late in reporting a 5% stake in a designated firm, it is $50,000. Both carry up to 6 months' jail. A licensed train operator that is convicted can also lose its licence or face a separate penalty, capped at $1 million or 10% of fare revenue, whichever is higher.",
-    "provisions": [
-      {
-        "act": "2024/020-transport-sector-critical-firms-act",
-        "file": "section-009",
-        "label": "Bus Services Industry Act 2015, s 33G(2) (inserted by Act 20 of 2024, s 9)",
-        "quote": "which fails to comply with subsection (1) or an order under section 33D(1)(b) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000"
-      },
-      {
-        "act": "2024/020-transport-sector-critical-firms-act",
-        "file": "section-008",
-        "label": "Bus Services Industry Act 2015, s 28F(1) (inserted by s 8)",
-        "quote": "that person must within 7 days after becoming the 5% controller give written notice to the LTA of that fact"
-      },
-      {
-        "act": "2024/020-transport-sector-critical-firms-act",
-        "file": "section-008",
-        "label": "Bus Services Industry Act 2015, s 28R (inserted by s 8)",
-        "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months"
-      },
-      {
-        "act": "2024/020-transport-sector-critical-firms-act",
-        "file": "section-053",
-        "label": "Rapid Transit Systems Act 1995, s 27F(2) (inserted by s 53)",
-        "quote": "a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months"
-      },
-      {
-        "act": "2024/020-transport-sector-critical-firms-act",
-        "file": "section-052",
-        "label": "Rapid Transit Systems Act 1995, s 21R (inserted by s 52)",
-        "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months"
-      },
-      {
-        "act": "rapid-transit-systems-act",
-        "file": "section-019",
-        "label": "Rapid Transit Systems Act 1995, s 19(1)(b)",
-        "quote": "is convicted of any offence under this Act"
-      },
-      {
-        "act": "rapid-transit-systems-act",
-        "file": "section-019",
-        "label": "Rapid Transit Systems Act 1995, s 19(2)",
-        "quote": "the maximum amount means the higher of the following amounts: (a) $1 million; (b) 10% of the licensee’s annual fare revenue"
-      }
-    ],
-    "assumptions": [
-      "The firm is one the special administration Part applies to: for trains, a licensee or a designated firm (s 27A); for buses, a designated firm that is not itself a licensed operator (s 33B).",
-      "The investor knew of the late notice, so the defence in s 21F or s 28F does not apply.",
-      "Only the criminal maximum is compared."
-    ],
-    "example": "The Minister orders a designated firm to act at once to keep services running; it refuses: at most $5,000. An investor crosses 5% and reports on day 8 instead of day 7: at most $50,000, plus up to $5,000 for every day the offence continues after conviction.",
-    "innocent": "The Minister can take over the firm through an appointed person, and a licensed train operator that is convicted also faces loss of its licence or a penalty of up to $1 million or 10% of fare revenue, whichever is higher (s 19). The gap is real only for the criminal fine.",
-    "amended": "Act 20 of 2024 is itself the newer Act. Searched later 2024-2026 Acts for the new section numbers, including Act 17 of 2025 and Acts 5 and 26 of 2026: no change to these penalties found.",
-    "wow": 3,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "The fines are as stated in both the rail and the bus Act. Caveats: these are criminal fines only. A licensed train operator convicted under the Act also faces Rapid Transit Systems Act 1995, s 19(1)(b): loss of licence, or a financial penalty of up to $1 million or 10% of annual fare revenue, whichever is higher. For buses the $5,000 offence covers only designated firms that are not themselves licensees (s 33B). A late investor who did not know has a defence if he reports within 14 days of finding out. The Minister can also take the firm over.",
-    "current": "changed: created by Act 20 of 2024, in force since 1 April 2025, and not amended since. Its s 50 also adds a ground to Rapid Transit Systems Act 1995, s 19(1), but leaves the penalty there alone.",
-    "lean": "B17_10",
-    "theorems": [
-      "late_notice_ten_times: wherever the emergency power applies, late notice carries at least ten times the fine",
-      "one_extra_day: one extra day after conviction costs the late investor $5,000, the whole maximum for defying the order",
-      "example_days: notice on day 7 costs nothing, on day 8 up to $50,000"
-    ],
-    "rechecked": "Confirmed both fines; found the separate $1 million or 10% penalty for licensed train operators in s 19, so the title and summary now speak of the criminal fine and disclose it. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-11",
-    "title": "Read literally, ten sick days would pay some gig workers $2,700, not $270",
-    "kind": "oddity",
-    "summary": "After a work injury, a platform worker whose average daily earnings are unavailable gets a fixed rate. The Schedule grants it 'for each day' of leave, but the formula is already $27 times the number of days of leave. Read literally, the days are multiplied twice. A court would almost certainly pay $27 a day in total.",
-    "provisions": [
-      {
-        "act": "2024/030-platform-workers-act",
-        "file": "schedule-09",
-        "label": "Work Injury Compensation Act 2019, Fifth Schedule, Part 3, para 4(2) (inserted by Platform Workers Act 2024)",
-        "quote": "the platform worker is entitled (for each day within a period of one year starting on the date of the accident"
-      },
-      {
-        "act": "2024/030-platform-workers-act",
-        "file": "schedule-09",
-        "label": "Work Injury Compensation Act 2019, Fifth Schedule, Part 3, para 4(2)",
-        "quote": "periodical payments computed in accordance with the formula $27 × D, where D is the number of days the platform worker is on hospitalisation leave or medical leave"
-      }
-    ],
-    "assumptions": [
-      "The worker's average daily earnings are unavailable for that platform service.",
-      "D is the total number of days of leave, as defined."
-    ],
-    "example": "Ten days of medical leave. Intended: $27 x 10 = $270. Literal: $27 x 10 = $270 for each of the 10 days = $2,700. One day of leave gives $27 on both readings. One hundred days gives $2,700 or $270,000.",
-    "innocent": "The sensible reading is that $27 x D is the whole payment, and a court would choose it. 'For each day' was carried over from para 4(1), where the amounts really are daily.",
-    "amended": "The provision comes from Act 30 of 2024. Searched later Acts naming the Platform Workers Act 2024 or the Work Injury Compensation Act 2019 (Acts 32 of 2024, 8 and 10 of 2025, 1 and 5 of 2026): no change.",
-    "wow": 3,
-    "confidence": 3,
-    "verdict": "holds with caveat",
-    "reason": "'For each day' and '× D' both appear in para 4(2), so the literal words count the days twice. Caveat: this is a drafting slip that a court would almost certainly read as $27 × D in total. Para 4(1) uses the same 'for each day' opening with amounts that really are daily.",
-    "current": "changed: created by Act 30 of 2024 (Ninth Schedule), in force since 1 January 2025, and not amended since. Orders changing the Schedule were not searched.",
-    "lean": "B17_11",
-    "theorems": [
-      "literal_eq: the literal total is D times the sensible one, so it grows with the square of the days",
-      "agree_iff: the two readings agree only for no leave or one day",
-      "example_days: 10 days gives $270 or $2,700; 100 days gives $2,700 or $270,000"
-    ],
-    "rechecked": "Confirmed para 4(1), (2) and (4) word for word; the summary now says a court would almost certainly read it as $27 a day. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-12",
-    "title": "As written, injuries adding to 101% can be neither partial nor total incapacity",
-    "kind": "gap",
-    "summary": "The Work Injury Compensation Act defines partial incapacity as under 100%. Total incapacity needs 100% or more and also that the worker cannot do any job he could do before. A worker whose injuries add to 101% but who can still do one of those jobs fits neither definition. The Act elsewhere assumes added injuries are paid up to the total sum, so a court would probably not leave him with nothing.",
-    "provisions": [
-      {
-        "act": "work-injury-compensation-act",
-        "file": "section-004",
-        "label": "Work Injury Compensation Act 2019, s 4(5)(a)(ii)",
-        "quote": "the aggregate percentage of the loss of earning capacity in respect of such injury or combination of injuries is less than 100%"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "section-004",
-        "label": "Work Injury Compensation Act 2019, s 4(5)(b)(i)",
-        "quote": "the incapacity incapacitates the individual for any employment that the individual was capable of undertaking at the time of the accident resulting in the incapacity"
-      },
-      {
-        "act": "work-injury-compensation-act",
-        "file": "section-004",
-        "label": "Work Injury Compensation Act 2019, s 4(5)(b)(ii)",
-        "quote": "is 100% or more"
-      }
-    ],
-    "assumptions": [
-      "'Any employment' is read as every job the worker could do before.",
-      "The percentages come from the Fourth Schedule and are added.",
-      "The worker can still do at least one earlier job."
-    ],
-    "example": "A trained proofreader works on a site. One accident causes total deafness (60), loss of a thumb (30) and two index finger joints (11): 101%. She can still proofread. She is not 'partial' (101 is not under 100) and not 'total' (she can work). At 99% she would clearly get 0.99C.",
-    "innocent": "The Fourth Schedule deems these injuries to cause incapacity at fixed percentages, so assessors would treat 100% as total whatever the person can do. First Schedule para 3(2) caps added injuries at the total sum, which suggests Parliament expected totals above 100% to be paid.",
-    "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It replaces 'employment' with 'work' in s 4(5)(a)(i) and (b)(i). Both tests and the gap remain.",
-    "wow": 2,
-    "confidence": 3,
-    "verdict": "holds with caveat",
-    "reason": "Each definition joins its two tests with 'and', so a worker can fail both. Caveats: it depends on reading 'any employment' as every earlier job. First Schedule para 3(2) assumes added injuries can be paid up to the total sum, so in practice she would hardly be left with nothing. The same drafting leaves a second gap below 100%: an injury that does not reduce earning capacity in every earlier job is not 'partial' either.",
-    "current": "changed since 2021, but not on this point: Act 30 of 2024 (Ninth Schedule) replaces \"employment\" with \"work\" in s 4(5)(a)(i) and (b)(i); the gap remains. Act 30 of 2024 has been in force since 1 January 2025.",
-    "lean": "B17_12",
-    "theorems": [
-      "gap_at_100: at 100% or more, a worker who can still do one earlier job is neither partial nor total",
-      "neither_iff: the full map of the gap, above and below 100%",
-      "never_both: nobody is ever both",
-      "example_proofreader: 101% is neither, 99% is partial"
-    ],
-    "rechecked": "Confirmed that both definitions join their tests with \"and\"; added \"as written\" to the title and the likely practical answer to the summary, and lowered the score. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-13",
-    "title": "Adoption lawyers must report clients' adoption offences, and on its words offenders must report themselves",
-    "kind": "oddity",
-    "summary": "People involved in an adoption must report certain adoption offences they know of or suspect. The list includes the child's parents or guardians, agency staff and the lawyers acting. Neither legal privilege nor the right against self-incrimination is a defence, so staying silent is a further offence, with up to 12 months' jail. What a person reports about himself mostly cannot be used as evidence against him.",
-    "provisions": [
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-060",
-        "label": "Adoption of Children Act 2022, s 60(1)",
-        "quote": "must report to the Guardian-in-Adoption or an authorised officer as soon as practicable the facts and circumstances on which the person’s knowledge or suspicion is based"
-      },
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-060",
-        "label": "Adoption of Children Act 2022, s 60(1)(c)",
-        "quote": "an advocate or solicitor who is acting for any person in relation to an adoption application in respect of the child"
-      },
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-060",
-        "label": "Adoption of Children Act 2022, s 60(4)(a)",
-        "quote": "the common law privilege against self-incrimination or exposure to the imposition of a penalty"
-      },
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-060",
-        "label": "Adoption of Children Act 2022, s 60(4)(b)",
-        "quote": "any rule of law relating to legal professional privilege or any other privilege, or the public interest"
-      }
-    ],
-    "assumptions": [
-      "The offence is one under Part 6 (other than s 60) or s 43, 48 or 65, connected with the adoption.",
-      "A person's own offence counts as one he knows 'has been committed'."
-    ],
-    "example": "A client tells her adoption lawyer she made an illegal payment for the child. The lawyer must report her. If he keeps quiet, he faces up to $5,000 or 12 months, or $10,000 on a repeat conviction. An agency worker who took the payment must also report herself or face the same extra charge.",
-    "innocent": "This is deliberate child protection, and s 60(5) largely bars using a self-report as evidence against the person who made it. The surprise is how far it reaches, not a drafting slip.",
-    "amended": "Searched all 2022-2026 Acts naming the Adoption of Children Act 2022. Act 31 of 2022 changes only s 66(5); Act 1 of 2026 only lists assessments. Section 60 unchanged.",
-    "wow": 3,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "s 60(1) lists the people, s 60(3) punishes silence and s 60(4) expressly removes both privileges as a defence. This is deliberate policy, but surprising beside the ordinary rule that a client's confession of a past crime to a lawyer is protected (Evidence Act 1893, s 128). Caveats: only offences under Part 6 or ss 43, 48 and 65 count. The self-reporting duty follows from the general words and from s 60(4)(a) and (5), not from an express statement. s 60(5) keeps a self-report out of evidence against its maker, except for the false information offences.",
-    "current": "changed: new Act 20 of 2022, in force since 15 October 2024; s 60 is not amended since.",
-    "lean": "B17_13",
-    "theorems": [
-      "silence_always_punished: for everyone on the list who knows, silence is an offence, privileged or not, own offence or not",
-      "quiet_offender_has_two: an offender who keeps quiet has two offences, one who reports has one",
-      "example_lawyer: a lawyer told in confidence must report, an outsider need not"
-    ],
-    "rechecked": "Confirmed s 60 in full and Evidence Act s 128; narrowed the title to adoption offences, added \"on its words\" for self-reporting and put the evidence protection in the summary. Start dates checked on 22 December 2026."
-  },
-  {
-    "id": "B17-14",
-    "title": "As written, convicts who ask for their fingerprints are refused; if they never ask, they're destroyed",
-    "kind": "oddity",
-    "summary": "Under Part 11 of the Women's Charter, suspects can be fingerprinted and photographed. After 5 years a person may ask for the records back, and is refused if convicted of a Part 11 offence in that time. But if nobody asks within 3 months, the records must be destroyed, with no exception stated for the convicted. A court may read the exception as covering both, and police keep their own records under other laws.",
-    "provisions": [
-      {
-        "act": "womens-charter",
-        "file": "section-170",
-        "label": "Women's Charter 1961, s 170(3)",
-        "quote": "the Director-General must, unless the person has in such period of 5 years been convicted of any offence under this Part, deliver to the person the sheet"
-      },
-      {
-        "act": "womens-charter",
-        "file": "section-170",
-        "label": "Women's Charter 1961, s 170(3)",
-        "quote": "if no such application is received within 3 months from the period specified in this subsection, must destroy such sheet and every such negative and photograph"
-      }
-    ],
-    "assumptions": [
-      "'Unless … convicted' limits only the duty to deliver, not the later duty to destroy.",
-      "The person was convicted of a Part 11 offence within the 5 years."
-    ],
-    "example": "Two people are fingerprinted on the same day and both are convicted in year 2. One applies in year 5: the application fails and no duty to destroy arises. The other does nothing: 3 months later the records must be destroyed.",
-    "innocent": "The 'unless' phrase may be read as covering both duties, so convicted people's records are kept either way. Police hold their own fingerprint records under other laws.",
-    "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. None amends s 170. Unchanged.",
-    "wow": 2,
-    "confidence": 3,
-    "verdict": "holds with caveat",
-    "reason": "'Unless convicted' sits inside the duty to deliver. The duty to destroy has only one condition, that nobody applied in 3 months. So the only records no duty covers are those of a convicted person who asked. Caveat: a court may read the exception as covering both duties.",
-    "current": "unchanged since 2021",
-    "lean": "B17_14",
-    "theorems": [
-      "kept_iff: the only case with no duty to let the records go is a convicted person who applied",
-      "silence_ignores_conviction: for people who never ask, a conviction changes nothing",
-      "readings_differ_iff: the sensible and literal readings differ only for the convicted and silent"
-    ],
-    "rechecked": "Confirmed s 170(3) and no later change; the old title was true only for convicted people, so it now says so, and the other reading is in the summary."
-  },
-  {
-    "id": "B17-15",
-    "title": "Single women may adopt boys; single men need special circumstances to adopt girls",
-    "kind": "oddity",
-    "summary": "Someone adopting alone is ineligible if he is male and the child is female, unless the court finds special circumstances. No matching rule bars a woman adopting a boy alone. Being a relative lifts the age rules but not this one, so even an uncle needs special circumstances to adopt his orphaned niece. This is a deliberate rule, and the court can waive it.",
-    "provisions": [
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-005",
-        "label": "Adoption of Children Act 2022, s 5(1)(c)",
-        "quote": "the sole applicant is a male and the child before the court is a female"
-      },
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-005",
-        "label": "Adoption of Children Act 2022, s 5(2)(a)",
-        "quote": "in a case where subsection (1)(a) or (b) applies"
-      },
-      {
-        "act": "2022/020-adoption-of-children-act",
-        "file": "section-005",
-        "label": "Adoption of Children Act 2022, s 5(2)(c)",
-        "quote": "there are special circumstances which justify as an exceptional measure the making of an adoption order"
-      }
-    ],
-    "assumptions": [
-      "Each applicant is unmarried, applies alone and meets the residence and criminal record rules.",
-      "An uncle and niece, or aunt and nephew, are within the prohibited degrees of consanguinity (the Act does not list them in s 5)."
-    ],
-    "example": "Aunt aged 45 and her nephew aged 5: eligible. Uncle aged 45 and his niece aged 5: ineligible unless the court finds special circumstances. An aunt too young for the 25-year rule can be excused because she is a relative; the uncle's kinship does not excuse him.",
-    "innocent": "This is a deliberate protective rule, not an error, and the court can waive it. The oddity is that the exception for relatives does not reach it.",
-    "amended": "Searched all 2022-2026 Acts naming the Adoption of Children Act 2022. Act 31 of 2022 changes only s 66(5); Act 1 of 2026 only lists assessments. Section 5 unchanged.",
-    "wow": 3,
-    "confidence": 4,
-    "verdict": "holds with caveat",
-    "reason": "The rule is express and has no counterpart for women. 'Cannot' was too strong, because the court may allow it in special circumstances, so the title is corrected. Applies to an unmarried man: s 5(2)(b) deals separately with a married person applying alone with the spouse's consent. Extra oddity: the opening of s 5(2) lifts all of s 5(1), so read literally a 24-year-old uncle (age rule broken, but kin) qualifies for his niece while a 45-year-old uncle does not. A court would avoid that reading.",
-    "current": "changed: new Act 20 of 2022, in force since 15 October 2024; s 5 is not amended since.",
-    "lean": "B17_15",
-    "theorems": [
-      "man_girl_iff_special: a man alone may adopt a girl only in special circumstances, whatever his age or kinship",
-      "woman_any_child: a woman's case never turns on the child's sex",
-      "example_aunt_uncle: aunt of 45 with nephew of 5 allowed, uncle of 45 with niece of 5 not",
-      "literal_uncle_iff_age_problem: read literally, an uncle qualifies for his niece exactly when he breaks an age rule",
-      "example_literal: literally, an uncle of 24 qualifies and an uncle of 45 does not"
-    ],
-    "rechecked": "Confirmed ss 4 and 5 in full; the title stands, and the summary now says the rule is deliberate and can be waived. Start dates checked on 22 December 2026."
-  }
+ {
+  "id": "B17-01",
+  "title": "Losing your last arm at work can pay less than losing your first",
+  "kind": "order",
+  "summary": "Losing one arm at the shoulder pays 75% of a base sum C. If the worker had already lost the other arm, the Schedule pays the difference between total incapacity (125% of C) and what the first arm paid or would have paid (75% of C). That leaves 50% of C for the injury that takes away the last arm. The two sums add up to the full 125%, so it is harshest where the first arm was never paid for; if it was paid on much lower earnings, the gap can close.",
+  "provisions": [
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-04",
+    "label": "Work Injury Compensation Act 2019, Fourth Schedule, Note 3",
+    "quote": "Loss of remaining arm, leg or eye if one has already been lost, is to be the difference between the compensation for the total incapacity, and compensation already paid or that which would have been paid for the previous loss of limb or eye."
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-04",
+    "label": "Work Injury Compensation Act 2019, Fourth Schedule, item 8",
+    "quote": "8. Loss of arm at shoulder 75"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 2",
+    "quote": "the amount of compensation calculated in accordance with the formula C + 0.25C must be paid in a lump sum"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 3(1)(a)",
+    "quote": "by multiplying C (mentioned in paragraph 2) by the percentage of loss of earning capacity caused by the injury as specified in that Schedule"
+   }
+  ],
+  "assumptions": [
+   "Both workers have the same age and average monthly earnings, so the same base sum C.",
+   "Both arms are lost at or above the elbow (75%).",
+   "The first loss reduces earning capacity in every kind of work the person could do at the time of the accident.",
+   "The earlier loss is valued on the same C except in the comparison using an earlier base C0.",
+   "The earlier payment does not exceed the total-incapacity award.",
+   "The calculations use whole-dollar bases and whole-number scheduled percentages.",
+   "Total incapacity compensation includes the extra 0.25C.",
+   "The example uses the dollar limits in the 2021 text. The percentages do not depend on them."
+  ],
+  "example": "Age 30 next birthday, earnings $1,000 a month: C = 164 x $1,000 = $164,000. Two-armed worker loses one arm: 0.75 x $164,000 = $123,000. One-armed worker loses the remaining arm: 1.25 x $164,000 - $123,000 = $82,000, which is $41,000 less. The same holds for a leg lost at or above the knee. It does not hold for eyes (50% each): the last eye pays 75% of C.",
+  "innocent": "The Note stops the two losses together paying more than total incapacity, and the two payments do add up to the full 125%. That works if the first arm was compensated. It is harsher where the first arm was lost outside work, because the Note still deducts what 'would have been paid'.",
+  "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It changes only the heading reference of the Fourth Schedule; items and Note 3 are unchanged, and now serve platform workers too.",
+  "wow": 5,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Note 3 says exactly this, and the arithmetic is right for every base sum C. It turns on the 75% rating: any limb rated above 62.5% behaves this way, while an eye (50%) goes the other way. Caveat: the two payments together still make up the full 125%, so it bites hardest where the first arm was lost outside work and never paid for. If the first arm was paid for on a base of two thirds of today's C or less, the gap disappears.",
+  "current": "Act 30 of 2024 changed headings and references in the Schedules and extended the calculation to platform workers from 1 January 2025. For accidents from 1 November 2025, the minimum and maximum base sums rose from $97,000 and $289,000 to $116,000 and $346,000. The percentages and the example using $164,000 are unchanged.",
+  "lean": "B17_01",
+  "theorems": [
+   "second_pays_less_iff: the last limb pays less than the first on the same base exactly when the limb is rated above 62.5%",
+   "arm_gap: for an arm or leg at 75%, the last one pays 25% of C less, for every C",
+   "arm_paid_earlier_iff: the last arm pays less than a first arm valued on today's base C exactly when the earlier base C0 exceeds two thirds of C",
+   "eye_pays_more: the last eye pays one and a half times the first",
+   "example_arm: with C = $164,000, first arm $123,000, last arm $82,000"
+  ],
+  "rechecked": "Confirmed the First and Fourth Schedules and the arithmetic; retitled with 'can' because the gap closes if the first arm was paid on two thirds of today's base or less. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-02",
+  "title": "Losing one more bone in an index finger can add $52,000 to a work injury payout",
+  "kind": "cliff",
+  "summary": "Partial incapacity pays a base sum C times the percentage of earning capacity lost. Total incapacity pays 1.25 times C. Moving from 99% to 100% adds 26% of C, when every earlier percentage point added 1%. With C at $200,000, 99% pays $198,000 and total incapacity pays $250,000. The worker must also meet the earning-capacity test for the relevant award.",
+  "provisions": [
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 2",
+    "quote": "the amount of compensation calculated in accordance with the formula C + 0.25C must be paid in a lump sum"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 3(1)(a)",
+    "quote": "by multiplying C (mentioned in paragraph 2) by the percentage of loss of earning capacity caused by the injury as specified in that Schedule"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "section-004",
+    "label": "Work Injury Compensation Act 2019, s 4(5)(a)(ii)",
+    "quote": "the aggregate percentage of the loss of earning capacity in respect of such injury or combination of injuries is less than 100%"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-04",
+    "label": "Work Injury Compensation Act 2019, Fourth Schedule, item 16(b), (c)",
+    "quote": "(b) 2 phalanges 11\n\n(c) one phalanx 9"
+   }
+  ],
+  "assumptions": [
+   "C is the same for both workers and lies between the 2021 minimum of $97,000 and maximum of $289,000.",
+   "All injuries come from the same accident and their percentages are added.",
+   "Below 100%, the injuries reduce earning capacity in every kind of work the person could undertake at the time of the accident.",
+   "At 100% or more, the worker is unable to do any kind of work they could undertake at the time of the accident.",
+   "The calculations use whole-number percentages and whole-dollar bases."
+  ],
+  "example": "C = $200,000. Total deafness (60%), loss of a whole thumb (30%) and loss of one index-finger bone, called a phalanx (9%), add up to 99% and pay $198,000. Losing two index-finger bones (11%) instead brings the total to 101%. If the worker qualifies for total incapacity, the payout is $250,000. At the 2021 ceiling of $289,000, the corresponding payouts are $286,110 and $361,250.",
+  "innocent": "The extra quarter applies to permanent or current total incapacity. The worker must also be unable to do any work they could undertake at the time of the accident. The percentage alone is insufficient.",
+  "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It replaces 'employment' with 'work' in s 4(5) and copies the same C + 0.25C rule for platform workers into a new Fifth Schedule. The jump is unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The two formulas are clear and nothing tapers between them. Caveat: 100% is not enough by itself. Total incapacity also needs the worker to be unable to do his earlier jobs (s 4(5)(b)(i)), so the jump comes only if he meets that test at the higher percentage. The extra quarter is a deliberate supplement.",
+  "current": "Act 30 of 2024 replaced 'employment' with 'work' in s 4(5), retitled the First Schedule and extended the calculation to platform workers from 1 January 2025. For accidents from 1 November 2025, the minimum and maximum base sums rose from $97,000 and $289,000 to $116,000 and $346,000. The $200,000 example and the percentage jump are unchanged.",
+  "lean": "B17_02",
+  "theorems": [
+   "ordinary_point: every point up to 99% adds 1% of C",
+   "last_point: the point from 99% to 100% adds 26% of C",
+   "gap_never_filled: for whole-number percentages below 100%, the total award exceeds the partial award by at least 26% of C",
+   "example_joint: with C = $200,000, total deafness and loss of a thumb, losing one index-finger bone gives $198,000 and losing two gives $250,000",
+   "example_ceiling: at the 2021 ceiling of $289,000 the step is $75,140"
+  ],
+  "rechecked": "Confirmed both formulas and the arithmetic; put the inability-to-work condition in the summary and noted that the dollar limits can be changed by order. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-03",
+  "title": "As written, reading the officer's report on your own maintenance case can be criminal",
+  "kind": "penalty",
+  "summary": "In maintenance enforcement cases an officer reports on both sides' finances. Anyone who accesses or uses a non-public report without the written consent of both applicant and respondent risks up to $5,000, 2 years' jail or both. The listed exceptions protect specified acts done in good faith and with reasonable care. They do not expressly cover a party using the report to argue her own case. The same Part allows officers to give parties interim reports, so a court may read in permission.",
+  "provisions": [
+   {
+    "act": "2023/018-family-justice-reform-act",
+    "file": "section-024",
+    "label": "Women's Charter 1961, s 91S(1)(b) (inserted by Family Justice Reform Act 2023, s 24)",
+    "quote": "accesses, uses or discloses any MEO’s report or any information in an MEO’s report, without the written consent of the applicant and respondent to whom the MEO’s report or the information relates"
+   },
+   {
+    "act": "2023/018-family-justice-reform-act",
+    "file": "section-024",
+    "label": "Women's Charter 1961, s 91S(1), penalty",
+    "quote": "a fine not exceeding $5,000 or to imprisonment for a term not exceeding 2 years or to both"
+   },
+   {
+    "act": "2023/018-family-justice-reform-act",
+    "file": "section-024",
+    "label": "Women's Charter 1961, s 89(2)",
+    "quote": "the MEO may prepare an interim report containing the information to be provided to the parties"
+   }
+  ],
+  "assumptions": [
+   "The report and the information used are not publicly available (s 91S(2)).",
+   "The other side has not consented in writing.",
+   "The party uses the report solely to argue her own case.",
+   "No permission is implied from s 89(2).",
+   "Protected acts meet the applicable conditions in s 91S(3) to (5), including good faith and reasonable care.",
+   "Regulations and the Family Justice Rules add no exception. These were not checked."
+  ],
+  "example": "A mother applies to enforce $1,000 a month. The officer gives her the interim report and she uses its figures in her argument. The father has not consented in writing. On the words of s 91S(1)(b) she faces up to 2 years. If he signs a consent and she does too, there is no offence.",
+  "innocent": "A court may read in permission for parties to use an interim report that s 89(2) allows the officer to give them. Section 91S does not expressly give that permission.",
+  "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 21 of 2023 adds only s 91X after this Part (no application to criminal proceedings). Acts 32 of 2024, 5, 19 and 21 of 2025 and 1 of 2026 do not touch s 91S. Unchanged.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The offence covers anybody who accesses or uses the report without both sides' written consent. The exceptions list six kinds of purpose and a party arguing her own case is not among them, even though s 89(2) expects parties to be given interim reports. Caveats: a court would very likely imply permission; a party taking part in conciliation may be covered by s 91S(3)(d)(ii); and regulations and the Family Justice Rules were not checked.",
+  "current": "changed: s 91S was created by Act 18 of 2023, s 24, in force since 16 January 2025, and is not amended since. Regulations and court rules were not searched.",
+  "lean": "B17_03",
+  "theorems": [
+   "party_not_excused: a party's own argument is not on the list of excused purposes",
+   "party_offence_iff: on this reading, a party using a non-public report solely to argue her case avoids the offence exactly when both sides consent in writing",
+   "own_consent_not_enough: the party's own consent does not suffice",
+   "officer_never: an officer using the report in good faith and with reasonable care to prepare a report under s 89 is protected"
+  ],
+  "rechecked": "Confirmed s 91S(1) to (4) and s 89(2); softened the title to \"as written\" and \"can\", and moved the likely implied permission into the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-04",
+  "title": "From age 61, losing an arm at work can pay more than dying",
+  "kind": "order",
+  "summary": "Death pays monthly earnings times a factor from Table A. Loss of one arm at or above the elbow pays 75% of monthly earnings times a larger factor from Table B, subject to minimum and maximum amounts. For middle earners who will be 62 or older on the next birthday, the arm can pay more than the life. At $3,000 a month and 66 next birthday, death pays $144,000 and the arm $162,000. At 66 and above the arm pays more for whole-dollar monthly earnings of $1,408 to $4,515 under the 2021 limits.",
+  "provisions": [
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 1(1), Table A",
+    "quote": "obtained by multiplying the AME of the deceased employee by the appropriate factor in the second column of Table A"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 1(1), Table A, last row",
+    "quote": "66 and above 48"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 2, Table B, last row",
+    "quote": "66 and above 72"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-01",
+    "label": "Work Injury Compensation Act 2019, First Schedule, para 3(1)(a)",
+    "quote": "by multiplying C (mentioned in paragraph 2) by the percentage of loss of earning capacity caused by the injury as specified in that Schedule"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "schedule-04",
+    "label": "Work Injury Compensation Act 2019, Fourth Schedule, item 8",
+    "quote": "8. Loss of arm at shoulder 75"
+   }
+  ],
+  "assumptions": [
+   "Average monthly earnings are in whole dollars.",
+   "The only injury is loss of one arm at or above the elbow, with no previous loss of the other arm.",
+   "The arm pays more at $1,408 to $4,515 a month at 66 and above next birthday, or $1,102 to $3,187 at 62.",
+   "Outside those ranges the minimum or maximum amounts reverse or remove the result at those ages.",
+   "Medical bills and temporary incapacity pay are ignored.",
+   "The worker claims under this Act and does not sue for damages.",
+   "The dollar limits are those in the 2021 text. An order may have changed them."
+  ],
+  "example": "Age 66 next birthday, earning $3,000 a month. Death pays 48 x $3,000 = $144,000. The arm pays 0.75 x 72 x $3,000 = $162,000. Total incapacity pays 1.25 x 72 x $3,000 = $270,000. At 61 next birthday the two are exactly equal (72 = 0.75 x 96). At 45 next birthday death pays more (103 against 100.5). Before caps, age 28 next birthday also flips (125.25 against 125). At $1,000 a month the arm pays $125,250 and death $125,000. At $3,000 the caps reverse that result. At 66 and $6,000 a month, death pays the $225,000 maximum and the arm $216,750.",
+  "innocent": "A living injured worker has continuing support costs. Death compensation can also cover funeral expenses or pass to the estate. The change of ranking at 62 comes from Table A falling faster than Table B.",
+  "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It copies the same Tables A and B into a new Fifth Schedule for platform workers. The employee tables are unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "Both tables were checked row by row. From 62 on the next birthday, 75% of the Table B sum beats the Table A sum. Caveat: the reader's claim that this is true 'for every worker' was too wide. The minimums and maximums limit it to middle earners: at 66 and above, average monthly earnings of $1,408 to $4,515; at 62, $1,102 to $3,187. Outside those ranges death pays more or the same.",
+  "current": "Changed since 2021, but not on this point. Act 30 of 2024 (Ninth Schedule) retitles the First Schedule for employees, adjusts a reference in the Fourth and copies the same tables for platform workers. The dollar limits are those in the 2021 text. The Minister can change them by order (s 81), and orders were not searched. These changes took effect on 1 January 2025.",
+  "lean": "B17_04",
+  "theorems": [
+   "uncapped_ages: before the limits, the arm beats the life at 62 and above and at 28, and at no other age",
+   "age66_exact: with the limits, at 66 and above the arm pays more exactly for wages of $1,408 to $4,515 a month",
+   "age62_exact: at 62 the range is $1,102 to $3,187 a month",
+   "example_66: at $3,000 a month, death $144,000, arm $162,000",
+   "example_61: at 61 next birthday both pay $216,000"
+  ],
+  "rechecked": "Recomputed both tables and both earnings ranges; corrected \"unchanged\", since Act 30 of 2024 edits the headings, and flagged that the dollar limits can be changed by order. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-05",
+  "title": "One number in a 1904 pension law breaks the pattern and looks like a misprint",
+  "kind": "oddity",
+  "summary": "The Widows' and Orphans' Pension Act prints long tables of pension factors. In the table for officers aged 58, the entry for a husband of 41 and wife of 30 reads 3.48. The numbers above and below it, and the neighbouring columns, point to 3.43. We checked the text of the 2020 edition, not the official PDF or older editions, and few if any people can still be affected.",
+  "provisions": [
+   {
+    "act": "widows-and-orphans-pension-act",
+    "file": "schedule-01",
+    "label": "Widows' and Orphans' Pension Act 1904, First Schedule, Table B (age 58)",
+    "quote": "This section of Table B is applicable only to the case of Officers who will be aged 58 next birthday, when they complete their period of contribution."
+   }
+  ],
+  "assumptions": [
+   "The tables were meant to run smoothly with age, as nearly all the entries do.",
+   "The 2021 text matches the original printed table; older editions were not checked."
+  ],
+  "example": "Wife aged 30, husband 40, 41, 42, 43: the table reads 3.65, 3.48, 3.21, 3.00. The steps are 0.17, 0.27, 0.21. With 3.43 they are 0.22, 0.22, 0.21. The age 57 table steps 0.23, 0.22, 0.22 and the age 59 table 0.22, 0.21, 0.21. A smoothness test over all 11 sections of Table B gives this entry the largest kink against its neighbours, though a few smaller wobbles exist elsewhere. A yearly contribution of $100 buys a pension of $348 instead of $343.",
+  "innocent": "The $5 per $100 favours the widow and the scheme closed to officers appointed from 2 March 1961, so few or no people are affected. It could also be a digit error in the 2020 edition or in text extraction, so check the official PDF.",
+  "amended": "Searched all 2022-2026 Acts for the Widows' and Orphans' Pension Act. The only hit is a schedule of the Platform Workers Act 2024, which does not amend these tables. Unchanged.",
+  "wow": 2,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The entry really reads 3.48 and is out of line with the rows above and below and both neighbouring columns. I repeated the scan over all 11 sections, comparing how each entry bends with its neighbours. This is the largest kink of all. Caveats: it is not the only wobble (smaller ones appear at age 55, husband 21, wife 45, and in the wife-65 columns), so the reader's 'only entry' was too strong. The official PDF and older editions were not checked, and very few people can still be affected.",
+  "current": "unchanged since 2021",
+  "lean": "B17_05",
+  "theorems": [
+   "printed_kinks: at husband 41 the neighbouring columns bend by 1 and -1 hundredths, this one by 10",
+   "only_343_fits: 3.43 is the only two-decimal number that bends no more than the neighbouring columns",
+   "steps: the steps down the column are 23, 17, 27, 21; with 3.43 they are 23, 22, 22, 21"
+  ],
+  "rechecked": "Re-read the rows for ages 57, 58 and 59 and confirmed 3.48 is out of line; put the unchecked official PDF into the summary and lowered the score."
+ },
+ {
+  "id": "B17-06",
+  "title": "24 missed $100 maintenance payments can mean 24 months in jail, a $1 million lump sum six",
+  "kind": "order",
+  "summary": "For unpaid maintenance, the jail limit for breaching a monthly order is one month for each month's worth of arrears or part of one, whatever the amount. If the order was for a lump sum, the limit is six months, whatever the amount. These are maximums. A court may also impose up to six months for each failure without good cause to prove payment of arrears, within the term specified in the order requiring proof of payment.",
+  "provisions": [
+   {
+    "act": "2023/018-family-justice-reform-act",
+    "file": "section-024",
+    "label": "Women's Charter 1961, s 91P(1) (inserted by Family Justice Reform Act 2023, s 24)",
+    "quote": "one month for each month’s worth of maintenance arrears (or any part thereof)"
+   },
+   {
+    "act": "2023/018-family-justice-reform-act",
+    "file": "section-024",
+    "label": "Women's Charter 1961, s 91P(1)(b)",
+    "quote": "in a case where the maintenance order in question requires the payment of maintenance in a lump sum — 6 months"
+   }
+  ],
+  "assumptions": [
+   "These are maximum terms. The court chooses the actual term.",
+   "There is one enforcement application under the new Part 9, with a breach established and no consent order.",
+   "The monthly amount is fixed and positive.",
+   "Arrears are measured when the application is made.",
+   "Any s 91P sentence is imposed no later than the date of the order requiring proof of payment.",
+   "Separate sentences under s 91O are excluded from the comparison.",
+   "The arrears are within any time limit the court applies."
+  ],
+  "example": "Order for $100 a month, 24 months unpaid: owes $2,400, limit 24 months. Order for a $1,000,000 lump sum, wholly unpaid: limit 6 months. Seven missed months of $100 ($700) already carries a higher limit than the million.",
+  "innocent": "Each missed month is a separate breach, while a lump sum is missed once. Judges would weigh the amount and ability to pay when setting the real term.",
+  "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. None amends s 91P; Act 21 of 2023 only adds s 91X. Unchanged.",
+  "wow": 4,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "s 91P(1) sets the two limits exactly this way. Paragraph (b) takes lump sum orders out of the month-by-month count. Caveats: these are ceilings for the breach itself on one application. A show-payment order can add separate terms, up to 6 months for each failure to prove payment of arrears (ss 81(5) and 91O), including for a lump sum.",
+  "current": "Section 91P was created by Act 18 of 2023, s 24, in force since 16 January 2025, and has not been amended since. The older s 71(1)(b) already set one month for each month's allowance unpaid, but had no separate lump sum rule. Section 45(13) to (15) governed the transition. The commencement record says the new process covers all applications from 1 July 2026.",
+  "lean": "B17_06",
+  "theorems": [
+   "missed_payments: missing n whole payments carries n months, however small the payment",
+   "seven_beats_any_lump: seven missed payments of any size outrank any unpaid lump sum of any size",
+   "example_terms: $2,400 in 24 payments gives 24 months, a $1,000,000 lump sum gives 6",
+   "example_part_month: $601 owed on $100 a month gives 7 months, $600 gives 6"
+  ],
+  "rechecked": "Confirmed ss 81(5), 91B, 91P and the Act's own illustration; added \"up to\" and the word maintenance to the title, and the extra terms and older rule to the record. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-07",
+  "title": "A Women's Charter refuge rule says 'any woman', then bars everyone from age 21",
+  "kind": "oddity",
+  "summary": "Section 163 of the Women's Charter lets 'any woman or girl' in urgent need of refuge apply for a place of safety. The same section then says no woman or girl may be received after turning 21 or marrying. A married woman of 19 is shut out as well. This covers only places of safety under that section: family violence orders and private shelters are separate.",
+  "provisions": [
+   {
+    "act": "womens-charter",
+    "file": "section-163",
+    "label": "Women's Charter 1961, s 163(1)",
+    "quote": "Any woman or girl may on her own application be received by the Director-General into a place of safety"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-163",
+    "label": "Women's Charter 1961, s 163(4)",
+    "quote": "A woman or girl must not be received under this section into a place of safety, or committed under subsection (1) to the care of a fit individual, after the woman or girl attains 21 years of age or marries."
+   }
+  ],
+  "assumptions": [
+   "Only admission under s 163(1) is modelled.",
+   "The woman or girl applies herself.",
+   "The Director-General is satisfied that she urgently needs refuge.",
+   "Other shelters' admission rules are outside this finding."
+  ],
+  "example": "Never married, on the day before her 21st birthday, she may be received. On her 21st birthday she must not be. A married woman of 19 fleeing her husband must not be received either. If already inside, she ceases to be in care when she marries (s 163(5)).",
+  "innocent": "Section 163 ends this care at 21 or marriage. Section 161 separately allows detention for an inquiry. Adult victims of family violence have Part 7 and voluntary crisis shelters. The word 'woman' still covers unmarried women aged 18 to 20.",
+  "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 21 of 2023 replaced Part 7 and changed ss 155, 156, 159, 160, 165 and others in Part 11, but left s 163 alone. Unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "s 163(1) says 'any woman or girl' and s 163(4) then bars everybody who is 21 or married. It is a limit written into the same section, so I class it as an oddity, not a contradiction. It matches s 161(1), which stops detention at 21 or marriage. Caveat: only places of safety under this section are closed to them. Family violence protection and private shelters are separate.",
+  "current": "unchanged since 2021",
+  "lean": "B17_07",
+  "theorems": [
+   "received_iff: only unmarried women and girls under 21 can be received",
+   "none_from_21: from 21 a woman may apply but must not be received",
+   "no_married_woman: a married woman is shut out at any age",
+   "examples: unmarried at 20 yes, at 21 no, married at 19 no"
+  ],
+  "rechecked": "Confirmed s 163(1), (4) and (5) and no later change; the old title read as if no refuge takes women over 21, so it now names the Women's Charter rule."
+ },
+ {
+  "id": "B17-08",
+  "title": "As written, arranging sex for unmarried adults can mean up to 7 years for a first offence",
+  "kind": "oddity",
+  "summary": "The Women's Charter makes it an offence to procure 'any woman or girl' to have sex with any man 'except by way of marriage'. The words need no force, payment, deceit or youth. For a first offence, jail is compulsory, up to 7 years, with a possible fine of up to $100,000. Repeat offenders face compulsory jail of up to 10 years and a possible fine of up to $150,000. The section is headed 'Offences relating to prostitution', and a court may read 'procures' narrowly.",
+  "provisions": [
+   {
+    "act": "womens-charter",
+    "file": "section-140",
+    "label": "Women's Charter 1961, s 140(1)(b)",
+    "quote": "procures any woman or girl to have either within or without Singapore carnal connection except by way of marriage with any male person, or for the purpose of prostitution"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-140",
+    "label": "Women's Charter 1961, s 140(1)(c)",
+    "quote": "by threats or intimidation procures any woman or girl to have carnal connection except by way of marriage"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-140",
+    "label": "Women's Charter 1961, s 140(1A)(a)",
+    "quote": "shall be punished on conviction with imprisonment for a term not exceeding 7 years and shall also be liable on conviction to a fine not exceeding $100,000"
+   }
+  ],
+  "assumptions": [
+   "'Procures' is given an ordinary meaning, such as persuading or arranging.",
+   "Both adults are willing and no money changes hands.",
+   "The friend is a first offender.",
+   "The model covers only the non-marital sex wording of s 140(1)(b) and paragraph (c).",
+   "The separate wording about prostitution is outside the comparison."
+  ],
+  "example": "A friend persuades a woman of 30 to spend the night with a man she is not married to. The sex itself is not an offence under s 140. The friend's persuasion fits s 140(1)(b). If the couple were married to each other, it would not.",
+  "innocent": "Courts may read 'procures' narrowly, requiring influence that overcomes a woman's own will. The heading is 'Offences relating to prostitution'. The point is what the words cover.",
+  "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 21 of 2025, s 75 deletes s 140(2) (caning of male repeat offenders). Section 140(1)(b) and the jail term are unchanged.",
+  "wow": 4,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "The first limb of s 140(1)(b) needs only procuring, a woman, sex with a man, and no marriage. Force, trickery, payment and age are not mentioned. Caveat: a court may read 'procures' narrowly. The heading is about prostitution, and on the wide reading paragraph (c) (threats) would be redundant, which is an argument against it. Title reworded, because merely introducing two people is not procuring sex.",
+  "current": "changed since 2021, but not on this point: Act 21 of 2025, s 75 deletes s 140(2) (caning of male repeat offenders). Section 75 has been in force since 17 August 2026.",
+  "lean": "B17_08",
+  "theorems": [
+   "nothing_else_matters: given procurement of sex with a man, the modelled first-offence maximum depends only on whether the couple are married to each other",
+   "threats_limb_redundant: on this reading every case covered by paragraph (c) is already covered by the first part of paragraph (b)",
+   "example_friend: a willing woman of 30 gives up to 7 years for the friend, or nothing under the modelled provisions if the couple are married"
+  ],
+  "rechecked": "Confirmed s 140(1)(b) and (1A) in full; added \"as written\" and \"up to\" to the title and put the prostitution heading and narrow reading in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-09",
+  "title": "Encouraging your own child's prostitution risks less than aiding an adult's",
+  "kind": "penalty",
+  "summary": "A parent who causes or encourages the prostitution of a daughter under 18 faces up to 5 years, and a fine alone is allowed. A person who takes a reward for a service that aids a grown woman's prostitution faces up to 7 years, and jail is compulsory.",
+  "provisions": [
+   {
+    "act": "womens-charter",
+    "file": "section-145",
+    "label": "Women's Charter 1961, s 145(1)",
+    "quote": "causes or encourages the prostitution of a girl below 18 years of age"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-145",
+    "label": "Women's Charter 1961, s 145(1A)(a)",
+    "quote": "to a fine not exceeding $100,000 or to imprisonment for a term not exceeding 5 years or to both"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-146",
+    "label": "Women's Charter 1961, s 146(1A)",
+    "quote": "receives or agrees to receive any gratification as an inducement or reward for providing any service, and who by providing that service does or will aid the prostitution of another person"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-146",
+    "label": "Women's Charter 1961, s 146(1B)(a)",
+    "quote": "shall be punished on conviction with imprisonment for a term not exceeding 7 years and shall also be liable on conviction to a fine not exceeding $100,000"
+   }
+  ],
+  "assumptions": [
+   "First offence in both cases.",
+   "The parent only encourages, takes no money and is charged under s 145 alone.",
+   "The helper knows the service aids prostitution."
+  ],
+  "example": "A mother encourages her 16-year-old into prostitution: maximum 5 years, and the court may impose only a fine. A man paid $50 to design an advertisement for a 30-year-old sex worker: maximum 7 years, and the court must impose some jail.",
+  "innocent": "Section 145 also reaches mere neglect (s 145(2)), so it needs a softer range. A parent who procures the girl or takes money can be charged under s 140 or s 146 instead, and Penal Code offences about minors may apply.",
+  "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. Act 20 of 2022 updates only the adoption reference in s 145(4). Act 21 of 2025, s 76 deletes s 146(2) (caning). Maximum terms and fines unchanged.",
+  "wow": 1,
+  "confidence": 3,
+  "verdict": "killed",
+  "reason": "The title fails once other Acts are read. A parent who encourages a daughter under 18 into prostitution can also be charged with ill-treatment under the Children and Young Persons Act 1993, s 6(1), (3) and (6)(b): up to 8 years, more than the 7 years for the paid helper. Section 5(2) of that Act gives encouraging prostitution as an example of emotional abuse. What is left is only a difference between two sections of the Women's Charter, and s 145 is lower because it also covers mere neglect.",
+  "current": "changed since 2021, but not on this point: Act 20 of 2022 updates a reference in s 145(4) and Act 21 of 2025, s 76 deletes s 146(2) (caning). Both start by notification; the dates are not in the texts searched.",
+  "lean": "",
+  "theorems": [],
+  "rechecked": "Killed: the parent also faces up to 8 years under the Children and Young Persons Act 1993, s 6, so she does not risk less than the helper."
+ },
+ {
+  "id": "B17-10",
+  "title": "A late 5% stake notice can carry ten times the fine for defying a transport emergency order",
+  "kind": "penalty",
+  "summary": "If a rail licensee or a covered bus or rail operating entity disobeys the Minister's order to act for its essential services, the maximum criminal fine is $5,000. If an investor becomes a 5% controller of a designated firm and reports late without a defence, the initial maximum is $50,000. Both offences carry up to 6 months' jail. A licensed train operator that is convicted can also lose its licence or face a separate penalty, capped at $1 million or 10% of annual fare revenue, whichever is higher.",
+  "provisions": [
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-009",
+    "label": "Bus Services Industry Act 2015, s 33G(2) (inserted by Act 20 of 2024, s 9)",
+    "quote": "which fails to comply with subsection (1) or an order under section 33D(1)(b) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $5,000"
+   },
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-008",
+    "label": "Bus Services Industry Act 2015, s 28F(1) (inserted by s 8)",
+    "quote": "that person must within 7 days after becoming the 5% controller give written notice to the LTA of that fact"
+   },
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-008",
+    "label": "Bus Services Industry Act 2015, s 28R (inserted by s 8)",
+    "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months"
+   },
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-053",
+    "label": "Rapid Transit Systems Act 1995, s 27F(2) (inserted by s 53)",
+    "quote": "a fine not exceeding $5,000 or to imprisonment for a term not exceeding 6 months"
+   },
+   {
+    "act": "2024/020-transport-sector-critical-firms-act",
+    "file": "section-052",
+    "label": "Rapid Transit Systems Act 1995, s 21R (inserted by s 52)",
+    "quote": "shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 6 months"
+   },
+   {
+    "act": "rapid-transit-systems-act",
+    "file": "section-019",
+    "label": "Rapid Transit Systems Act 1995, s 19(1)(b)",
+    "quote": "is convicted of any offence under this Act"
+   },
+   {
+    "act": "rapid-transit-systems-act",
+    "file": "section-019",
+    "label": "Rapid Transit Systems Act 1995, s 19(2)",
+    "quote": "the maximum amount means the higher of the following amounts: (a) $1 million; (b) 10% of the licensee’s annual fare revenue"
+   }
+  ],
+  "assumptions": [
+   "The emergency order covers a rail licensee or designated operating entity, or a designated bus operating entity without a Class 1 bus service, bus depot or bus interchange licence.",
+   "After designation takes effect, the investor's own purchase makes the investor a 5% controller.",
+   "The investor knows of the breach when it occurs and neither statutory defence applies.",
+   "Day one is the day after the purchase.",
+   "Day seven is neither a Sunday nor a public holiday.",
+   "Each day or part-day counts only while the offence continues after conviction.",
+   "Only criminal maximums are compared."
+  ],
+  "example": "The Minister orders a covered operating firm to act at once to keep services running. It refuses and faces a fine of up to $5,000. An investor buys a 5% stake and gives notice on day 8 when the deadline was day 7. The initial fine can reach $50,000. A continuing offence after conviction can attract a further fine of up to $5,000 for each day or part-day.",
+  "innocent": "The Minister can take over the firm through an appointed person, and a licensed train operator that is convicted also faces loss of its licence or a penalty of up to $1 million or 10% of fare revenue, whichever is higher (s 19). The gap is real only for the criminal fine.",
+  "amended": "Act 20 of 2024 is itself the newer Act. Searched later 2024-2026 Acts for the new section numbers, including Act 17 of 2025 and Acts 5 and 26 of 2026: no change to these penalties found.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The fines are as stated in both the rail and the bus Act. Caveats: these are criminal fines only. A licensed train operator convicted under the Act also faces Rapid Transit Systems Act 1995, s 19(1)(b): loss of licence, or a financial penalty of up to $1 million or 10% of annual fare revenue, whichever is higher. For buses the $5,000 offence covers only designated firms that are not themselves licensees (s 33B). A late investor who did not know has a defence if he reports within 14 days of finding out. The Minister can also take the firm over.",
+  "current": "changed: created by Act 20 of 2024, in force since 1 April 2025, and not amended since. Its s 50 also adds a ground to Rapid Transit Systems Act 1995, s 19(1), but leaves the penalty there alone.",
+  "lean": "B17_10",
+  "theorems": [
+   "late_notice_ten_times: under these conditions, the maximum fine for late notice is at least ten times the maximum for defying the order",
+   "one_extra_day: one additional day or part-day of a continuing offence after conviction increases the maximum fine by $5,000",
+   "example_days: with no deadline extension or defence, notice on day 7 costs nothing and notice on day 8 carries an initial fine of up to $50,000"
+  ],
+  "rechecked": "Confirmed both fines; found the separate $1 million or 10% penalty for licensed train operators in s 19, so the title and summary now speak of the criminal fine and disclose it. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-11",
+  "title": "Read literally, ten sick days would pay some gig workers $2,700, not $270",
+  "kind": "oddity",
+  "summary": "After a work injury, a platform worker whose average daily earnings are unavailable for the relevant service during the statutory lookback period gets a fixed rate. The Schedule grants it 'for each day' of qualifying leave within a year of the accident, but the formula is already $27 times the number of days of leave. Read literally, the days are multiplied twice. A court may instead read the formula as paying $27 a day in total.",
+  "provisions": [
+   {
+    "act": "2024/030-platform-workers-act",
+    "file": "schedule-09",
+    "label": "Work Injury Compensation Act 2019, Fifth Schedule, Part 3, para 4(2) (inserted by Platform Workers Act 2024)",
+    "quote": "the platform worker is entitled (for each day within a period of one year starting on the date of the accident"
+   },
+   {
+    "act": "2024/030-platform-workers-act",
+    "file": "schedule-09",
+    "label": "Work Injury Compensation Act 2019, Fifth Schedule, Part 3, para 4(2)",
+    "quote": "periodical payments computed in accordance with the formula $27 × D, where D is the number of days the platform worker is on hospitalisation leave or medical leave"
+   }
+  ],
+  "assumptions": [
+   "The worker has temporary incapacity covered by the Act.",
+   "Average daily earnings are unavailable for the relevant platform service during the statutory lookback period.",
+   "D counts days of hospitalisation or medical leave granted because of the injury.",
+   "All those days fall within the year starting on the accident date."
+  ],
+  "example": "Ten days of medical leave. Intended: $27 x 10 = $270. Literal: $27 x 10 = $270 for each of the 10 days = $2,700. One day of leave gives $27 on both readings. One hundred days gives $2,700 or $270,000.",
+  "innocent": "A court may prefer the reading that $27 x D is the whole payment. Paragraph 4(1) uses 'for each day' for amounts that really are daily. Paragraph 4(4) requires a payment appropriate to the duration of incapacity if it ends before payment falls due.",
+  "amended": "The provision comes from Act 30 of 2024. Searched later Acts naming the Platform Workers Act 2024 or the Work Injury Compensation Act 2019 (Acts 32 of 2024, 8 and 10 of 2025, 1 and 5 of 2026): no change.",
+  "wow": 3,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "'For each day' and '× D' both appear in para 4(2), so the literal words count the days twice. Caveat: this is a drafting slip that a court would almost certainly read as $27 × D in total. Para 4(1) uses the same 'for each day' opening with amounts that really are daily.",
+  "current": "Created by Act 30 of 2024, Ninth Schedule. No later amending Act was found. The part used here has been in force since 1 January 2025. Orders were not searched.",
+  "lean": "B17_11",
+  "theorems": [
+   "literal_eq: the literal total is D times the sensible one, so it grows with the square of the days",
+   "agree_iff: the two readings agree only for no leave or one day",
+   "example_days: 10 days gives $270 or $2,700; 100 days gives $2,700 or $270,000"
+  ],
+  "rechecked": "Confirmed para 4(1), (2) and (4) word for word; the summary now says a court would almost certainly read it as $27 a day. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-12",
+  "title": "As written, injuries adding to 101% can be neither partial nor total incapacity",
+  "kind": "gap",
+  "summary": "The Work Injury Compensation Act defines partial incapacity as under 100%. Total incapacity needs 100% or more and also that the worker cannot do any job he could do before. A worker whose injuries add to 101% but who can still do one of those jobs fits neither definition. The Act elsewhere assumes added injuries are paid up to the total sum, so a court would probably not leave him with nothing.",
+  "provisions": [
+   {
+    "act": "work-injury-compensation-act",
+    "file": "section-004",
+    "label": "Work Injury Compensation Act 2019, s 4(5)(a)(ii)",
+    "quote": "the aggregate percentage of the loss of earning capacity in respect of such injury or combination of injuries is less than 100%"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "section-004",
+    "label": "Work Injury Compensation Act 2019, s 4(5)(b)(i)",
+    "quote": "the incapacity incapacitates the individual for any employment that the individual was capable of undertaking at the time of the accident resulting in the incapacity"
+   },
+   {
+    "act": "work-injury-compensation-act",
+    "file": "section-004",
+    "label": "Work Injury Compensation Act 2019, s 4(5)(b)(ii)",
+    "quote": "is 100% or more"
+   }
+  ],
+  "assumptions": [
+   "'Any employment' is read as every job the worker could do before.",
+   "The percentages come from the Fourth Schedule and are added.",
+   "The worker can still do at least one earlier job."
+  ],
+  "example": "A trained proofreader works on a site. One accident causes total deafness (60), loss of a thumb (30) and two index finger joints (11): 101%. She can still proofread. She is not 'partial' (101 is not under 100) and not 'total' (she can work). At 99% she would clearly get 0.99C.",
+  "innocent": "The Fourth Schedule deems these injuries to cause incapacity at fixed percentages, so assessors would treat 100% as total whatever the person can do. First Schedule para 3(2) caps added injuries at the total sum, which suggests Parliament expected totals above 100% to be paid.",
+  "amended": "Searched all 2022-2026 Acts naming the Work Injury Compensation Act 2019. Only the Platform Workers Act 2024 (Act 30 of 2024, Ninth Schedule) touches these rules. It replaces 'employment' with 'work' in s 4(5)(a)(i) and (b)(i). Both tests and the gap remain.",
+  "wow": 2,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "Each definition joins its two tests with 'and', so a worker can fail both. Caveats: it depends on reading 'any employment' as every earlier job. First Schedule para 3(2) assumes added injuries can be paid up to the total sum, so in practice she would hardly be left with nothing. The same drafting leaves a second gap below 100%: an injury that does not reduce earning capacity in every earlier job is not 'partial' either.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2024 (Ninth Schedule) replaces \"employment\" with \"work\" in s 4(5)(a)(i) and (b)(i); the gap remains. Act 30 of 2024 has been in force since 1 January 2025.",
+  "lean": "B17_12",
+  "theorems": [
+   "gap_at_100: at 100% or more, a worker who can still do one earlier job is neither partial nor total",
+   "neither_iff: the full map of the gap, above and below 100%",
+   "never_both: nobody is ever both",
+   "example_proofreader: 101% is neither, 99% is partial"
+  ],
+  "rechecked": "Confirmed that both definitions join their tests with \"and\"; added \"as written\" to the title and the likely practical answer to the summary, and lowered the score. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-13",
+  "title": "Adoption lawyers must report certain offences. Some offenders must report themselves",
+  "kind": "oddity",
+  "summary": "Section 60 covers people including parents, guardians, agency staff and lawyers acting on adoption applications. It also covers agency clients for specified offences by the agency or its staff or contractors, or connected with the child they wish to adopt. Anyone covered who knows or has reason to suspect a specified offence must report the underlying facts to the Guardian-in-Adoption or an authorised officer as soon as practicable. Neither legal privilege nor the right against self-incrimination excuses an individual's silence. Failure to report is a further offence carrying up to 12 months' jail.",
+  "provisions": [
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-060",
+    "label": "Adoption of Children Act 2022, s 60(1)",
+    "quote": "must report to the Guardian-in-Adoption or an authorised officer as soon as practicable the facts and circumstances on which the person’s knowledge or suspicion is based"
+   },
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-060",
+    "label": "Adoption of Children Act 2022, s 60(1)(c)",
+    "quote": "an advocate or solicitor who is acting for any person in relation to an adoption application in respect of the child"
+   },
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-060",
+    "label": "Adoption of Children Act 2022, s 60(4)(a)",
+    "quote": "the common law privilege against self-incrimination or exposure to the imposition of a penalty"
+   },
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-060",
+    "label": "Adoption of Children Act 2022, s 60(4)(b)",
+    "quote": "any rule of law relating to legal professional privilege or any other privilege, or the public interest"
+   }
+  ],
+  "assumptions": [
+   "The offence is under Part 6 (other than s 60) or s 43, 48 or 65 and is connected with the adoption or proposed adoption.",
+   "A person's own offence counts as one the person knows has been committed.",
+   "The model covers individual reporters under s 60(1).",
+   "The lawyer's employee assists with the adoption application.",
+   "An outsider falls outside both s 60(1) and s 60(2).",
+   "Suspicion means having reason to suspect the offence.",
+   "Reporting means giving the underlying facts and circumstances to the specified authority as soon as practicable."
+  ],
+  "example": "A client tells her adoption lawyer she made an illegal payment for the child. The lawyer must report her. For silence he faces a fine of up to $5,000, up to 12 months' imprisonment or both. On a repeat conviction the fine rises to up to $10,000, with the same possible imprisonment or both. An agency worker who took the payment must also report herself or face the same extra charge.",
+  "innocent": "Section 60(5) generally bars the use of potentially incriminating information in an individual's report against that individual in criminal proceedings. The exceptions are proceedings under s 59(1) or 65(1) of this Act or s 177 of the Penal Code 1871.",
+  "amended": "Searched all 2022-2026 Acts naming the Adoption of Children Act 2022. Act 31 of 2022 changes only s 66(5); Act 1 of 2026 only lists assessments. Section 60 unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "s 60(1) lists the people, s 60(3) punishes silence and s 60(4) expressly removes both privileges as a defence. This is deliberate policy, but surprising beside the ordinary rule that a client's confession of a past crime to a lawyer is protected (Evidence Act 1893, s 128). Caveats: only offences under Part 6 or ss 43, 48 and 65 count. The self-reporting duty follows from the general words and from s 60(4)(a) and (5), not from an express statement. s 60(5) keeps a self-report out of evidence against its maker, except for the false information offences.",
+  "current": "changed: new Act 20 of 2022, in force since 15 October 2024; s 60 is not amended since.",
+  "lean": "B17_13",
+  "theorems": [
+   "silence_always_punished: for everyone on the modelled list who knows or has reason to suspect, silence is an offence even if the information is privileged or concerns their own offence",
+   "quiet_offender_has_two: a covered offender who knows of the offence and fails to report it commits a second offence",
+   "example_lawyer: a lawyer told in confidence must report, while someone outside both reporting duties need not"
+  ],
+  "rechecked": "Confirmed s 60 in full and Evidence Act s 128; narrowed the title to adoption offences, added \"on its words\" for self-reporting and put the evidence protection in the summary. Start dates checked on 22 December 2026."
+ },
+ {
+  "id": "B17-14",
+  "title": "As written, convicts who ask for their fingerprints are refused; if they never ask, they're destroyed",
+  "kind": "oddity",
+  "summary": "Under Part 11 of the Women's Charter, suspects can be fingerprinted and photographed. After 5 years a person may ask for the records back, and is refused if convicted of a Part 11 offence in that time. But if nobody asks within 3 months, the records must be destroyed, with no exception stated for the convicted. A court may read the exception as covering both, and police keep their own records under other laws.",
+  "provisions": [
+   {
+    "act": "womens-charter",
+    "file": "section-170",
+    "label": "Women's Charter 1961, s 170(3)",
+    "quote": "the Director-General must, unless the person has in such period of 5 years been convicted of any offence under this Part, deliver to the person the sheet"
+   },
+   {
+    "act": "womens-charter",
+    "file": "section-170",
+    "label": "Women's Charter 1961, s 170(3)",
+    "quote": "if no such application is received within 3 months from the period specified in this subsection, must destroy such sheet and every such negative and photograph"
+   }
+  ],
+  "assumptions": [
+   "'Unless … convicted' limits only the duty to deliver, not the later duty to destroy.",
+   "The person was convicted of a Part 11 offence within the 5 years."
+  ],
+  "example": "Two people are fingerprinted on the same day and both are convicted in year 2. One applies in year 5: the application fails and no duty to destroy arises. The other does nothing: 3 months later the records must be destroyed.",
+  "innocent": "The 'unless' phrase may be read as covering both duties, so convicted people's records are kept either way. Police hold their own fingerprint records under other laws.",
+  "amended": "Searched all 2022-2026 Acts naming the Women's Charter and read the hits. None amends s 170. Unchanged.",
+  "wow": 2,
+  "confidence": 3,
+  "verdict": "holds with caveat",
+  "reason": "'Unless convicted' sits inside the duty to deliver. The duty to destroy has only one condition, that nobody applied in 3 months. So the only records no duty covers are those of a convicted person who asked. Caveat: a court may read the exception as covering both duties.",
+  "current": "unchanged since 2021",
+  "lean": "B17_14",
+  "theorems": [
+   "kept_iff: the only case with no duty to let the records go is a convicted person who applied",
+   "silence_ignores_conviction: for people who never ask, a conviction changes nothing",
+   "readings_differ_iff: the sensible and literal readings differ only for the convicted and silent"
+  ],
+  "rechecked": "Confirmed s 170(3) and no later change; the old title was true only for convicted people, so it now says so, and the other reading is in the summary."
+ },
+ {
+  "id": "B17-15",
+  "title": "Single women may adopt boys. Single men adopting girls face an extra restriction",
+  "kind": "oddity",
+  "summary": "Section 5 generally bars a man applying alone from adopting a girl. No matching rule bars a woman adopting a boy alone. If the blood-relationship exception lifts only age restrictions, even an uncle needs special circumstances to adopt his niece. On a broader reading, the court may also allow the adoption if the uncle and niece are within the prohibited degrees of blood relationship and he fails an age rule. The Act does not expressly resolve that overlap.",
+  "provisions": [
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-005",
+    "label": "Adoption of Children Act 2022, s 5(1)(c)",
+    "quote": "the sole applicant is a male and the child before the court is a female"
+   },
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-005",
+    "label": "Adoption of Children Act 2022, s 5(2)(a)",
+    "quote": "in a case where subsection (1)(a) or (b) applies"
+   },
+   {
+    "act": "2022/020-adoption-of-children-act",
+    "file": "section-005",
+    "label": "Adoption of Children Act 2022, s 5(2)(c)",
+    "quote": "there are special circumstances which justify as an exceptional measure the making of an adoption order"
+   }
+  ],
+  "assumptions": [
+   "Each applicant is unmarried, applies alone and meets the residence and criminal record rules.",
+   "The uncle and niece, or aunt and nephew, are assumed to be within the prohibited degrees of blood relationship.",
+   "All other adoption requirements are satisfied.",
+   "The model tests whether s 5 permits an order, not whether the court will make one.",
+   "The examples comparing the two uncles assume no special circumstances."
+  ],
+  "example": "An aunt aged 45 may adopt her nephew aged 5. An uncle aged 45 needs special circumstances to adopt his niece aged 5. At 24, the uncle is below 25 and only 19 years older than his niece. On the narrower reading he still needs special circumstances. On the broader reading the court may allow the adoption because the age rules apply and they are close blood relatives.",
+  "innocent": "The court retains discretion even when an exception applies. It must be satisfied that the order is for the child's welfare (s 42). The exception in s 5(2)(a) covers specified close blood relationships, not everyone the Act calls a relative.",
+  "amended": "Searched all 2022-2026 Acts naming the Adoption of Children Act 2022. Act 31 of 2022 changes only s 66(5); Act 1 of 2026 only lists assessments. Section 5 unchanged.",
+  "wow": 3,
+  "confidence": 4,
+  "verdict": "holds with caveat",
+  "reason": "The rule is express and has no counterpart for women. 'Cannot' was too strong, because the court may allow it in special circumstances, so the title is corrected. Applies to an unmarried man: s 5(2)(b) deals separately with a married person applying alone with the spouse's consent. Extra oddity: the opening of s 5(2) lifts all of s 5(1), so read literally a 24-year-old uncle (age rule broken, but kin) qualifies for his niece while a 45-year-old uncle does not. A court would avoid that reading.",
+  "current": "changed: new Act 20 of 2022, in force since 15 October 2024; s 5 is not amended since.",
+  "lean": "B17_15",
+  "theorems": [
+   "man_girl_iff_special: on the narrower reading, a man alone needs special circumstances to adopt a girl whatever his age or blood relationship",
+   "woman_any_child: under the narrower reading, a woman's eligibility under s 5 does not turn on the child's sex",
+   "example_aunt_uncle: without special circumstances, the aunt of 45 may adopt her nephew of 5 but the uncle of 45 may not adopt his niece of 5",
+   "literal_uncle_iff_age_problem: on the broader reading, without special circumstances, an uncle within the prohibited degrees can qualify under s 5 for his niece exactly when he fails an age rule",
+   "example_literal: on the broader reading, without special circumstances, an uncle of 24 can qualify for his niece of 5 and an uncle of 45 cannot"
+  ],
+  "rechecked": "Confirmed ss 4 and 5 in full; the title stands, and the summary now says the rule is deliberate and can be waived. Start dates checked on 22 December 2026."
+ }
 ]

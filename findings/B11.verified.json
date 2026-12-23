@@ -3,7 +3,7 @@
   "id": "B11-01",
   "title": "Injured workers, CPF and the bank can outrank each other in a circle",
   "kind": "contradiction",
-  "summary": "When a company is wound up, unpaid work injury compensation is paid sixth and CPF contributions seventh. If free assets run out, a listed set of debts is paid ahead of the bank from assets under a floating charge. CPF is on that list and injury compensation is not. So for an employer with no injury insurance, injury pay beats CPF, CPF beats the bank, and the bank beats injury pay.",
+  "summary": "When a company is wound up, unpaid work injury compensation ranks sixth among unsecured debts and qualifying CPF contributions seventh. If free assets run out, a listed set of debts is paid ahead of the bank from assets under a floating charge. CPF is on that list and injury compensation is not. So for an employer with no injury insurance, injury pay beats CPF on free assets, while CPF beats the bank and the bank beats injury pay on charged assets.",
   "provisions": [
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -15,7 +15,7 @@
     "act": "insolvency-restructuring-and-dissolution-act",
     "file": "section-203",
     "label": "Insolvency, Restructuring and Dissolution Act 2018, s 203(1)(g)",
-    "quote": "seventh, all amounts due in respect of contributions payable"
+    "quote": "seventh, all amounts due in respect of contributions payable, during a period of 12 consecutive months commencing not earlier than 12 months before and ending not later than 12 months after the commencement of the winding up"
    },
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -27,7 +27,7 @@
     "act": "insolvency-restructuring-and-dissolution-act",
     "file": "section-203",
     "label": "Insolvency, Restructuring and Dissolution Act 2018, s 203(6)",
-    "quote": "insufficient to meet any preferential debts specified in subsection (1)(a), (b), (c), (d), (e), (g) and (h) and any amount payable in priority by virtue of subsection (5), those debts — (a) have priority over the claims of the holders of debentures under any floating charge"
+    "quote": "insufficient to meet any preferential debts specified in subsection (1)(a), (b), (c), (d), (e), (g) and (h) and any amount payable in priority by virtue of subsection (5), those debts —\n\n(a) have priority over the claims of the holders of debentures under any floating charge"
    },
    {
     "act": "2024/030-platform-workers-act",
@@ -39,11 +39,14 @@
   "assumptions": [
    "The employer has no work injury insurance contract, because s 203(10)(a)(ii) switches off paragraph (f) when it has one.",
    "The winding up is not a mere reconstruction or amalgamation under s 203(10)(a)(i).",
-   "The company's only assets are covered by a valid charge that was created as a floating charge, and the bank is owed at least the full value of them.",
-   "There are no liquidation costs, wages, retrenchment benefits or leave pay owing, to keep the numbers simple."
+   "All CPF contributions are payable in one 12-month period starting no earlier than 12 months before winding up begins and ending no later than 12 months afterwards.",
+   "In the charged-assets example, the bank holds a debenture secured by a valid floating charge covering all the company's assets.",
+   "The charge was created as a floating charge, and the bank is owed at least the full value of the charged assets.",
+   "The bank ranks ahead of claims that s 203(6) does not give priority over its charge.",
+   "There are no other competing claims."
   ],
-  "example": "Assets under the floating charge $100,000; no other assets. Injury compensation owed $50,000, CPF owed $50,000, bank owed $100,000. Free assets are $0, so s 203(6) applies. (f) is not on its list and (g) is. CPF takes $50,000, the bank takes the other $50,000, and the injured worker takes $0. With $100,000 of free assets and no bank charge, s 203(1) and (4) would pay the injured worker $50,000 first.",
-  "innocent": "The omission looks deliberate: employers are generally expected to insure, and Parliament repeated the same list in the Platform Workers Act 2024. The circle matters only for an uninsured employer whose free assets run out. A court could also try to read the ranking in s 203(4) into the charged assets.",
+  "example": "Assets under the floating charge are $100,000, with no other assets. Injury compensation owed is $50,000, qualifying CPF owed is $50,000 and the bank is owed $100,000. Free assets are $0, so s 203(6) applies. Paragraph (f) is missing from its list and (g) is included. CPF takes $50,000, the bank takes the other $50,000, and the injured worker takes $0. With $100,000 of free assets and no bank charge, s 203(1) and (4) would pay the injured worker $50,000 first.",
+  "innocent": "The circle combines two rankings. One governs unsecured debts and the other governs claims against assets under a floating charge. They do not require conflicting payments from the same assets. The difference matters here because the employer has no injury insurance and its free assets run out. The Platform Workers Act 2024 repeats the same list of debts from s 203.",
   "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). s 203 unchanged. Platform Workers Act 2024, s 16(6), repeats the same list and leaves out injury compensation for platform workers too.",
   "wow": 4,
   "confidence": 4,
@@ -122,9 +125,9 @@
  },
  {
   "id": "B11-03",
-  "title": "In votes to settle a bankruptcy, creditors who stay silent count as yes",
+  "title": "In written votes to settle a bankruptcy, creditors who stay silent count as yes",
   "kind": "oddity",
-  "summary": "After a bankruptcy order, creditors can vote to accept a settlement of what they are owed. The law treats every creditor who has proved a debt but does not turn up as having voted in favour. Silence in a written vote also counts as a yes. Creditors get 21 days' notice and can object by letter, and the Official Assignee still decides whether to end the bankruptcy.",
+  "summary": "After a bankruptcy order, creditors can vote to accept a settlement of what they are owed. At a meeting, a creditor who has proved a debt and neither attends in person or by proxy nor votes by a valid letter is counted in favour. In a written vote, silence also counts as a yes. Creditors get 21 days to reply to a written vote, and the Official Assignee still decides whether to end the bankruptcy.",
   "provisions": [
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -152,12 +155,13 @@
    }
   ],
   "assumptions": [
-   "All the creditors counted have proved their debts and received the required 21 days' notice.",
-   "No absent creditor sent a dissent letter under s 357(5).",
-   "The Official Assignee chooses to issue the certificate; s 358(1) says 'may'."
+   "All the creditors counted have proved their debts and received the required notice.",
+   "The model uses whole-dollar debts and at least one creditor.",
+   "The numerical example uses a written vote, and all objections arrive on time.",
+   "For the settlement to bind creditors, the Official Assignee issues a certificate under s 358."
   ],
   "example": "100 creditors are owed $1,000 each. For the written vote nobody replies. All 100 are taken as assenting: 100% in number and 100% in value, against the required majority in number and 75% in value. If 25 write 'no' and 75 say nothing, the vote is 75% in number and 75% in value, so it passes without one actual yes. With 26 written noes it is 74% in value and fails.",
-  "innocent": "It is a deliberate cure for creditor apathy. Creditors get notice with an Official Assignee report, can object by post, and the Official Assignee need not issue the certificate. The court can undo a deal obtained by fraud.",
+  "innocent": "The rule lets a settlement vote pass despite creditor non-response. Creditors get notice with an Official Assignee report. For a meeting, a witnessed letter in the prescribed form must reach the Official Assignee at least 3 days beforehand. Attending and abstaining does not count as a yes. The Official Assignee need not issue a certificate, and the court can undo a deal obtained by fraud.",
   "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). ss 357 and 358 unchanged.",
   "wow": 5,
   "confidence": 5,
@@ -204,7 +208,7 @@
    "The words of s 114(1)(a) are applied as written, with no saving for people who relied on the earlier position."
   ],
   "example": "Published 41 years after making, so s 114(1) applies. Never identified: copyright ends at the end of 2030 + 70 = 2100. Identified in 2080, which is within 70 years of publication: it ends at the end of 1990 + 70 = 2060. So in 2079 the work appears protected until 2100, and in 2080 it turns out to have been free since 2061.",
-  "innocent": "Life plus 70 is the general rule, and publication plus 70 is only a fallback for when the author is unknown. For an author who is alive or recently dead, identification lengthens protection. The facts here are unusual.",
+  "innocent": "Under s 114(1), timely identification lengthens protection if the author dies in a later calendar year than first publication. It shortens protection if the author died in an earlier year and makes no difference if both happened in the same year. The facts here are unusual.",
   "amended": "Read every 2022 to 2026 Act that amends the Copyright Act 2021 (31/2022, 32/2024, 5/2025, 2/2026). ss 12 and 114 unchanged. s 115 covers works published by 31 December 2022 and is avoided by the 2030 date.",
   "wow": 4,
   "confidence": 4,
@@ -213,9 +217,9 @@
   "current": "unchanged since 2021",
   "lean": "B11_04",
   "theorems": [
-   "naming_shortens: for a work published after the author's death, naming the author within 70 years cuts copyright by the years between death and publication",
-   "already_over: if the author is named more than 70 years after dying, copyright turns out to have already ended",
-   "example_2080: made 1989, died 1990, published 2030: protected to the end of 2100 if never named, to the end of 2060 if named in 2080"
+   "naming_shortens: for a work first published within 50 years of making and after the author's death year, identification within 70 years of publication shortens protection by the difference between the publication and death years",
+   "already_over: under s 114(1), identification within the 70-year period after the publication year but more than 70 years after the death year reveals that copyright has already expired",
+   "example_2080: made in 1989, author died in 1990, first published in 2030, protected to the end of 2100 if never named and to the end of 2060 if named in 2080"
   ],
   "rechecked": "Confirmed ss 12, 110, 114, 115 and 116 and that no later Act edits them; the summary now states the 50-year condition and the special rules for works out by 2022."
  },
@@ -223,7 +227,7 @@
   "id": "B11-05",
   "title": "One classroom copying rule: 5 pages from a 500-page book, 25 from 501",
   "kind": "cliff",
-  "summary": "One copyright exception lets a person copy a small part of a literary or dramatic work for a course: 5 pages if the edition has 500 pages or less, or 5% of the pages if it has more. One extra page takes that allowance from 5 pages to 25. Schools have a wider exception, usually 10% or one chapter, but the rights owner can sometimes ask to be paid.",
+  "summary": "One copyright exception lets a person copy part of a literary or dramatic work for a course, but never the whole work. The limit is 5 pages if the edition has 500 pages or less, or 5% of the pages if it has more. One extra page takes that allowance from 5 pages to 25. Schools have a wider exception, usually 10% or one chapter, but the rights owner can sometimes ask to be paid.",
   "provisions": [
    {
     "act": "copyright-act",
@@ -245,7 +249,11 @@
    }
   ],
   "assumptions": [
-   "Only the s 197 permission is used, with its other conditions met: a course of education, on the institution's premises or network, and no copying from the same work in the previous 14 days.",
+   "Only the permission in s 197 is used.",
+   "The copying is for a course provided by a qualifying non-profit educational institution.",
+   "The copy is made on or from the institution's premises, or electronically on a network it operates or controls.",
+   "The copy contains less than the whole work.",
+   "In the previous 14 days the copier has neither copied nor communicated any part of the work nor caused anyone to do so.",
    "The edition has pages, and only whole pages are copied."
   ],
   "example": "500 pages: limit 5 pages, which is 1% of the book. 501 pages: 5% of 501 = 25.05, so 25 whole pages. 100 pages: 5 pages, which is 5%. So a 100-page and a 500-page book both allow 5, while a 501-page book allows 5 times as much.",
@@ -258,7 +266,7 @@
   "current": "unchanged since 2021",
   "lean": "B11_05",
   "theorems": [
-   "up_to_500: every edition of 500 pages or less has the same limit of 5 pages",
+   "up_to_500: every paged edition of 500 pages or less has the same numerical ceiling of 5 pages, subject to the ban on copying the whole work",
    "above_500: every longer edition allows at least 25 pages",
    "one_page_more: the most is 5 pages at 500 pages and 25 pages at 501"
   ],
@@ -266,15 +274,15 @@
  },
  {
   "id": "B11-06",
-  "title": "Bribing to become liquidator: lower maximum fine than omitting 'in liquidation'",
+  "title": "Insolvency law sets a lower fine cap for buying a liquidator's job than for missing two words",
   "kind": "penalty",
-  "summary": "Offering a creditor or member something of value to be appointed liquidator carries a fine of up to $2,000, or up to 6 months in jail. Leaving the words 'in liquidation' off an invoice or website carries a fine of up to $10,000 plus a default penalty, but no jail. The maximum fine for the paperwork slip is five times higher.",
+  "summary": "Under the insolvency Act, offering a creditor or member something of value to be appointed liquidator carries a fine of up to $2,000 or up to 6 months in jail. Leaving 'in liquidation' off a company invoice or website bearing its name carries a fine of up to $10,000 but no jail. An additional penalty applies if the offence continues after conviction or settlement under s 271. The maximum fine for the paperwork slip is five times as high.",
   "provisions": [
    {
     "act": "insolvency-restructuring-and-dissolution-act",
     "file": "section-235",
     "label": "Insolvency, Restructuring and Dissolution Act 2018, s 235",
-    "quote": "with a view to securing his or her own appointment or nomination … shall be liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months"
+    "quote": "Any person who gives or agrees or offers to give to any member or creditor of a company any valuable consideration with a view to securing his or her own appointment or nomination, or to securing or preventing the appointment or nomination of some person other than himself or herself, as the company’s judicial manager or liquidator shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 6 months."
    },
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -296,18 +304,19 @@
    }
   ],
   "assumptions": [
-   "Only maximum fines under these two sections are compared; s 235 also allows jail and s 194 does not.",
-   "For s 194 the offender is the company, or a person who knowingly and wilfully allowed the omission.",
-   "The company is in an ordinary winding up. In the simplified winding up programme s 194(2) and (3) do not apply; s 235 did not either until Act 3 of 2025 deleted s 250L(2)(f)."
+   "Only the maximum fines under ss 194 and 235 are compared, excluding any additional daily penalty.",
+   "Section 235 also allows jail and s 194 does not.",
+   "For s 194 the offender is the company or an officer, liquidator, receiver or manager who knowingly and wilfully authorised or permitted the omission.",
+   "The company is in an ordinary winding up with a liquidator appointed."
   ],
-  "example": "Person A offers a creditor $50,000 to vote A in as liquidator: s 235, maximum fine $2,000 (or 6 months' jail). Liquidator B knowingly sends invoices without 'in liquidation': s 194(3), maximum fine $10,000 plus a default penalty. $10,000 / $2,000 = 5.",
-  "innocent": "s 235 carries jail, which is heavier than any fine. Where the person bribed is an agent, such as a creditor's manager, the Prevention of Corruption Act applies too, with fines up to $100,000 and 5 years. The $2,000 looks like an old figure that was never updated.",
+  "example": "Person A offers a creditor $50,000 to vote A in as liquidator. Under s 235, the maximum is a $2,000 fine or 6 months in jail. Liquidator B knowingly and wilfully sends company invoices without 'in liquidation' after the company name. Under s 194(3), the maximum fine is $10,000. A further penalty of up to $200 a day applies if the offence continues after conviction or settlement under s 271. $10,000 / $2,000 = 5.",
+  "innocent": "Section 235 also permits imprisonment. A corrupt offer to any person may separately fall under s 5 of the Prevention of Corruption Act, even without an agency relationship. Section 6 covers corrupt transactions with agents. The ordinary maximum under either provision is a fine of $100,000, imprisonment for 5 years, or both.",
   "amended": "Read every 2022 to 2026 Act that amends this Act. ss 194 and 235 unchanged. Act 3 of 2025, s 38(h), deletes s 250L(2)(f), so s 235 applies in the simplified programme; s 14 adds a new s 72KA with the same $10,000 fine for leaving out 'in simplified debt restructuring'.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The fines are confirmed: $2,000 against $10,000. Caveat: the bribe can instead bring up to 6 months in jail and the missing words cannot, so the bribe is still the graver offence overall. Section 235 offers a fine or jail, not both. The Prevention of Corruption Act reaches bribes to agents, so it would cover some of these bribes but not a creditor deciding for itself.",
-  "current": "changed since 2021, but not on this point: Act 3 of 2025, s 38(h), deletes s 250L(2)(f), so the bribery offence in s 235 also applies in the simplified winding up programme. Sections 194 and 235 and their fines are the same. Act 3 of 2025 has been in force since 29 January 2026.",
+  "current": "Sections 194 and 235 and their fines are unchanged since 2021. Act 3 of 2025 took effect on 29 January 2026. Section 38(h) deleted s 250L(2)(f), so s 235 now also applies in the simplified winding up programme. Sections 194(2) and (3) remain excluded there. Section 48(2) preserves the former rules for companies that applied to the Official Receiver or were accepted into the programme before that date and have not been discharged from it.",
   "lean": "B11_06",
   "theorems": [
    "fines_only_for_the_slip: every fine from $2,001 to $10,000 is open for the missing words and closed for the bribe",
@@ -319,7 +328,7 @@
   "id": "B11-07",
   "title": "As written, a one-member company can never reach quorum at its final meeting",
   "kind": "gap",
-  "summary": "A company may legally have one member. When it is wound up voluntarily, the liquidator must advertise a final meeting at least 30 days ahead, and the quorum is fixed at 2 members. With one member the meeting must be called, on pain of a fine, but on these words cannot have a quorum. The law still lets the company dissolve: the liquidator reports that no quorum came.",
+  "summary": "A company may legally have one member. In an ordinary voluntary winding up, the liquidator must advertise a final meeting at least 30 days ahead. The quorum is 2 members, with 2 creditors also required in a creditors' voluntary winding up. With one member the meeting must be called, on pain of a fine, but on these words cannot have a quorum. The law still lets the company dissolve if the liquidator reports that no quorum came.",
   "provisions": [
    {
     "act": "companies-act",
@@ -359,20 +368,20 @@
    }
   ],
   "assumptions": [
-   "The company has exactly one member and is in voluntary winding up.",
-   "'2 members' means two different members, so one person or one proxy cannot count twice.",
-   "No rule elsewhere reduces the quorum; a search of the Act for one-member wording found none, although s 61(2) and (3) adapt it for one-director companies.",
-   "The winding up is outside the simplified programme, which has no final meeting: s 180 is replaced there by a notice procedure (s 250L(7), as replaced by Act 3 of 2025).",
+   "The company has exactly one member and is in a members' voluntary winding up.",
+   "The required 2 members must be different members, so one person or one proxy cannot count twice.",
+   "No other rule reduces the quorum for this meeting.",
+   "The winding up is outside the simplified programme, which has no final meeting.",
    "The Court has made no special order about the meeting."
   ],
-  "example": "Members: 1. Quorum needed: 2. 1 < 2 whatever happens. The liquidator must still advertise in the Gazette and a newspaper, wait 30 days, hold a meeting that cannot be quorate, then lodge the 'no quorum' return. Three months later the company is dissolved.",
-  "innocent": "The law supplies the way out: the no-quorum return works just as well, so the only cost is an advertisement and a wait. A court might also accept a one-person meeting where only one member exists.",
+  "example": "The company has 1 member and needs 2. The liquidator advertises the meeting's time, place and purpose in the Gazette and at least one English local daily newspaper at least 30 days ahead. A copy goes to the Official Receiver within 7 days of publication. Within 7 days after the meeting, the liquidator files the account and a return confirming that the meeting was duly called but lacked a quorum with both the Registrar of Companies and the Official Receiver. Unless the Court defers dissolution, the company dissolves 3 months after filing with both.",
+  "innocent": "The liquidator can file a return confirming that the meeting was duly called but lacked a quorum. The company can then dissolve without a second meeting. The Court may defer dissolution.",
   "amended": "Read every 2022 to 2026 Act that amends this Act. ss 148 and 180 unchanged. Act 3 of 2025, s 38, amends s 250L, so that a notice procedure without a meeting replaces s 180 in the simplified programme. Companies Act s 20A: no amendment found.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Confirmed: s 20A allows one member and s 180(5) fixes the quorum at 2, with no exception for one-member companies. Companies Act s 184G lets a sole member record a resolution but does not change a quorum. Caveat: the law expects failed meetings. A 'no quorum' return leads to dissolution just the same, s 264 stops a missing quorum from undoing the process, and the simplified programme drops the meeting.",
-  "current": "changed since 2021, but not on this point: Act 3 of 2025, s 38, rewrites how s 180 applies in the simplified winding up programme, replacing it with a notice sent to creditors and members and no meeting. For an ordinary voluntary winding up s 180 is the same. Act 3 of 2025 has been in force since 29 January 2026.",
+  "current": "Section 180 is unchanged for ordinary voluntary winding up. Act 3 of 2025 took effect on 29 January 2026. Section 38 rewrote the simplified procedure, which now requires notice to creditors and members instead of a final meeting. Section 48(2) preserves the former simplified procedure for companies that applied to the Official Receiver or were accepted into the programme before that date and have not been discharged from it. That procedure also required no final meeting.",
   "lean": "B11_07",
   "theorems": [
    "one_member_never_quorate: with one member on the register, no attendance whatever makes a quorum",
@@ -408,11 +417,12 @@
   ],
   "assumptions": [
    "The creditor is convicted under s 313(4), fined, and pays.",
-   "All creditors, interest and bankruptcy costs are covered in full, so a surplus exists.",
+   "The model uses whole dollars and holds total debts, interest, costs, charges and expenses fixed in both calculations.",
+   "In the example, the estate covers all those amounts after the fine is paid.",
    "No court order holds back the surplus under s 391(2)."
   ],
   "example": "Debts, interest and costs total $100,000. The estate has $95,000 before the fine. The court fines the creditor $15,000, so the estate becomes $110,000. After paying $100,000, the $10,000 left goes to the bankrupt. Without s 313(5) the bankrupt would get $0 and creditors would be $5,000 short.",
-  "innocent": "It is deliberate: the wrongdoing harmed the estate, so the fine refills it. Most bankruptcies have no surplus, so in practice other creditors benefit.",
+  "innocent": "The fine adds to the estate. If the estate still falls short of the debts, interest and costs, the bankrupt receives none of it.",
   "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). ss 313 and 391 unchanged.",
   "wow": 3,
   "confidence": 5,
@@ -464,7 +474,7 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "Confirmed: 'not less than $15,000' against 'exceeding $15,000'. The two tests differ at exactly one amount. No Act has changed either sum, but the Minister can change them by order, and orders were not available to check. A creditor can also prove a company insolvent in other ways.",
-  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 109 deletes a different winding-up ground, s 125(1)(b). No Act changes either sum; ministerial orders were not checked. We could not confirm a start date for s 109; other parts of the Act started on 6 May and 20 October 2026.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 109 deletes a different winding-up ground, s 125(1)(b). No Act changes either sum; ministerial orders were not checked. Section 109 has been in force since 20 October 2026.",
   "lean": "B11_09",
   "theorems": [
    "disagree_only_at_15000: the two tests disagree at one amount only, exactly $15,000",
@@ -476,7 +486,7 @@
   "id": "B11-10",
   "title": "In bankruptcy, one $98 dividend is paid; two $49 dividends can pay nothing",
   "kind": "order",
-  "summary": "In a bankruptcy, 'no dividend is to be paid to any creditor which does not amount to $50'. As written, the test applies to each dividend. So splitting the same money into two smaller payouts can cut a small creditor's share to zero. The Act says nothing about carrying small dividends forward; we could not check the bankruptcy rules.",
+  "summary": "In bankruptcy, a dividend below $50 is not paid. If each dividend is tested separately and unpaid amounts are not carried forward, splitting the same money into two smaller payouts can cut a creditor's share to zero. Section 386 gives missed dividends priority over later dividends. It is unclear whether this includes amounts withheld under the $50 rule. The bankruptcy rules were unavailable to check.",
   "provisions": [
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -492,11 +502,11 @@
    }
   ],
   "assumptions": [
-   "Each declared dividend is tested separately, as s 385(6) is written.",
-   "Unpaid small dividends are not carried forward. The Act has no carry-forward rule that I found; subsidiary rules were not available to check."
+   "Each declared dividend is tested separately under s 385(6).",
+   "Assume s 386 does not carry forward dividends withheld under s 385(6)."
   ],
-  "example": "A creditor proves $980 and the estate can pay 10 cents in the dollar. One dividend of 10%: $98, which is at least $50, so it is paid. Two dividends of 5%: $49 and $49, each below $50, so $0 is paid. Under s 434(3)(a) sums not exceeding $50 go to the Insolvency Assistance Fund. At exactly $50 a dividend is payable under s 385(6) yet still small enough to be swept.",
-  "innocent": "It saves the cost of sending out tiny payments. The Official Assignee can choose the timing, and might in practice add small amounts together before paying.",
+  "example": "A creditor proves a debt of $980 and the estate can pay 10 cents in the dollar. One dividend of 10% pays $98. Two dividends of 5% come to $49 each, so the creditor receives $0 if neither amount is carried forward. Under s 434(3)(a), dividends or balances of $50 or less in the Bankruptcy Estates Account go to the Insolvency Assistance Fund. Exactly $50 meets both the payment minimum and the fund's size limit.",
+  "innocent": "The Official Assignee must declare and distribute dividends whenever sufficient funds are available, after setting aside money needed for bankruptcy expenses. Whether s 386 requires later payment of small unpaid dividends is unclear.",
   "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). ss 385 and 434 unchanged.",
   "wow": 3,
   "confidence": 3,
@@ -594,9 +604,9 @@
  },
  {
   "id": "B11-13",
-  "title": "On its words, revoking a dead insolvency practitioner's licence requires written notice to the dead",
+  "title": "As written, revoking a dead insolvency practitioner's licence requires notice to the dead",
   "kind": "oddity",
-  "summary": "Death is a listed ground for revoking an insolvency practitioner's licence. Before revoking on any ground, the licensing officer must give the licensee written notice of the intention and the reason. The Act switches off the hearing, the notice of the order and the 14-day wait for a dead licensee, but not that first letter.",
+  "summary": "Death is a listed ground for revoking an insolvency practitioner's licence. Before revoking on any ground, the licensing officer must give the licensee written notice of the intention, the reason and the intended date. Normally the officer cannot revoke within 30 days unless the licensee has a chance to be heard. For death, the Act removes that restriction, notice of the order and the 14-day wait, but keeps the initial notice.",
   "provisions": [
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -608,7 +618,19 @@
     "act": "insolvency-restructuring-and-dissolution-act",
     "file": "section-056",
     "label": "Insolvency, Restructuring and Dissolution Act 2018, s 56(3)",
-    "quote": "The licensing officer must give the licensee written notice of — (a) the licensing officer’s intention to exercise any power under subsection (1) or (2), and the ground for the exercise of such power"
+    "quote": "The licensing officer must give the licensee written notice of"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-056",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 56(3)(a)",
+    "quote": "the licensing officer’s intention to exercise any power under subsection (1) or (2), and the ground for the exercise of such power"
+   },
+   {
+    "act": "insolvency-restructuring-and-dissolution-act",
+    "file": "section-056",
+    "label": "Insolvency, Restructuring and Dissolution Act 2018, s 56(3)(b)",
+    "quote": "the date on which the licensing officer intends to exercise the power."
    },
    {
     "act": "insolvency-restructuring-and-dissolution-act",
@@ -621,8 +643,8 @@
    "'The licensee' means the person who held the licence, not the estate.",
    "The officer uses the death ground rather than letting the licence run out."
   ],
-  "example": "A practitioner dies on 1 March. The officer wants to revoke under s 56(1)(l). s 56(1) is 'Subject to subsection (3)', so written notice to the licensee, stating the ground 'the licensee has died', is still required. The hearing (4), the notice of the order (5) and the 14-day wait (6) are all switched off by (9).",
-  "innocent": "A small drafting slip with no victim. In practice a letter to the last address or the estate would do, and nobody is likely to challenge it.",
+  "example": "A practitioner dies on 1 March. The officer wants to revoke the licence under s 56(1)(l). Section 56(3) still requires written notice to the licensee stating the intention to revoke, the ground 'the licensee has died' and the intended revocation date. Section 56(9) removes the 30-day restriction in (4), notice of the order in (5) and the 14-day wait in (6).",
+  "innocent": "Section 48A of the Interpretation Act generally allows notice by prepaid post to an individual's usual or last known home or business address. Whether sending notice to the estate would suffice is unclear.",
   "amended": "Read every 2022 to 2026 Act that amends this Act (31/2022, 18/2022, 36/2022, 1/2023, 18/2023, 3/2024, 21/2024, 32/2024, 3/2025, 24/2025). s 56 unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -631,8 +653,8 @@
   "current": "unchanged since 2021",
   "lean": "B11_13",
   "theorems": [
-   "only_the_letter_survives: for a dead licensee exactly one step remains, written notice to the licensee",
-   "others_get_all: for every other ground all four steps apply"
+   "only_the_letter_survives: of s 56(3) to (6), only the initial written notice applies when revocation is based on death",
+   "others_get_all: for every other revocation ground, s 56(3) to (6) apply, including the conditional 30-day restriction"
   ],
   "rechecked": "Confirmed s 56(1), (3) and (9); added s 429, which lets the notice go to a last known address, and limited the title to the words of the Act."
  },

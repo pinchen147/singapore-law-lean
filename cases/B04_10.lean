@@ -4,8 +4,8 @@
 Banking Act 1970, s 15B(1), (3), (4)(c)(i) and s 17(3), (4), (5).
 
 Assumptions: "alone or together with the person's associates" covers a person whose own holding is
-zero; the bank is incorporated in Singapore; no Minister's approval was given to you. Holdings are in
-hundredths of a percent, so 12% is 1200 and 20% is 2000.
+zero. The bank is incorporated in Singapore. You have no prior approval or exemption. Holdings do
+not overlap and are in hundredths of a percentage point. Voting power does not change the result.
 -/
 namespace B04_10
 
@@ -19,18 +19,25 @@ def controller12 (own : Nat) (associates : List Nat) : Prop :=
 /-- s 15B(3): a 20% controller. -/
 def controller20 (own : Nat) (associates : List Nat) : Prop := 2000 ≤ combined own associates
 
-/-- The facts that matter to the two defences in s 17(3) and (4). Days run from the contravention. -/
+/-- Facts for the family defence under s 17(4) where the person knew of the breach.
+Days run from the day after the breach. The last day includes any extension under
+Interpretation Act 1965 s 50 for a Sunday or public holiday. -/
 structure Facts where
-  aware : Bool
+  /-- A relative listed in s 15B(4)(c)(i) increased their holding or voting power, causing the breach. -/
   causedByRelative : Bool
-  votingPact : Bool
+  /-- Any agreement or arrangement with that relative about acquiring, holding or disposing of
+  shares or other interests in the bank, or to exercise voting power together. This includes
+  oral, written, express and implied arrangements. -/
+  disqualifyingAgreement : Bool
   notifiedOnDay : Option Nat
+  extensionDays : Nat
+  /-- The person followed every direction within the time set by the Minister. -/
   followedDirections : Bool
 
-/-- s 17(4): a relative's purchase, no pact, notice within 14 days, and any directions followed. -/
+/-- The person must prove all the conditions in s 17(4). -/
 def relativeDefence (f : Facts) : Prop :=
-  f.causedByRelative = true ∧ f.votingPact = false ∧
-  (∃ d, f.notifiedOnDay = some d ∧ d ≤ 14) ∧ f.followedDirections = true
+  f.causedByRelative = true ∧ f.disqualifyingAgreement = false ∧
+  (∃ d, f.notifiedOnDay = some d ∧ d ≤ 14 + f.extensionDays) ∧ f.followedDirections = true
 
 theorem member_le_sum (l : List Nat) (x : Nat) (h : x ∈ l) : x ≤ l.sum := by
   induction l with

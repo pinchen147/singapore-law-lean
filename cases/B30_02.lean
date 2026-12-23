@@ -1,39 +1,67 @@
 /-!
-Insulting race can be an offence without a public-order risk; for religion, ordinary speakers need one.
-Provisions: Maintenance of Racial Harmony Act 2025, s 40(2); Maintenance of Religious Harmony Act
-1990, s 17F(2) and (4).
-Assumptions: the insult is knowing and no defence is proved; it is about race only or religion only.
+Compare two alternative insults under the Maintenance of Racial Harmony Act 2025,
+s 40(2), and the Maintenance of Religious Harmony Act 1990, s 17F(2) and (4).
+Only the insult branches are compared. No defence applies in either case.
 -/
 namespace B30_02
 
-/-- The facts on which the two offences differ. -/
 structure Speech where
-  /-- s 17F(2)(d): the speaker is a religious leader. -/
+  targetInSingapore : Bool
+  insultsPersonOnRace : Bool
+  knowsRaceInsultLikely : Bool
+  knowinglyActs : Bool
+  insultsTargetsReligion : Bool
+  targetDistinguishedByReligion : Bool
+  knowsReligiousInsultLikely : Bool
   leader : Bool
-  /-- s 17F(4)(d): the insult would threaten public peace or public order. -/
-  threatensOrder : Bool
+  threatensPublicPeace : Bool
+  threatensPublicOrder : Bool
 
-/-- What the knowing insult is about. -/
-inductive Topic | race | religion
+def racialOffence (s : Speech) : Prop :=
+  s.targetInSingapore = true ∧ s.insultsPersonOnRace = true ∧
+    s.knowsRaceInsultLikely = true
 
-/-- Racial insult, s 40(2): complete once the insult is knowing. Religious insult: s 17F(2) needs a
-religious leader, s 17F(4) needs a threat to public order. -/
-def offence : Topic → Speech → Prop
-  | .race, _ => True
-  | .religion, s => s.leader = true ∨ s.threatensOrder = true
+def religiousInsult (s : Speech) : Prop :=
+  s.targetInSingapore = true ∧ s.knowinglyActs = true ∧
+    s.insultsTargetsReligion = true ∧ s.targetDistinguishedByReligion = true ∧
+    s.knowsReligiousInsultLikely = true
 
-/-- Whatever makes a religious insult criminal, the same facts make a racial insult criminal. -/
-theorem religion_implies_race (s : Speech) : offence .religion s → offence .race s :=
-  fun _ => trivial
+def religiousOffence (s : Speech) : Prop :=
+  religiousInsult s ∧ (s.leader = true ∨ s.threatensPublicPeace = true ∨
+    s.threatensPublicOrder = true)
 
-/-- The two laws part company exactly when an ordinary speaker causes no threat to order. -/
-theorem differ_iff (s : Speech) :
-    (offence .race s ∧ ¬ offence .religion s) ↔ (s.leader = false ∧ s.threatensOrder = false) := by
-  simp [offence]
+/-- The alternative remarks match on actual insult and knowledge of likely insult. -/
+def matched (s : Speech) : Prop :=
+  s.insultsPersonOnRace = s.insultsTargetsReligion ∧
+  s.knowsRaceInsultLikely = s.knowsReligiousInsultLikely
 
-/-- The bus stop: an ordinary speaker, nobody stirred up. -/
-theorem bus_stop : offence .race ⟨false, false⟩ ∧ ¬ offence .religion ⟨false, false⟩ := by
-  simp [offence]
+theorem religion_implies_race (s : Speech) (m : matched s)
+    (h : religiousOffence s) : racialOffence s := by
+  obtain ⟨⟨target, _, insult, _, knowledge⟩, _⟩ := h
+  exact ⟨target, m.1.trans insult, m.2.trans knowledge⟩
+
+theorem differ_iff (s : Speech) (m : matched s) (base : religiousInsult s) :
+    (racialOffence s ∧ ¬ religiousOffence s) ↔
+    (s.leader = false ∧ s.threatensPublicPeace = false ∧ s.threatensPublicOrder = false) := by
+  have race : racialOffence s :=
+    ⟨base.1, m.1.trans base.2.2.1, m.2.trans base.2.2.2.2⟩
+  simp [race, religiousOffence, base]
+
+def busStop : Speech where
+  targetInSingapore := true
+  insultsPersonOnRace := true
+  knowsRaceInsultLikely := true
+  knowinglyActs := true
+  insultsTargetsReligion := true
+  targetDistinguishedByReligion := true
+  knowsReligiousInsultLikely := true
+  leader := false
+  threatensPublicPeace := false
+  threatensPublicOrder := false
+
+theorem bus_stop : racialOffence busStop ∧ ¬ religiousOffence busStop := by
+  apply (differ_iff busStop (by simp [matched, busStop]) (by simp [religiousInsult, busStop])).mpr
+  simp [busStop]
 
 #print axioms religion_implies_race
 #print axioms differ_iff

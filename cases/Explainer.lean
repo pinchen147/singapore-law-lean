@@ -1,32 +1,25 @@
 /-!
-# The example in the "What is Lean?" popup: odd + odd = even
+# The example in the "What is Lean?" popup
 
-An odd number is some pairs with one left over. An even number is pairs and nothing left over.
+"There is a biggest number." False: whatever number you pick, adding 1 gives a bigger one.
+The popup shows the first theorem exactly as it stands here.
 -/
 namespace Explainer
 
-def Odd (n : Nat) : Prop := ∃ pairs, n = 2 * pairs + 1
-def Even (n : Nat) : Prop := ∃ pairs, n = 2 * pairs
+theorem no_biggest_number :
+    ¬ ∃ biggest : Nat,
+      ∀ n, n ≤ biggest := by
+  -- Say there is a biggest one.
+  intro ⟨biggest, claim⟩
+  -- So biggest + 1 is no bigger.
+  have h := claim (biggest + 1)
+  -- But it is, so there is none.
+  omega
 
-/-- For every two odd numbers: the two left over make one more pair, so the sum is even. -/
-theorem odd_plus_odd_is_even (a b : Nat) : Odd a → Odd b → Even (a + b)
-  | ⟨j, hj⟩, ⟨k, hk⟩ => ⟨j + k + 1, by omega⟩
+/-- The step in the middle: adding 1 to any number gives a bigger one. -/
+theorem add_one_is_bigger (n : Nat) : n + 1 > n := by omega
 
-/-- It is never odd. -/
-theorem odd_plus_odd_is_never_odd (a b : Nat) : Odd a → Odd b → ¬ Odd (a + b)
-  | ⟨j, hj⟩, ⟨k, hk⟩, ⟨m, hm⟩ => by omega
-
-/-! "Claim it's odd", for the numbers the popup opens with. The message below is Lean's own answer, and this file
-fails to check if Lean ever says anything else. -/
-/--
-error: Tactic `decide` proved that the proposition
-  (3 + 5) % 2 = 1
-is false
--/
-#guard_msgs in
-example : (3 + 5) % 2 = 1 := by decide
-
-#print axioms odd_plus_odd_is_even
-#print axioms odd_plus_odd_is_never_odd
+#print axioms no_biggest_number
+#print axioms add_one_is_bigger
 
 end Explainer

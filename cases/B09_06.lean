@@ -3,7 +3,7 @@
 
 Provisions: Food Safety and Security Act 2025, ss 3(1) "officer", 298(2)(b), 298(3), 298(7).
 
-Assumptions: the sections quoted are treated as in force, though no start notice was found as of December 2026; the banned person held the revoked food business licence; the new business
+Assumptions: the sections quoted are treated as in force, though they had not started by 22 December 2026; the banned person held the revoked food business licence; the new business
 is a company that holds its own licence of the same type, with no licence condition about the person.
 -/
 namespace B09_06

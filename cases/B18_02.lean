@@ -1,14 +1,15 @@
 /-!
-# Quitting because your boss testified in a labour case looks like a crime
+# Leaving work because the employer testified under the Industrial Relations Act
 
-Provisions: Industrial Relations Act 1960, ss 83, 84(1); s 77J (platform workers) has the same words.
+Industrial Relations Act 1960, ss 83 and 84. Section 77J has the parallel testimony rule
+for platform workers. This model covers the employee cases.
 
-Assumptions: "ceases work" includes leaving the job for good; the Public Prosecutor has consented
-(s 84(2)); the prosecution proves everything except the reason.
+Assume that ceasing work includes quitting. In the burden examples the Public Prosecutor
+has consented in writing. The charge alleges that the employee stopped work because
+the employer gave evidence in proceedings under this Act. All other facts are proved.
 -/
 namespace B18_02
 
-/-- Why the worker stopped working. The first three are s 83(a), (b) and (c). -/
 inductive Reason where
   | employerInUnion
   | employerHasCollectiveAgreement
@@ -17,42 +18,41 @@ inductive Reason where
   | anythingElse
   deriving DecidableEq
 
+/-- Examples within s 83(a) to (c). Evidence means evidence in proceedings under this Act. -/
 def listed : Reason → Bool
   | .employerInUnion | .employerHasCollectiveAgreement | .employerGaveEvidence => true
   | .lowPay | .anythingElse => false
 
 structure Case where
   ceasedWork : Bool
-  circumstanceTrue : Bool   -- e.g. the employer did in fact give evidence
+  circumstanceTrue : Bool
   trueReason : Reason
-  workerProvesOtherReason : Bool
-  deriving DecidableEq
+  disprovesAllegedMotive : Bool
 
-/-- s 83: the offence as it really happened. -/
+/-- Section 83 concerns the actual reason for stopping work. -/
 def Offence (c : Case) : Prop :=
   c.ceasedWork = true ∧ c.circumstanceTrue = true ∧ listed c.trueReason = true
 
-/-- s 84(1): once the other facts are proved, the worker must disprove the alleged reason. -/
-def Convicted (c : Case) : Prop :=
-  c.ceasedWork = true ∧ c.circumstanceTrue = true ∧ c.workerProvesOtherReason = false
+/-- Under s 84(1) the worker must disprove the motive alleged in the charge once
+the other facts are proved. This predicate makes no finding about the verdict. -/
+def BurdenUnmet (c : Case) : Prop :=
+  c.ceasedWork = true ∧ c.circumstanceTrue = true ∧ c.disprovesAllegedMotive = false
 
 instance (c : Case) : Decidable (Offence c) := by unfold Offence; infer_instance
-instance (c : Case) : Decidable (Convicted c) := by unfold Convicted; infer_instance
 
-/-- A worker who leaves and cannot prove the reason is convicted, whatever the true reason was. -/
-theorem no_proof_means_conviction (r : Reason) : Convicted ⟨true, true, r, false⟩ :=
-  ⟨rfl, rfl, rfl⟩
-
-/-- Leaving because the employer testified is the offence; leaving over low pay is not. -/
 theorem testimony_yes_low_pay_no (p : Bool) :
     Offence ⟨true, true, .employerGaveEvidence, p⟩ ∧ ¬ Offence ⟨true, true, .lowPay, p⟩ := by
   cases p <;> decide
 
-/-- So there is a worker who committed no offence and is still convicted for lack of proof. -/
-theorem innocent_but_convicted : ∃ c : Case, ¬ Offence c ∧ Convicted c :=
-  ⟨⟨true, true, .lowPay, false⟩, by decide⟩
+theorem burden_unmet_iff (r : Reason) (p : Bool) :
+    BurdenUnmet ⟨true, true, r, p⟩ ↔ p = false :=
+  ⟨fun h => h.2.2, fun hp => ⟨rfl, rfl, hp⟩⟩
 
-#print axioms no_proof_means_conviction
+theorem low_pay_burden_unmet :
+    ∃ c : Case, c.trueReason = .lowPay ∧ ¬ Offence c ∧ BurdenUnmet c :=
+  ⟨⟨true, true, .lowPay, false⟩, rfl, by decide, (burden_unmet_iff .lowPay false).2 rfl⟩
+
 #print axioms testimony_yes_low_pay_no
-#print axioms innocent_but_convicted
+#print axioms burden_unmet_iff
+#print axioms low_pay_burden_unmet
 end B18_02

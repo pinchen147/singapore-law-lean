@@ -1,42 +1,52 @@
 /-!
 # Fake tiger products count as real tiger if the label says so
 
-Provisions: Endangered Species (Import and Export) Act 2006, s 2(1) ("readily recognisable part or
-derivative", "scheduled species") and s 4(1)(a) and (2)(a), as amended by Act 21 of 2022; the
-Schedule, Appendix I (Panthera tigris).
-
-Assumptions
-* The importer is an individual with no permit, and the goods are not in transit.
-* Every packet counts as one specimen.
+Endangered Species (Import and Export) Act 2006, ss 2(1), 4(1)(a), 4(2)(a)
+and Schedule, Appendix I (Panthera tigris), as amended in 2022.
+An individual outside s 5A(2) imports the goods without a permit. The goods
+are not in transit. No exemption or s 6 defence applies. Only tiger bone
+is at issue. Each qualifying packet represents one specimen.
 -/
 namespace B24_14
 
+/-- Each field indicates a claim or appearance of tiger content under s 2(1). -/
+structure Indications where
+  person : Bool := false
+  document : Bool := false
+  packaging : Bool := false
+  label : Bool := false
+  mark : Bool := false
+  otherCircumstances : Bool := false
+
+def claimsTiger (i : Indications) : Bool :=
+  i.person || i.document || i.packaging || i.label || i.mark || i.otherCircumstances
+
 structure Packet where
-  containsTiger : Bool   -- a recognisable part of a real tiger
-  claimsTiger : Bool     -- someone claims, or the label says, that it contains tiger
+  containsTiger : Bool
+  indications : Indications
 
-/-- s 2(1): real parts are included, and so is any thing claimed or labelled to contain one. -/
-def countsAsTiger (p : Packet) : Bool := p.containsTiger || p.claimsTiger
+def countsAsTiger (p : Packet) : Bool := p.containsTiger || claimsTiger p.indications
 
-/-- s 4(2)(a): maximum fine for n packets, $100,000 each, capped at $500,000 or their market value,
-whichever is higher. -/
+/-- The aggregate limit uses total market value at the time of the offence. -/
 def maxFine (p : Packet) (n marketValue : Nat) : Nat :=
   if countsAsTiger p then min (100000 * n) (max 500000 marketValue) else 0
 
-/-- Once the label says tiger, what is inside makes no difference, for any number and value. -/
-theorem contents_irrelevant (real₁ real₂ : Bool) (n v : Nat) :
-    maxFine ⟨real₁, true⟩ n v = maxFine ⟨real₂, true⟩ n v := by
-  simp [maxFine, countsAsTiger]
+theorem contents_irrelevant (real₁ real₂ : Bool) (i : Indications)
+    (h : claimsTiger i = true) (n v : Nat) :
+    maxFine ⟨real₁, i⟩ n v = maxFine ⟨real₂, i⟩ n v := by
+  simp [maxFine, countsAsTiger, h]
 
-/-- For a packet with no tiger in it, the label alone decides. -/
-theorem label_alone_decides (label : Bool) : countsAsTiger ⟨false, label⟩ = label := by
+theorem indications_decide (i : Indications) :
+    countsAsTiger ⟨false, i⟩ = claimsTiger i := by
   simp [countsAsTiger]
 
-/-- One packet of flour: nothing if plain, up to $100,000 if labelled tiger bone. -/
-theorem flour_example :
-    maxFine ⟨false, false⟩ 1 10 = 0 ∧ maxFine ⟨false, true⟩ 1 10 = 100000 := by decide
+theorem flour_example (v : Nat) :
+    maxFine ⟨false, {}⟩ 1 v = 0 ∧
+    maxFine ⟨false, { label := true }⟩ 1 v = 100000 := by
+  simp [maxFine, countsAsTiger, claimsTiger]
+  <;> omega
 
 #print axioms contents_irrelevant
-#print axioms label_alone_decides
+#print axioms indications_decide
 #print axioms flour_example
 end B24_14

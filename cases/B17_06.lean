@@ -1,12 +1,15 @@
 /-!
-# Missing 24 monthly $100 maintenance payments risks up to 24 months' jail; a $1 million lump sum, six
+# 24 missed $100 maintenance payments can mean 24 months in jail, a $1 million lump sum six
 
-Provisions: Women's Charter 1961, ss 91B(1)(b) and 91P(1) and (2), inserted by the Family Justice
+Provisions: Women's Charter 1961, ss 81, 91B(1)(b) and 91P, inserted by the Family Justice
 Reform Act 2023, s 24.
 
 Assumptions
-* Maximum terms for the breach itself, on one enforcement application, with no show-payment order.
-* A monthly order requires the same amount every month.
+* One Part 9 enforcement application with a breach found and no consent order.
+* Arrears are measured when the application is made.
+* The court imposes any s 91P sentence on or before the date of the show-payment order.
+* Only the maximum for the breach itself is compared. Separate s 91O sentences are excluded.
+* A monthly order requires the same positive amount every month.
 Units: whole dollars and months.
 -/
 namespace B17_06

@@ -1,41 +1,57 @@
 /-!
-# Trawl-net fishing normally means jail; killing fish with poison can end in a fine
+# Trawl nets and poison under the Fisheries Act 1966
 
-Provisions: Fisheries Act 1966, ss 10(1), 12(1) and (2) and 13(1);
-Criminal Procedure Code 2010, s 303A(2) and (3).
-
-Assumptions
-* Only Fisheries Act offences are compared, on a first conviction, and no probation is ordered
-  (Probation of Offenders Act 1951, s 5(1), allows it for some offenders aged 16 to 20).
-* The poison is used without a licence. Section 13 also names explosives, but another Act adds jail for those.
-* A month is counted as 30 days and a year as 365; the results do not depend on this.
+Sections 6, 10(1), 12, 13(1) and 25, with Criminal Procedure Code 2010 s 303A.
+The trawl net is used or operated with or without assistance in Singapore territorial
+waters. Poison is used with intent to stupefy, poison or kill fish. No licence or
+exemption applies. Only ordinary initial penalties are compared, excluding probation,
+discharge, reformative training and other alternative orders.
 -/
 namespace B24_11
 
-/-- A sentence: fine in dollars, jail in days. -/
+/-- Days in the three calendar terms, supplied for the relevant start date. -/
+structure CalendarLimits where
+  threeMonths : Nat
+  twelveMonths : Nat
+  threeYears : Nat
+  positive : 0 < threeMonths
+  monthsOrdered : threeMonths < twelveMonths
+  yearsOrdered : twelveMonths < threeYears
+
 structure Sentence where
   fine : Nat
   jailDays : Nat
 
-/-- s 12(2) with CPC s 303A: at least 3 months and at most 3 years, or in exceptional circumstances
-less than 3 months, but still "the same type of punishment", that is some jail. -/
-def trawlAllows (exceptional : Bool) (s : Sentence) : Prop :=
-  s.fine = 0 ∧ s.jailDays ≤ 1095 ∧ (if exceptional then 0 < s.jailDays ∧ s.jailDays < 90
-    else 90 ≤ s.jailDays)
+structure Findings where
+  firstTimeUnder303A5 : Bool
+  courtFindsExceptionalCircumstances : Bool
+  courtFindsMinimumUnjustBecauseOfThem : Bool
+  circumstancesOutweighPublicInterestInMinimum : Bool
 
-/-- s 13(1): a fine of up to $10,000, jail of up to 12 months, or both. -/
-def poisonAllows (s : Sentence) : Prop :=
-  s.fine ≤ 10000 ∧ s.jailDays ≤ 365 ∧ (0 < s.fine ∨ 0 < s.jailDays)
+/-- Section 303A(3) and its explanation. First-time status alone is insufficient. -/
+def exceptional (f : Findings) : Bool :=
+  f.firstTimeUnder303A5 && f.courtFindsExceptionalCircumstances &&
+  f.courtFindsMinimumUnjustBecauseOfThem && f.circumstancesOutweighPublicInterestInMinimum
 
-/-- Every trawl-net sentence includes jail, even in exceptional circumstances. -/
-theorem trawl_always_jail (e : Bool) (s : Sentence) (h : trawlAllows e s) : 0 < s.jailDays := by
-  obtain ⟨-, -, h3⟩ := h
-  cases e <;> simp at h3 <;> omega
+def trawlAllows (c : CalendarLimits) (f : Findings) (s : Sentence) : Prop :=
+  s.fine = 0 ∧ s.jailDays ≤ c.threeYears ∧
+    (if exceptional f then 0 < s.jailDays ∧ s.jailDays < c.threeMonths
+     else c.threeMonths ≤ s.jailDays)
 
-/-- Any fine from $1 to $10,000 with no jail is open for poison and never for the net. -/
-theorem fine_only_for_poison (x : Nat) (h1 : 1 ≤ x) (h2 : x ≤ 10000) (e : Bool) :
-    poisonAllows ⟨x, 0⟩ ∧ ¬ trawlAllows e ⟨x, 0⟩ :=
-  ⟨⟨h2, by simp, Or.inl h1⟩, fun h => absurd (trawl_always_jail e _ h) (by simp)⟩
+def poisonAllows (c : CalendarLimits) (s : Sentence) : Prop :=
+  s.fine ≤ 10000 ∧ s.jailDays ≤ c.twelveMonths ∧ (0 < s.fine ∨ 0 < s.jailDays)
+
+theorem trawl_always_jail (c : CalendarLimits) (f : Findings) (s : Sentence)
+    (h : trawlAllows c f s) : 0 < s.jailDays := by
+  have hterm := h.2.2
+  split at hterm
+  · exact hterm.1
+  · exact Nat.lt_of_lt_of_le c.positive hterm
+
+theorem fine_only_for_poison (c : CalendarLimits) (f : Findings) (x : Nat)
+    (h1 : 1 ≤ x) (h2 : x ≤ 10000) :
+    poisonAllows c ⟨x, 0⟩ ∧ ¬ trawlAllows c f ⟨x, 0⟩ :=
+  ⟨⟨h2, Nat.zero_le _, Or.inl h1⟩, fun h => absurd (trawl_always_jail c f _ h) (by simp)⟩
 
 #print axioms trawl_always_jail
 #print axioms fine_only_for_poison

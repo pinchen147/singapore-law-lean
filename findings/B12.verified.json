@@ -8,8 +8,8 @@
    {
     "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
     "file": "section-007",
-    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(1)(a)(i)",
-    "quote": "any article, device or food product … that resembles, or is designed to resemble, a tobacco product"
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(1)(a)(i), illustration",
+    "quote": "A confectionery that resembles or is designed to resemble a tobacco product is an example of a food product that resembles or is designed to resemble a tobacco product."
    },
    {
     "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
@@ -26,31 +26,39 @@
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-010",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(a) and (d)",
-    "quote": "sells any tobacco product to an under-aged person … an offence under paragraph (a) to a fine not exceeding $5,000 and, in the case of a second or subsequent conviction, to a fine not exceeding $10,000"
+    "label": "Tobacco and Vaporisers Control Act 1993, s 10(1)(a)",
+    "quote": "sells any tobacco product to an under-aged person"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-010",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 10(1)(d)",
+    "quote": "an offence under paragraph (a) to a fine not exceeding $5,000 and, in the case of a second or subsequent conviction, to a fine not exceeding $10,000"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-016",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(4)(a), before 1 May 2026",
+    "label": "Tobacco and Vaporisers Control Act 1993, former s 16(4)(a), before 1 May 2026",
     "quote": "to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 6 months or to both, unless paragraph (b) applies"
    }
   ],
   "assumptions": [
-   "Both sellers are first offenders.",
-   "The shop selling real cigarettes holds a valid retail licence, so only s 10 is broken.",
+   "Neither seller in the first-offence examples has a prior conviction.",
+   "The repeat comparisons use the higher penalty for each offence, including a prior qualifying conviction under s 16A(7) for the imitation seller.",
+   "The shop selling real cigarettes holds a valid retail licence and otherwise complies with the Act.",
+   "No defence under s 10(2) applies.",
    "No exemption order under s 22 applies.",
-   "The comparison is of maximum penalties under this Act only.",
-   "Section 16A does not itself reach real cigarettes (B12-02 shows that its literal words might)."
+   "The comparison covers only the maximum penalties for the two sales described.",
+   "Section 16A is read as excluding real cigarettes, although B12-02 shows that its literal words might reach them."
   ],
   "example": "Shop A sells a box of candy cigarettes to a 40-year-old: s 16A(2)(a) and (4)(a), maximum $100,000 and 3 years. Shop B sells 20 real cigarettes to a 12-year-old: s 10(1)(a) and (d), maximum $5,000 and no jail. Shop A's top fine is 20 times shop B's. A repeat of B reaches $10,000, still with no jail; a repeat of A reaches $200,000 and 6 years.",
-  "innocent": "Imitation products are banned outright, while tobacco is a licensed trade where the shop also risks losing its licence. The imitation ban also covers vaping-style devices, which explains the high ceiling. Maximums are not typical sentences.",
+  "innocent": "Imitation products are banned outright, while tobacco is a licensed trade where the shop also risks losing its licence. Since 1 May 2026, the Act expressly excludes vaporisers from the definition of imitation tobacco products and bans them separately under s 16. Maximums are not typical sentences.",
   "amended": "Changed by Act 9 of 2026, s 7 (new s 16A: $100,000 or 3 years; repeat $200,000 or 6 years; toys and confectionery given as illustrations). All amending sections of that Act were listed: none touches s 10. It starts on a date the Minister appoints; the files do not show that date. Acts 31/2022, 12/2023, 32/2024, 7/2025 and 19/2025 mention the Act but do not change ss 10 or 16.",
   "wow": 5,
   "confidence": 5,
   "verdict": "holds",
   "reason": "Sections 10 and 16A give exactly these figures, and no other section of the Act adds jail for selling to an under-aged person. Section 16A has been in force since 1 May 2026. These are maximums, and a tobacco shop also risks its licence.",
-  "current": "changed: Act 9 of 2026, s 7, moved imitation products from s 16 to a new s 16A and raised the first-offence maximum from $10,000 or 6 months to $100,000 or 3 years, or both, in force since 1 May 2026. Section 10 is unchanged.",
+  "current": "The Tobacco and Vaporisers Control Act 1993 (formerly Tobacco (Control of Advertisements and Sale) Act 1993) took its new name on 1 May 2026. Act 9 of 2026, s 7, moved imitation products from s 16 to s 16A and raised the first-offence maximum from $10,000 or 6 months in jail, or both, to $100,000 or 3 years in jail, or both. Section 10 is unchanged.",
   "lean": "B12_01",
   "theorems": [
    "imitation_harsher: first offence against first, repeat against repeat, the imitation seller faces a bigger fine and longer jail",
@@ -70,8 +78,14 @@
    {
     "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
     "file": "section-007",
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(1)(a)",
+    "quote": "any article, device or food product"
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-007",
     "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 7, new s 16A(1)(a)(ii)",
-    "quote": "any article, device or food product … that is capable of being smoked"
+    "quote": "that is capable of being smoked"
    },
    {
     "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
@@ -82,35 +96,53 @@
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-018",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 18(3)(b)",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 18(3)(b)",
     "quote": "sell or offer for sale by retail any tobacco product"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-018",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 18(11) (since 1 May 2026: “section 14 or 15”)",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 18(11), before 1 May 2026",
     "quote": "any tobacco product that is prohibited under section 15"
+   },
+   {
+    "act": "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters",
+    "file": "section-009",
+    "label": "Tobacco (Control of Advertisements and Sale) (Amendment) and Other Matters Act 2026, s 9",
+    "quote": "In the TCASA, in section 18(11), replace “section 15” with “section 14 or 15”."
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-012",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 12(1)",
+    "quote": "except in the form of a package containing not less than the prescribed minimum number of cigarettes"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-016",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(1)(b), before 1 May 2026",
-    "quote": "A person must not import into Singapore, or distribute, sell, offer for sale or possess for sale in Singapore, any confectionery or other food product, or any toy, device or article … that is capable of being smoked"
+    "label": "Tobacco and Vaporisers Control Act 1993, former s 16(1)(b), before 1 May 2026",
+    "quote": "that is capable of being smoked"
    }
   ],
   "assumptions": [
-   "'Article' has its ordinary meaning; the Act does not define it.",
+   "'Article' has its ordinary meaning because the Act does not define it.",
    "Paragraphs (i) to (iv) of s 16A(1)(a) are alternatives, joined by 'or'.",
-   "The section heading is not used to narrow the words."
+   "The section heading is not used to narrow the words.",
+   "The example concerns ordinary cigarettes sold in Singapore, with no vaporiser involved.",
+   "The pack meets the prescribed minimum and all other product and packaging requirements.",
+   "The cigarettes are not prohibited under s 14 or 15.",
+   "The sale otherwise complies with the retail licence and all applicable sale requirements.",
+   "No exemption order under s 22 applies.",
+   "The seller has no prior qualifying conviction under s 16A(7)."
   ],
-  "example": "A licensed shop sells one ordinary cigarette. Under s 18(3) the licence covers the sale. Under s 16A(1)(a)(ii) and (2)(a): is it an article? Yes. Is it capable of being smoked? Yes. So on the words the same sale is an offence with a maximum of $100,000, 3 years, or both. Section 16A(6) says tobacco is not necessary, which does not say that tobacco takes an item out.",
+  "example": "A licensed shop sells a compliant pack of 20 ordinary cigarettes to a 40-year-old at its authorised point of sale. The cigarettes are not banned under s 14 or 15, so the retail licence covers the sale under s 18(3). Each cigarette is an article capable of being smoked. Read literally, s 16A(1)(a)(ii) and (2)(a) therefore make the same sale an offence. A first offender faces up to $100,000, 3 years in jail, or both. Section 16A(6) says tobacco is unnecessary. It does not say that containing tobacco takes an item outside the ban.",
   "innocent": "A court would read s 16A with its heading, which speaks of imitation tobacco products, and with the licensing scheme. Section 18(11) says a licence does not cover products banned by s 14 or 15 and does not mention s 16A, which suggests nobody thought s 16A reached real cigarettes.",
   "amended": "Changed, but the problem stays. Act 9 of 2026, s 7 moves the rule to new s 16A(1)(a)(ii), again with no exception for real tobacco, and raises the maximum to $100,000 or 3 years. Its new definition of 'imitation tobacco product' excludes vaporisers but not tobacco products (s 4(d)). It starts on an appointed date that the files do not show.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The words fit: s 16(1)(b) asks only whether an article can be smoked, s 16(8) says it need not contain tobacco, and nothing excludes real tobacco. The licence rule in s 18(11) mentions s 15 but not s 16. It depends on ignoring the heading 'imitation tobacco products' and the licensing scheme, and a court would almost certainly not do that.",
-  "current": "changed since 2021, but not on this point: Act 9 of 2026, s 7, in force since 1 May 2026, moved the rule from s 16 to a new s 16A, still with no exception for real tobacco, and raised the first-conviction maximum to $100,000 or 3 years, or both.",
+  "current": "The Tobacco and Vaporisers Control Act 1993 (formerly Tobacco (Control of Advertisements and Sale) Act 1993) took its new name on 1 May 2026. Act 9 of 2026, s 7, moved the rule from s 16 to s 16A, still with no express exception for real tobacco, and raised the first-offence maximum to $100,000 or 3 years in jail, or both. Section 9 added s 14 to the licence exclusions in s 18(11).",
   "lean": "B12_02",
   "theorems": [
    "no_lawful_smokable: no article that can be smoked can be lawfully sold, with or without a licence",
@@ -146,7 +178,7 @@
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-016",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 16(7), before 1 May 2026",
+    "label": "Tobacco and Vaporisers Control Act 1993, former s 16(7), before 1 May 2026",
     "quote": "A person who contravenes subsection (3) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000."
    }
   ],
@@ -155,61 +187,70 @@
    "'May be used' means 'can be used'.",
    "No exemption under s 22 applies."
   ],
-  "example": "Step 1: a pencil is an article. Step 2: it can be held and puffed like a cigarette, so s 16A(1)(a)(iii) fits. Step 3: keeping it in a school bag is possession other than for sale, s 16A(3)(a). Step 4: maximum fine $10,000 under s 16A(5). A round eraser that cannot be held that way falls outside.",
-  "innocent": "The clause was written for e-cigarettes and similar devices. A court would read it with its heading and purpose, and no prosecutor would charge a pencil. The Minister can also exempt things under s 22.",
+  "example": "Step 1. A pencil is an article. Step 2. It can be held and puffed like a cigarette, so s 16A(1)(a)(iii) fits on a literal reading. Step 3. Keeping it in a school bag in Singapore for personal use, with none of the purposes listed in s 16A(2)(a), falls under s 16A(3)(a) on that reading. Step 4. The maximum fine is $10,000 under s 16A(5). An ordinary round eraser that cannot mimic smoking and meets none of the other statutory tests falls outside.",
+  "innocent": "The heading and purpose of the ban support a narrower reading. The Act regulates vaporisers separately under s 16. The Minister can also grant exemptions under s 22. The text does not establish how prosecutors would treat a pencil.",
   "amended": "Changed: Act 9 of 2026, s 7 keeps the same words in new s 16A(1)(a)(iii) and raises the maximum possession fine from $2,000 to $10,000 (new s 16A(5)). It starts on an appointed date that the files do not show.",
   "wow": 4,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The words 'may be used in such a way as to mimic the act of smoking' set no test of purpose or appearance, and simple possession is an offence under s 16(3)(a). It depends on a literal reading of 'article'; a court would look to the heading and purpose. There is nothing to compute, so no proof is offered.",
-  "current": "changed: Act 9 of 2026, s 7, in force since 1 May 2026, moved the same words to a new s 16A(1)(a)(iii) and raised the maximum fine for possession from $2,000 to $10,000.",
+  "current": "The Tobacco and Vaporisers Control Act 1993 (formerly Tobacco (Control of Advertisements and Sale) Act 1993) took its new name on 1 May 2026. Act 9 of 2026, s 7, moved the same words to s 16A(1)(a)(iii) and raised the maximum possession fine from $2,000 to $10,000 on that date.",
   "lean": "",
   "theorems": [],
   "rechecked": "Confirmed the words and both fines; the title now says 'read literally' and the summary says how a court would read it. Start dates checked on 22 December 2026."
  },
  {
   "id": "B12-04",
-  "title": "Buying cigarettes to give a child: up to $2,500. Giving them: up to $500",
+  "title": "Buying cigarettes to give a child can carry five times the fine for giving them",
   "kind": "penalty",
-  "summary": "Buying a tobacco product in order to give it to an under-aged person carries a fine of up to $2,500 on a first conviction. Actually giving a tobacco product to an under-aged person carries up to $500. So a buyer stopped before handing anything over risks five times as much as someone who hands over cigarettes from their own pack. Someone who buys and then gives commits both offences.",
+  "summary": "Buying a tobacco product in order to give it to an under-aged person carries a fine of up to $2,500 on a first conviction. Actually giving a tobacco product to an under-aged person carries up to $500 on a first conviction. So a buyer stopped before handing anything over risks five times as much as someone who hands over cigarettes from their own pack. Someone who buys for that purpose and then gives the cigarettes meets both offence descriptions, subject to any applicable defence.",
   "provisions": [
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-010",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(b)",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 10(1)(b)",
     "quote": "buys or acquires any tobacco product for the purpose of giving it, whether or not for a consideration, to an under-aged person"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-010",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(e)",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 10(1)(e)",
     "quote": "an offence under paragraph (b) to a fine not exceeding $2,500"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-010",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(c) and (f)",
-    "quote": "gives or furnishes any tobacco product to an under-aged person … an offence under paragraph (c) to a fine not exceeding $500"
+    "label": "Tobacco and Vaporisers Control Act 1993, s 10(1)(c)",
+    "quote": "gives or furnishes any tobacco product to an under-aged person"
+   },
+   {
+    "act": "tobacco-control-of-advertisements-and-sale-act",
+    "file": "section-010",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 10(1)(f)",
+    "quote": "an offence under paragraph (c) to a fine not exceeding $500 and, in the case of a second or subsequent conviction, to a fine not exceeding $1,000"
    }
   ],
   "assumptions": [
-   "First offences.",
-   "The person who gives already had the cigarettes for personal use, so did not buy them for the child."
+   "The main examples involve first convictions.",
+   "The person who gives already had the cigarettes for personal use and did not acquire them for the child.",
+   "The conduct takes place in Singapore.",
+   "No age defence under s 10(2) or exemption under s 22 applies.",
+   "Only the offences described are compared."
   ],
   "example": "Adult A buys a pack meaning to give it to a 15-year-old and is stopped at the shop door: maximum $2,500. Adult B takes a pack from a pocket and hands it to a 15-year-old, who smokes it: maximum $500. The ratio is 5. For repeat offences the figures are $5,000 and $1,000.",
-  "innocent": "The higher fine is aimed at people who buy cigarettes to order for children, which is planned. A casual offer from one's own pack is treated as less serious. Someone who buys and then gives commits both offences.",
+  "innocent": "The higher fine applies only if the person bought or acquired the cigarettes for the purpose of giving them to someone under age. A later decision to share a personal pack does not meet that test. Adding the two maximum fines does not establish whether a court could impose both.",
   "amended": "Unchanged. Act 9 of 2026 amends or replaces ss 1, 2, 14 to 18A, 23, 26, 28 to 30, 37 and others, but not s 10. The other 2022 to 2026 Acts that name this Act do not touch s 10.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 10(1)(e) and (f) say this plainly, for first and repeat offences. Someone who buys and then gives commits both offences, so the anomaly is between the planner who is stopped and the person who hands over cigarettes already owned. 'Under-aged' reaches people below 21.",
-  "current": "unchanged since 2021",
+  "current": "Section 10 of the Tobacco and Vaporisers Control Act 1993 (formerly Tobacco (Control of Advertisements and Sale) Act 1993) is unchanged since 2021. The new name took effect on 1 May 2026.",
   "lean": "B12_04",
   "theorems": [
    "five_times: for first and repeat offences, buying in order to give carries five times the fine for giving",
    "first_buyer_worse_than_repeat_giver: a first-time buyer who gives nothing faces more than a repeat giver",
    "example_door_and_pocket: $2,500 for the buyer stopped at the door, $500 for the giver",
-   "deed_is_a_sixth: for someone who does both, the giving is one sixth of the total maximum"
+   "deed_is_a_sixth: the first-offence giving maximum is one sixth of the arithmetic sum of the two first-offence maxima"
   ],
   "rechecked": "Confirmed s 10 is untouched by Act 9 of 2026; the title now gives both maximums, and the summary says that buying and then giving is two offences."
  },
@@ -217,7 +258,7 @@
   "id": "B12-05",
   "title": "A doctor who asks if you have a living will can be jailed",
   "kind": "oddity",
-  "summary": "A person who has, or is likely to have, a patient's medical care must not ask whether the patient has made an advance medical directive. The maximum penalty is a $5,000 fine, 12 months in jail, or both. The patient's doctor may still discuss living wills in general as part of good medical practice. The Act provides for a search of the register only once the patient is certified terminally ill and can no longer decide.",
+  "summary": "Anyone who provides or is likely to provide a patient's medical care must not ask whether the patient has made or intends to make an advance medical directive. The maximum penalty is a $5,000 fine, 12 months in jail, or both. The doctor responsible for the patient's care may discuss directives within the doctor-patient relationship if the discussion follows good medical practice and furthers public education. Under s 9, the treating doctor must certify terminal illness and request a register search when there is reason to believe the person is terminally ill, needs extraordinary life-sustaining treatment and is unconscious or unable to exercise rational judgment.",
   "provisions": [
    {
     "act": "advance-medical-directive-act",
@@ -239,11 +280,14 @@
    }
   ],
   "assumptions": [
+   "The admission example concerns a patient aged at least 21 who meets the Act's definition of a patient.",
+   "Section 15(1) expressly applies whether or not the patient has made or intends to make a directive.",
    "The question is asked outside the discussions allowed by s 15(2).",
-   "The person asking has, or is likely to have, medical care of the patient."
+   "The person asking has, or is likely to have, medical care of the patient.",
+   "The treating doctor is eligible to certify terminal illness under s 9(9)."
   ],
   "example": "A nurse filling in an admission form asks, 'Do you have an advance medical directive?' That is an enquiry under s 15(1), and the maximum is 12 months in jail. The doctor in charge may instead 'discuss and explore' the concept of directives under s 15(2), if the discussion is good medical practice and furthers public education.",
-  "innocent": "This is deliberate. It stops patients from feeling pushed to sign away treatment, and s 15(2) leaves room for a doctor's general discussion.",
+  "innocent": "The ban concerns asking patients about their own directives. Section 15(2) allows a doctor to discuss directives generally under its conditions. Section 6(3) also permits disclosure from the register to the person who made a directive, someone they authorise in writing and the officials who administer the register.",
   "amended": "Unchanged in substance. Act 11 of 2023, s 28 only replaces 'Director' with 'Director-General' in ss 2, 6, 9 and 21. Acts 23/2022 and 32/2024 only list the Act in the Public Defenders Act.",
   "wow": 4,
   "confidence": 4,
@@ -287,11 +331,13 @@
   ],
   "assumptions": [
    "The union has 6 members in all, and no one joins.",
-   "The Registrar cannot accept a notice with fewer signatures; s 42 gives no power to waive them.",
-   "The secretary may count as one of the 7. If the secretary must be extra, 8 people are needed."
+   "The 7 member signatures must come from different people who are members when they sign.",
+   "The Registrar cannot accept fewer signatures because s 42 gives no power to waive them.",
+   "The secretary may count as one of the 7 members.",
+   "The model tests only the member-signature requirement for voluntary dissolution and assumes all other requirements are met."
   ],
-  "example": "The union registers with 7 members, the minimum for the form. One retires, leaving 6. All 6 vote to close. The notice needs 7 members' signatures and only 6 exist, so it cannot be registered, and under s 42(2) the dissolution has no effect. With 7 members the same vote works.",
-  "innocent": "The Registrar can cancel the registration under s 15 with 2 months' notice, for example if the union has ceased to exist, and s 19 then says the union shall be dissolved. In practice officials would find a way.",
+  "example": "The union registers with 7 members, the minimum for the form. One retires, leaving 6. All 6 vote by secret ballot to close. The notice needs 7 members' signatures and only 6 exist, so it cannot be registered. Under s 42(2) the dissolution has no effect. With 7 distinct members the signature threshold can be met. The secretary must also sign, the union must follow its rules and the Registrar must register the notice.",
+  "innocent": "The secretary must report the secret ballot results to the Registrar within 7 days. The dissolution notice must be sent within 14 days of dissolution. Separately, the Registrar can cancel registration on a ground in s 15, such as the union having ceased to exist, after at least 2 months' written notice in that case. Section 19 then requires dissolution.",
   "amended": "Unchanged. Act 30 of 2024, Eighth Schedule amends ss 2, 10, 14, 15, 22, 27, 28, 30, 33 to 35, 46, 47, 49 and 62, but not s 42. Acts 17/2024 and 10/2025 do not amend it either.",
   "wow": 3,
   "confidence": 4,
@@ -300,9 +346,9 @@
   "current": "changed since 2021, but not on this point: Act 30 of 2024 adds s 15(1A), on cancelling the registration of federations. Sections 9, 19 and 42 are unchanged. Act 30 of 2024 has been in force since 1 January 2025.",
   "lean": "B12_06",
   "theorems": [
-   "small_union_stuck: a union with fewer than 7 members can never produce a valid notice",
-   "seven_is_enough: a union with 7 or more members always can",
-   "example_seven_then_six: 7 members can dissolve the union, and the 6 left after one leaves cannot"
+   "small_union_stuck: fewer than 7 members cannot supply 7 distinct member signatures",
+   "seven_is_enough: a list of at least 7 distinct members supplies 7 distinct member signatories",
+   "example_seven_then_six: 7 members can meet the member-signature requirement and 6 cannot"
   ],
   "rechecked": "Confirmed s 42 has no waiver and is unchanged; added 'as written' to the title and the two ways out to the summary, and lowered the score. Start dates checked on 22 December 2026."
  },
@@ -310,7 +356,7 @@
   "id": "B12-07",
   "title": "Miss one yearly form and even a rich LLP is deemed unable to pay",
   "kind": "oddity",
-  "summary": "A limited liability partnership (LLP) must lodge a yearly declaration on whether it can pay its debts. If it misses the deadline, the winding-up rules deem it unable to pay its debts until it lodges a declaration that it can. That is a ground on which the court may wind it up, whatever its bank balance. The court has a choice, and filing late cures the problem.",
+  "summary": "A limited liability partnership (LLP) must lodge a yearly declaration on whether it can pay its debts. If it misses the deadline, the winding-up rules deem it unable to pay its debts, whatever its bank balance. The court may wind it up on that ground. A late declaration under s 30(1)(a) that the LLP appears able to pay its debts as they fall due ends this rule. A late declaration that it cannot pay does not.",
   "provisions": [
    {
     "act": "limited-liability-partnerships-act",
@@ -339,16 +385,18 @@
   ],
   "assumptions": [
    "No extension of time was granted under s 30(4).",
-   "An eligible applicant, such as a creditor or a partner, applies to the court."
+   "An eligible applicant, such as a creditor or a partner, applies to the court.",
+   "There is no earlier missed deadline whose effect is still outstanding.",
+   "The model considers one filing deadline and the declarations that follow it."
   ],
   "example": "A firm has $10 million in cash and owes $1,000. It lodged its last declaration 15 months and 1 day ago. Under para 3(2)(d) it counts as unable to pay its debts, so the ground in para 3(1)(c) is met. A firm with $0 that files on time and honestly says it cannot pay is not caught by para 3(2)(d); a creditor must prove its insolvency another way.",
-  "innocent": "The court 'may' wind up; it need not, and would not wind up a rich firm over a late form. The firm can cure the problem by filing. The rule gives creditors a lever against firms that go silent.",
+  "innocent": "The court may dismiss the application. The Act does not establish what the court would do in this example. Under s 30(6), a manager who declares that the LLP appears able to pay its debts must have reasonable grounds for that opinion. A late declaration does not erase the separate offence of missing the deadline.",
   "amended": "Section 30 is unchanged. The Fifth Schedule is changed only in para 31(2) (Act 31 of 2022, s 22(5)) and in para 76 and new para 76A (Platform Workers Act 2024, Act 30 of 2024, s 111). Para 3 is unchanged. Acts 21 and 23 of 2024 and 24 of 2025 amend other parts of the Act.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Fifth Schedule para 3(2)(d) and s 30(5)(b) say this in terms, and only a 'can pay' declaration lifts it. The court 'may' wind up and would hardly do so to a rich firm, an extension is possible under s 30(4), and a late filing cures it. The late firm also commits an offence with a fine of up to $5,000.",
-  "current": "changed since 2021, but not on this point: Act 31 of 2022, s 22(5) edits para 31(2) of the Fifth Schedule and Act 30 of 2024, s 111 edits para 76 and adds para 76A on employee and platform worker debts. Section 30 and para 3 are untouched. Act 31 of 2022, s 22(5), has been in force since 1 November 2022, and Act 30 of 2024 since 1 January 2025.",
+  "current": "Section 30 and paragraphs 3(1)(c) and 3(2)(d) of the Fifth Schedule are unchanged. Act 25 of 2021, s 151(b), amended paragraph 3(2)(b). Act 31 of 2022, s 22(5), amended paragraph 31(2) from 1 November 2022. Act 30 of 2024, s 111, amended paragraph 76 and added paragraph 76A on employee and platform worker debts from 1 January 2025.",
   "lean": "B12_07",
   "theorems": [
    "rich_but_late: whatever its cash and debts, a firm that has not filed counts as unable to pay",
@@ -375,7 +423,7 @@
     "act": "trade-disputes-act",
     "file": "section-011",
     "label": "Trade Disputes Act 1941, s 11",
-    "quote": "will be to endanger human life or cause serious bodily injury … to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months or to both"
+    "quote": "will be to endanger human life or cause serious bodily injury, or to expose valuable property whether real or personal to destruction or serious injury shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 months or to both"
    },
    {
     "act": "trade-disputes-act",
@@ -386,16 +434,19 @@
    {
     "act": "trade-disputes-act",
     "file": "section-003",
-    "label": "Trade Disputes Act 1941, s 3(1)(a)",
+    "label": "Trade Disputes Act 1941, s 3(1)(a), as at 31 December 2021",
     "quote": "it has any other object than the furtherance of a trade dispute within the trade or industry in which the persons taking part in the industrial action are engaged"
    }
   ],
   "assumptions": [
-   "Only offences under this Act are compared.",
-   "The strike is peaceful and illegal only because it supports workers in another industry."
+   "Only the penalties under ss 5(1), 9 and 11 of this Act are compared.",
+   "The strike is peaceful and illegal only because it supports workers in another industry.",
+   "The strike is not a response to an illegal lockout.",
+   "The violence is wrongful and without legal authority.",
+   "It is intended to force someone to stop work they have a legal right to do."
   ],
   "example": "Worker A joins a peaceful one-day stoppage in sympathy with another industry: s 3(1)(a) makes it illegal, and s 5(1) allows 6 months. Worker B walks off a life-support job out of malice, knowing that this will probably endanger life: s 11 allows 3 months. The maximum fine is $2,000 for both.",
-  "innocent": "Other laws, such as the Penal Code, can punish violence and causing harm much more heavily, so B would not be charged only under s 11. The Act treats illegal strikes as a threat to the whole public.",
+  "innocent": "The Penal Code may also apply to violence or conduct endangering life. Separate offences under the Trade Disputes Act, such as instigating an illegal strike under s 6, carry up to 12 months in jail.",
   "amended": "Penalties unchanged. Act 30 of 2024, Seventh Schedule extends ss 2, 3, 8, 10, 11 and 15 to platform workers and does not alter the maximums. Act 10 of 2025, s 54 changes only s 15(4A).",
   "wow": 4,
   "confidence": 4,
@@ -412,9 +463,9 @@
  },
  {
   "id": "B12-09",
-  "title": "Singapore flag in a trade mark: up to 5 years. Breaking flag rules: up to 6 months",
+  "title": "Singapore flag in a trade mark can mean up to 5 years. Flag rules can set up to 6 months",
   "kind": "penalty",
-  "summary": "Using the Singapore flag or arms, or something likely to be mistaken for them, in a trade mark without the President's order carries up to $50,000, 5 years in jail, or both. Under the National Symbols Act 2022, regulations on using the national symbols can set at most $30,000, 6 months, or both. Shops that stock goods bearing the mark for sale can face the same 5 years as the brand owner.",
+  "summary": "Using the Singapore flag or arms, or something likely to be mistaken for them, in a trade mark without the President's order carries up to $50,000, 5 years in jail, or both. Under the National Symbols Act 2022, regulations on using the national symbols can set at most $30,000, 6 months, or both. Shops that stock goods bearing the mark for sale can face the same 5 years as the brand owner. Anyone convicted under s 52 must also forfeit the goods or things bearing the prohibited mark to the Government.",
   "provisions": [
    {
     "act": "trade-marks-act",
@@ -445,8 +496,8 @@
    "No order of the President authorises the trade mark.",
    "No other offence outside these two Acts is counted."
   ],
-  "example": "A bakery prints a small Singapore flag inside its logo: s 52(1) and (3), maximum 5 years, or 60 months. Someone who breaks the national symbols regulations in the worst possible way: maximum 6 months. That is 10 times less jail. A shop that stocks the bakery's boxes for sale is also within s 52(2).",
-  "innocent": "A flag inside a trade mark can suggest government backing and mislead buyers, and the figure matches the register-forgery offence in s 50 of the same Act. Prosecution would be rare, and the President can authorise the use.",
+  "example": "A bakery prints a small Singapore flag inside its trade mark without authorisation. Under s 52(1) and (3), it faces up to 5 years, or 60 months, in jail. That is 10 times the longest jail term the national symbols regulations can prescribe, 6 months. A shop that stocks the bakery's marked boxes for sale is also within s 52(2).",
+  "innocent": "A flag inside a trade mark can suggest government backing and mislead buyers, and the figure matches the register-forgery offence in s 50 of the same Act. The President can authorise the use by order.",
   "amended": "Section 52 unchanged. Act 7 of 2022 (ss 40 to 54) and Act 31 of 2022 (ss 22 and 23) amend other sections of the Trade Marks Act. The comparison uses Act 29 of 2022, which starts on a notified date not in the files and repeals the Singapore Arms and Flag and National Anthem Act 1959. Under s 2(c) of the 1959 Act the rules could set only a fine of up to $1,000, so the gap was wider before.",
   "wow": 4,
   "confidence": 4,
@@ -488,8 +539,10 @@
   ],
   "assumptions": [
    "There are two partners and no agreement, express or implied, about profits, losses or pay.",
+   "Each partner's capital account is credited with the amount that partner contributed.",
    "There are no outside debts and no advances.",
-   "The firm is an ordinary partnership, not a limited liability partnership."
+   "The firm is an ordinary partnership, not a limited liability partnership.",
+   "The model uses whole dollars and assumes an even loss for the first two theorems."
   ],
   "example": "Ann puts in $100,000. Ben puts in $0 and works full time for a year. The business closes with $40,000 left. Lost capital: $100,000 - $40,000 = $60,000. Each bears $30,000, so Ben pays in $30,000. The pot is $70,000 and goes to Ann. Ann is down $30,000. Ben is down $30,000 plus a year of unpaid work.",
   "innocent": "It is a default rule, and any agreement, even an implied one, displaces it. Partners share profits equally by default too, so sharing losses equally is the mirror image. Lawyers know the rule well.",
@@ -501,8 +554,8 @@
   "current": "unchanged since 2021",
   "lean": "B12_10",
   "theorems": [
-   "adds_up: the two settlements always hand out exactly what is left",
-   "worker_pays_half: a partner who put in nothing must pay in half of whatever was lost",
+   "adds_up: with an even whole-dollar loss, the two net settlements add up to what is left",
+   "worker_pays_half: with an even whole-dollar loss, a partner who put in no capital pays in half the loss",
    "equal_pain: both partners end up the same amount out of pocket, whatever each put in",
    "example_ann_ben: Ann receives $70,000 and Ben pays in $30,000"
   ],
@@ -575,21 +628,24 @@
     "act": "registered-designs-act",
     "file": "section-065",
     "label": "Registered Designs Act 2000, s 65",
-    "quote": "makes, or causes to be made, a false entry in the Register … to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
+    "quote": "knowing or having reason to believe the entry or thing (as the case may be) is false shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
    },
    {
     "act": "trade-marks-act",
     "file": "section-050",
     "label": "Trade Marks Act 1998, s 50",
-    "quote": "makes, or causes to be made, a false entry in the register … to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
+    "quote": "knowing or having reason to believe that the entry or thing (as the case may be) is false shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 5 years or to both"
    }
   ],
   "assumptions": [
    "For the headline comparison, the false entry is made knowingly.",
-   "Only offences under these three Acts are compared."
+   "Only offences under these three Acts are compared.",
+   "The seller sells the falsely marked product for value.",
+   "The reasonable period allowed to correct a claim after a patent expires or is revoked under s 99(3) does not apply.",
+   "The seller cannot prove that they took due care to prevent the offence under s 99(4)."
   ],
-  "example": "One person knowingly makes a false entry in each register. Patents: $5,000 and 1 year. Designs: $50,000 and 5 years. Trade marks: $50,000 and 5 years. The patents fine is 10 times smaller. A seller who falsely stamps 'patented' on goods: $10,000, twice the fine for forging the register.",
-  "innocent": "The three Acts were written at different times and nobody aligned the figures. A serious case could be charged as forgery under the Penal Code: up to 4 years under s 465, or up to 10 years under s 466 for a register kept by a public servant.",
+  "example": "One person knowingly makes a false entry in each register. The maximums are $5,000 and 1 year for patents, $50,000 and 5 years for designs, and $50,000 and 5 years for trade marks. The patents fine is one-tenth of the others. A seller who sells goods falsely stamped 'patented' in circumstances covered by s 99 faces up to $10,000, twice the register fine.",
+  "innocent": "A serious case could also amount to forgery under the Penal Code. Section 465 allows up to 4 years in jail, and s 466 allows up to 10 years for forging a register kept by a public servant in that capacity.",
   "amended": "Unchanged. Act 7 of 2022 amends many sections of the Patents, Registered Designs and Trade Marks Acts, but none of ss 98, 99, 65 or 50. Act 31 of 2022 changes only s 30A of the designs Act and s 109 of the trade marks Act. Act 5 of 2025 changes only s 88(5)(a) of the Patents Act, ss 68A and 68B of the designs Act and ss 53A, 81 and 81A of the trade marks Act.",
   "wow": 3,
   "confidence": 5,
@@ -599,16 +655,16 @@
   "lean": "B12_12",
   "theorems": [
    "patents_always_cheapest: for the same state of mind, either other register carries at least 10 times the fine and 5 times the jail",
-   "reason_to_believe_gap: a person who only had reason to believe the entry was false commits no offence on the patents register but risks 5 years on the others",
-   "stamp_costs_double: falsely stamping 'patented' carries twice the fine for forging the patents register"
+   "reason_to_believe_gap: a person who only had reason to believe the entry was false commits no offence under s 98 but risks 5 years on the other registers",
+   "stamp_costs_double: the maximum fine under s 99(1) is twice the maximum fine for knowingly falsifying the patents register"
   ],
   "rechecked": "Confirmed all four sections are unchanged; the title now says 'up to', and the summary says the Penal Code forgery offences may also apply."
  },
  {
   "id": "B12-13",
-  "title": "Secondhand dealers: never writing records risks $2,000; discarding them early, a year in jail",
+  "title": "Secondhand dealers face up to $2,000 for no records, up to a year in jail for early disposal",
   "kind": "penalty",
-  "summary": "Dealers in secondhand phones, watches and gold jewellery must keep records of every purchase and sale. The Act's offence clause covers failing to submit, retain or produce the records, but leaves out the duty to keep them. Discarding records too early can bring up to $20,000, 12 months in jail, or both. Never writing any falls back, on the words, to the Penal Code's general fine of up to $2,000, until an officer asks to see them.",
+  "summary": "Dealers in secondhand phones, watches and gold jewellery must keep records of every purchase and sale. The Act's offence clause covers failing to submit, retain or produce the records, but leaves out the duty to keep them. Discarding records too early can bring up to $20,000, 12 months in jail, or both. On a literal reading, never making records carries only the Penal Code's general fine of up to $2,000, provided no submission has fallen due and no authorised person has demanded the records.",
   "provisions": [
    {
     "act": "secondhand-goods-dealers-act",
@@ -636,13 +692,15 @@
    }
   ],
   "assumptions": [
-   "No officer has yet asked for the records under s 10(2) or (4).",
+   "Neither dealer is exempt from the record duties under s 20.",
+   "No submission has fallen due under s 10(2).",
+   "Nobody authorised under s 10(4) has demanded the records.",
    "The licence has no separate condition about keeping records.",
-   "'Retain the records' in s 10(3) presupposes that records were made.",
-   "Section 225C of the Penal Code applies, because the Dealers Act sets no punishment for breaking s 10(1)."
+   "The duty to retain records in s 10(3) presupposes that records were made.",
+   "Section 225C of the Penal Code applies because the Dealers Act sets no punishment for breaking s 10(1)."
   ],
   "example": "Dealer A writes full records and throws them away after 4 years: breaks s 10(3), so s 10(5)(a) and s 18 apply, maximum $20,000 and 12 months. Dealer B never writes anything: breaks s 10(1), which s 10(5)(a) does not list. The Dealers Act sets no punishment for that, so Penal Code s 225C applies: maximum $2,000 and no jail.",
-  "innocent": "The first time an officer asks, Dealer B cannot produce records and s 10(4) is broken. The licence can also be revoked under s 8(1)(a)(vii) for breaking any provision, and a licence condition may cover it (s 4). The gap is narrow.",
+  "innocent": "Dealer B also breaks the law by missing a required submission or failing to produce the records on demand by a Magistrate, Justice of the Peace, Licensing Officer or police officer. Either breach carries the higher maximums. The licence can also be revoked under s 8(1)(a)(vii) for breaking any provision, and a licence condition may cover record keeping under s 4. The gap is narrow.",
   "amended": "Unchanged. Only Act 5 of 2025, s 4(52) names the Dealers Act, in an Act about the electronic Gazette. No 2022 to 2026 Act was found to change s 225C of the Penal Code.",
   "wow": 3,
   "confidence": 4,
@@ -658,26 +716,26 @@
  },
  {
   "id": "B12-14",
-  "title": "Read literally, a trace of nicotine turns a tomato from food into tobacco",
+  "title": "Read literally, a trace of nicotine can turn a tomato into a tobacco product",
   "kind": "oddity",
-  "summary": "The law says a 'tobacco substitute' is 'any article, object or thing that contains nicotine' (or, since May 2026, a similar chemical), with no minimum amount and no exception for food. A tobacco substitute is a tobacco product, and food law says that it is not food. So on the words, if a tomato contains a trace of nicotine, selling it needs a tobacco licence. A court would be expected to ignore traces and read the definition by its purpose.",
+  "summary": "The law defines a tobacco substitute to include anything containing nicotine or, since May 2026, a nicotine analogue. It sets no minimum amount and has no express exception for food. A tobacco substitute is a tobacco product. The Sale of Food Act excludes it from food, and the Food Safety and Security Act says it does not apply to it. So on a literal reading, if a tomato contains a trace of nicotine, selling it by retail requires a tobacco licence. A court must also consider the purpose of the law.",
   "provisions": [
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-002",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 2(1), 'tobacco substitute'",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 2(1), tobacco substitute, before the 2026 amendment",
     "quote": "means any article, object or thing that contains nicotine, but does not include any of the following"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-018",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 18(3)(b)",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 18(3)(b)",
     "quote": "sell or offer for sale by retail any tobacco product"
    },
    {
     "act": "tobacco-control-of-advertisements-and-sale-act",
     "file": "section-011",
-    "label": "Tobacco (Control of Advertisements and Sale) Act 1993, s 11(1)(a)",
+    "label": "Tobacco and Vaporisers Control Act 1993, s 11(1)(a)",
     "quote": "uses or has in the person’s possession, in a public place or on a road in Singapore, any tobacco product"
    },
    {
@@ -690,7 +748,7 @@
     "act": "sale-of-food-act",
     "file": "section-002a",
     "label": "Sale of Food Act 1973, s 2A(3)(f)",
-    "quote": "any tobacco product or tobacco substitute within the meaning of the Tobacco (Control of Advertisements and Sale) Act 1993"
+    "quote": "any tobacco product or tobacco substitute"
    },
    {
     "act": "2025/007-food-safety-and-security-act",
@@ -700,23 +758,30 @@
    }
   ],
   "assumptions": [
-   "Outside fact, not in the Act: tomatoes, potatoes and aubergines contain tiny natural traces of nicotine.",
-   "No exemption order under s 22 covers vegetables.",
-   "'Contains' has no minimum amount."
+   "The tomato contains a trace of naturally occurring nicotine.",
+   "The model covers raw vegetables intended for human consumption.",
+   "The vegetables contain no nicotine analogue, tobacco or tobacco derivative.",
+   "They are not mixtures or products with separate components that independently qualify as tobacco products.",
+   "They are not registered therapeutic products.",
+   "No other food exclusion applies.",
+   "No exemption order under s 22 applies.",
+   "No prohibition under s 14 or s 15 applies.",
+   "The literal reading treats any amount of nicotine as enough.",
+   "The model measures nicotine in whole picograms."
   ],
-  "example": "A tomato with a millionth of a gram of nicotine is a thing that contains nicotine, so it is a tobacco substitute and a tobacco product. A grocer selling it without a retail licence: s 18(3) and (5), maximum $10,000. A 15-year-old eating it on the street: s 11(1)(a), maximum $300. A carrot with zero nicotine: nothing.",
-  "innocent": "Courts ignore trifles and read words with their purpose, which is to catch nicotine pouches and liquids. The Minister can exempt things under s 22. The finding also rests on a scientific fact that must be sourced separately.",
+  "example": "Suppose a tomato contains a millionth of a gram of nicotine. On this reading, it is a tobacco substitute and a tobacco product. Under s 18(3) and (5), a grocer selling it without a retail licence faces up to $10,000 without a previous qualifying conviction, or up to $20,000 with one. A 15-year-old eating it on the street faces up to $300 under s 11(1)(a). A carrot with no nicotine or nicotine analogue falls outside these rules.",
+  "innocent": "This is a literal reading of the definition. Section 2 allows the context to require a different reading, and s 9A of the Interpretation Act favours an interpretation that promotes the law's purpose. The Minister can also grant exemptions under s 22.",
   "amended": "Changed, wider and not fixed: Act 9 of 2026, s 4(l) adds 'or a nicotine analogue' and still sets no minimum amount; s 3 renames the Act the Tobacco and Vaporisers Control Act 1993, and s 38(2) updates that name in the Sale of Food Act. Act 12 of 2023, s 42 adds psychoactive substances to another paragraph of s 2A(3). The Food Safety and Security Act 2025, s 4(3)(f), keeps the tobacco exclusion. The files show no start dates for these.",
   "wow": 4,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The definition has no minimum amount, and its exclusions do not mention food. A further step makes it stranger: the Sale of Food Act says food does not include a tobacco substitute, so on the same reading the tomato stops being food. It rests on an outside scientific fact that must be sourced before publishing, and a court would ignore traces.",
-  "current": "changed since 2021, but not on this point: Act 9 of 2026, in force since 1 May 2026, widened the definition to nicotine analogues, still with no minimum amount, and renamed the Act the Tobacco and Vaporisers Control Act 1993. The Food Safety and Security Act 2025, s 4, in force since 28 November 2025, also leaves tobacco substitutes out of food.",
+  "current": "The Tobacco and Vaporisers Control Act 1993 (formerly Tobacco (Control of Advertisements and Sale) Act 1993) was renamed by Act 9 of 2026 with effect from 1 May 2026. The amendment added nicotine analogues to the definition of tobacco substitute without setting a minimum amount. Section 4 of the Food Safety and Security Act 2025, in force since 28 November 2025, excludes things that are or contain tobacco products or tobacco substitutes from its application.",
   "lean": "B12_14",
   "theorems": [
-   "any_trace_flips: a vegetable is a tobacco product if it has any nicotine at all, and food only if it has none",
-   "no_safe_level: however small a limit you name, there is an amount within it that is still caught",
-   "example_tomato_carrot: a tomato with a millionth of a gram is tobacco and not food; a carrot with none is food"
+   "any_trace_flips: in the model, a vegetable is a tobacco product if it contains any nicotine and is food under the Sale of Food Act only if it contains none",
+   "no_safe_level: for every positive whole-picogram limit, one picogram is within it and is caught by the model",
+   "example_tomato_carrot: a tomato with a millionth of a gram of nicotine is a tobacco product and excluded from food under the Sale of Food Act, while a carrot with none is food"
   ],
   "rechecked": "Confirmed the definition and the food exclusion in old and new law; added two missed amendments and the way a court would read it. The claim stays conditional, because the nicotine in tomatoes is an outside fact that needs its own source. Start dates checked on 22 December 2026."
  }

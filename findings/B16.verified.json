@@ -3,7 +3,7 @@
   "id": "B16-01",
   "title": "Voting is compulsory, but telling someone to vote on polling day looks criminal",
   "kind": "contradiction",
-  "summary": "Every elector must vote in a presidential election. Yet on polling day and the day before, it is an offence to try to persuade any person to give his or her vote, with a fine of up to $1,500, up to 12 months' jail, or both. The section names no candidate, though its heading says 'canvassing', so a court could limit it to campaigning. Skipping the vote only gets you struck off the register until you pay $50 or give a good reason.",
+  "summary": "Every elector must vote in a contested presidential election. Yet on polling day and the day before, it is an offence to try to persuade any person to give his or her vote, with a fine of up to $1,500, up to 12 months' jail, or both. The section names no candidate, though its heading says 'canvassing', so a court could limit it to campaigning. An elector who fails to vote and is not treated as having voted is struck off the register. They may apply in writing for restoration, free with a good and sufficient reason or otherwise for $50. Once an election writ is issued, restoration must wait until after nomination day or, if there is a poll, after polling day.",
   "provisions": [
    {
     "act": "presidential-elections-act",
@@ -32,16 +32,18 @@
   ],
   "assumptions": [
    "'Persuade any person to give his or her vote' is read as written, so it covers a neutral 'go and vote' that names no candidate.",
-   "It is polling day or the eve of polling day in a presidential election."
+   "The listener is an eligible elector in a contested presidential election who has not yet voted.",
+   "Neither rule treating an elector as having voted under s 26(1A) or (1B) applies.",
+   "The comparison tests messages under s 62 alone."
   ],
-  "example": "Ann texts her brother at 5 p.m. on polling day: 'Please go and vote.' She has tried to persuade a person to give his vote: up to $1,500 and 12 months. Her brother stays home. He is struck off the register and restored for $50, or for free with a good reason.",
+  "example": "Ann texts her brother at 5 p.m. on polling day, 'Please go and vote.' On the literal reading, she has tried to persuade him to give his vote and faces up to $1,500, 12 months' jail, or both. Her brother stays home and is struck off the register. He may apply in writing for restoration for $50, or free with a good and sufficient reason, subject to the timing rule in s 26(11).",
   "innocent": "The section is headed 'Prohibition of canvassing', so a court may read it as persuading someone to vote for a candidate. The words do not say that, and the same phrase also covers dissuading a person from voting at all.",
   "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Act 9 of 2023 s 17 adds only s 26(1A) and (1B) (special and postal voters) and does not amend s 62. Unchanged.",
   "wow": 5,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The words fit exactly: s 26(1) makes voting a duty and s 62(1)(a) bans persuading any person to give his or her vote, with no mention of a candidate. No exception appears elsewhere in the Act. The caveat is the heading, 'Prohibition of canvassing', which a court could use to limit the ban to campaigning.",
-  "current": "changed since 2021, but not on this point: Act 9 of 2023 s 17 adds s 26(1A) and (1B), which count special-station and overseas postal voters as having voted. Sections 26(1), 26(8) and 62 are as quoted. Act 9 of 2023 has been in force since 1 June 2023.",
+  "current": "Changed since 2021, but not on this point. Act 9 of 2023, s 17, adds s 26(1A) and (1B). These count qualifying special-station electors and designated overseas postal voters who apply for voting papers during the postal voting period as having voted. Sections 26(1), 26(8) and 62 are as quoted. Act 9 of 2023 has been in force since 1 June 2023.",
   "lean": "B16_01",
   "theorems": [
    "urging_the_legal_duty_is_an_offence: any message that, if followed, always makes the listener obey the duty to vote is an offence on polling day and the day before",
@@ -52,9 +54,9 @@
  },
  {
   "id": "B16-02",
-  "title": "Two soldiers are enough for a mutiny, and a violent mutiny is punished with death",
+  "title": "Two soldiers can form a mutiny, and using violence in it can mean mandatory death",
   "kind": "cliff",
-  "summary": "A soldier who strikes a superior alone, outside active service, faces up to 4 years' jail (2 years before 28 October 2022). If 2 or more combine to resist lawful authority, that is mutiny, and if it involves the use of violence the Act says they 'shall be punished with death'. The court martial must be unanimous to convict, and outside active service the Armed Forces Council must review a death sentence and can replace an unduly severe one.",
+  "summary": "A soldier who strikes a superior alone, outside active service, faces up to 4 years' jail under s 19 (2 years before 28 October 2022). If 2 or more soldiers combine to resist lawful military authority, that is mutiny. Section 15(1) prescribes death for a participant whose offence involves the use of violence. The court martial must be unanimous to convict of the capital offence. Outside active service, a death sentence must be reviewed before execution, subject to the appeal rules in s 156(4).",
   "provisions": [
    {
     "act": "singapore-armed-forces-act",
@@ -66,7 +68,13 @@
     "act": "singapore-armed-forces-act",
     "file": "section-015",
     "label": "Singapore Armed Forces Act 1972, s 15(3)",
-    "quote": "“mutiny” means a combination of 2 or more persons subject to military law … to overthrow or resist lawful authority in the Singapore Armed Forces"
+    "quote": "“mutiny” means a combination of 2 or more persons subject to military law"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-015",
+    "label": "Singapore Armed Forces Act 1972, s 15(3)(a)",
+    "quote": "to overthrow or resist lawful authority in the Singapore Armed Forces"
    },
    {
     "act": "singapore-armed-forces-act",
@@ -78,16 +86,20 @@
     "act": "2022/024-singapore-armed-forces-and-other-matters-act",
     "file": "section-007",
     "label": "Singapore Armed Forces and Other Matters Act 2022, s 7 (new s 19(1A)(b))",
-    "quote": "in any other case — imprisonment for a term not exceeding 4 years or any less punishment authorised by this Act"
+    "quote": "imprisonment for a term not exceeding 4 years or any less punishment authorised by this Act"
    }
   ],
   "assumptions": [
-   "Both soldiers are subject to military law and have combined to resist lawful authority.",
-   "The violence is part of the mutiny, there is no enemy, and no one dies.",
-   "The lone soldier is charged under s 19, not with a separate civil offence."
+   "All soldiers are subject to military law and are outside active service.",
+   "They are away from the enemy and no one dies.",
+   "The sergeant is a superior whom the soldiers know or have reasonable cause to believe is their superior.",
+   "The lone soldier is convicted under s 19(1)(a) for using or offering violence to the superior.",
+   "The group combines to resist lawful military authority and each participant is convicted under s 15(1).",
+   "In the violent example, the court finds that each participant's offence involves the use of violence.",
+   "The comparison covers imprisonment and death, excluding additional punishments and separate civil offences."
   ],
-  "example": "One soldier shoves a sergeant to resist arrest: s 19, at most 4 years. Two soldiers agree to resist and one shoves the sergeant: a combination of 2, resisting lawful authority, with violence. Both took part, so both 'shall be punished with death'. The same mutiny with only a threat of violence: at most 10 years.",
-  "innocent": "Armies treat collective revolt as far graver than one person's outburst. The prosecutor chooses the charge, s 81(13) requires a unanimous court martial, and the Armed Forces Council must normally review a death sentence and can replace one that is unduly severe (s 116).",
+  "example": "One soldier shoves a sergeant to resist a lawful arrest. Under s 19, the maximum jail term is 4 years. Two soldiers agree to resist the arrest and one shoves the sergeant. If the court finds that each soldier's offence involved the use of violence, s 15(1) prescribes death for each. The same mutiny with only a threat of violence, away from the enemy, carries up to 10 years' jail.",
+  "innocent": "The prosecutor chooses the charge. Section 81(13) requires a unanimous court martial to convict of an offence carrying death. Outside active service, s 116(8) requires review before execution. Section 156(4) also requires time for an appeal and a decision on any appeal lodged. Under s 116(6)(e), the reviewing authority can substitute only a punishment the trial court could have awarded, and it cannot increase the punishment.",
   "amended": "Searched 2022-2026 Acts for 'Singapore Armed Forces Act' (Act 24 of 2022, Act 12 of 2023, Act 25 of 2023, Act 5 of 2025, Act 9 of 2026 and passing mentions). Act 24 of 2022 s 7 raised the s 19(1)(a) maximum from 2 to 4 years (5 to 7 on active service). No Act amends s 15.",
   "wow": 4,
   "confidence": 4,
@@ -96,9 +108,9 @@
   "current": "changed since 2021: Act 24 of 2022, s 7, in force since 28 October 2022, raised the maximum for striking a superior from 2 to 4 years, or 5 to 7 on active service. Section 15 on mutiny is unchanged.",
   "lean": "B16_02",
   "theorems": [
-   "death_exactly_from_the_second_person: violent resistance carries death exactly when 2 or more take part",
-   "threat_without_violence_is_never_death: whatever the number, a threat with no violence used never carries death",
-   "example_one_two: one violent soldier faces up to 4 years, two face death, two who only threaten face up to 10 years"
+   "death_exactly_from_the_second_person: under the stated charges, outside active service and away from the enemy, violent resistance carries death exactly when at least two soldiers combine and each offence involves violence",
+   "threat_without_violence_is_never_death: under the stated charges, outside active service and away from the enemy, a threat without actual violence never carries death, whatever the number of soldiers",
+   "example_one_two: one violent soldier faces up to 4 years, two whose mutiny offences each involve violence face death, and two who only threaten face up to 10 years"
   ],
   "rechecked": "Re-read ss 15, 19, 81, 116 and Act 24 of 2022: numbers confirmed; title rewritten because two soldiers hitting a superior is mutiny only if they combine to resist authority, and the review safeguards moved into the summary. Start dates checked on 22 December 2026."
  },
@@ -106,7 +118,7 @@
   "id": "B16-03",
   "title": "Driving your grandmother to vote could cost you your own vote for three years",
   "kind": "gap",
-  "summary": "Knowingly using a motor vehicle to take voters to a presidential poll is an illegal practice, unless you are taking yourself or your family. 'Family' means only spouse, parents and children, so grandparents, siblings and in-laws are left out. A conviction carries a fine of up to $2,000 and an automatic 3-year ban on voting or standing. A court might still treat the grandmother as using the car to take herself, which is allowed.",
+  "summary": "Knowingly using a motor vehicle to take voters to a presidential poll is an illegal practice, unless you are taking yourself or your family. 'Family' means only spouse, parents and children, so grandparents, siblings and in-laws are left out. A District Court conviction carries a fine of up to $2,000 and an automatic 3-year ban on voting or being elected President or a Member of Parliament. A court might still treat the grandmother as using the car to take herself, which is allowed.",
   "provisions": [
    {
     "act": "presidential-elections-act",
@@ -129,9 +141,13 @@
   ],
   "assumptions": [
    "The driver acts knowingly, as s 53(1A) requires.",
-   "The trip's purpose is to take the voter to or from the poll."
+   "The driver is the person using the car to convey each voter.",
+   "Each voter is carried for the purpose of going to or from the poll.",
+   "No passenger has another relationship with the driver that qualifies for the family exemption.",
+   "The model applies the exemption separately to every voter carried.",
+   "No Election Judge grants an exception under s 69."
   ],
-  "example": "Ben drives his mother to the polling station: exempt. On the same trip he takes his grandmother or his sister: an illegal practice, up to $2,000, and he cannot vote or stand for 3 years. The grandmother may be exempt if his mother, whose parent she is, does the driving.",
+  "example": "Ben may drive his mother to the polling station. If the exemption applies separately to each passenger, knowingly taking his grandmother or sister on the same trip is an illegal practice. On conviction, he faces a fine of up to $2,000 and loses his voting rights for 3 years. Ben's mother may drive her own mother under the family exemption.",
   "innocent": "The rule stops parties from ferrying voters. Section 53(2) also lets any person employ a vehicle to convey 'himself or herself', so the grandmother could be seen as the one using the car. A prosecution needs the Public Prosecutor's consent (s 61(2)), and an Election Judge may excuse an act done in good faith through inadvertence or a similar cause (s 69).",
   "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Neither amends s 53 or s 61. Unchanged.",
   "wow": 5,
@@ -141,7 +157,7 @@
   "current": "unchanged since 2021",
   "lean": "B16_03",
   "theorems": [
-   "one_outsider_taints_any_trip: one voter outside the family list makes the trip illegal however many exempt relatives are also aboard",
+   "one_outsider_taints_any_trip: under the passenger-by-passenger reading, carrying one non-exempt voter makes the trip an illegal practice even if exempt relatives also travel",
    "grandparents_siblings_inlaws_left_out: none of these relatives is in the exemption",
    "same_car_different_driver: Ben may drive his mother and she may drive hers, but Ben may not drive his grandmother or his sister"
   ],
@@ -151,7 +167,7 @@
   "id": "B16-04",
   "title": "The rule that spares women from caning is missing from the military courts' list",
   "kind": "gap",
-  "summary": "The Criminal Procedure Code says women and men over 50 shall not be caned. The Armed Forces Act lists the Code sections that apply in military courts: it includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, and says 'serviceman' includes a servicewoman. A court might still apply the bar, and an order or regulation we have not seen could add it.",
+  "summary": "The Criminal Procedure Code says women and men over 50 shall not be caned. The Singapore Armed Forces Act lists the Code sections that apply in military courts. It includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, or 10 for anyone below 16. It says 'serviceman' includes a servicewoman. A court might still apply the bar, and an order or regulation we have not seen could add it.",
   "provisions": [
    {
     "act": "singapore-armed-forces-act",
@@ -163,7 +179,7 @@
     "act": "criminal-procedure-code",
     "file": "section-325",
     "label": "Criminal Procedure Code 2010, s 325(1)",
-    "quote": "The following persons shall not be punished with caning: (a) women; (b) men who are more than 50 years of age at the time of infliction of the caning"
+    "quote": "The following persons shall not be punished with caning:\n\n(a) women;\n\n(b) men who are more than 50 years of age at the time of infliction of the caning"
    },
    {
     "act": "singapore-armed-forces-act",
@@ -176,12 +192,21 @@
     "file": "section-002",
     "label": "Singapore Armed Forces Act 1972, s 2(1)",
     "quote": "“serviceman” means an officer, a soldier, a military expert or a non-uniformed serviceman of the Singapore Armed Forces, and includes a servicewoman"
+   },
+   {
+    "act": "singapore-armed-forces-act",
+    "file": "section-125",
+    "label": "Singapore Armed Forces Act 1972, s 125(2)",
+    "quote": "The caning awarded at any one trial must not exceed 24 strokes in the case of a person who is 16 years of age or older or 10 strokes in the case of a person below 16 years of age."
    }
   ],
   "assumptions": [
    "A Code section left off the s 94(1) list does not bind military courts of its own force.",
-   "No order under s 94(5) or regulation, which are outside the Acts searched, adds the bar.",
-   "The Code as it stood before 31 October 2018, which s 94 points to, had the same bar in s 325."
+   "No order under s 94(5) or regulation adds the bar.",
+   "The Code as it stood before 31 October 2018, which s 94 points to, had the same bar in s 325.",
+   "The offender is convicted of one offence listed in s 118(16).",
+   "The servicewoman in the example is at least 16.",
+   "The Armed Forces Council confirms the caning and a medical officer certifies that the offender is fit to undergo it."
   ],
   "example": "A servicewoman is absent without leave (s 22). A court martial may sentence 'the person' to up to 12 strokes, subject to Armed Forces Council confirmation and a medical certificate. If a civilian court convicted her of an offence that carries caning, s 325 would forbid even one stroke.",
   "innocent": "Section 325 is worded as an absolute ban and might apply anyway through s 4(2) of the Code. Regulations or an order may exempt women, and the Council must confirm every sentence. The omission may be an oversight that never matters in practice.",
@@ -194,7 +219,7 @@
   "lean": "B16_04",
   "theorems": [
    "section_325_is_skipped: 325 is not in the s 94(1) list, while 320 and every section from 326 to 332 is",
-   "military_limit_ignores_sex_and_age: on the listed rules the military maximum is 12 strokes for every offender",
+   "military_limit_by_age: for one listed offence, the military limit is 10 strokes below age 16 and 12 from age 16, regardless of sex",
    "civilian_limit_is_zero_for_every_woman: in a civilian court the maximum for any woman is zero"
   ],
   "rechecked": "Re-read SAF Act ss 2, 94, 112, 118, 119, 125 and Code ss 4 and 325 to 332: the omission is real and no caning provision in the Act mentions women; title narrowed to the missing list entry and the unknown orders put in the summary. Start dates checked on 22 December 2026."
@@ -285,7 +310,7 @@
   "id": "B16-07",
   "title": "You may drive a frail parent to vote, but waiting outside looks like an offence",
   "kind": "contradiction",
-  "summary": "In a presidential election you may drive a parent to the poll, and a car carrying a sick or disabled voter may park beside the polling station. But waiting outside any polling station on polling day, except to go in and vote yourself, is on its words an offence, with a fine of up to $2,000, up to 12 months' jail, or both. The section is headed 'Undue influence', so a court could read it more narrowly.",
+  "summary": "In a presidential election you may drive a parent to the poll, and a car carrying a sick or disabled voter may park beside the polling station for as long as reasonably necessary for the voter to vote. But waiting outside any polling station on polling day, except to go in and vote yourself, is on its words an offence, with a fine of up to $2,000, up to 12 months' jail, or both. The section is headed 'Undue influence at or near polling station', so a court could read it more narrowly.",
   "provisions": [
    {
     "act": "presidential-elections-act",
@@ -308,10 +333,13 @@
   ],
   "assumptions": [
    "The driver has already voted or votes elsewhere, so is not waiting to go in and vote.",
-   "Waiting in or beside the parked car just outside counts as waiting outside the polling station."
+   "Waiting in or beside the parked car just outside counts as waiting outside the polling station.",
+   "It is polling day between 8 a.m. and 8 p.m.",
+   "The car is parked within 100 metres of the polling station.",
+   "The driver parks only as long as reasonably necessary for the sick, infirm or disabled parent to vote."
   ],
   "example": "Mei drives her disabled father to vote. Driving him: allowed by s 53(2). Parking within 100 metres while he votes: allowed by s 53(4). Standing outside for the ten minutes he is inside: s 64(1)(d), up to $2,000 and 12 months.",
-  "innocent": "The section is headed 'Undue influence' and aims at intimidation near polling stations. No sensible officer would charge a waiting daughter, and the parking exception may be read as implying permission to wait.",
+  "innocent": "The section is headed 'Undue influence at or near polling station'. A court could read the parking exception as implying permission to wait. The statutory text does not establish how this would be enforced.",
   "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Act 9 of 2023 s 40 redrew the 200-metre zone in s 64(1)(e) and (2) but left s 64(1)(d) alone. Section 53 is unchanged.",
   "wow": 4,
   "confidence": 4,
@@ -330,7 +358,7 @@
   "id": "B16-08",
   "title": "Miss one vote, pay the $50 too late, and you cannot run for President",
   "kind": "order",
-  "summary": "A candidate for President must appear in a current register of electors. Anyone who failed to vote in a presidential election is struck off, and can return by paying $50 or showing a good reason. But once the election writ is issued, no name can go back until after nomination day, so the same $50 is too late. The gap between writ and nomination day is at least 10 days.",
+  "summary": "A candidate for President must appear in a current register of electors. A voter struck off for missing a presidential election may apply in writing to be restored. The voter must pay $50 unless the Registration Officer accepts a good and sufficient reason for missing the vote. Restoration is normally due the next day. Once the election writ is issued, no name can go back until after nomination day, or after polling day if a poll is required. The gap between the writ and nomination day is at least 10 days.",
   "provisions": [
    {
     "act": "presidential-elections-act",
@@ -365,11 +393,14 @@
   ],
   "assumptions": [
    "The person was struck off for not voting and meets every other qualification.",
+   "The person has made a valid written application for restoration.",
    "The name must be on the register on nomination day.",
-   "A name due back on the day of the writ is caught by the freeze."
+   "A name due back on the day of the writ is caught by the freeze.",
+   "No Sunday or public holiday delays restoration.",
+   "The dates shown are the earliest possible restoration dates."
   ],
-  "example": "Two would-be candidates each missed the last presidential vote. One pays $50 two days before the writ: restored the next day and able to stand. The other pays the day after the writ: cannot be restored until after nomination day and cannot stand. A hospital stay as the excuse makes no difference if it is first raised after the writ.",
-  "innocent": "Freezing the register during an election is normal, and candidates have years to fix their entry. The result is harsh only for someone who never checked.",
+  "example": "Two would-be candidates missed the last presidential vote and applied in writing to be restored. One pays $50 two days before the writ. The next day is an ordinary working day, so the name goes back in time. The other pays the day after the writ and cannot stand. Even an accepted excuse such as a hospital stay comes too late if first raised after the writ.",
+  "innocent": "The two-day calculation assumes that restoration due on writ day is caught by the freeze and that no Sunday or public holiday delays restoration. Section 50(c) of the Interpretation Act allows some acts due on those days to be done on the next day that is neither.",
   "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Act 9 of 2023 s 17 only adds s 26(1A) and (1B), which treat special-station and postal voters as having voted. Section 26(5), (8) and (11) are unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -378,9 +409,10 @@
   "current": "changed since 2021, but not on this point: Act 9 of 2023 s 17 adds s 26(1A) and (1B), which count special-station and overseas postal voters as having voted. Section 26(5), (8), (9) and (11) are as quoted. Act 9 of 2023 has been in force since 1 June 2023.",
   "lean": "B16_08",
   "theorems": [
-   "two_days_before_the_writ_is_the_deadline: the person can stand exactly when the $50 is paid, or the excuse accepted, at least two days before the writ",
-   "every_day_of_the_gap_is_useless: with the required gap of at least 10 days between writ and nomination, clearing the entry on or after writ day is always too late",
-   "example_days: writ on day 100 and nomination on day 110: paying on day 98 works, day 99 or 101 does not"
+   "two_days_before_the_writ_is_the_deadline: under these calendar assumptions, the person can stand exactly when the $50 is paid or the reason accepted at least two days before the writ",
+   "every_day_of_the_gap_is_useless: with at least 10 days between the writ and nomination, payment or acceptance of a reason on or after writ day is always too late",
+   "after_poll: if a poll is required, a name caught by the freeze cannot go back until after polling day",
+   "example_days: with writ day 100 and nomination day 110, payment on day 98 works, while payment on day 99 or 101 is too late. In the latter cases the earliest restoration is day 111 without a poll or day 121 with a poll on day 120."
   ],
   "rechecked": "Confirmed the freeze and closed a gap: Parliamentary Elections Act s 6(1)(h) keeps an unrestored name off any new register too, so that assumption was dropped; title made exact. Start dates checked on 22 December 2026."
  },
@@ -445,7 +477,7 @@
   "id": "B16-10",
   "title": "Undercharging a bus passenger is an offence; undercutting a taxi fare, by itself, isn't",
   "kind": "oddity",
-  "summary": "Under the Public Transport Council Act, taking a bus fare that is 'different from' the published fare is an offence, so charging less is as illegal as charging more. For taxis and ride-hail, the matching rule bans a fare that is 'more than' the published one, so a discount breaks the law only if it breaches a pricing policy order. The offence is strict liability, with a fine of up to $2,000, up to 6 months' jail, or both. Published concessions are of course allowed.",
+  "summary": "Under the Public Transport Council Act, taking a bus fare that is 'different from' the published fare is an offence, so charging less is as illegal as charging more. For taxis and ride-hail, the matching rule bans a fare that is 'more than' the published one, so a discount breaks this rule only if it breaches a pricing policy order. The offence is strict liability, with a fine of up to $2,000, up to 6 months' jail, or both. Published concessions are allowed if they comply with the approved maximum and applicable pricing policy.",
   "provisions": [
    {
     "act": "public-transport-council-act",
@@ -475,16 +507,18 @@
   "assumptions": [
    "A fare is demanded or taken, not waived entirely.",
    "No published concession covers the passenger.",
-   "The lower taxi fare still fits the pricing policy set under the Act."
+   "The published bus fare is within the approved maximum and complies with the applicable pricing policy.",
+   "The lower taxi fare still fits the pricing policy set under the Act.",
+   "No exemption applies."
   ],
   "example": "The published bus fare is $2.00. A driver takes $1.50 because the passenger is short of coins: different from the published fare, so an offence. A taxi driver whose published fare is $20.00 takes $15.00: not more than the published fare, so s 41(3)(b) is not breached.",
-  "innocent": "Fixed public fares prevent favouritism and protect shared fare revenue. Taxis compete on price, so only a ceiling is needed. The difference looks deliberate, even if the bus result is startling, and the Penal Code gives a reasonable care defence to strict liability offences.",
+  "innocent": "The published taxi fare acts as a ceiling under s 41(3)(b), but a pricing policy order under s 43 can also set a minimum. The Penal Code gives a person charged with a strict liability offence a defence if they prove that they exercised reasonable care.",
   "amended": "Searched 2022-2026 Acts for 'Public Transport Council Act': only Act 17 of 2025 s 4, which amends ss 32, 33, 40 and 67 and not s 41. Unchanged.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 41(1)(c) says 'different from' for buses and s 41(3)(b) says 'more than' for taxis, and s 41(8) confirms strict liability. The caveat is that the contrast is clearly deliberate, since bus fares are fixed and taxi fares are capped. A taxi discount must also fit any pricing policy order, which we could not check. Trains follow the bus rule.",
-  "current": "changed since 2021, but not on this point: Act 17 of 2025, s 4 edits ss 32, 33, 40 and 67. Section 41 is untouched. Fare orders are not in the collection. We could not confirm a start date for s 4; other parts of the Act started in 2026.",
+  "current": "changed since 2021, but not on this point: Act 17 of 2025, s 4 edits ss 32, 33, 40 and 67. Section 41 is untouched. Fare orders are not in the collection. Section 4 has been in force since 23 September 2026.",
   "lean": "B16_10",
   "theorems": [
    "any_discount_splits_bus_from_taxi: every fare below the published one is an offence on a bus and passes the price cap in a taxi",
@@ -526,10 +560,12 @@
   ],
   "assumptions": [
    "The soldier is charged with the military offence itself, not with a civil offence through s 112.",
-   "The sentence is confirmed by the Armed Forces Council."
+   "The soldiers are at least 16.",
+   "The Armed Forces Council confirms any sentence of caning.",
+   "The comparison uses the highest jail term in each listed section outside active service."
   ],
-  "example": "Soldier A returns to camp a day late: up to 2 years' jail and up to 12 strokes. Soldier B searches a wounded man's pockets and steals his watch: up to 7 years' jail for looting and no strokes under s 118(16).",
-  "innocent": "The listed offences all concern obedience and staying in service, so caning is reserved for discipline. Looting still carries far more jail, and the same act could be charged as a civil offence for which caning may be available.",
+  "example": "Soldier A deliberately returns to camp a day late without leave and faces up to 2 years' jail and up to 12 strokes. Soldier B steals a watch from a man injured during a Singapore Armed Forces operation in aid of the civil authorities. Soldier B faces up to 7 years' jail for looting and no strokes under s 118(16).",
+  "innocent": "On active service, wilful disobedience and violent insubordination can each carry up to 7 years' jail, the same maximum as looting. The same act of looting could also be charged as a civil offence for which caning may be available.",
   "amended": "Searched 2022-2026 Acts for 'Singapore Armed Forces Act' (Act 24 of 2022, Act 12 of 2023, Act 25 of 2023, Act 5 of 2025, Act 9 of 2026 and passing mentions). Act 24 of 2022 ss 20-22 allow caning for civil offences tried under s 112(1), and its s 7 raised some s 19 maximums, but the s 118(16) list is unchanged.",
   "wow": 4,
   "confidence": 4,
@@ -539,7 +575,7 @@
   "lean": "B16_11",
   "theorems": [
    "looting_is_not_on_the_list: no strokes for looting, up to 12 for absence without leave",
-   "lesser_offences_get_the_cane: every caneable military offence except desertion has a lower maximum jail term than looting",
+   "lesser_offences_get_the_cane: outside active service, every section listed in s 118(16) except desertion has a lower maximum jail term than looting",
    "example_terms: looting carries up to 7 years, absence without leave up to 2"
   ],
   "rechecked": "Re-read ss 18, 19, 22, 26, 112, 118 and Act 24 of 2022: list confirmed; title tied to the looting offence and the robbery route put in the summary. Start dates checked on 22 December 2026."
@@ -548,7 +584,7 @@
   "id": "B16-12",
   "title": "Foreigners need no approval to buy 99 of 100 condo units, only all 100",
   "kind": "cliff",
-  "summary": "Under the Residential Property Act, foreigners can buy units in an approved condominium without approval. The limit is on buying 'all the units' in a development, in one go or in steps. Buying all but one is untouched, while taking the last unit too needs the Minister's approval, with a fine of up to $100,000 and a possible order to sell. Extra stamp duty on foreign buyers is a separate matter this Act does not deal with.",
+  "summary": "Under the Residential Property Act, foreigners can buy units in an approved condominium without approval. The limit is on buying 'all the units' in a development, in one go or in steps. Buying all but one is untouched, while taking the last unit too needs the Minister's prior approval. Buying without that approval can bring a fine of up to $100,000 and a direction to transfer the property after conviction. Extra stamp duty on foreign buyers is a separate matter this Act does not deal with.",
   "provisions": [
    {
     "act": "residential-property-act",
@@ -570,11 +606,13 @@
    }
   ],
   "assumptions": [
-   "Only this Act is considered; taxes and strata rules still apply.",
+   "Only this Act is considered. Taxes and strata rules still apply.",
    "The remaining unit belongs to someone genuinely independent, not a nominee.",
-   "None of the purchases is a lease of 7 years or less, which s 4(7) allows anyway."
+   "The buyer acquires distinct units and retains them throughout.",
+   "The buyer has no prior approval or applicable exemption.",
+   "No acquisition is under an agreement, lease or assignment lasting seven years or less, including renewal options."
   ],
-  "example": "A development has 100 units. A foreign buyer takes 99: s 4(1) applies and no approval is needed. The buyer takes the 100th without approval: an offence, up to $100,000, and the Minister may order the whole development or any unit to be sold.",
+  "example": "A development has 100 units. A foreign buyer takes 99 and needs no approval under s 4(1). Buying the 100th without approval is an offence carrying a fine of up to $100,000. After conviction the Minister may require the buyer to transfer the whole development or specified units, normally within six months of receiving notice. Failure to satisfy the Controller that the transfer was made in time can lead to compulsory sale.",
   "innocent": "The rule targets a buyer who would control the whole site and its land. Owning 99 units still leaves an independent owner, so 'all' may be a deliberate bright line.",
   "amended": "Searched 2022-2026 Acts for 'Residential Property Act': no mention in any of them. Unchanged.",
   "wow": 4,
@@ -668,7 +706,7 @@
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "Sections 56(4) and 56(5) each count only their own kind of offence plus the old s 24D. The definition of bookable vehicle includes a taxi, so even the same taxi can give both. It works only once: after one conviction of each kind, the next is a repeat.",
-  "current": "changed since 2021, but not on this point: Act 17 of 2025, s 4 edits ss 32, 33, 40 and 67. Section 56 is untouched. We could not confirm a start date for s 4; other parts of the Act started in 2026.",
+  "current": "changed since 2021, but not on this point: Act 17 of 2025, s 4 edits ss 32, 33, 40 and 67. Section 56 is untouched. Section 4 has been in force since 23 September 2026.",
   "lean": "B16_14",
   "theorems": [
    "other_kind_never_counts: if no earlier conviction is of the same kind, the maximum stays at a $1,000 fine and no jail",
@@ -681,13 +719,13 @@
   "id": "B16-15",
   "title": "A 1934 hospital law still offers life membership for $500",
   "kind": "oddity",
-  "summary": "The Ordinance that set up St Andrew's Mission Hospital entitles anyone who has subscribed $500 in total to membership for life. Ordinary membership costs $12. It also still lists training 'Asiatic girls' as nurses among the hospital's objects, and says its doctors and nursing sisters are to be appointed from missionary workers, with others allowed as a fallback.",
+  "summary": "The Ordinance that incorporated St Andrew's Mission Hospital entitles an individual who has subscribed $500 in total to membership for life. Ordinary membership costs $12. The Ordinance also lists training 'Asiatic girls' as nurses among the hospital's objects, and says its doctors and nursing sisters are to be appointed from missionary workers, with others allowed as a fallback.",
   "provisions": [
    {
     "act": "saint-andrews-mission-hospital-ordinance",
     "file": "section-007",
     "label": "Saint Andrew’s Mission Hospital Ordinance 1934, s 7(2)",
-    "quote": "every person who shall have subscribed in the aggregate the sum of $500 … shall be entitled to be members for life"
+    "quote": "every person who shall have subscribed in the aggregate the sum of $500, including subscriptions made to the Building Committee or the Committee of Management shall be entitled to be members for life"
    },
    {
     "act": "saint-andrews-mission-hospital-ordinance",
@@ -709,11 +747,14 @@
    }
   ],
   "assumptions": [
-   "The Ordinance is applied as printed; rules made under it were not checked.",
-   "The $12 subscriptions count towards the $500 'in the aggregate'."
+   "The Ordinance is applied as printed. Rules made under it were not checked.",
+   "The $12 subscriptions count towards the $500 total.",
+   "The $500 total is treated as a minimum.",
+   "The individual consents to membership and does not retire from it.",
+   "The individual lives through the 42nd payment and pays $12 on 1 January every second year."
   ],
-  "example": "Paying $12 every second year keeps membership going, because each payment covers that year and the next. After 41 payments you have paid $492 and been a member for 82 calendar years. The 42nd payment, in year 83, takes the total to $504 and makes you a member for life.",
-  "innocent": "It is a private charity's founding law. The sums are historic, the hospital can run on modern rules, and nobody is harmed.",
+  "example": "Paying $12 on 1 January every second year keeps membership continuous because each payment covers the rest of that year and the next. After 41 payments you have paid $492 and covered 82 calendar years. The 42nd payment, in year 83, takes the total to $504 and entitles you to life membership.",
+  "innocent": "The sums are historic. The Board may make rules consistent with the Ordinance, subject to ministerial approval. Current membership practice was not checked.",
   "amended": "Searched 2022-2026 Acts for 'St Andrew' and 'Mission Hospital': no mention. Unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -722,8 +763,8 @@
   "current": "unchanged since 2021",
   "lean": "B16_15",
   "theorems": [
-   "life_membership_at_payment_42: $12 payments add up to life membership exactly from the 42nd payment",
-   "example_years: 41 payments cost $492 and cover 82 calendar years; the 42nd brings the total to $504"
+   "life_membership_at_payment_42: treating $500 as a minimum, $12 subscriptions qualify the individual for life membership from the 42nd payment",
+   "example_years: 41 payments cost $492 and cover 82 calendar years. The 42nd brings the total to $504."
   ],
   "rechecked": "Reread ss 5, 7 and 25: amounts and quotes stand; 'sells' became 'offers', and the summary now mentions the fallback for staff who are not missionaries."
  }

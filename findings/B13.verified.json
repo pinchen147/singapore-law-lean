@@ -3,13 +3,13 @@
   "id": "B13-01",
   "title": "It is a crime for your nurse to ask if you have made a living will",
   "kind": "oddity",
-  "summary": "Anyone who has, or is likely to have, the medical care of a patient must not ask whether the patient has made, or intends to make, an advance medical directive. Doing so carries a fine of up to $5,000, up to 12 months' jail, or both. A doctor may discuss the idea of directives, but the register stays closed to the doctor until the patient is certified terminally ill and unable to decide, unless the patient authorises access in writing.",
+  "summary": "Anyone who has, or is likely to have, the medical care of a patient must not ask whether the patient has made, or intends to make, an advance medical directive. Doing so carries a fine of up to $5,000, up to 12 months' jail, or both. A treating doctor may discuss directives under the conditions in s 15(2). Without written authority, disclosure to the treating doctor under s 6(3)(c) requires a certificate sent to the Registrar under s 9(1).",
   "provisions": [
    {
     "act": "advance-medical-directive-act",
     "file": "section-015",
     "label": "Advance Medical Directive Act 1996, s 15(1)",
-    "quote": "a person who has or who will be likely to have the medical care of any patient … must not ask or otherwise enquire of the patient as to whether or not the patient has made or intends to make a directive"
+    "quote": "Except in the circumstances specified in subsection (2), a person who has or who will be likely to have the medical care of any patient (whether or not he or she has made or intends to make a directive) must not ask or otherwise enquire of the patient as to whether or not the patient has made or intends to make a directive."
    },
    {
     "act": "advance-medical-directive-act",
@@ -25,13 +25,18 @@
    }
   ],
   "assumptions": [
-   "The nurse or doctor asks the patient directly whether a directive exists",
-   "The patient is 21 or older and not mentally disordered, as the Act defines 'patient'",
-   "The question is not part of a doctor's discussion of the concept of directives under section 15(2)",
-   "The patient has not volunteered the answer or authorised the doctor in writing to see the register"
+   "The nurse or doctor asks the patient directly whether a directive exists.",
+   "The person is at least 21 and not mentally disordered.",
+   "Section 15(1) covers the inquiry whether or not the person has made or intends to make a directive.",
+   "The question is outside a doctor's permitted discussion under s 15(2).",
+   "The patient has not volunteered the answer or authorised the doctor in writing to see the register.",
+   "The responsible doctor is eligible to certify and has no separate role administering the register.",
+   "The model assumes the doctor has accurate grounds for believing whether each of the three conditions in s 9(1) holds.",
+   "The model counts only extraordinary life-sustaining treatment that would merely prolong dying.",
+   "When all three conditions hold, the doctor certifies terminal illness and sends the certificate with a search request."
   ],
-  "example": "A ward nurse admitting an 80-year-old asks: 'Have you made an advance medical directive?' That question is an offence under s 15(1), punishable by up to $5,000 or 12 months' jail. The hospital cannot check the register either: s 6(3)(c) opens it to the doctor only after a certificate under s 9(1), which needs a terminal illness, a need for life-sustaining treatment, and a patient who is unconscious or unable to decide. The patient may still say so unprompted, or authorise access in writing.",
-  "innocent": "The ban exists so that no one is nudged or pressured into signing a directive while sick and dependent; the statutory register, searched only after a terminal-illness certification, is the designed channel, so the doctor never needs to ask.",
+  "example": "A ward nurse admitting an 80-year-old asks, 'Have you made an advance medical directive?' That question is an offence under s 15(1), punishable by up to $5,000, 12 months in jail, or both. For a search under s 9(1), the treating doctor must have reason to believe the person is terminally ill, needs extraordinary life-sustaining treatment and is unconscious or unable to exercise rational judgment. The doctor must then certify the terminal illness and send the certificate to the Registrar with a search request. The patient may still volunteer the answer or authorise access in writing.",
+  "innocent": "Section 15(2) permits a treating doctor to discuss directives with a patient for public education if the discussion follows good medical practice and takes place within their doctor-patient relationship. Section 15(3) requires medical staff to keep information the patient volunteers confidential unless terminal illness has been determined under s 9.",
   "amended": "Searched the 2022-2026 Acts for 'Advance Medical Directive Act': Act 11 of 2023 (Healthcare Services (Amendment)) only replaced 'Director' with 'Director-General' in ss 2, 6(1), 9(5) and 21(1); Act 32 of 2024 only lists the Act in the Public Defenders Act schedule; Act 23 of 2022 similar. Section 15 unchanged.",
   "wow": 5,
   "confidence": 5,
@@ -40,8 +45,8 @@
   "lean": "B13_01",
   "reason": "The ban and the penalty are exactly as quoted, and s 6(3) confirms the register is no way round it. Two caveats. A doctor (not a nurse) may discuss the idea of directives under s 15(2), and a court might read that generously. And the Act's own definition of 'patient' mentions someone who has made or wants to make a directive, although s 15(1) says it applies whether or not they have.",
   "theorems": [
-   "no_route_while_patient_can_answer: for any patient who can still decide and has authorised nobody, the doctor may neither ask nor search the register",
-   "register_opens_only_too_late_to_ask: without the patient's authority, the register opens only once the patient can no longer decide"
+   "no_route_while_patient_can_answer: under these assumptions, the model forbids both routes while the patient can decide and has given no written authority",
+   "register_opens_only_too_late_to_ask: under these assumptions, access in the model without written authority implies that the patient is unconscious or unable to exercise rational judgment"
   ],
   "rechecked": "Re-read ss 2, 6, 9 and 15 and Act 11 of 2023: ban and penalty confirmed; title now says nurse, because s 15(2) lets the treating doctor discuss directives, and written authority was added to the summary. Start dates checked on 22 December 2026."
  },
@@ -49,7 +54,7 @@
   "id": "B13-02",
   "title": "Severely disabled: CareShield Life is automatic if born 1 January 1980, not the day before",
   "kind": "cliff",
-  "summary": "CareShield Life covers every citizen or permanent resident born on or after 1 January 1980 once they are 30, with no health condition in the section. For people born earlier, the automatic routes require that they are not severely disabled. So one day of birth date can decide whether a severely disabled person is covered automatically or only if the Board accepts an application or uses a special power. Some older people have the separate ElderShield insurance instead.",
+  "summary": "CareShield Life automatically covers citizens and permanent residents born on or after 1 January 1980 once they are 30, regardless of disability. For people born earlier, severe disability on the dates tested rules out both automatic routes. So one day of birth date can decide whether a person who was severely disabled throughout qualifies automatically or needs an accepted application that is not withdrawn in time, or special cover from the Board. Some older people have separate ElderShield insurance instead.",
   "provisions": [
    {
     "act": "careshield-life-and-long-term-care-act",
@@ -65,24 +70,28 @@
    }
   ],
   "assumptions": [
-   "Both people are citizens or permanent residents aged 30 or more and severely disabled on every date the section tests",
-   "Premiums and claims rules are left aside; the finding is about who the scheme covers",
-   "Regulations under s 64 on when cover starts and ends were not available",
-   "The older person is not already insured under ElderShield, which s 11 keeps going for people born before 1980"
+   "Both people are citizens or permanent residents aged 30 or more and severely disabled on every date the section tests.",
+   "For older new residents, the model covers only people whose severe disability rules them out under either version of s 6(1)(b).",
+   "No exemption or termination of cover applies.",
+   "An accepted application is not withdrawn within the prescribed period.",
+   "Discretion means the Board has granted cover for the relevant period under s 6(4) and the Minister's conditions are met.",
+   "The comparison concerns who the scheme covers, leaving aside premiums and claims.",
+   "Regulations under s 64 on when cover starts and ends were not available.",
+   "The older person is not already insured under ElderShield."
   ],
-  "example": "A is born on 31 December 1979 and B on 1 January 1980. Both are citizens over 30 and severely disabled throughout. B falls within s 6(1)(a), which has no health test, so the scheme applies to B. A is shut out of s 6(1)(b) and (c), which both exclude the severely disabled. A is covered only if the Board accepts an application under s 7 or uses its case-by-case power in s 6(4).",
-  "innocent": "The 1 January 1980 line is the cohort boundary chosen for a compulsory scheme: younger cohorts are enrolled before disability is known, while older ones are offered entry on underwriting-style terms, and s 6(4) lets the Board cover hard cases anyway.",
+  "example": "A is born on 31 December 1979 and B on 1 January 1980. Both are citizens over 30 and severely disabled throughout. B falls within s 6(1)(a), which has no health test, so the scheme applies to B. A is shut out of s 6(1)(b) and (c), which both exclude the severely disabled. A needs an application accepted under s 7 without a timely withdrawal, or special cover granted under s 6(4) subject to the Minister's conditions.",
+  "innocent": "An application is no guarantee of cover. Section 7(4) allows the Board to accept an application if the prescribed requirements are met. Under s 6(4), the Board can grant special cover for a period it chooses if the Minister's conditions are met.",
   "amended": "Act 18 of 2025, s 3, tightens s 6(1)(b)(iii) for older new residents from 'not severely disabled' to 'not disabled', and widens s 6(4)(b) to 'disabled or severely disabled'. It starts on a date the Minister appoints, not shown in the files. s 6(1)(a) and (c)(iii) are unchanged, so the one-day cliff remains.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
-  "current": "changed since 2021, but not on this point: Act 18 of 2025, s 3, tightens the test for older new residents to 'not disabled' and lets the Board cover the 'disabled or severely disabled' case by case. Section 6(1)(a) and (c)(iii) are untouched. Act 18 of 2025 has been in force since 1 January 2026.",
+  "current": "Act 18 of 2025 took effect on 1 January 2026. Under s 6(1)(b), older new residents who first become citizens or permanent residents on or after that date must be 'not disabled' on that day. They must be able to perform all six listed daily activities without help all the time. The earlier test of no severe disability remains for earlier dates. Section 6(4) now also covers cases of disability short of severe disability. Sections 6(1)(a) and (c)(iii) are unchanged.",
   "lean": "B13_02",
   "reason": "Section 6 says this plainly. Caveats: the older person is not barred for ever, since the Board can accept an application under s 7 or cover a severely disabled person under s 6(4), and someone already insured under the old ElderShield stays insured there (s 11). The cohort line was a deliberate choice.",
   "theorems": [
-   "younger_always_covered: everyone born on or after 1 January 1980 is covered, disabled or not",
-   "older_disabled_only_by_permission: a severely disabled person born earlier is covered exactly when an application is accepted or the discretion is used",
-   "one_day_decides: move any severely disabled person's birthday across the line and automatic cover appears or vanishes"
+   "younger_always_covered: every Singapore citizen or permanent resident aged at least 30 and born on or after 1 January 1980 falls within s 6(1)(a), regardless of disability",
+   "older_disabled_only_by_permission: for the severely disabled older group modelled, cover requires an accepted application without timely withdrawal or valid special cover under s 6(4)",
+   "one_day_decides: for the severely disabled people modelled, changing the birthday from 31 December 1979 to 1 January 1980 changes automatic cover from no to yes"
   ],
   "rechecked": "Confirmed both routes in s 6 and read the whole 2025 amending Act; made the title name the scheme, added the ElderShield caveat and lowered the score. Start dates checked on 22 December 2026."
  },
@@ -90,7 +99,7 @@
   "id": "B13-03",
   "title": "Under 1929 air travel rules, a passenger's life is capped like 500 kg of cargo",
   "kind": "oddity",
-  "summary": "On flights still governed by the 1929 Warsaw Convention, the airline's liability for a dead or injured passenger is capped at 125,000 gold francs. Registered baggage and cargo is capped at 250 francs per kilogram. So a shipment over 500 kg has a higher cap than a human being. Under the later Hague version the passenger cap is 250,000 francs and the tipping point is 1,000 kg. Flights under the 1999 Montreal Convention have their own Act and different limits.",
+  "summary": "Where the original 1929 Warsaw Convention applies and the airline retains its Article 22 limits, its liability for a dead or injured passenger is capped at 125,000 gold francs. Registered baggage and cargo are capped at 250 francs per kilogram. So a lost shipment over 500 kg has a higher cap than a human being. Under the later Hague version the passenger cap is 250,000 francs and the tipping point is 1,000 kg. Flights under the 1999 Montreal Convention have their own Act and different limits.",
   "provisions": [
    {
     "act": "carriage-by-air-act",
@@ -112,12 +121,17 @@
    }
   ],
   "assumptions": [
-   "The flight is governed by the Warsaw or Warsaw (Hague) Convention, not the Montreal Convention 1999, which has its own Act and is counted in Special Drawing Rights",
-   "No special contract, no declared cargo value and no wilful misconduct, which would lift the caps",
-   "The figures are caps, not payouts: the actual loss must still be proved"
+   "The flight is governed by the Warsaw or Warsaw (Hague) Convention, outside the Montreal Convention 1999.",
+   "The carrier has met the applicable passenger ticket, baggage check and air waybill requirements.",
+   "No special contract raises the passenger limit and no special declaration raises the baggage or cargo limit.",
+   "No misconduct removing the limits under either version of Article 25 is proved.",
+   "This includes reckless conduct with knowledge that damage would probably result under the Hague version.",
+   "The whole shipment is lost.",
+   "The figures are maximums and the actual loss must still be proved.",
+   "The model uses whole kilograms and the same positive whole-number conversion factor for both caps."
   ],
   "example": "Warsaw: 125,000 / 250 = 500 kg. A lost 501 kg shipment is capped at 125,250 francs, a dead passenger at 125,000. Each franc is 65.5 mg of gold, 900 parts in 1,000 fine, so the passenger cap is 125,000 x 65.5 mg x 0.9 = 7,368,750 mg, about 7.37 kg of pure gold. The Hague version doubles it to about 14.74 kg.",
-  "innocent": "Most airline traffic now falls under the Montreal Convention, so this is a fallback for older treaty partners. The Minister may also publish dollar equivalents for the francs under s 6(4), so a court may never need to price gold. A cargo cap per kilogram has to pass any fixed sum at some weight.",
+  "innocent": "The Montreal Convention 1999 takes precedence in the circumstances set out in its Article 55. For partial cargo losses under the Hague version, Article 22(2)(b) counts the affected packages and any others under the same air waybill whose value is affected. The Minister may publish dollar equivalents for the francs under s 6(4), so a court may never need to price gold.",
   "amended": "Searched all 2022 to 2026 Acts for 'Carriage by Air': no mention. Unchanged.",
   "wow": 4,
   "confidence": 4,
@@ -126,7 +140,7 @@
   "lean": "B13_03",
   "reason": "The caps, the franc's gold content and the arithmetic check out. Corrections: the Act is the Carriage by Air Act 1988, not 1959; only the Hague text speaks of gold value at the date of judgment; and s 6(4) lets the Minister fix equivalents by order, which was missed. Any such order is not in the files. The comparison with cargo is new and is what the proof covers.",
   "theorems": [
-   "cargo_beats_passenger_iff: cargo has the higher cap exactly when it weighs more than 500 kg (Warsaw) or 1,000 kg (Hague), whatever a franc is worth",
+   "cargo_beats_passenger_iff: for whole kilograms and a common positive whole-number conversion factor, cargo has the higher cap exactly when it weighs more than 500 kg under Warsaw or 1,000 kg under Hague",
    "gold_per_passenger: the caps equal 7,368.75 g and 14,737.5 g of pure gold"
   ],
   "rechecked": "Re-read s 6 and art 22 in the First and Second Schedules and found no amending Act: caps and gold arithmetic confirmed; title now names the 1929 rules and the summary says Montreal flights are separate."
@@ -135,19 +149,19 @@
   "id": "B13-04",
   "title": "Trading a child: up to 4 years' jail. Keeping the traded child: up to 5",
   "kind": "penalty",
-  "summary": "Under the Children and Young Persons Act, taking part in a deal to hand over a child for money is punishable by up to 4 years' jail, and the section provides no fine. Keeping a child who was handed over that way can bring up to 5 years, a fine of up to $10,000, or both. Trafficking a child for exploitation is a separate crime with up to 10 years for a first offence.",
+  "summary": "Under the Children and Young Persons Act, taking part in a deal to hand over a child for money is punishable by up to 4 years' jail, and the section provides no fine. Keeping a child handed over that way, without lawful authority or excuse, can bring up to 5 years, a fine of up to $10,000, or both. Trafficking a child for exploitation is a separate crime with up to 10 years for a first offence.",
   "provisions": [
    {
     "act": "children-and-young-persons-act",
     "file": "section-016",
     "label": "Children and Young Persons Act 1993, s 16(1)",
-    "quote": "Every person who takes any part in any transaction the object or one of the objects of which is to transfer or confer … the possession, custody or control of a child or young person for any valuable consideration shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 4 years."
+    "quote": "Every person who takes any part in any transaction the object or one of the objects of which is to transfer or confer, wholly or partly, temporarily or permanently, the possession, custody or control of a child or young person for any valuable consideration shall be guilty of an offence and shall be liable on conviction to imprisonment for a term not exceeding 4 years."
    },
    {
     "act": "children-and-young-persons-act",
     "file": "section-016",
     "label": "Children and Young Persons Act 1993, s 16(2)",
-    "quote": "Every person who, without lawful authority or excuse, harbours or has in his or her possession, custody or control any child or young person with respect to whom the temporary or permanent possession, custody or control has been transferred or conferred for valuable consideration … shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 5 years or to both."
+    "quote": "Every person who, without lawful authority or excuse, harbours or has in his or her possession, custody or control any child or young person with respect to whom the temporary or permanent possession, custody or control has been transferred or conferred for valuable consideration by any other person within or outside Singapore shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 5 years or to both."
    },
    {
     "act": "children-and-young-persons-act",
@@ -157,9 +171,10 @@
    }
   ],
   "assumptions": [
-   "Only the Children and Young Persons Act is applied; trafficking for exploitation carries up to 10 years under a separate Act",
-   "The marriage or adoption defence in s 16(3) does not apply",
-   "Dealing for prostitution (Women's Charter, s 140) and payment for an adoption (Adoption of Children Act 2022, s 55) are left out"
+   "Only the Children and Young Persons Act is applied. Trafficking for exploitation carries up to 10 years under a separate Act.",
+   "The keeper has no lawful authority or excuse.",
+   "The marriage or adoption defence in s 16(3) does not apply.",
+   "Dealing for prostitution (Women's Charter, s 140) and payment for an adoption (Adoption of Children Act 2022, s 55) are left out."
   ],
   "example": "A hands his infant to B for $20,000 and B keeps the baby. A faces at most 4 years under s 16(1). B also took part in the deal, but for keeping the child B faces up to 5 years, a $10,000 fine, or both under s 16(2). Someone who brought the baby in on a false story faces the same 5 years and $10,000 under s 17.",
   "innocent": "Section 16(1) allows only prison, with no option of a fine alone, which can be read as the sterner message. Keeping a bought child is a continuing wrong, and serious cases can be charged as trafficking. Maximums are not typical sentences.",
@@ -167,7 +182,7 @@
   "wow": 4,
   "confidence": 5,
   "verdict": "holds with caveat",
-  "current": "changed since 2021, but not on this point: later Acts edit other parts of the Children and Young Persons Act, not ss 16 or 17. The Adoption of Children Act 2022, s 55, adds a separate offence of paying for an adoption (up to 3 years for a first offence). The 2022 Act has been in force since 15 October 2024.",
+  "current": "Later Acts changed other parts of the Children and Young Persons Act, leaving ss 16 and 17 unchanged. The Adoption of Children Act 2022, s 55, makes it a separate offence to pay for an adoption unless the payment is permitted by law or approved by the Guardian-in-Adoption. A first offence carries up to 3 years' jail. The 2022 Act has been in force since 15 October 2024.",
   "lean": "B13_04",
   "reason": "All three maximums are as quoted and no later Act touches ss 16 or 17. Caveats: jail-only can be seen as harsher in kind than 'fine or jail'; exploitation goes to the Prevention of Human Trafficking Act, dealing for prostitution to the Women's Charter, and payment for an adoption to the 2022 adoption Act.",
   "theorems": [
@@ -221,7 +236,7 @@
   "id": "B13-06",
   "title": "Unpaid CareShield Life premiums can get you stopped from leaving Singapore",
   "kind": "oddity",
-  "summary": "If a recovery body thinks a person who owes CareShield Life premiums is about to leave Singapore without paying, it may direct the police or immigration to stop the person until the premiums are paid or secured. The measures may include necessary force and holding the passport. A demand note must be served first. Knowingly leaving despite the direction can bring a fine of up to $5,000, up to 12 months' jail, or both.",
+  "summary": "If an authorised recovery body thinks a person who owes CareShield Life premiums is about to leave Singapore without paying, it may direct the police or immigration to stop the person until the premiums are paid or secured. The measures may include necessary force and holding the passport. A demand note must be served first. Knowingly leaving despite the direction without paying or providing security can bring a fine of up to $5,000, up to 12 months' jail, or both.",
   "provisions": [
    {
     "act": "careshield-life-and-long-term-care-act",
@@ -243,11 +258,14 @@
    }
   ],
   "assumptions": [
-   "The premium is overdue, a demand note has been served as s 23(2)(b) requires, and no waiver or security was given",
-   "The recovery body forms the opinion that the person is about or likely to leave Singapore without paying"
+   "The premium remains unpaid after the period allowed by the CPF Board under s 23(1).",
+   "A demand note has been served as s 23(2)(b) requires.",
+   "No waiver or security was given.",
+   "The Minister has authorised the recovery body to exercise this power.",
+   "The recovery body considers the person about or likely to leave Singapore without paying."
   ],
-  "example": "A member's CareShield Life premium stays unpaid for more than a month and a demand note is served. If the recovery body thinks he is about to leave without paying, it may issue a certificate and direct Immigration to stop him; the Act sets no minimum debt. Officers may use necessary force and hold his passport. Paying the officer on the spot is enough to let him go (s 28(5)). If he knows of the direction and leaves anyway, he risks up to $5,000 or 12 months' jail and arrest without warrant.",
-  "innocent": "The same power exists for income tax, GST, stamp duty and MediShield Life debts. Payment or security lifts the stop at once, and premiums can normally be taken from MediSave, so few people would reach this point.",
+  "example": "A member's CareShield Life premium remains unpaid after the period allowed by the CPF Board, which must be at least one month from the start of the insurance period. A demand note is served. If the authorised recovery body thinks he is about to leave without paying, it may issue a certificate and direct Immigration to stop him. The Act sets no minimum debt. Officers may use necessary force and hold his passport. Paying the outstanding amount to an immigration officer on the spot is enough to let him go (s 28(5)). If he knows of the direction and leaves anyway without paying or providing security, he risks up to $5,000, up to 12 months' jail, or both, and arrest without warrant.",
+  "innocent": "Similar powers exist for income tax, GST, stamp duty and MediShield Life debts. Payment or security lifts the stop, and premiums can normally be taken from MediSave.",
   "amended": "Act 18 of 2025 amended ss 2, 6, 61, 63 and the First Schedule and added s 61A (service of demand notes) and a Fourth Schedule. Act 19 of 2025 changed a definition in s 2, and Act 22 of 2026 changed ss 56 and 60. Section 28 unchanged.",
   "wow": 3,
   "confidence": 5,
@@ -262,12 +280,12 @@
   "id": "B13-07",
   "title": "Defying a condo tribunal's order: up to 5 years' jail. A loose window: up to 1",
   "kind": "penalty",
-  "summary": "Contravening an order of a Strata Titles Board, even an interim one, can bring a fine of up to $10,000, up to 5 years' jail, or both. Failing, without reasonable excuse, to keep a window or other exterior feature securely fixed can bring up to $20,000, 12 months, or both. Until 1 October 2025 the window offence was in the same strata Act, with the same 12 months and a $10,000 fine; it is now in the Building Control Act. If a falling window hurts someone, heavier charges are possible.",
+  "summary": "Contravening an order of a Strata Titles Board, even an interim one, can bring a fine of up to $10,000, up to 5 years' jail, or both. Failing, without reasonable excuse, to keep a window or other exterior feature covered by building regulations securely fixed can bring up to $20,000, 12 months, or both. Until 1 October 2025 the window offence was in the same strata Act, with the same 12 months and a $10,000 fine. It is now in the Building Control Act. If a falling window hurts someone, heavier charges are possible.",
   "provisions": [
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-120",
-    "label": "Building Maintenance and Strata Management Act 2004, s 120(2)",
+    "label": "Building (Strata Management) Act 2004, s 120(2)",
     "quote": "A person who contravenes any order (including an interim order) made under this Part or the Land Titles (Strata) Act 1967 shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 5 years or to both."
    },
    {
@@ -279,21 +297,22 @@
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-009",
-    "label": "Building Maintenance and Strata Management Act 2004, s 9(1), repealed on 1 October 2025",
+    "label": "Building (Strata Management) Act 2004, s 9(1), repealed on 1 October 2025",
     "quote": "Any person responsible for an exterior feature of a building who, without reasonable excuse, fails to keep or maintain the exterior feature in such manner as to be securely fixed to the building and as will prevent any collapse, partly or wholly, of the exterior feature or its support shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both."
    }
   ],
   "assumptions": [
-   "The order of the Board is valid and was served",
-   "No separate charge is brought under the Penal Code for injury caused by a falling object"
+   "The order of the Board is valid and was served.",
+   "The window is an exterior feature prescribed by building regulations, and Y is responsible for it.",
+   "No separate charge is brought under the Penal Code for injury caused by a falling object."
   ],
-  "example": "Owner X ignores a Board order in a dispute with his neighbours: up to 5 years under s 120(2). Owner Y, without reasonable excuse, lets a window frame rot until it falls into an empty car park: up to 12 months, under s 25H(1) of the Building Control Act, as under the old s 9(1). Y also has defences X lacks, for example having relied in good faith on a contractor and named him by statutory declaration within 7 days.",
+  "example": "Owner X ignores a Board order in a dispute with his neighbours and faces up to 5 years under s 120(2). Owner Y, without reasonable excuse, lets a window frame rot until it falls into an empty car park. Y faces up to 12 months under s 25H(1) of the Building Control Act, as under the old s 9(1). Under s 25H(4), Y can establish a defence by naming the contractor Y appointed to manage and maintain the window at all relevant times. Y must give the Commissioner of Building Control a statutory declaration naming the contractor by the seventh day after being served with notice of the alleged offence. Y must also satisfy the court that Y relied in good faith on the contractor's services after making any proper inquiry the circumstances called for.",
   "innocent": "Section 120 punishes defiance of a tribunal, which is close to contempt, rather than the quarrel underneath. If a falling window hurts someone, heavier charges under other laws are possible.",
   "amended": "Act 12 of 2020 (Building Control (Amendment) Act 2020), s 48(d), repeals Part 3 of this Act, including s 9, and s 21 re-enacts the offence as s 25H of the Building Control Act with a fine of up to $20,000 and the same 12 months. The 2021 text still prints s 9, and the start date is not in the text we hold. No Act of 2022 to 2026 touches s 120. Act 12 of 2020, s 48(b), renames the Act the Building (Strata Management) Act 2004; two Acts of 2026 already use that name, but the start date is not in the text we hold.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
-  "current": "changed: Act 12 of 2020, ss 21 and 48(d), moved the window offence to s 25H of the Building Control Act and doubled its fine to $20,000, in force since 1 October 2025. Section 120 is unchanged.",
+  "current": "The Building (Strata Management) Act 2004 (formerly Building Maintenance and Strata Management Act 2004) took its new name on 1 October 2025. On that date Act 12 of 2020, ss 21 and 48, moved the window offence to s 25H of the Building Control Act and doubled its maximum fine to $20,000. Section 120(2) is unchanged. Act 25 of 2021, s 87(c), amended the enforcement wording in s 120(1).",
   "lean": "B13_07",
   "reason": "Every jail term in the strata Act was listed: 5 years is the longest and 2 years the next. The window comparison holds before and after the 2020 move, because the jail term stays at 12 months. The caveat is that the two offences punish different things, disobedience and neglect, so the gap can be defended.",
   "theorems": [
@@ -325,15 +344,15 @@
     "act": "womens-charter",
     "file": "section-161",
     "label": "Women's Charter 1961, s 161(1)",
-    "quote": "A woman or girl must not be detained under this Part … after she attains 21 years of age or marries."
+    "quote": "A woman or girl must not be detained under this Part, except for the purpose of an inquiry, after such arrangements have been made for her welfare as the Director-General considers necessary or after she attains 21 years of age or marries."
    }
   ],
   "assumptions": [
    "The girl was detained, or a bond or security was taken in respect of her, under this Act",
    "She is still below 18; at 18 the rule falls away"
   ],
-  "example": "A court orders a 14-year-old girl's parents to enter into a bond to care for her properly (s 54(1)(a)). At 17 she wants to marry. Anyone under 18 already needs a special licence for a civil marriage (Women's Charter, ss 9 and 21); s 19 adds a protector's written consent. A 17-year-old boy with the same history does not need that consent. Under the Women's Charter, a woman normally cannot be kept in detention once she marries (s 161(1)), but may not marry without the consent of the Director-General, who detains her (s 162).",
-  "innocent": "These rules protect girls taken out of exploitation, where a quick marriage was a known way back into someone's control. Marriage below 18 is rare and already needs a licence.",
+  "example": "A court orders a 14-year-old girl's parents to enter into a bond to care for her properly (s 54(1)(a)). The parents enter into the bond. At 17 she wants to marry. Anyone under 18 already needs a special licence for a civil marriage (Women's Charter, ss 9 and 21). Section 19 adds a protector's prior written consent. A 17-year-old boy with the same history does not need that consent. Under Part 11 of the Women's Charter, detention ends on marriage except for an inquiry (s 161(1)). A woman or girl detained under that Part, or for whom security was furnished under s 156(3), needs the Director-General's prior written consent to marry (s 162).",
+  "innocent": "The protector's consent is additional to the special licence required for a civil marriage below 18.",
   "amended": "Section 19 is untouched by the Acts of 2022 to 2026 that amend the Children and Young Persons Act. Act 3 of 2022 reworded ss 9 and 21 of the Women's Charter (special licences), and Act 21 of 2023 amended ss 156 and 160, but neither touched ss 161 or 162.",
   "wow": 3,
   "confidence": 4,
@@ -388,39 +407,40 @@
  },
  {
   "id": "B13-10",
-  "title": "Owe your condo $1: barred from its council election. Bankrupt but declared: allowed",
+  "title": "$1 overdue 3 days before a condo election bars an owner. Declared bankruptcy alone does not",
   "kind": "cliff",
-  "summary": "An owner cannot be elected to a condominium's council if any part of the money owed on the unit is overdue on the third day before the election. The section sets no minimum, so on its words $1 is enough. An undischarged bankrupt with nothing overdue on the unit can stand, as long as the bankruptcy is declared in writing at nomination.",
+  "summary": "An owner cannot be elected to a condominium's council if any part of the money owed on the unit is overdue on the third day before the election. The section sets no minimum, so on its words $1 is enough. An otherwise eligible undischarged bankrupt with nothing overdue on the unit that day can stand if the bankruptcy is declared in writing at nomination.",
   "provisions": [
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-053",
-    "label": "Building Maintenance and Strata Management Act 2004, s 53(7)(a)",
+    "label": "Building (Strata Management) Act 2004, s 53(7)(a)",
     "quote": "all or any part of the contributions and any other moneys levied or recoverable by the management corporation under this Act in respect of that lot are in arrears"
    },
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-053",
-    "label": "Building Maintenance and Strata Management Act 2004, s 53(9)",
+    "label": "Building (Strata Management) Act 2004, s 53(9)",
     "quote": "an undischarged bankrupt is eligible for election as a member of the council if, and only if, his or her status as an undischarged bankrupt is declared in writing, whether by himself or herself or by another, at the time of his or her nomination"
    }
   ],
   "assumptions": [
-   "The candidate is otherwise eligible under s 53(6)",
-   "The arrears, however small, are moneys levied or recoverable in respect of the lot, including interest under s 40(6)(b)"
+   "The owner meets s 53(6) and is not disqualified under s 53(8).",
+   "The candidate meets the applicable rules for the office and nomination under ss 53(9A), 53(9B), 53A and 53B.",
+   "The arrears are amounts levied or recoverable in respect of the unit, including interest under s 40(6)(b)."
   ],
-  "example": "M has paid her fees but owes $1.20 in late interest. It is still unpaid on the third day before the election, so she is ineligible, and paying the next day does not help. N is an undischarged bankrupt whose unit has nothing overdue. He declares it in writing at nomination and may stand, even for treasurer.",
+  "example": "M has paid her fees but owes $1.20 in late interest. It is still unpaid on the third day before the election, so she is ineligible, and paying the next day does not help. N is an undischarged bankrupt whose unit has nothing overdue. He declares it in writing at nomination and meets the other eligibility requirements. He may stand, even for treasurer if he is neither chairperson nor secretary and this would not be his third consecutive term as treasurer.",
   "innocent": "Collecting fees is the council's core job, so arrears are a direct conflict, while bankruptcy is disclosed and voters can decide. A bankrupt with arrears is barred too. The fixed day gives the secretary a clean list.",
   "amended": "Searched the 2022-2026 Acts for 'Building Maintenance and Strata Management': the amendments found touch ss 13, 19, 21, 26, 37, 38 and 92 and rename the Act the Building (Strata Management) Act 2004. Section 53 unchanged.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds",
-  "current": "unchanged since 2021 (s 53). Act 12 of 2020, s 48(b), renamed the Act the Building (Strata Management) Act 2004, in force since 1 October 2025.",
+  "current": "Section 53 is unchanged since 2021. The Building (Strata Management) Act 2004 (formerly Building Maintenance and Strata Management Act 2004) took its new name on 1 October 2025 under Act 12 of 2020, s 48(b).",
   "lean": "B13_10",
   "reason": "Section 53(7) says 'all or any part', with no minimum, and s 53(9) lets a declared bankrupt stand. Nothing else in ss 53 to 54 changes this: becoming bankrupt is not even on the list of events that vacate the office. By contrast, a sitting member can be removed without a general meeting for arrears only after more than 3 months.",
   "theorems": [
    "one_cent_bars: any arrears on the third day before the election bar the owner, whatever is paid afterwards",
-   "declared_bankrupt_may_stand: every declared bankrupt with nothing overdue that day may stand",
+   "declared_bankrupt_may_stand: every otherwise eligible declared bankrupt with nothing overdue on the third day before the election may stand",
    "example_pair: $1.20 paid two days before the election is too late, while the declared bankrupt is eligible"
   ],
   "rechecked": "Confirmed s 53(7) and (9), and that the insolvency Act's list of disqualifications does not cover condo councils; replaced 'welcome' and put 'nothing overdue' in the summary. Start dates checked on 22 December 2026."
@@ -429,39 +449,40 @@
   "id": "B13-11",
   "title": "Two owners out of a thousand can be enough for a condo's general meeting",
   "kind": "gap",
-  "summary": "A condominium's general meeting normally needs owners of 30% of the share value. If there is no quorum within half an hour, the meeting may go ahead with just 2 owners there in person, unless owners themselves had demanded the meeting. If those two are paid up, they can elect the council, set the contributions and approve the budget for everyone.",
+  "summary": "A condominium's general meeting normally needs owners of 30% of the share value. If there is no quorum within half an hour, the meeting may go ahead with just 2 owners there in person, unless owners themselves had demanded the meeting. If those two are entitled to vote and agree, they can elect the council, set the contributions and approve the budget for everyone.",
   "provisions": [
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "schedule-01",
-    "label": "Building Maintenance and Strata Management Act 2004, First Schedule, para 3(3)",
+    "label": "Building (Strata Management) Act 2004, First Schedule, para 3(3)",
     "quote": "if within half an hour appointed for holding a general meeting of a management corporation or subsidiary management corporation, no quorum of subsidiary proprietors of the management corporation or subsidiary management corporation (as the case may be) is present, the general meeting may be held as if a quorum is present if there are 2 or more such subsidiary proprietors present in person"
    },
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "schedule-01",
-    "label": "Building Maintenance and Strata Management Act 2004, First Schedule, para 11",
+    "label": "Building (Strata Management) Act 2004, First Schedule, para 11",
     "quote": "A general meeting of a management corporation or subsidiary management corporation (as the case may be) is, subject to paragraph 3, validly held even though the only person present at the meeting is the chairperson of the management corporation or subsidiary management corporation, as the case may be."
    }
   ],
   "assumptions": [
-   "The meeting was properly notified and was not called on a requisition by owners, which para 3(4) excludes",
-   "The two owners have paid their contributions, so they may vote, and only ordinary resolutions are passed"
+   "The meeting was properly notified and was not called on a requisition by owners, which para 3(4) excludes.",
+   "No quorum was present at any point in the first half-hour.",
+   "The two owners are entitled to vote and agree on the motions."
   ],
   "example": "In a condominium of 1,000 equal units, 2 owners turn up. The normal quorum is 30% of the share value, or 300 units, in person or by proxy. After half an hour the meeting may go ahead with those 2, who hold 0.2%. If they are entitled to vote, they can elect the council, set the maintenance and sinking fund contributions and approve the budget for all 1,000 units. A single owner cannot: alone, he needs 30%, counting any proxies he holds.",
-  "innocent": "Without this rescue a condominium with uninterested owners could never hold a valid meeting. Every owner gets at least 14 days' notice with the motions, and special and 90% resolutions still need real share-value support.",
+  "innocent": "Normally at least 14 days' notice is required. A special resolution can authorise shorter notice under paragraph 1(6). Special and 90% resolutions ordinarily require a meeting on or after the 22nd day after notice of the motion. They need 75% and 90% respectively of the share value represented by valid votes cast. With proper notice, the same two owners could pass them too.",
   "amended": "Searched under both names of the Act: Acts 43/2022, 23/2023, 32/2024, 5/2025, 15/2026 and 20/2026 amend other provisions. First Schedule paras 3 and 11 unchanged.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds",
-  "current": "unchanged since 2021 (First Schedule, para 3). Act 12 of 2020, s 48(b), renamed the Act the Building (Strata Management) Act 2004, in force since 1 October 2025.",
+  "current": "First Schedule paragraph 3 is unchanged since 2021. The Building (Strata Management) Act 2004 (formerly Building Maintenance and Strata Management Act 2004) took its new name on 1 October 2025 under Act 12 of 2020, s 48(b).",
   "lean": "B13_11",
   "reason": "Paragraph 3(3) is clear and has no minimum share. It is a deliberate anti-deadlock rule, but the result is still striking. The original said one person can suffice only if that owner holds 30%; proxies count too, so that was corrected.",
   "theorems": [
-   "two_are_enough: after half an hour, two owners in person are enough whatever share they hold",
-   "no_minimum_share: however tiny a fraction you name, a valid meeting can be held by owners with less than that",
+   "two_are_enough: after half an hour without a quorum, two owners in person are enough whatever share they hold",
+   "no_minimum_share: however tiny a fraction you name, a valid meeting can be held by two owners with less than that",
    "one_alone_needs_thirty_percent: one owner alone needs 30% of the share value, proxies included, however long the wait",
-   "example_thousand: with 1,000 equal units, 2 owners cannot start on time but can half an hour later"
+   "example_thousand: with 1,000 equal units, 2 owners cannot start on time but can after half an hour without a quorum"
   ],
   "rechecked": "Confirmed para 3(3) and (4) and the voting rule in para 2; toned down 'run the whole meeting' and added the exception for meetings demanded by owners to the summary. Start dates checked on 22 December 2026."
  },
@@ -469,38 +490,40 @@
   "id": "B13-12",
   "title": "Ignoring a condo fee demand for two weeks can be a crime",
   "kind": "oddity",
-  "summary": "If a maintenance fee is still unpaid 30 days after it was due, the management may serve a written demand. An owner who has not paid before the 14th day after that commits an offence, with a fine of up to $10,000 plus up to $100 for each day it stays unpaid after conviction. The section sets no minimum debt and carries no jail.",
+  "summary": "If a maintenance fee remains unpaid after the 30-day payment period, the management may serve a written demand. An owner who fails to pay the fee and any interest due before the 14th day after service commits an offence. Sunday and public-holiday rules can extend these deadlines. The fine is up to $10,000 plus up to $100 for each day or part of a day the debt stays unpaid after conviction. The section sets no minimum debt and carries no jail.",
   "provisions": [
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-040",
-    "label": "Building Maintenance and Strata Management Act 2004, s 40(10)",
+    "label": "Building (Strata Management) Act 2004, s 40(10)",
     "quote": "A subsidiary proprietor who fails to pay any contribution or interest due and owing to a management corporation before the 14th day after the date of service of any written demand mentioned in subsection (9) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $10,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the contribution or interest or both remain unpaid after conviction."
    },
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-040",
-    "label": "Building Maintenance and Strata Management Act 2004, s 40(9)",
+    "label": "Building (Strata Management) Act 2004, s 40(9)",
     "quote": "is not paid on or before the 30th day after it becomes due and payable, the management corporation may serve a written demand"
    }
   ],
   "assumptions": [
-   "The contribution was validly levied and the written demand validly served",
-   "Maximum fines are ceilings, not typical fines"
+   "The contribution was validly levied and the written demand validly served.",
+   "No Sunday or public-holiday extension under Interpretation Act s 50 affects these deadlines.",
+   "Payment covers the whole contribution and any interest due.",
+   "Maximum fines are ceilings, not typical fines."
   ],
-  "example": "A $250 fee falls due and is not paid within 30 days. The management serves a demand on day 31. Paying on day 44 is safe; paying on day 45, the 14th day after service, is already too late. The maximum fine is $10,000, which is 40 times the fee. If the $250 is still unpaid 30 days after conviction, up to $3,000 more can be added.",
+  "example": "A $250 fee falls due and is not paid within 30 days. The management serves a demand on day 31. Assume no Sunday or public-holiday extension applies. Paying the fee and any interest due on day 44 is safe. Paying on day 45, the 14th day after service, is already too late. The maximum fine is $10,000, which is 40 times the fee. For 30 days of continuing non-payment after conviction, up to $3,000 more can be added.",
   "innocent": "The fees pay for lifts, fire systems and cleaning for everyone, so Parliament backed collection with a criminal penalty. In practice small debts can be sued for instead, and s 131 allows offences prescribed as compoundable to be settled for at most $5,000.",
   "amended": "Searched under both names of the Act: Acts 43/2022, 23/2023, 32/2024, 5/2025, 15/2026 and 20/2026 amend other sections. Section 40 unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds",
-  "current": "unchanged since 2021 (s 40). Act 12 of 2020, s 48(b), renamed the Act the Building (Strata Management) Act 2004, in force since 1 October 2025.",
+  "current": "Section 40 is unchanged since 2021. The Building (Strata Management) Act 2004 (formerly Building Maintenance and Strata Management Act 2004) took its new name on 1 October 2025 under Act 12 of 2020, s 48(b).",
   "lean": "B13_12",
   "reason": "Section 40(10) is as quoted, with no minimum amount and no 'reasonable excuse' wording. The original title, '14 days late', was wrong: the fee must first be 30 days overdue and then a demand must be served, so the earliest the offence can arise is day 45.",
   "theorems": [
-   "fourteenth_day_too_late: paying on the 14th day after the demand is already an offence; the 13th is the last safe day",
-   "safe_for_44_days: nobody who pays within 44 days of the due date commits the offence",
-   "example_250: for a $250 fee the maximum fine is 40 times the debt, and 30 more days adds up to $3,000"
+   "fourteenth_day_too_late: absent a statutory extension, paying on the 14th day after service is already too late and the 13th is the last safe day",
+   "safe_for_44_days: nobody who pays in full within 44 days of the due date commits the offence",
+   "example_250: for a $250 fee the maximum fine is 40 times the fee, and 30 more days of non-payment can add up to $3,000"
   ],
   "rechecked": "Confirmed s 40(9) and (10) and the day count; the title now says 'can be' and the summary says there is no jail. Start dates checked on 22 December 2026."
  },
@@ -524,13 +547,14 @@
    }
   ],
   "assumptions": [
-   "The conviction is under s 48(1) and (2), without proof of the intent that s 48(3) requires",
-   "The lie is material but no premium was undercharged and no benefit was or would have been overpaid",
-   "Only this Act is applied; general criminal law on false statements is left aside",
-   "The penalty is read as a maximum (Interpretation Act, s 41); at $0 that makes no difference"
+   "The conviction is under s 48(1) and (2), without proof of the intent that s 48(3) requires.",
+   "The lie is material but caused no premium undercharge or overpayment of a benefit or claim.",
+   "Accepting the declaration as correct would also have caused no such undercharge or overpayment.",
+   "Only this Act is applied. General criminal law on false statements is left aside.",
+   "The penalty is read as a maximum under Interpretation Act s 41. At $0 that makes no difference."
   ],
-  "example": "An applicant knowingly hides a condition to be accepted into the scheme, pays the full premium, and is found out before making any claim. Nothing was undercharged and nothing overpaid, so the relevant amount is $0 and so is the penalty. For a company it is 5 x $0, also $0. If the prosecution proves he intended a benefit to be overpaid, s 48(3) allows up to $5,000 or 12 months' jail, or both.",
-  "innocent": "Section 48(2) is designed as a restitution-style penalty that scales with the money at stake, and genuinely deliberate cheating is prosecuted under s 48(3), which carries a fine and imprisonment regardless of the sums involved.",
+  "example": "An applicant knowingly hides a condition to be accepted into the scheme, pays the full premium, and is found out before making any claim. Assume no premium was undercharged and no benefit or claim was overpaid. Neither would have happened had the declaration been accepted as correct. The relevant amount and the maximum penalty are then $0. For a company the maximum is 5 times $0, also $0. If the prosecution proves he intended a benefit to be overpaid, s 48(3) allows a fine of up to $5,000, up to 12 months' jail, or both.",
+  "innocent": "The penalty under s 48(2) scales with the money at stake. An offence committed with the intention of causing a premium to be undercharged or a benefit or claim to be overpaid can be prosecuted under s 48(3). An individual can then face a fine, imprisonment or both even when the relevant amount is $0.",
   "amended": "Act 18 of 2025 amended ss 2, 6, 61, 63 and the First Schedule and added s 61A and a Fourth Schedule. Act 19 of 2025 changed a definition in s 2, and Act 22 of 2026 changed ss 56 and 60. Section 48 unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -539,9 +563,9 @@
   "lean": "B13_13",
   "reason": "Section 48(2) has no fine or jail of its own, and 'relevant amount' can be zero. Caveats: the lie must be material; the prosecutor would usually try to prove intent under s 48(3); a court might count the benefits a false declaration would have led to; and other laws, such as Penal Code s 182 on false information to a public servant, may also apply.",
   "theorems": [
-   "zero_iff_no_money: the penalty is $0 exactly when the lie moved no money, for individuals and companies alike",
-   "intent_adds_at_least_5000: for an individual, proof of intent always raises the ceiling by at least $5,000",
-   "example_no_claim: full premium and no claim gives $0, against a $5,000 ceiling with intent"
+   "zero_iff_no_money: the maximum penalty is zero exactly when the statutory relevant amount, including hypothetical effects, is zero",
+   "intent_adds_at_least_5000: for an individual, proof of the specified intent always raises the monetary ceiling by at least $5,000",
+   "example_no_claim: a zero relevant amount gives a $0 maximum without the specified intent and a $5,000 individual monetary ceiling with it"
   ],
   "rechecked": "Confirmed s 48 is unamended; the title now limits the claim to this Act, and the summary treats the penalty as a maximum and warns that other laws could be used."
  },

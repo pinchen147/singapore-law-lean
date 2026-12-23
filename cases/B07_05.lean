@@ -1,51 +1,51 @@
 /-!
-# As written, a private eye needs approval to trail anyone working in a government building
+# As written, agencies need approval to take jobs trailing workers in government buildings
 
-Provisions: Private Security Industry Act 2007, s 11(1), (2)(b), (2)(c)(iii), (5).
+Provisions: Private Security Industry Act 2007, s 11(1), (2)(b), (2)(c)(iii), (3), (5).
 
-Assumptions: a private investigation agency accepts the job for reward; no exemption applies; the words
-"any person residing or working therein" are read plainly, with no link to the building required. Only the
-listed grounds (b) and (c)(iii) are modelled.
+Assumptions: an agency is asked to supply a private investigator for reward. The premises are in
+Singapore. No exemption or other ground for approval applies. On the literal reading, surveillance
+of someone working there need not relate to the building. The defence concerns a charge under
+s 11(1) relating to a listed individual.
 -/
 namespace B07_05
-
-/-- Where and why the person is watched. The Act does not mention either, so neither affects the result. -/
-inductive Purpose | divorce | insurance | spying
-inductive Place | atWork | atHome | atRestaurant
 
 /-- The person to be watched. -/
 structure Target where
   listedIndividual : Bool       -- s 11(2)(b): political figure, diplomat, or household family member
   worksInGovBuilding : Bool     -- s 11(2)(c)(iii): resides or works in a building the Government owns or occupies
 
-structure Job where
+/-- Purpose and place are arbitrary types. Neither restricts the workplace ground in this reading. -/
+structure Job (Purpose Place : Type) where
   target : Target
   purpose : Purpose
   place : Place
 
+variable {P L : Type}
+
 /-- s 11(2): the job is a "security assignment", so s 11(1) demands prior written approval. -/
-def NeedsApproval (j : Job) : Prop :=
+def NeedsApproval (j : Job P L) : Prop :=
   j.target.listedIndividual = true ∨ j.target.worksInGovBuilding = true
 
 /-- s 11(5): the defence concerns only an individual mentioned in s 11(2)(b). -/
-def WrittenDefence (j : Job) (couldHaveKnown : Bool) : Prop :=
-  j.target.listedIndividual = true ∧ couldHaveKnown = false
+def WrittenDefence (j : Job P L) (provedUnaware provedCouldNotReasonablyKnow : Bool) : Prop :=
+  j.target.listedIndividual = true ∧ provedUnaware = true ∧ provedCouldNotReasonablyKnow = true
 
-/-- An ordinary person who works in a government building: approval is needed whatever the purpose and
-place, and the written defence is never open, even to an agency that could not have known. -/
-theorem ordinary_worker_approval_and_no_defence (p : Purpose) (l : Place) (couldHaveKnown : Bool) :
-    NeedsApproval ⟨⟨false, true⟩, p, l⟩ ∧ ¬ WrittenDefence ⟨⟨false, true⟩, p, l⟩ couldHaveKnown := by
+/-- For any purpose and place, an unlisted worker triggers approval without the s 11(5) defence. -/
+theorem ordinary_worker_approval_and_no_defence (p : P) (l : L) (u r : Bool) :
+    NeedsApproval ⟨⟨false, true⟩, p, l⟩ ∧ ¬ WrittenDefence ⟨⟨false, true⟩, p, l⟩ u r := by
   simp [NeedsApproval, WrittenDefence]
 
-/-- The same agency with the same honest ignorance has the defence for a listed individual. -/
-theorem listed_individual_has_the_defence (w : Bool) (p : Purpose) (l : Place) :
-    NeedsApproval ⟨⟨true, w⟩, p, l⟩ ∧ WrittenDefence ⟨⟨true, w⟩, p, l⟩ false := by
+/-- For a listed target, the agency must prove both elements of s 11(5). -/
+theorem listed_individual_has_the_defence (w : Bool) (p : P) (l : L) (u r : Bool) :
+    NeedsApproval ⟨⟨true, w⟩, p, l⟩ ∧
+    (WrittenDefence ⟨⟨true, w⟩, p, l⟩ u r ↔ u = true ∧ r = true) := by
   simp [NeedsApproval, WrittenDefence]
 
 /-- Two cashiers, same divorce job, both watched at a restaurant: only the workplace differs. -/
 theorem two_cashiers :
-    ¬ NeedsApproval ⟨⟨false, false⟩, .divorce, .atRestaurant⟩ ∧
-    NeedsApproval ⟨⟨false, true⟩, .divorce, .atRestaurant⟩ := by
+    ¬ NeedsApproval ⟨⟨false, false⟩, "divorce", "restaurant"⟩ ∧
+    NeedsApproval ⟨⟨false, true⟩, "divorce", "restaurant"⟩ := by
   simp [NeedsApproval]
 
 #print axioms ordinary_worker_approval_and_no_defence

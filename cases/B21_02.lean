@@ -36,9 +36,18 @@ theorem one_more_home_tips_it (d : Nat) (ps : List Place) (p : Place) (hp : coun
 
 /-- A courier with three deliveries in one district, and the same three spread over two districts. -/
 theorem example_courier :
-    ¬ presumed 1 [⟨1, true, false⟩, ⟨1, true, false⟩] ∧
+    (∀ d, ¬ presumed d [⟨1, true, false⟩, ⟨1, true, false⟩]) ∧
     presumed 1 [⟨1, true, false⟩, ⟨1, true, false⟩, ⟨1, true, false⟩] ∧
-    ¬ presumed 1 [⟨1, true, false⟩, ⟨1, true, false⟩, ⟨2, true, false⟩] := by decide
+    (∀ d, ¬ presumed d [⟨1, true, false⟩, ⟨1, true, false⟩, ⟨2, true, false⟩]) := by
+  refine ⟨fun d => two_places_never_enough d _ (by decide), by decide, ?_⟩
+  intro d
+  by_cases h₁ : 1 = d
+  · subst d
+    decide
+  by_cases h₂ : 2 = d
+  · subst d
+    decide
+  simp [presumed, seenAt, counts, h₁, h₂]
 
 #print axioms two_places_never_enough
 #print axioms one_more_home_tips_it

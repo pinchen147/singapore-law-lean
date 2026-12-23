@@ -1,9 +1,9 @@
 [
  {
   "id": "B15-01",
-  "title": "As written, selling one plucked hair risks ten years; selling your kidney risks one",
+  "title": "As written, selling a plucked hair risks up to 10 years in jail. Your kidney, up to 1 year",
   "kind": "penalty",
-  "summary": "A person who agrees to sell an organ from their own body faces at most $10,000 and 12 months. A person who agrees to sell other 'human tissue' from their own body faces up to $100,000 and 10 years. Human tissue means any human material that includes cells, and the hair exclusion covers only hair cut without its root, so on these words a hair plucked with its root is on the ten-year side. No one would expect a prosecution over one hair, and a court might read the law more narrowly.",
+  "summary": "A person who agrees to sell an organ from their own body faces at most $10,000 and 12 months. A person who agrees to sell other human tissue covered by s 32 faces up to $100,000 and 10 years. Human tissue means material from the human body containing human cells, subject to the First Schedule exclusions. Section 32 also excludes material covered by specified laws on organs, blood, human eggs, sperm and embryos. The hair exclusion covers a shaft cut without its root or follicle. On these assumptions, a hair plucked with its root falls on the ten-year side.",
   "provisions": [
    {
     "act": "human-organ-transplant-act",
@@ -27,7 +27,7 @@
     "act": "human-biomedical-research-act",
     "file": "section-032",
     "label": "Human Biomedical Research Act 2015, s 32(6)(a)",
-    "quote": "This section and section 33 do not apply to any human tissue where any of the following provisions applies to that tissue … section 13 or 14 of the Human Organ Transplant Act 1987"
+    "quote": "This section and section 33 do not apply to any human tissue where any of the following provisions applies to that tissue:\n\n(a) section 13 or 14 of the Human Organ Transplant Act 1987"
    },
    {
     "act": "human-biomedical-research-act",
@@ -49,14 +49,15 @@
    }
   ],
   "assumptions": [
-   "The seller agrees to sell material from their own body for more than expenses.",
-   "A plucked hair with its root is human biological material and is not an 'organ' or 'blood', so the Human Organ Transplant Act does not take it over.",
-   "The hair is still individually identifiable or has not been substantially processed (First Schedule, para 4).",
-   "We compare maximum sentences, not likely ones.",
-   "No exemption under s 57 of the Human Biomedical Research Act 2015 applies."
+   "The seller agrees to sell material from their own body for more than permitted expenses.",
+   "A plucked hair with its root contains human cells and is neither an organ nor blood.",
+   "The hair is still individually identifiable or has not been substantially processed under paragraph 4 of the First Schedule.",
+   "No government benefit scheme or other exception under s 13(4), (5) or (8) or s 32(4) applies.",
+   "No exemption under s 57 of the Human Biomedical Research Act 2015 applies.",
+   "We compare maximum sentences, not likely ones."
   ],
-  "example": "Kidney: organ, so Human Organ Transplant Act s 13(2) applies and s 32(6)(a) switches off the research Act. Maximum $10,000 and 12 months. Hair with root: not an organ or blood, and not the excluded 'hair shaft, cut without dermal hair root', so s 32(2) applies. Maximum $100,000 and 120 months. That is 10 times the fine and 10 times the jail.",
-  "innocent": "The low organ penalty is probably deliberate mercy for desperate donors, and the 2015 Act was aimed at a commercial tissue trade. A court could also say a trivial hair sale is not worth prosecuting. The two maximums still sit this way round.",
+  "example": "A kidney is an organ, so Human Organ Transplant Act s 13(2) applies and s 32(6)(a) switches off ss 32 and 33 of the research Act. The maximum is $10,000 and 12 months. A hair plucked with its root is assumed to be neither an organ nor blood. It falls outside the hair exclusion, so s 32(2) applies. The maximum is $100,000 and 120 months. That is 10 times the fine and 10 times the jail.",
+  "innocent": "The First Schedule expressly excludes a hair shaft cut without its root or follicle. Whether a particular plucked hair counts as human tissue depends on what came out with it. The maximum penalties do not tell us whether anyone would prosecute a sale of one hair.",
   "amended": "Searched both Act names in the 2022 to 2026 Acts. Human Organ Transplant Act: Acts 11 and 31 of 2023, 19 of 2025, 1 and 22 of 2026 change titles, definitions of licensee and permanent resident, and administration, not s 13. Human Biomedical Research Act: Act 19 of 2025 changes 'healthcare institution' and others are administrative; s 32 and the First Schedule are unchanged.",
   "wow": 5,
   "confidence": 4,
@@ -73,7 +74,7 @@
  },
  {
   "id": "B15-02",
-  "title": "Buy a kidney for yourself: up to one year's jail. For your child: ten",
+  "title": "Buy a kidney for yourself and face up to 1 year in jail. For your child, up to 10 years",
   "kind": "penalty",
   "summary": "A patient who pays for an organ to go into his or her own body is carved out of the heavy offence and faces only the basic one: up to $10,000 and 12 months. Someone who pays for the same organ to save a child or spouse is not carved out, and on the words faces up to $100,000 and 10 years. Paying only a donor's proper expenses is not an offence, and approved donor swaps are allowed.",
   "provisions": [
@@ -97,12 +98,14 @@
    }
   ],
   "assumptions": [
+   "The buyer agrees to buy a kidney from a different, living donor.",
    "The payment goes beyond the expenses and lost earnings allowed by s 13(4)(c).",
    "'His or her body' in s 13(3)(a) means the body of the person who pays.",
+   "No government benefit scheme under s 13(4)(b) applies.",
    "The donor swap rule in s 13(8) does not apply."
   ],
   "example": "Patient pays $50,000 for a kidney for himself: s 13(3)(a) excludes him, s 13(2) applies, maximum 12 months and $10,000. Mother pays the same $50,000 for the same kidney for her son: the organ is not for transplantation to her body, so s 13(3)(a) applies, maximum 120 months and $100,000.",
-  "innocent": "Parliament wanted mercy for dying patients and severity for brokers. The drafting simply leaves relatives on the broker side, and a judge can still sentence a parent lightly.",
+  "innocent": "Both buyers commit the basic offence by entering the prohibited agreement. A parent buying for a child also falls within the heavier offence. A judge can still sentence the parent lightly.",
   "amended": "Searched 'Human Organ Transplant Act' in the 2022 to 2026 Acts: Acts 11 and 31 of 2023, 19 of 2025, 1 and 22 of 2026 touch other sections. Section 13 unchanged.",
   "wow": 5,
   "confidence": 5,
@@ -112,7 +115,7 @@
   "lean": "B15_02",
   "theorems": [
    "ten_years_iff_for_another: when you buy from someone else, the ten-year maximum applies exactly when the organ is not for you",
-   "saving_another_is_ten_times: for any buyer and donor, buying for anyone else multiplies the maximum by ten",
+   "saving_another_is_ten_times: for any buyer and a different donor, buying for anyone else multiplies the maximum jail term by ten",
    "mother_and_son: 120 months when the mother buys for her son, 12 when she buys for herself"
   ],
   "rechecked": "Confirmed the carve-out in s 13(3)(a) reaches only the payer's own body, with no amendment to s 13; the title now says 'up to' and the summary names the expenses and donor-swap exceptions."
@@ -121,7 +124,7 @@
   "id": "B15-03",
   "title": "Officer dies in an air crash; widow remarries; family's maximum pension can rise",
   "kind": "order",
-  "summary": "Under the old Pensions Act, when an officer dies in an air accident on official travel, the widow can get up to 15/60 of salary a year and each child up to 1/6. If she dies or remarries, her pension ends but each child's ceiling doubles to 1/3. With two or more children the family's total ceiling therefore goes up, and with six children it reaches twice the officer's full salary. The Act mostly covers officers appointed before April 1986, and the authority may pay less than the ceiling.",
+  "summary": "Under the old Pensions Act, when an officer dies in an air accident on official travel, the widow's annual pension can be as high as 15/60 of the officer's pensionable pay or $240, whichever is greater. Each eligible child can get up to 1/6 of that pay, subject to a $60 annual minimum. If the widow was granted a pension and dies or remarries, her pension ends and each child's ceiling doubles. Where the dollar limits do not affect the rates, the family's total ceiling rises with two or more eligible children. With six it reaches twice the officer's pensionable pay. The Act mostly covers officers appointed before April 1986, and the authority may pay less than the ceiling.",
   "provisions": [
    {
     "act": "pensions-act",
@@ -145,27 +148,34 @@
     "act": "pensions-act",
     "file": "schedule-01",
     "label": "Pensions Act 1956, First Schedule, reg 21(6)(a)",
-    "quote": "had been substituted for the … appearing in sub-paragraph (d) of that paragraph"
+    "quote": "the words “fifteen-sixtieths ( /60ths)” had been substituted"
    },
    {
     "act": "pensions-act",
     "file": "schedule-01",
     "label": "Pensions Act 1956, First Schedule, reg 21(6)(b)",
-    "quote": "appearing in sub-paragraph (e) of that paragraph"
+    "quote": "the words “one-sixth ( /6th)” had been substituted"
    },
    {
     "act": "pensions-act",
     "file": "schedule-01",
     "label": "Pensions Act 1956, First Schedule, reg 21(2)(c)",
-    "quote": "a pension must not be payable under this regulation at any time in respect of more than 6 children"
+    "quote": "a pension must not be payable under this regulation at any time in respect of more than 6 children, but the relevant Pension Authority may in cases of hardship authorise payment of pensions in respect of more than 6 children"
    }
   ],
   "assumptions": [
+   "The officer is covered by the Act and dies from injuries sustained while in Singapore's public service.",
    "The officer is not a police officer and the special-circumstances rule in reg 21(8) is not used.",
-   "No dependant is entitled to work injury compensation, which would switch the regulation off (reg 21(2)(d)).",
-   "The Pension Authority grants the maximum rates; it may grant less.",
-   "All children are under 18 and unmarried.",
-   "The officer is covered by the Act: s 3(4) leaves out most officers appointed on or after 1 April 1986, and most Division 3 and 4 officers appointed on or after 1 December 1972."
+   "The injury occurred without the officer's own fault.",
+   "The officer was travelling by air under official instructions as defined in reg 20(12).",
+   "For the comparison with other duty deaths, the injury occurred on duty because of the nature of the work.",
+   "No dependant under the repealed Work Injury Compensation Act or relative under the Work Injury Compensation Act 2019 is entitled to compensation.",
+   "The widow is of good character and was granted a pension.",
+   "The Pension Authority grants the maximum rates.",
+   "All children qualify under reg 21 and are under 18 and unmarried.",
+   "The hardship power to pay pensions for more than six children is not used.",
+   "Salary means annual pensionable pay at the date of injury, modelled as 60 times a positive whole number of dollars.",
+   "The $240 and $60 rules do not affect the rates."
   ],
   "example": "Salary $60,000, two children. Widow unmarried: 15/60 = $15,000, plus 2 x 1/6 = $20,000, total $35,000. She remarries: her $15,000 stops, each child doubles from $10,000 to $20,000, total $40,000. With six children: $15,000 + $60,000 = $75,000 before, 6 x $20,000 = $120,000 after, which is 200% of salary. With one child the total falls from $25,000 to $20,000.",
   "innocent": "Doubling the child rate makes sense for children who have lost their household's main pension. The rates are ceilings, and few officers can still be on this old scheme.",
@@ -177,9 +187,9 @@
   "current": "unchanged since 2021 by any Act. The First Schedule can also be varied by regulations (s 6(2)), which are not in the collection.",
   "lean": "B15_03",
   "theorems": [
-   "air_rises_iff_two_children: for every salary, remarriage raises the family's air-crash maximum exactly when there are two or more children",
-   "ground_rises_iff_six_children: for other deaths on duty it takes six children",
-   "six_children_twice_salary: with six or more children the maximum after remarriage is twice the officer's salary",
+   "air_rises_iff_two_children: under the stated assumptions, remarriage raises the family's air-crash maximum exactly when there are two or more eligible children",
+   "ground_rises_iff_six_children: for other qualifying duty deaths under the stated assumptions, it takes at least six eligible children",
+   "six_children_twice_salary: with six or more eligible children and the usual six-child limit, the air-crash maximum after remarriage is twice the officer's annual pensionable pay",
    "sixty_thousand_salary: the worked figures for one, two and six children on $60,000"
   ],
   "rechecked": "Reread reg 21 and s 3(4) and confirmed the arithmetic; added that the Act leaves out most officers appointed since April 1986 and that regulations may vary the Schedule, and lowered the score."
@@ -188,7 +198,7 @@
   "id": "B15-04",
   "title": "One extra day of overstaying can turn a fine into jail and caning",
   "kind": "cliff",
-  "summary": "Someone convicted of overstaying for up to 90 days can be let off with a fine of up to $4,000. From day 91 the section requires jail and at least 3 strokes of the cane. Women and men over 50 cannot be caned; they get a fine of up to $6,000 in place of the strokes, on top of jail.",
+  "summary": "For an adult aged 21 or older receiving the ordinary sentence under s 15(3), overstaying for up to 90 days can result in a fine alone of up to $4,000. From day 91 the section requires jail of up to six months and, for someone eligible for caning, at least three strokes. Women and men over 50 cannot be caned. They get a fine of up to $6,000 in place of the strokes, on top of jail.",
   "provisions": [
    {
     "act": "immigration-act",
@@ -199,8 +209,8 @@
    {
     "act": "immigration-act",
     "file": "section-015",
-    "label": "Immigration Act 1959, s 15(3)(b)",
-    "quote": "in the case where he or she remains unlawfully for a period exceeding 90 days, shall on conviction be punished with imprisonment for a term not exceeding 6 months and shall also … be punished with caning with not less than 3 strokes"
+    "label": "Immigration Act 1959, s 15(3)(b), 2021 text",
+    "quote": "in the case where he or she remains unlawfully for a period exceeding 90 days, shall on conviction be punished with imprisonment for a term not exceeding 6 months and shall also, subject to sections 325(1) and 330(1) of the Criminal Procedure Code 2010, be punished with caning with not less than 3 strokes"
    },
    {
     "act": "immigration-act",
@@ -212,29 +222,32 @@
     "act": "criminal-procedure-code",
     "file": "section-325",
     "label": "Criminal Procedure Code 2010, s 325(1)",
-    "quote": "The following persons shall not be punished with caning: (a) women; (b) men who are more than 50 years of age at the time of infliction of the caning"
+    "quote": "The following persons shall not be punished with caning:\n\n(a) women;\n\n(b) men who are more than 50 years of age at the time of infliction of the caning"
    }
   ],
   "assumptions": [
    "The person has no reasonable cause for overstaying.",
-   "The person is convicted in court, not dealt with administratively.",
-   "For the caning side, the person is one whom the Criminal Procedure Code allows to be caned and is medically fit for it.",
-   "The person is sentenced, not put on probation, which the Probation of Offenders Act 1951 keeps open for some first offenders aged 16 to 20."
+   "The person is convicted in court of one offence under s 15(3).",
+   "The person is at least 21 at conviction and receives the ordinary sentence.",
+   "Probation, youth sentencing and reformative training are excluded.",
+   "For the caning comparison, the person is legally eligible and medically fit for caning.",
+   "The comparison excludes additional or substitute imprisonment and later remission of caning.",
+   "The model allows up to 184 days as an upper bound for six calendar months, which can be shorter."
   ],
   "example": "Day 90: a court may impose only a fine, for example $1,000, with 0 days of jail and 0 strokes. Day 91: some jail (at most 6 months) and at least 3 strokes. One extra day moves the minimum number of strokes from 0 to 3.",
-  "innocent": "The line is deliberate: 90 days separates careless visitors from people living here unlawfully. A bright line has to fall somewhere.",
+  "innocent": "The comparison concerns the sentence imposed in court. Different rules apply to young offenders. If caning cannot be carried out for medical reasons, the court can cancel the remaining strokes or replace them with a fine of up to $6,000.",
   "amended": "Searched 'Immigration Act' in the 2022 to 2026 Acts. Act 31 of 2023, s 18 only tidies the cross-reference to the Criminal Procedure Code in s 15(3)(b); s 58 adds a new s 58A for caning that cannot be carried out. The 90-day line and 3 strokes are unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The two paragraphs say what the reader says: no fine-only sentence exists after day 90, and three strokes is the minimum. Caveats: the line is deliberate; women and men over 50 cannot be caned and get a fine of up to $6,000 with the jail instead; many overstayers may be dealt with outside court.",
-  "current": "changed since 2021, but not on this point: Act 31 of 2023, s 18, removes the words “subject to sections 325(1) and 330(1)” of the Criminal Procedure Code from s 15(3)(b) and points instead to s 325(1)(a) or (b), and s 58 adds s 58A, which lets the court remit caning that cannot be carried out or replace it with a fine of up to $6,000. The 90-day line, the jail and the 3 strokes are the same. Act 31 of 2023 has been in force since 31 December 2024, with some later parts in 2025.",
+  "current": "changed since 2021, but not on this point: Act 31 of 2023, s 18, removes the words “subject to sections 325(1) and 330(1)” of the Criminal Procedure Code from s 15(3)(b) and points instead to s 325(1)(a) or (b), and s 58 adds s 58A, which lets the court remit caning that cannot be carried out or replace it with a fine of up to $6,000. The 90-day line, the jail and the 3 strokes are the same. Sections 18 and 58 have been in force since 31 December 2024.",
   "lean": "B15_04",
   "theorems": [
    "fine_only_until_90: up to day 90 a fine with no jail is open to the court",
-   "jail_always_after_90: after day 90 every possible sentence includes jail",
-   "three_strokes_after_90: after day 90 everyone who can be caned gets at least 3 strokes",
-   "no_common_sentence: for a person who can be caned, no sentence is lawful on both day 90 and day 91"
+   "jail_always_after_90: after day 90 every ordinary sentence in the comparison includes jail",
+   "three_strokes_after_90: after day 90 an eligible adult must be sentenced to at least 3 strokes",
+   "no_common_sentence: for an adult eligible for caning, no ordinary sentence is lawful on both day 90 and day 91"
   ],
   "rechecked": "Confirmed the 90-day line, compulsory jail and 3-stroke minimum, and read the new s 58A; corrected the title, which had implied everyone is caned, and noted probation for some under 21. Start dates checked on 22 December 2026."
  },
@@ -242,13 +255,13 @@
   "id": "B15-05",
   "title": "You may hire an untrained carer to nurse Grandma, but the carer can be fined",
   "kind": "contradiction",
-  "summary": "The Nurses and Midwives Act lets a family employ someone who is not a nurse to care for a relative or friend. The matching rule for the carer has no family exception: on its words, an unqualified person who carries out an act of nursing for pay faces a fine of up to $10,000, and up to $20,000 or 6 months in jail for a repeat. The carer also may not keep the fee. A regulation could exempt carers, and we have not seen the regulations. Ordinary help with meals or washing is not an act of nursing.",
+  "summary": "The Nurses and Midwives Act lets a family employ someone who is not a nurse to care for a relative or friend. The matching rule for the carer has no family exception. On its words, an unqualified person who carries out an act of nursing for pay faces a fine of up to $10,000. A repeat conviction can bring a fine of up to $20,000, six months in jail or both. The carer also may not keep the fee. A regulation could exempt carers, and we have not seen the regulations. Ordinary help with meals or washing falls outside the definition if it does not require the specified nursing skill and knowledge.",
   "provisions": [
    {
     "act": "nurses-and-midwives-act",
     "file": "section-028",
-    "label": "Nurses and Midwives Act 1999, s 28(4)(b)",
-    "quote": "a person to care for … a family member, relative or friend of the person employing or engaging him or her"
+    "label": "Nurses and Midwives Act 1999, s 28(4)(b)(ii)",
+    "quote": "a family member, relative or friend of the person employing or engaging him or her"
    },
    {
     "act": "nurses-and-midwives-act",
@@ -260,7 +273,7 @@
     "act": "nurses-and-midwives-act",
     "file": "section-027",
     "label": "Nurses and Midwives Act 1999, s 27(6)",
-    "quote": "Subsections (1) and (2) do not apply to — (a) a medical practitioner; (b) a person rendering assistance in an emergency; or (c) a person of a prescribed description or class"
+    "quote": "(a) a medical practitioner;\n\n(b) a person rendering assistance in an emergency; or\n\n(c) a person of a prescribed description or class carrying out such act, or acting in such circumstances, as may be prescribed for the person’s case."
    },
    {
     "act": "nurses-and-midwives-act",
@@ -272,18 +285,28 @@
     "act": "nurses-and-midwives-act",
     "file": "section-026",
     "label": "Nurses and Midwives Act 1999, s 26(2), 'act of nursing'",
-    "quote": "the proper carrying out of which requires skill and knowledge acquired by undergoing an accredited course of nursing"
+    "quote": "the proper carrying out of which requires skill and knowledge acquired by undergoing an accredited course of nursing or an equivalent course"
+   },
+   {
+    "act": "nurses-and-midwives-act",
+    "file": "section-028",
+    "label": "Nurses and Midwives Act 1999, s 28(5)",
+    "quote": "(a) the defendant did not know that the person concerned was not a qualified nurse or qualified midwife, as the case may be; and\n\n(b) the defendant had exercised due diligence to ascertain if that person was a qualified nurse or qualified midwife, as the case may be."
    }
   ],
   "assumptions": [
-   "No regulation under s 27(6)(c) exempts domestic carers. Regulations are outside the texts we hold and must be checked.",
-   "The task is a real 'act of nursing', such as changing a feeding tube, not ordinary help with meals or washing.",
+   "No regulation under s 27(6)(c) exempts Maria.",
+   "No regulation under s 28(4)(c) exempts the hiring.",
+   "Maria's particular feeding-tube task requires the skill and knowledge taught in an accredited nursing course or its equivalent.",
+   "Maria is neither a qualified nurse nor a medical practitioner.",
+   "Maria is not a nursing student covered by s 27(4).",
    "It is not an emergency.",
    "Wages count as a 'fee or reward'.",
-   "Only the offences in ss 27 and 28 are compared; abetment under the Penal Code is left out."
+   "The employer knows Maria is unqualified, so the s 28(5) defence is unavailable.",
+   "Only the offences in ss 27 and 28 are compared, excluding abetment under the Penal Code."
   ],
   "example": "A family pays Maria, not a nurse, to manage Grandma's feeding tube. Family: s 28(1) would apply, but s 28(4)(b) exempts them from that offence. Maria: s 27(1) applies and, unless a regulation covers her, none of the exceptions in s 27(4) or (6) fits, so up to $10,000 for a first conviction and up to $20,000 or 6 months, or both, for a later one.",
-  "innocent": "The Minister may already have exempted carers by regulation, and simple care is not an 'act of nursing' at all. A court may also read s 28(4)(b) as showing that such work is lawful. If it is not, the family might still be accused of abetting the carer under the Penal Code.",
+  "innocent": "The Singapore Nursing Board, with the Minister's approval, may already have exempted carers by regulation. An employer who did not know the carer was unqualified and took due care to check has a defence under s 28(5). A court may also read s 28(4)(b) as showing that such work is lawful. If it is not, the family might still be accused of abetting the carer under the Penal Code.",
   "amended": "Searched 'Nurses and Midwives Act' in the 2022 to 2026 Acts: Act 11 of 2023, Act 19 of 2025 s 19 (service of documents) and Act 22 of 2026 s 53 (inspectors) do not touch ss 27 or 28. Unchanged.",
   "wow": 3,
   "confidence": 3,
@@ -294,8 +317,8 @@
   "theorems": [
    "family_always_cleared: the family exception clears the employer of the section 28 offence whatever the facts",
    "family_exception_never_helps_carer: it never changes the carer's position",
-   "employer_guilty_iff_stranger: when a carer is guilty and no regulation covers the hiring, the employer is guilty too exactly when the patient is not the employer or their family, relative or friend",
-   "maria_alone: Maria offends and the family does not; hired for a stranger, both offend"
+   "employer_guilty_iff_stranger: if the carer offends, no regulation covers the hiring and the s 28(5) defence is unavailable, the employer offends exactly when the patient is neither the employer nor their family member, relative or friend",
+   "maria_alone: Maria offends and the family does not. If hired for a stranger under the stated assumptions, both offend"
   ],
   "rechecked": "Reread ss 26 to 28 and confirmed the mismatch; the title no longer says 'her' (which could mean Grandma) or calls the carer an offender outright, and the abetment, wages and regulation caveats are now stated."
  },
@@ -303,7 +326,7 @@
   "id": "B15-06",
   "title": "Cut out of a will: court can award a lump sum at $50,000, not $50,001",
   "kind": "cliff",
-  "summary": "If a spouse, a never-married daughter, a son under 21 or a disabled child is left without reasonable provision, the court can order maintenance from the estate. When the net estate is worth $50,000 or less it can award a lump sum. One dollar more and it can order only periodical payments, which together may not exceed what the estate would be expected to earn in a year. The Act does not apply to the estates of Muslims.",
+  "summary": "If a spouse, a never-married daughter, a son under 21 or a son or daughter unable to maintain themselves because of mental or physical disability is left without reasonable provision, the court can order maintenance from the estate. No application is allowed if the surviving spouse is entitled to at least two-thirds of the net estate's income and every other dependant, if any, is that spouse's child. When the net estate is worth $50,000 or less the court can award a lump sum. One dollar more and it can order only regular payments, whose combined annual amount cannot exceed the estate's expected yearly income. The Act does not apply to the estates of Muslims.",
   "provisions": [
    {
     "act": "inheritance-family-provision-act",
@@ -331,12 +354,16 @@
    }
   ],
   "assumptions": [
-   "The deceased was not Muslim (s 1(2)) and died domiciled in Singapore.",
+   "The deceased was not Muslim and died domiciled in Singapore.",
+   "A permitted application is made within the applicable time limit.",
    "The estate would yield 2% a year when realised.",
-   "The court is willing to use its full power; it may award less."
+   "Awarding the full $50,000 would be reasonable and would not require an imprudent sale of estate property.",
+   "The court awards the maximum amounts in the comparison.",
+   "The dependant remains eligible for ten years and the payment order stays unchanged.",
+   "The model uses whole-dollar estate values."
   ],
-  "example": "Net estate $50,000: a lump sum of up to $50,000 is within the court's power. Net estate $50,001: no lump sum; if the estate would earn 2% a year, payments are capped at 2% x $50,001 = about $1,000 a year. Over 10 years that is about $10,000, a fifth of what the smaller estate could give at once.",
-  "innocent": "Lump sums were an exception for estates too small to produce a useful income. The figure simply was not raised as prices rose.",
+  "example": "With a net estate of $50,000, the court may award a lump sum, potentially the full $50,000 if justified under s 3. With a net estate of $50,001, no lump sum is available. If the estate would earn 2% a year, payments are capped at $1,000.02 a year. Over 10 years that is $10,000.20, about a fifth of what the smaller estate could give at once.",
+  "innocent": "The court may award less after considering the dependant's needs, the estate and the other people affected. Applications normally have to be made within six months of the first grant of authority to administer the estate. Section 4 allows extensions in specified circumstances.",
   "amended": "Searched 'Inheritance (Family Provision) Act' in the 2022 to 2026 Acts: no Act mentions it. Unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -356,7 +383,7 @@
   "id": "B15-07",
   "title": "Never-married daughters can claim from a parent's estate at 45; able sons only under 21",
   "kind": "oddity",
-  "summary": "Under the Inheritance (Family Provision) Act, a daughter who has never married can ask the court for maintenance from a parent's estate at any age. A son who is able to support himself can ask only if he is under 21, and his payments stop at 21. A daughter who has ever been married is shut out even at 20, unless a disability stops her supporting herself, while a married son of 20 still qualifies. The court decides whether anything is paid, and the Act does not cover Muslim estates.",
+  "summary": "Under the Inheritance (Family Provision) Act, a daughter who has never married can ask the court for maintenance from a parent's estate at any age. A son who is able to support himself can ask only if he is under 21, and any periodical payments must end by 21. A daughter who has ever been married is shut out even at 20, unless a disability stops her supporting herself, while a married son of 20 still qualifies. The court decides whether anything is paid, and the Act does not cover Muslim estates.",
   "provisions": [
    {
     "act": "inheritance-family-provision-act",
@@ -384,13 +411,14 @@
    }
   ],
   "assumptions": [
-   "No child has a disability that prevents self-support; disabled sons and daughters may apply at any age.",
+   "No child has a disability that prevents self-support.",
    "'Infant' means under 21, as s 3(2)(c) indicates, and age is taken at the parent's death.",
    "The deceased was not Muslim and died domiciled in Singapore.",
-   "The proviso for estates where the spouse already gets two-thirds of the income does not apply."
+   "The proviso for estates where the spouse already gets two-thirds of the income does not apply.",
+   "The application is made within six months of the first grant of representation for the estate, or an exception or extension applies."
   ],
-  "example": "Four children cut out of a will, none disabled. Single daughter aged 45: may apply. Single son aged 45: may not. Married daughter aged 20: may not. Married son aged 20: may apply, but payments must stop at 21.",
-  "innocent": "The Act dates from 1966 and assumed that unmarried daughters depended on their fathers. Being allowed to apply does not mean being given anything: the court looks at need.",
+  "example": "Four children are cut out of a will, none disabled. A never-married daughter aged 45 may apply. A single son aged 45 may not. A married daughter aged 20 may not. A married son aged 20 may apply, but periodical payments must stop by 21.",
+  "innocent": "The Act dates from 1966. For net estates of $50,000 or less, the court may award a lump sum. Being allowed to apply does not guarantee an award. The court considers the child's needs and other circumstances.",
   "amended": "Searched 'Inheritance (Family Provision) Act' in the 2022 to 2026 Acts: no Act mentions it. Unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -455,9 +483,9 @@
  },
  {
   "id": "B15-09",
-  "title": "In mixed transport, declaring your cargo's value lifts the cap only with a water leg",
+  "title": "In mixed transport, a cargo declaration lifts the normal cap only with a water leg",
   "kind": "gap",
-  "summary": "Under the Multimodal Transport Act, a sender who declares the value of goods in the transport document escapes the normal cap on compensation. As written, that exception switches off only the cap for journeys that include a sea or inland waterway leg. The separate cap for journeys without one, 8.33 SDR per kilogram (an SDR is an international currency unit), has no such exception. The parties can still agree a higher limit, and another limit can apply if it is known on which leg the loss happened.",
+  "summary": "Under the Multimodal Transport Act, the sender must declare both the nature and value of the goods before the operator takes charge. Both must appear in the multimodal transport document. As written, this lifts the normal compensation cap only if the contract includes a sea or inland waterway leg. Compensation still depends on the assessed value of the loss. The separate cap for journeys without a water leg is 8.33 SDR per kilogram of gross weight. An SDR is an international unit of account. The parties can still agree a higher limit, and another limit can apply if it is known on which leg the loss happened.",
   "provisions": [
    {
     "act": "multimodal-transport-act",
@@ -469,7 +497,7 @@
     "act": "multimodal-transport-act",
     "file": "section-018",
     "label": "Multimodal Transport Act 2021, s 18",
-    "quote": "If a multimodal transport contract does not provide for the carriage of goods by sea or inland waterways … is limited to an amount not exceeding 8.33 SDR per kilogram of gross weight of the goods lost or damaged"
+    "quote": "If a multimodal transport contract does not provide for the carriage of goods by sea or inland waterways, the liability of the multimodal transport operator under section 15 for the loss of or damage to the goods is limited to an amount not exceeding 8.33 SDR per kilogram of gross weight of the goods lost or damaged."
    },
    {
     "act": "multimodal-transport-act",
@@ -479,12 +507,19 @@
    }
   ],
   "assumptions": [
+   "The journey is international, uses at least two kinds of transport and is run by a registered operator.",
+   "The contract specifies collection or delivery in Singapore or an ASEAN member country covered by the Act.",
+   "One package is totally lost and the operator is liable under s 15.",
+   "The claim is brought in time.",
+   "Value means compensation assessed under s 16, expressed in hundredths of an SDR.",
+   "Gross weight is measured in whole kilograms.",
+   "A declaration in the model meets all the requirements of s 17(2).",
    "The stage of the loss is unknown, so s 19 does not bring in another limit.",
    "The contract itself does not promise more than the statutory cap.",
-   "The carrier did not act intentionally or recklessly (s 23).",
-   "The journey is international, uses at least two kinds of transport, starts or ends in Singapore or an ASEAN member country, and is run by a registered operator."
+   "The operator did not cause the loss intentionally or recklessly as described in s 23.",
+   "No other applicable law changes the result."
   ],
-  "example": "A 1 kg box of watches worth 50,000 SDR, value declared and written in the document, lost at an unknown point. Route with a sea leg: s 17(1) is switched off, so up to 50,000 SDR. Route by truck and plane only: s 18 still applies, so 8.33 x 1 = 8.33 SDR.",
+  "example": "A 1 kg box of watches is lost at an unknown point. The sender declared its nature and value before handover, and both appear in the transport document. The loss is assessed under s 16 at 50,000 SDR. With a sea leg, s 17(1) does not apply, so compensation is 50,000 SDR. By truck and plane only, s 18 still applies, so compensation is 8.33 SDR.",
   "innocent": "The drafters may have thought s 18 was only a variation of s 17, so that s 17(2) reaches both. The words 'Subsection (1) does not apply' do not say so.",
   "amended": "Searched 'Multimodal Transport Act' in the 2022 to 2026 Acts. Act 17 of 2025, s 3 changes only s 11. Sections 17 and 18 unchanged.",
   "wow": 3,
@@ -494,10 +529,10 @@
   "current": "changed since 2021, but not on this point: Act 17 of 2025, s 3 only replaces 'consignor' with 'consignee' in s 11. Sections 17 to 19 and 28 are untouched. That change has been in force since 23 September 2026.",
   "lean": "B15_09",
   "theorems": [
-   "declared_with_sea_full: with a sea leg a declared value is payable in full, whatever it is",
-   "declaration_useless_without_sea: without one, the declaration changes nothing for any weight or value",
-   "full_value_without_sea_iff: without a sea leg, full value is paid only if it was within 8.33 SDR per kilogram anyway",
-   "box_of_watches: 50,000 SDR with a sea leg, 8.33 SDR without"
+   "declared_with_sea_full: with a water leg and a qualifying declaration, s 17 does not reduce the assessed value of the total loss",
+   "declaration_useless_without_sea: without a water leg, the declaration changes nothing for any weight or assessed value",
+   "full_value_without_sea_iff: without a water leg, the full assessed value is payable exactly when it does not exceed 8.33 SDR per gross kilogram",
+   "box_of_watches: 50,000 SDR with a water leg, 8.33 SDR without"
   ],
   "rechecked": "Reread ss 2, 3 and 16 to 28 and confirmed that s 17(2) reaches only s 17(1); the title now covers rivers as well as ships and the contract and known-stage exceptions are in the summary. Start dates checked on 22 December 2026."
  },
@@ -533,7 +568,7 @@
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "Sections 41(3) and 47(4) match word for word apart from the kind of passport and the place, and the maximums differ. The other three offences the two sections share all carry $10,000 and 10 years. Selling a Singapore passport is a separate offence with 10 years (s 42), so this is about lending or giving it. The foreign passport rule covers only acts in Singapore.",
-  "current": "changed since 2021, but not on this point: no Act edits ss 41 or 47. Act 16 of 2026, s 69 adds s 47A, which extends the foreign-passport offences to a cross-border railway area. We did not find a start date for that Act.",
+  "current": "changed since 2021, but not on this point: no Act edits ss 41 or 47. Act 16 of 2026, s 69 adds s 47A, which extends the foreign-passport offences to a cross-border railway area. That Act has been in force since 30 September 2026.",
   "lean": "B15_10",
   "theorems": [
    "differ_only_for_lending: of the four matching offences, the two sections differ only for lending your own passport",
@@ -569,20 +604,22 @@
   ],
   "assumptions": [
    "The employer is an individual whom the Criminal Procedure Code allows to be caned.",
-   "The second team starts only after the first has left.",
-   "Each worker is an immigration offender."
+   "Each worker is an immigration offender and the employment offence under s 57(1)(e) is proved for each worker.",
+   "The two teams have different workers.",
+   "Each employment period covers whole numbered days in the model.",
+   "Only in the non-overlap example does the second team start after the first has left."
   ],
-  "example": "Employer A: 6 offenders on one day, 6 > 5, so caning is mandatory. Employer B: 5 offenders in January and 5 different ones in February, 10 in all, but never more than 5 at once, so no caning. Both still face jail for each offence.",
-  "innocent": "The provision targets large-scale operators, and jail terms for ten separate offences can still add up to more.",
+  "example": "Employer A employs 6 immigration offenders at the same time, so caning is mandatory. Employer B employs 5 in January and 5 different ones in February, 10 in all, but never more than 5 at once, so there is no caning. Both still face jail for each offence.",
+  "innocent": "The law tests simultaneous employment, even for part of a day. Sharing a calendar date alone is insufficient. Jail terms for ten separate offences can still add up to more.",
   "amended": "Searched 'Immigration Act' in the 2022 to 2026 Acts. Act 31 of 2023, s 57 deletes the Criminal Procedure Code cross-reference from s 57(1A) and tidies s 57(1B). The 'more than 5' and 'at the same time' tests are unchanged.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The test is 'at the same time' and 'more than 5', so both the threshold and the one-after-the-other result hold. Caveats: the line is deliberate and aimed at large operators; jail still applies to every one of the offences; and women and men over 50 are fined up to $10,000 instead of caned.",
-  "current": "changed since 2021, but not on this point: Act 31 of 2023, s 57, removes the Criminal Procedure Code cross-reference from s 57(1A), updates the one in s 57(1B), narrows “36” to “36(1)” in the definition of immigration offender, and s 58 adds s 58A on caning that cannot be carried out. “At the same time” and “more than 5” are the same. Act 31 of 2023 has been in force since 31 December 2024, with some later parts in 2025.",
+  "current": "changed since 2021, but not on this point: Act 31 of 2023, s 57, removes the Criminal Procedure Code cross-reference from s 57(1A), updates the one in s 57(1B), narrows “36” to “36(1)” in the definition of immigration offender, and s 58 adds s 58A on caning that cannot be carried out. “At the same time” and “more than 5” are the same. Sections 57 and 58 have been in force since 31 December 2024.",
   "lean": "B15_11",
   "theorems": [
-   "caned_iff_overlap: for any two teams of at most five that together exceed five, caning follows exactly when they overlap by at least a day",
+   "caned_iff_overlap: in the whole-day model, two teams of at most five each and more than five together trigger caning exactly when their employment periods overlap",
    "ten_in_turn_or_six_at_once: ten workers as five then five brings no caning, six at once does",
    "one_day_overlap: the same ten workers with one shared day bring caning"
   ],
@@ -592,7 +629,7 @@
   "id": "B15-12",
   "title": "After a positive HIV test, taking precautions alone no longer satisfies the law",
   "kind": "order",
-  "summary": "Under the Infectious Diseases Act, someone who only has reason to believe they have HIV may have sex if they take reasonable precautions against exposing the partner. Once a positive result is given to them, precautions alone are not enough: they must tell the partner of the risk and get agreement, or face up to $50,000, 10 years' jail, or both. Since 9 April 2024 there is an exemption for people who have kept an undetectable viral load for a prescribed period.",
+  "summary": "Under the Infectious Diseases Act, someone who only has reason to believe they have HIV may have sex if they take reasonable precautions against exposing the partner. Once a positive result is communicated to them, precautions alone are not enough. Before the activity, they must tell the partner of the risk and obtain the partner's voluntary agreement to accept it, or face up to $50,000, 10 years' jail, or both. Since 9 April 2024 there is an exemption from this requirement for people who have kept an undetectable viral load for the prescribed period before the activity.",
   "provisions": [
    {
     "act": "infectious-diseases-act",
@@ -620,23 +657,28 @@
    }
   ],
   "assumptions": [
-   "The person has reason to believe they are infected before the test.",
-   "The same reasonable precautions are taken before and after the test, and the partner is not told.",
-   "After the test the person does not yet have an undetectable viral load for the prescribed period."
+   "Before the positive result, the person has reason to believe they have HIV but does not know they have it.",
+   "No test has established that the person is HIV-negative at the time of the activity under s 23(2)(b).",
+   "The positive result is communicated to the person.",
+   "The sexual activity falls within s 23(7).",
+   "The person's conduct is otherwise the same before and after the result.",
+   "In the model, undetectable means the full exemption in s 23(1A) applies.",
+   "In the example, the person takes reasonable precautions both times and does not tell the partner.",
+   "In the example, the person has not maintained an undetectable viral load for the prescribed period."
   ],
   "example": "Before the test: has reason to believe, uses reasonable precautions, tells nobody. Section 23(2)(c) is met, no offence. The next day the positive result is communicated. Same precautions, same silence: s 23(1) applies and has no precautions route, so up to $50,000, 10 years, or both.",
-  "innocent": "The law may fairly demand more from a person who knows than from one who suspects. The 2024 change also gives people on successful treatment a full exemption, which rewards testing.",
+  "innocent": "The law may fairly demand more from a person who knows than from one who suspects. The 2024 change exempts people from s 23(1) if they have maintained an undetectable HIV viral load for at least the prescribed period before the sexual activity.",
   "amended": "Act 13 of 2024, s 23 adds s 23(1A) to (1C): the duty to tell no longer applies after an undetectable viral load for a prescribed period. For everyone else the difference between s 23(1) and s 23(2)(c) remains. No other 2022 to 2026 Act found changes s 23.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 23(2)(c) gives a precautions route that section 23(1) lacks, and the 2024 Act kept that difference. Caveats: asking more of someone who knows than of someone who suspects is a deliberate choice; precautions must be good enough to ensure no exposure to risk; and since the 2024 amendment, once in force, a person with an undetectable viral load for the prescribed period is exempt.",
-  "current": "changed since 2021, but the contrast remains: Act 13 of 2024, s 23, in force since 9 April 2024, adds s 23(1A) to (1C), an exemption for an undetectable viral load.",
+  "current": "Changed since 2021, but the contrast remains. Act 13 of 2024, s 23, in force since 9 April 2024, adds s 23(1A) to (1C). These provisions exempt people from s 23(1) if they have maintained an undetectable viral load for the prescribed period before the sexual activity.",
   "lean": "B15_12",
   "theorems": [
-   "test_creates_offence_iff: the positive result turns lawful conduct into an offence exactly for those who take precautions, do not tell the partner, and lack an undetectable viral load",
-   "precautions_stop_counting: after the test, precautions make no difference to guilt",
-   "test_never_helps: without an undetectable viral load, the positive test never makes unlawful conduct lawful"
+   "test_creates_offence_iff: a communicated positive result turns lawful conduct into an offence under s 23 exactly when reasonable precautions are taken, prior disclosure and voluntary acceptance of the risk are not both present, and the s 23(1A) exemption does not apply",
+   "precautions_stop_counting: after the positive result is communicated, precautions make no difference to guilt under s 23(1)",
+   "test_never_helps: without the s 23(1A) exemption, the positive result never makes conduct unlawful under s 23 lawful"
   ],
   "rechecked": "Read s 23 with ss 23 and 47 of Act 13 of 2024 in full; reworded the title so it states the rule plainly and said that the exemption's start date is not known to us. Start dates checked on 22 December 2026."
  },
@@ -774,7 +816,7 @@
    "General defences in other laws are not considered."
   ],
   "example": "Quarantined ship, one rat runs down the mooring rope: on the words, the master did not 'prevent any rodent from leaving', so up to $5,000 and 12 months. One rat runs up the rope instead: 'or entering', same maximum.",
-  "innocent": "Rats carry plague, so the rule has a serious history and purpose. Prosecutors would look for real neglect, and a careful master could rely on the reasonable care defence in s 26H(4) of the Penal Code if the offence is one of strict liability.",
+  "innocent": "Plague is listed in the Second Schedule as a dangerous infectious disease. If this is a strict liability offence, a master who proves reasonable care can rely on the defence in s 26H(4) of the Penal Code.",
   "amended": "Searched 'Infectious Diseases Act' and 'rodent' in the 2022 to 2026 Acts. Act 13 of 2024 amends many sections but not s 34; no later Act found changes it. Unchanged.",
   "wow": 3,
   "confidence": 4,

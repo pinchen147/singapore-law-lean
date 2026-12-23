@@ -8,7 +8,35 @@
   "checked": "2026-12-22",
   "findings": [
    "R1-06"
-  ]
+  ],
+  "parts": {
+   "R1-06": [
+    {
+     "sections": "s 139",
+     "date": "2023-07-28"
+    }
+   ]
+  }
+ },
+ "2019/028-variable-capital-companies-miscellaneous-amendments-act": {
+  "status": "partly in force",
+  "date": "2020-01-15",
+  "sections": null,
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/166.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
+  "findings": [
+   "R1-03"
+  ],
+  "parts": {
+   "R1-03": [
+    {
+     "sections": "ss 43 to 48",
+     "date": "2026-04-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/166.pdf"
+    }
+   ]
+  }
  },
  "2019/031-maintenance-of-religious-harmony-amendment-act": {
   "status": "in force",
@@ -31,7 +59,32 @@
   "findings": [
    "B13-07",
    "B23-03"
-  ]
+  ],
+  "parts": {
+   "B13-07": [
+    {
+     "sections": "ss 21 and 48",
+     "date": "2025-10-01"
+    }
+   ],
+   "B23-02": [
+    {
+     "sections": "s 40",
+     "date": "2022-01-01"
+    }
+   ],
+   "B23-03": [
+    {
+     "sections": "ss 7, 27 and 28",
+     "date": "2024-06-15",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/414.pdf"
+    },
+    {
+     "sections": "s 37",
+     "date": "2022-01-01"
+    }
+   ]
+  }
  },
  "2020/040-personal-data-protection-amendment-act": {
   "status": "partly in force",
@@ -43,6 +96,15 @@
   "findings": [
    "R1-04"
   ],
+  "parts": {
+   "R1-04": [
+    {
+     "sections": "s 14",
+     "date": null,
+     "start": "none"
+    }
+   ]
+  },
   "waiting": [
    "section-014"
   ]
@@ -87,7 +149,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B22-08"
-  ]
+  ],
+  "parts": {
+   "B22-08": [
+    {
+     "sections": "s 54",
+     "date": "2022-04-01",
+     "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/250.pdf"
+    }
+   ]
+  }
  },
  "2021/028-foreign-interference-countermeasures-act": {
   "status": "in force",
@@ -102,14 +173,27 @@
  },
  "2021/039-central-provident-fund-amendment-act": {
   "status": "in force",
-  "date": "2022-04-01",
-  "sections": "In stages (S 1012/2021, S 118/2022); which notice covers each section was not confirmed",
-  "source": "https://sso.agc.gov.sg/Acts-Supp/39-2021/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "date": "2022-01-01",
+  "sections": "Parts 4, 6, 9, 11 and 12 and ss 54(1)(c), 58, 62, 64 and 66: 2022-01-01 (S 1012/2021). Part 1 and s 61: 2022-03-01 (S 118/2022)",
+  "source": "https://assets.egazette.gov.sg/2021/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1012.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B05-04"
-  ]
+  ],
+  "parts": {
+   "B05-04": [
+    {
+     "sections": "s 60",
+     "date": "2022-01-01",
+     "source": "https://assets.egazette.gov.sg/2021/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1012.pdf"
+    },
+    {
+     "sections": "ss 49 and 50",
+     "date": "2022-06-18"
+    }
+   ]
+  }
  },
  "2022/001-gambling-duties-act": {
   "status": "in force",
@@ -132,19 +216,46 @@
   "checked": "2026-12-22",
   "findings": [
    "B29-09"
-  ]
+  ],
+  "parts": {
+   "B29-09": [
+    {
+     "sections": "s 14",
+     "date": "2023-09-25"
+    }
+   ]
+  }
  },
  "2022/011-administration-of-muslim-law-amendment-act": {
   "status": "partly in force",
   "date": "2022-08-17",
-  "sections": "Date is for ss 2(a) to (e), 6, 7, 12, 14, 15, 17, 18, 19, 24, 26, 27. Others 2022-11-30, 2025-01-02, 2025-03-03. s 20 (B18-11) is in no list we saw: unconfirmed",
+  "sections": "ss 2(a) to (e), 6, 7, 12, 14, 15, 17 to 19, 24, 26 and 27: 2022-08-17. Others 2022-11-30, 2025-01-02 and 2025-03-03. s 20 is in none of them",
   "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/685.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B18-05",
    "B18-11"
   ],
+  "parts": {
+   "B18-05": [
+    {
+     "sections": "s 2(a) to (e)",
+     "date": "2022-08-17",
+     "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/685.pdf"
+    },
+    {
+     "sections": "s 2(f)",
+     "date": "2022-11-30"
+    }
+   ],
+   "B18-11": [
+    {
+     "sections": "s 20",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
    "section-020"
   ]
@@ -165,10 +276,10 @@
  "2022/018-financial-services-and-markets-act": {
   "status": "in force",
   "date": "2023-04-28",
-  "sections": "Parts 2 (s 3), 4 (s 28), 6, 10 to 12: 2023-04-28. Parts 5, 7, 8 (ss 60, 61): 2024-05-10. Part 3: 2024-07-31. Part 9: 2025-06-30",
-  "source": "https://www.mas.gov.sg/regulation/acts/financial-services-and-markets-act-2022",
+  "sections": "s 202: 2022-06-30. Parts 1, 2, 4, 6, 10 to 12 with exceptions: 2023-04-28. Parts 5, 7 and 8: 2024-05-10. Part 3: 2024-07-31. Part 9: 2025-06-30",
+  "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/207.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B04-06",
    "B05-06",
@@ -177,7 +288,70 @@
    "B09-07",
    "B10-04",
    "R2-05"
-  ]
+  ],
+  "parts": {
+   "B04-06": [
+    {
+     "sections": "s 28",
+     "date": "2023-04-28",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/207.pdf"
+    }
+   ],
+   "B05-06": [
+    {
+     "sections": "s 199(3)",
+     "date": "2024-07-31",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/616.pdf"
+    }
+   ],
+   "B05-14": [
+    {
+     "sections": "s 199(1)",
+     "date": "2024-05-10",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/400.pdf"
+    }
+   ],
+   "B07-01": [
+    {
+     "sections": "s 209(2)",
+     "date": "2023-04-28",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/207.pdf"
+    }
+   ],
+   "B07-08": [
+    {
+     "sections": "s 208",
+     "date": "2023-04-28",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/207.pdf"
+    }
+   ],
+   "B09-07": [
+    {
+     "sections": "s 3",
+     "date": "2023-04-28",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/207.pdf"
+    },
+    {
+     "sections": "ss 60 and 61",
+     "date": "2024-05-10",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/400.pdf"
+    }
+   ],
+   "B10-04": [
+    {
+     "sections": "s 194(2)",
+     "date": "2024-05-10",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/400.pdf"
+    }
+   ],
+   "R2-05": [
+    {
+     "sections": "ss 193(10) and 204(9)",
+     "date": "2024-05-10",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/400.pdf"
+    }
+   ]
+  }
  },
  "2022/019-constitution-of-the-republic-of-singapore-amendment-act": {
   "status": "in force",
@@ -266,13 +440,21 @@
  "2022/030-business-trusts-amendment-act": {
   "status": "partly in force",
   "date": "2024-03-12",
-  "sections": "Date is for the provisions listed in S 203/2024. ss 32 and 38 (B04-12) are not among them; no later notice found",
+  "sections": "The sections in S 203/2024. ss 32 and 38 are not among them",
   "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/203.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B04-12"
   ],
+  "parts": {
+   "B04-12": [
+    {
+     "sections": "ss 32 and 38",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
    "section-032",
    "section-038"
@@ -281,15 +463,38 @@
  "2022/031-statutes-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2022-11-01",
-  "sections": "s 20(6) and most others: 2022-11-01. Excepted by S 850/2022: ss 4(1)(a) to (d), (f), 10, 12(2) to (6), 16(b), 20(2), 22(3); some started later",
+  "sections": "Whole Act except ss 4(1)(a) to (d), (f), 10, 12(2) to (6), 16(b), 20(2) and 22(3)",
   "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/850.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B21-05",
    "B14-07",
    "B14-11"
-  ]
+  ],
+  "parts": {
+   "B14-07": [
+    {
+     "sections": "s 20(6)",
+     "date": "2022-11-01",
+     "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/850.pdf"
+    }
+   ],
+   "B14-11": [
+    {
+     "sections": "s 20(6)",
+     "date": "2022-11-01",
+     "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/850.pdf"
+    }
+   ],
+   "B21-05": [
+    {
+     "sections": "s 20(11)",
+     "date": "2022-11-01",
+     "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/850.pdf"
+    }
+   ]
+  }
  },
  "2022/032-accountants-amendment-act": {
   "status": "in force",
@@ -329,6 +534,25 @@
    "B01-10"
   ]
  },
+ "2022/036-accountancy-functions-consolidation-act": {
+  "status": "in force",
+  "date": "2023-04-01",
+  "sections": null,
+  "source": null,
+  "source_kind": null,
+  "checked": "2026-12-23",
+  "findings": [
+   "B23-12"
+  ],
+  "parts": {
+   "B23-12": [
+    {
+     "sections": "s 29",
+     "date": "2023-04-01"
+    }
+   ]
+  }
+ },
  "2022/037-carbon-pricing-amendment-act": {
   "status": "in force",
   "date": "2024-01-01",
@@ -361,7 +585,23 @@
   "findings": [
    "B19-09",
    "B22-15"
-  ]
+  ],
+  "parts": {
+   "B19-09": [
+    {
+     "sections": "s 98",
+     "date": "2023-12-08",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/785.pdf"
+    }
+   ],
+   "B22-15": [
+    {
+     "sections": "s 25",
+     "date": "2023-12-08",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/785.pdf"
+    }
+   ]
+  }
  },
  "2023/005-environmental-public-health-amendment-act": {
   "status": "in force",
@@ -373,7 +613,23 @@
   "findings": [
    "B14-07",
    "B14-15"
-  ]
+  ],
+  "parts": {
+   "B14-07": [
+    {
+     "sections": "s 6",
+     "date": "2023-07-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/458.pdf"
+    }
+   ],
+   "B14-15": [
+    {
+     "sections": "Amendment of s 2 of the 1987 Act",
+     "date": "2023-07-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/458.pdf"
+    }
+   ]
+  }
  },
  "2023/008-parliamentary-elections-amendment-act": {
   "status": "in force",
@@ -386,15 +642,38 @@
    "B20-07",
    "B21-04",
    "B20-15"
-  ]
+  ],
+  "parts": {
+   "B20-07": [
+    {
+     "sections": "s 18",
+     "date": "2024-06-14",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/447.pdf"
+    }
+   ],
+   "B20-15": [
+    {
+     "sections": "s 11",
+     "date": "2024-06-14",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/447.pdf"
+    }
+   ],
+   "B21-04": [
+    {
+     "sections": "ss 29, 34 and 35",
+     "date": "2024-06-14",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/447.pdf"
+    }
+   ]
+  }
  },
  "2023/009-presidential-elections-amendment-act": {
   "status": "in force",
   "date": "2023-06-01",
   "sections": null,
-  "source": "https://sso.agc.gov.sg/Acts-Supp/9-2023/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/318.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B16-01",
    "B16-07",
@@ -412,7 +691,30 @@
    "B13-01",
    "B15-01",
    "B12-05"
-  ]
+  ],
+  "parts": {
+   "B12-05": [
+    {
+     "sections": "s 28",
+     "date": "2023-05-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/253.pdf"
+    }
+   ],
+   "B13-01": [
+    {
+     "sections": "s 28",
+     "date": "2023-05-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/253.pdf"
+    }
+   ],
+   "B15-01": [
+    {
+     "sections": "s 28",
+     "date": "2023-05-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/253.pdf"
+    }
+   ]
+  }
  },
  "2023/012-misuse-of-drugs-amendment-act": {
   "status": "in force",
@@ -428,7 +730,61 @@
    "B20-02",
    "B20-03",
    "B26-03"
-  ]
+  ],
+  "parts": {
+   "B03-09": [
+    {
+     "sections": "s 17(a), (b) and (d)",
+     "date": "2023-06-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/298.pdf"
+    },
+    {
+     "sections": "s 17(c)",
+     "date": "2024-06-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/473.pdf"
+    }
+   ],
+   "B14-15": [
+    {
+     "sections": "s 37",
+     "date": "2024-06-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/473.pdf"
+    }
+   ],
+   "B20-01": [
+    {
+     "sections": "Parts of s 25, and s 26",
+     "date": "2023-06-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/298.pdf"
+    },
+    {
+     "sections": "The rest of s 25",
+     "date": "2024-06-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/473.pdf"
+    }
+   ],
+   "B20-02": [
+    {
+     "sections": "s 40",
+     "date": "2024-06-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/473.pdf"
+    }
+   ],
+   "B20-03": [
+    {
+     "sections": "s 34",
+     "date": "2023-06-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/298.pdf"
+    }
+   ],
+   "B26-03": [
+    {
+     "sections": "s 38",
+     "date": "2024-06-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/473.pdf"
+    }
+   ]
+  }
  },
  "2023/013-constitution-of-the-republic-of-singapore-amendment-act": {
   "status": "in force",
@@ -463,7 +819,23 @@
   "findings": [
    "B17-03",
    "B17-06"
-  ]
+  ],
+  "parts": {
+   "B17-03": [
+    {
+     "sections": "s 24",
+     "date": "2025-01-16",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/979.pdf"
+    }
+   ],
+   "B17-06": [
+    {
+     "sections": "s 24",
+     "date": "2025-01-16",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/979.pdf"
+    }
+   ]
+  }
  },
  "2023/021-womens-charter-family-violence-and-other-matters-amendment-act": {
   "status": "in force",
@@ -474,7 +846,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B14-14"
-  ]
+  ],
+  "parts": {
+   "B14-14": [
+    {
+     "sections": "s 16",
+     "date": "2025-01-02",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/898.pdf"
+    }
+   ]
+  }
  },
  "2023/023-building-and-related-works-miscellaneous-amendments-act": {
   "status": "in force",
@@ -498,7 +879,21 @@
   "findings": [
    "B22-04",
    "B30-07"
-  ]
+  ],
+  "parts": {
+   "B22-04": [
+    {
+     "sections": "s 50",
+     "date": "2024-02-01"
+    }
+   ],
+   "B30-07": [
+    {
+     "sections": "s 50",
+     "date": "2024-02-01"
+    }
+   ]
+  }
  },
  "2023/026-constitution-of-the-republic-of-singapore-amendment-no-2-act": {
   "status": "in force",
@@ -520,7 +915,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B28-06"
-  ]
+  ],
+  "parts": {
+   "B28-06": [
+    {
+     "sections": "ss 13, 14 and 19",
+     "date": "2024-01-01",
+     "source": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/902.pdf"
+    }
+   ]
+  }
  },
  "2023/030-income-tax-amendment-act": {
   "status": "in force",
@@ -555,7 +959,63 @@
    "B22-02",
    "B24-09",
    "B15-11"
-  ]
+  ],
+  "parts": {
+   "B14-04": [
+    {
+     "sections": "s 66(a)",
+     "date": "2024-12-31",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1044.pdf"
+    },
+    {
+     "sections": "s 66(b)",
+     "date": "2025-12-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/740.pdf"
+    }
+   ],
+   "B14-06": [
+    {
+     "sections": "s 67",
+     "date": "2025-12-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/740.pdf"
+    }
+   ],
+   "B14-08": [
+    {
+     "sections": "s 57",
+     "date": "2024-12-31",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1044.pdf"
+    }
+   ],
+   "B15-04": [
+    {
+     "sections": "ss 18 and 58",
+     "date": "2024-12-31",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1044.pdf"
+    }
+   ],
+   "B15-11": [
+    {
+     "sections": "ss 57 and 58",
+     "date": "2024-12-31",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1044.pdf"
+    }
+   ],
+   "B22-02": [
+    {
+     "sections": "s 70(a)",
+     "date": "2025-12-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/740.pdf"
+    }
+   ],
+   "B24-09": [
+    {
+     "sections": "s 68",
+     "date": "2025-12-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/740.pdf"
+    }
+   ]
+  }
  },
  "2023/034-societies-amendment-act": {
   "status": "in force",
@@ -577,7 +1037,15 @@
   "checked": "2026-12-22",
   "findings": [
    "R2-02"
-  ]
+  ],
+  "parts": {
+   "R2-02": [
+    {
+     "sections": "s 4",
+     "date": "2023-09-14"
+    }
+   ]
+  }
  },
  "2023/036-central-provident-fund-amendment-act": {
   "status": "in force",
@@ -591,7 +1059,77 @@
    "B06-04",
    "B05-12",
    "B06-09"
-  ]
+  ],
+  "parts": {
+   "B05-04": [
+    {
+     "sections": "s 20",
+     "date": "2024-02-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/057.pdf"
+    },
+    {
+     "sections": "s 12",
+     "date": "2024-04-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/262.pdf"
+    },
+    {
+     "sections": "s 26",
+     "date": "2024-07-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/548.pdf"
+    }
+   ],
+   "B05-12": [
+    {
+     "sections": "s 20",
+     "date": "2024-02-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/057.pdf"
+    },
+    {
+     "sections": "s 12",
+     "date": "2024-04-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/262.pdf"
+    },
+    {
+     "sections": "s 26",
+     "date": "2024-07-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/548.pdf"
+    }
+   ],
+   "B06-04": [
+    {
+     "sections": "s 20",
+     "date": "2024-02-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/057.pdf"
+    },
+    {
+     "sections": "s 12",
+     "date": "2024-04-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/262.pdf"
+    },
+    {
+     "sections": "s 26",
+     "date": "2024-07-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/548.pdf"
+    }
+   ],
+   "B06-09": [
+    {
+     "sections": "s 20",
+     "date": "2024-02-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/057.pdf"
+    },
+    {
+     "sections": "s 12",
+     "date": "2024-04-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/262.pdf"
+    },
+    {
+     "sections": "s 26",
+     "date": "2024-07-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/548.pdf"
+    }
+   ]
+  }
  },
  "2023/037-legal-profession-amendment-act": {
   "status": "in force",
@@ -602,7 +1140,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B20-02"
-  ]
+  ],
+  "parts": {
+   "B20-02": [
+    {
+     "sections": "s 46(1)",
+     "date": "2024-07-17",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/511.pdf"
+    }
+   ]
+  }
  },
  "2023/038-moneylenders-amendment-act": {
   "status": "in force",
@@ -625,28 +1172,67 @@
   "checked": "2026-12-22",
   "findings": [
    "B14-02"
-  ]
+  ],
+  "parts": {
+   "B14-02": [
+    {
+     "sections": "s 2",
+     "date": "2024-04-16",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/322.pdf"
+    }
+   ]
+  }
  },
  "2024/005-criminal-procedure-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2024-05-31",
-  "sections": "s 8 (B19-15): 2024-05-31. s 40 (B11-14): 2024-08-01. Others 2025-02-14, 2025-05-26 and, for the public-protection sentences, 2026-07-31. s 34 (B24-11) is in no list we saw: unconfirmed. The final phase started 2026-07-31",
-  "source": "https://sso.agc.gov.sg/Acts-Supp/5-2024/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "sections": "s 8: 2024-05-31. s 40: 2024-08-01. ss 34 to 39, 44, 45, 47 (except (zb)) and 48(1), (3): 2026-07-31 (S 515/2026). Others 2025-02-14 and 2025-05-26",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls515.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B11-14",
    "B19-15",
    "B24-11"
-  ]
+  ],
+  "parts": {
+   "B11-14": [
+    {
+     "sections": "s 40",
+     "date": "2024-08-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/627.pdf"
+    }
+   ],
+   "B19-10": [
+    {
+     "sections": "s 39",
+     "date": "2026-07-31",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls515.pdf"
+    }
+   ],
+   "B19-15": [
+    {
+     "sections": "s 8",
+     "date": "2024-05-31",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/437.pdf"
+    }
+   ],
+   "B24-11": [
+    {
+     "sections": "s 34",
+     "date": "2026-07-31",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls515.pdf"
+    }
+   ]
+  }
  },
  "2024/006-prevention-of-proliferation-financing-and-other-matters-act": {
   "status": "in force",
   "date": "2024-05-01",
-  "sections": "Whole Act as reported (S 371/2024). The registrar's notice lists the changes to ss 2, 16, 17, 18, 19 and 22 of the Precious Stones and Precious Metals Act 2019",
-  "source": "https://acd.mlaw.gov.sg/news/amendments-to-the-pspm-act-1-may-2024/",
+  "sections": "Whole Act",
+  "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/371.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B07-03",
    "B07-04",
@@ -680,18 +1266,65 @@
  "2024/012-financial-institutions-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2025-01-24",
-  "sections": "s 89 (B08-02) in force. ss 32 (R1-08) and 91 (B08-06) are not in S 60/2025; no later notice found",
+  "sections": "ss 90, 91, 107, 109 to 111 and others: 2024-08-30. The sections in S 60/2025, including ss 85 to 89: 2025-01-24. s 32 is in neither",
   "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/060.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B08-02",
    "B08-06",
    "R1-08"
   ],
+  "parts": {
+   "B07-10": [
+    {
+     "sections": "s 89",
+     "date": "2025-01-24",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/060.pdf"
+    }
+   ],
+   "B08-02": [
+    {
+     "sections": "s 89",
+     "date": "2025-01-24",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/060.pdf"
+    }
+   ],
+   "B08-03": [
+    {
+     "sections": "s 109",
+     "date": "2024-08-30",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/676.pdf"
+    }
+   ],
+   "B08-06": [
+    {
+     "sections": "s 89",
+     "date": "2025-01-24",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/060.pdf"
+    },
+    {
+     "sections": "s 91",
+     "date": "2024-08-30",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/676.pdf"
+    }
+   ],
+   "B08-08": [
+    {
+     "sections": "s 88",
+     "date": "2025-01-24",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/060.pdf"
+    }
+   ],
+   "R1-08": [
+    {
+     "sections": "s 32",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
-   "section-032",
-   "section-091"
+   "section-032"
   ]
  },
  "2024/013-infectious-diseases-amendment-act": {
@@ -714,7 +1347,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B20-05"
-  ]
+  ],
+  "parts": {
+   "B20-05": [
+    {
+     "sections": "s 2",
+     "date": "2024-06-17",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/517.pdf"
+    }
+   ]
+  }
  },
  "2024/018-criminal-law-temporary-provisions-amendment-act": {
   "status": "in force",
@@ -750,18 +1392,43 @@
   "findings": [
    "B09-12",
    "B10-14"
-  ]
+  ],
+  "parts": {
+   "B09-12": [
+    {
+     "sections": "s 20",
+     "date": "2024-12-09",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/941.pdf"
+    }
+   ],
+   "B10-14": [
+    {
+     "sections": "s 41",
+     "date": "2024-12-09",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/941.pdf"
+    }
+   ]
+  }
  },
  "2024/024-anti-money-laundering-and-other-matters-act": {
-  "status": "in force",
+  "status": "partly in force",
   "date": "2024-11-14",
-  "sections": null,
+  "sections": "ss 2 to 6, 9 to 13, 16(a), (b), (d) to (l), 17 to 21 and 23",
   "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/860.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B19-03"
-  ]
+  ],
+  "parts": {
+   "B19-03": [
+    {
+     "sections": "s 6",
+     "date": "2024-11-14",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/860.pdf"
+    }
+   ]
+  }
  },
  "2024/025-land-surveyors-amendment-act": {
   "status": "partly in force",
@@ -772,7 +1439,30 @@
   "checked": "2026-12-22",
   "findings": [
    "B23-06"
-  ]
+  ],
+  "parts": {
+   "B23-06": [
+    {
+     "sections": "s 17",
+     "date": "2025-10-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/633.pdf"
+    }
+   ],
+   "B23-07": [
+    {
+     "sections": "s 17",
+     "date": "2025-10-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/633.pdf"
+    }
+   ],
+   "B23-08": [
+    {
+     "sections": "s 17",
+     "date": "2025-10-01",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/633.pdf"
+    }
+   ]
+  }
  },
  "2024/027-energy-transition-measures-and-other-amendments-act": {
   "status": "in force",
@@ -783,15 +1473,23 @@
   "checked": "2026-12-22",
   "findings": [
    "B19-09"
-  ]
+  ],
+  "parts": {
+   "B19-09": [
+    {
+     "sections": "s 7",
+     "date": "2025-07-01"
+    }
+   ]
+  }
  },
  "2024/028-building-control-amendment-act": {
   "status": "in force",
   "date": "2025-09-30",
   "sections": null,
-  "source": "https://sso.agc.gov.sg/Acts-Supp/28-2024/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/591.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B23-15"
   ]
@@ -799,22 +1497,38 @@
  "2024/029-casino-control-amendment-act": {
   "status": "in force",
   "date": "2024-10-30",
-  "sections": "First tranche 2024-10-30 (S 827/2024); second tranche 2026-09-21",
-  "source": "https://www.mha.gov.sg/media-room/newsroom/second-tranche-of-amendments-to-the-casino-control-amendment-act-2024-to-take-effect-on-21-september-2026/",
+  "sections": "First sections, including s 93(h) and (q) to (u): 2024-10-30 (S 827/2024). ss 3, 5, 6, 18 to 22, 93(a) to (g) and (i) to (p) and others: 2026-09-21 (S 627/2026)",
+  "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/827.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B22-02",
    "B24-02"
-  ]
+  ],
+  "parts": {
+   "B22-02": [
+    {
+     "sections": "s 93(a) to (c)",
+     "date": "2026-09-21",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls627.pdf"
+    }
+   ],
+   "B24-02": [
+    {
+     "sections": "s 93(d)",
+     "date": "2026-09-21",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls627.pdf"
+    }
+   ]
+  }
  },
  "2024/030-platform-workers-act": {
   "status": "in force",
   "date": "2025-01-01",
-  "sections": "Main date (Parts 2 and 4). Some parts 2024-10-15, 2024-11-01 and 2024-12-15 (search snippet)",
-  "source": "https://www.mom.gov.sg/newsroom/press-releases/2024/1217-commencement-of-platform-workers-act-from-1-jan-2025",
+  "sections": "Parts 2 and 4 and the Sixth, Seventh, Eighth and Tenth Schedules: 2025-01-01. Sections 107 and 121: 2024-11-01. Fourth Schedule, except paras 1(a) and 5: 2024-12-15",
+  "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B01-01",
    "B05-03",
@@ -831,7 +1545,126 @@
    "B18-08",
    "B18-13",
    "B29-03"
-  ]
+  ],
+  "parts": {
+   "B01-01": [
+    {
+     "sections": "Fifth Schedule, except paragraphs 4(1)(b) and 8",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B05-03": [
+    {
+     "sections": "Fourth Schedule, paragraphs 3 and 12",
+     "date": "2024-12-15",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B05-13": [
+    {
+     "sections": "Fourth Schedule, paragraph 1(b) and (c)",
+     "date": "2024-12-15",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    },
+    {
+     "sections": "Fourth Schedule, paragraph 1(a)",
+     "date": "2024-10-15",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/801.pdf"
+    }
+   ],
+   "B10-10": [
+    {
+     "sections": "s 107",
+     "date": "2024-11-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/801.pdf"
+    }
+   ],
+   "B11-01": [
+    {
+     "sections": "s 16",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B12-06": [
+    {
+     "sections": "Eighth Schedule",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B12-08": [
+    {
+     "sections": "Seventh Schedule",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B17-01": [
+    {
+     "sections": "Ninth Schedule, paragraphs 28 and 31",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B17-02": [
+    {
+     "sections": "Ninth Schedule, paragraphs 3, 28 and 31",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B17-04": [
+    {
+     "sections": "Ninth Schedule, paragraphs 28, 30 and 31",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B17-11": [
+    {
+     "sections": "Ninth Schedule, paragraph 31",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B17-12": [
+    {
+     "sections": "Ninth Schedule, paragraph 3",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B18-13": [
+    {
+     "sections": "Fourth Schedule, paragraph 19",
+     "date": "2024-12-15",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B25-07": [
+    {
+     "sections": "Sixth Schedule",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B25-08": [
+    {
+     "sections": "Sixth Schedule",
+     "date": "2025-01-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/921.pdf"
+    }
+   ],
+   "B29-03": [
+    {
+     "sections": "s 121",
+     "date": "2024-11-01",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/801.pdf"
+    }
+   ]
+  }
  },
  "2024/032-statutes-miscellaneous-amendments-no-2-act": {
   "status": "partly in force",
@@ -844,7 +1677,51 @@
    "B01-02",
    "B06-13",
    "B19-02"
-  ]
+  ],
+  "parts": {
+   "B01-02": [
+    {
+     "sections": "s 4(c) to (f)",
+     "date": "2024-11-25",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/876.pdf"
+    }
+   ],
+   "B03-10": [
+    {
+     "sections": "s 4(c) to (f)",
+     "date": "2024-11-25",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/876.pdf"
+    }
+   ],
+   "B06-10": [
+    {
+     "sections": "s 10",
+     "date": "2024-11-25",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/876.pdf"
+    }
+   ],
+   "B06-13": [
+    {
+     "sections": "s 9",
+     "date": "2024-11-25",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/876.pdf"
+    }
+   ],
+   "B19-02": [
+    {
+     "sections": "s 4(c) to (f)",
+     "date": "2024-11-25",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/876.pdf"
+    }
+   ],
+   "B19-11": [
+    {
+     "sections": "s 4(c) to (f)",
+     "date": "2024-11-25",
+     "source": "https://assets.egazette.gov.sg/2024/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/876.pdf"
+    }
+   ]
+  }
  },
  "2024/033-central-provident-fund-amendment-act": {
   "status": "in force",
@@ -855,7 +1732,16 @@
   "checked": "2026-12-22",
   "findings": [
    "B05-07"
-  ]
+  ],
+  "parts": {
+   "B05-07": [
+    {
+     "sections": "s 17",
+     "date": "2025-05-26",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/318.pdf"
+    }
+   ]
+  }
  },
  "2024/034-elections-integrity-of-online-advertising-amendment-act": {
   "status": "in force",
@@ -897,21 +1783,33 @@
  "2024/038-sewerage-and-drainage-amendment-act": {
   "status": "partly in force",
   "date": "2025-03-01",
-  "sections": "Date is for the sections in S 143/2025; s 40: 2025-04-01. s 43(g) (B28-06) is not in it and no later notice was found",
+  "sections": "Sections in S 143/2025: 2025-03-01. s 40: 2025-04-01. ss 9, 10, 27(a), 28 and 43(g), (j) to (n): 2027-01-01 (S 932/2026)",
   "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/143.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B28-06"
+  ],
+  "parts": {
+   "B28-06": [
+    {
+     "sections": "s 43(g)",
+     "date": "2027-01-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls932.pdf"
+    }
+   ]
+  },
+  "waiting": [
+   "section-043"
   ]
  },
  "2024/040-medishield-life-scheme-amendment-act": {
   "status": "in force",
   "date": "2025-04-01",
   "sections": null,
-  "source": "https://sso.agc.gov.sg/Acts-Supp/40-2024/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/230.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B05-02"
   ]
@@ -919,14 +1817,30 @@
  "2024/043-community-disputes-resolution-amendment-act": {
   "status": "partly in force",
   "date": "2025-03-24",
-  "sections": "s 36 (B25-01, B25-04) in force. A later notice, S 578/2026, was not read",
+  "sections": "s 36: 2025-03-24. ss 13, 16(a), 17, 22, 24, 26 and 27(a): 2026-09-01 (S 578/2026)",
   "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/185.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B25-01",
    "B25-04"
-  ]
+  ],
+  "parts": {
+   "B25-01": [
+    {
+     "sections": "s 36",
+     "date": "2025-03-24",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/185.pdf"
+    }
+   ],
+   "B25-04": [
+    {
+     "sections": "s 36",
+     "date": "2025-03-24",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/185.pdf"
+    }
+   ]
+  }
  },
  "2025/001-protection-from-scams-act": {
   "status": "in force",
@@ -943,24 +1857,50 @@
  "2025/002-road-traffic-miscellaneous-amendments-act": {
   "status": "in force",
   "date": "2025-06-12",
-  "sections": "s 5 (B28-01, B28-05): 2025-06-12. ss 3, 11, 14: 2026-01-01. Others 2025-10-03 and 2026-07-20 (section split from search snippets)",
+  "sections": "s 5: 2025-06-12. ss 3, 11, 14: 2026-01-01. s 2: 2026-07-20. s 10: 2026-12-01",
   "source": "https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-road-traffic-miscellaneous-amendments-act/",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B20-02",
    "B27-08",
    "B28-01",
    "B28-05"
-  ]
+  ],
+  "parts": {
+   "B20-02": [
+    {
+     "sections": "s 7",
+     "date": "2025-06-12"
+    }
+   ],
+   "B27-08": [
+    {
+     "sections": "s 14",
+     "date": "2026-01-01"
+    }
+   ],
+   "B28-01": [
+    {
+     "sections": "s 5",
+     "date": "2025-06-12"
+    }
+   ],
+   "B28-05": [
+    {
+     "sections": "s 5",
+     "date": "2025-06-12"
+    }
+   ]
+  }
  },
  "2025/003-insolvency-restructuring-and-dissolution-amendment-act": {
   "status": "in force",
   "date": "2026-01-29",
-  "sections": null,
-  "source": "https://sso.agc.gov.sg/Acts-Supp/3-2025/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "sections": "Whole Act",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/023.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B11-06",
    "B11-07"
@@ -976,7 +1916,23 @@
   "findings": [
    "B03-12",
    "B24-09"
-  ]
+  ],
+  "parts": {
+   "B03-12": [
+    {
+     "sections": "s 4(43)",
+     "date": "2025-03-09",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/158.pdf"
+    }
+   ],
+   "B24-09": [
+    {
+     "sections": "s 4(21)",
+     "date": "2025-03-09",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/158.pdf"
+    }
+   ]
+  }
  },
  "2025/006-customs-amendment-act": {
   "status": "in force",
@@ -984,7 +1940,7 @@
   "sections": null,
   "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/212.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B01-05",
    "B01-06"
@@ -1008,6 +1964,66 @@
    "B14-15",
    "B24-11"
   ],
+  "parts": {
+   "B09-01": [
+    {
+     "sections": "ss 42 to 48 and 322",
+     "date": null
+    }
+   ],
+   "B09-02": [
+    {
+     "sections": "ss 202 to 204",
+     "date": null
+    }
+   ],
+   "B09-03": [
+    {
+     "sections": "ss 160 and 161",
+     "date": null
+    }
+   ],
+   "B09-04": [
+    {
+     "sections": "ss 253 and 255(1)(c)",
+     "date": "2025-11-28",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/709.pdf"
+    }
+   ],
+   "B09-05": [
+    {
+     "sections": "ss 300(1), (2) and (4) and 301",
+     "date": "2025-11-28",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/709.pdf"
+    }
+   ],
+   "B09-06": [
+    {
+     "sections": "ss 92 and 298",
+     "date": null
+    }
+   ],
+   "B12-14": [
+    {
+     "sections": "s 4",
+     "date": "2025-11-28",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/709.pdf"
+    }
+   ],
+   "B14-15": [
+    {
+     "sections": "s 341(a) and (b)",
+     "date": "2025-11-28",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/709.pdf"
+    }
+   ],
+   "B24-11": [
+    {
+     "sections": "ss 372 to 374",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
    "section-042",
    "section-043",
@@ -1022,7 +2038,11 @@
    "section-202",
    "section-203",
    "section-204",
-   "section-298"
+   "section-298",
+   "section-322",
+   "section-372",
+   "section-373",
+   "section-374"
   ]
  },
  "2025/008-workplace-fairness-act": {
@@ -1041,9 +2061,9 @@
   "status": "in force",
   "date": "2026-09-15",
   "sections": null,
-  "source": "https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-maintenance-of-racial-harmony-act-2025-and-constitution-of-the-republic-of-singapore-amendment-act-2025/",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls598.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B20-11",
    "R2-02"
@@ -1052,10 +2072,10 @@
  "2025/010-maintenance-of-racial-harmony-act": {
   "status": "in force",
   "date": "2026-09-15",
-  "sections": null,
-  "source": "https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-maintenance-of-racial-harmony-act-2025-and-constitution-of-the-republic-of-singapore-amendment-act-2025/",
+  "sections": "Whole Act except s 53",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls597.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B30-01",
    "B30-02",
@@ -1066,10 +2086,10 @@
  "2025/014-social-residential-homes-act": {
   "status": "in force",
   "date": "2026-07-01",
-  "sections": null,
-  "source": "https://sso.agc.gov.sg/Acts-Supp/14-2025/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "sections": "Whole Act",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/449.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B24-10"
   ]
@@ -1088,15 +2108,57 @@
  "2025/017-transport-sector-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2026-02-01",
-  "sections": "ss 6(e), (f), (i) to (l), 7, 8, 9(a), (b), (c), (h), 13. ss 6(a), (g), (h) (R1-05, R2-06) are not in S 47/2026. A search snippet points to a further date, 2026-09-23, with no section list. Act 17 of 2025 s 3 (Multimodal Transport Act): 2026-09-23 per the official consolidation",
+  "sections": "ss 6(e), (f), (i) to (l), 7, 8, 9(a), (b), (c), (h) and 13: 2026-02-01. ss 2 to 5 and 11: 2026-09-23. The rest had not started by 2026-12-22",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/047.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B26-03",
    "R1-05",
    "R2-06"
   ],
+  "parts": {
+   "B15-09": [
+    {
+     "sections": "s 3",
+     "date": "2026-09-23",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls660.pdf"
+    }
+   ],
+   "B16-10": [
+    {
+     "sections": "s 4",
+     "date": "2026-09-23",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls660.pdf"
+    }
+   ],
+   "B16-14": [
+    {
+     "sections": "s 4",
+     "date": "2026-09-23",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls660.pdf"
+    }
+   ],
+   "B26-03": [
+    {
+     "sections": "s 9(a)",
+     "date": "2026-02-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/047.pdf"
+    }
+   ],
+   "R1-05": [
+    {
+     "sections": "s 6(a), (g) and (h)",
+     "date": null
+    }
+   ],
+   "R2-06": [
+    {
+     "sections": "s 6(a), (g) and (h)",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
    "section-006"
   ]
@@ -1124,10 +2186,10 @@
  "2025/021-criminal-law-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2025-12-30",
-  "sections": "ss 3 to 14, 18 to 23, 29 to 39, 63, 64, 77: 2025-12-30. ss 15 to 17, 24 to 28, 40 to 62 (s 45, B15-13), 65 to 71, 75, 76: 2026-08-17 (section list from a search snippet). ss 72 to 74 (B22-09, B27-04) are in neither; a further notice, S 628/2026, was not read",
-  "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/816.pdf",
+  "sections": "ss 3 to 14, 18 to 23, 29 to 39, 63, 64 and 77: 2025-12-30. ss 15 to 17, 24 to 28, 40 to 62, 65 to 71, 75 and 76: 2026-08-17. s 2: 2026-09-21 (S 628/2026). ss 72 to 74 had not started by 2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B15-13",
    "B17-08",
@@ -1137,6 +2199,90 @@
    "B22-09",
    "B27-04"
   ],
+  "parts": {
+   "B01-03": [
+    {
+     "sections": "s 64",
+     "date": "2025-12-30",
+     "source": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/816.pdf"
+    }
+   ],
+   "B15-13": [
+    {
+     "sections": "s 45",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B17-08": [
+    {
+     "sections": "s 75",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B17-09": [
+    {
+     "sections": "s 76",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B19-04": [
+    {
+     "sections": "s 15",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B19-05": [
+    {
+     "sections": "ss 15 to 17",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B21-03": [
+    {
+     "sections": "s 58",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B21-07": [
+    {
+     "sections": "s 40",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B21-13": [
+    {
+     "sections": "s 58",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ],
+   "B22-09": [
+    {
+     "sections": "ss 72 to 74",
+     "date": null
+    }
+   ],
+   "B27-04": [
+    {
+     "sections": "ss 72 and 73",
+     "date": null
+    }
+   ],
+   "B28-11": [
+    {
+     "sections": "ss 69 and 70",
+     "date": "2026-08-17",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls555.pdf"
+    }
+   ]
+  },
   "waiting": [
    "section-072",
    "section-073",
@@ -1158,10 +2304,10 @@
  "2025/024-corporate-and-accounting-laws-amendment-act": {
   "status": "partly in force",
   "date": "2026-05-06",
-  "sections": "s 58 (B10-01) and ss 24, 30, 54, 60: 2026-05-06. A second tranche started 2026-10-20 (ACRA). ss 61 (B10-12) and 155(a), (b) (B08-09, R1-07) were left out of the first; not confirmed as in the second",
+  "sections": "Whole Act except the sections listed in S 199/2026: 2026-05-06. Nearly all of those, including ss 61, 109 and 155(a) and (b): 2026-10-20 (S 759/2026)",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B08-09",
    "B09-09",
@@ -1173,9 +2319,78 @@
    "B10-12",
    "R1-07"
   ],
-  "waiting": [
-   "section-155"
-  ]
+  "parts": {
+   "B08-09": [
+    {
+     "sections": "s 155(c)",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B09-09": [
+    {
+     "sections": "s 30",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B09-11": [
+    {
+     "sections": "s 24",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B09-12": [
+    {
+     "sections": "s 13",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B10-01": [
+    {
+     "sections": "ss 58 and 60",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B10-02": [
+    {
+     "sections": "s 58",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B10-04": [
+    {
+     "sections": "s 54",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ],
+   "B10-12": [
+    {
+     "sections": "s 61",
+     "date": "2026-10-20",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls759.pdf"
+    }
+   ],
+   "B11-09": [
+    {
+     "sections": "s 109",
+     "date": "2026-10-20",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls759.pdf"
+    }
+   ],
+   "R1-07": [
+    {
+     "sections": "s 155(c)",
+     "date": "2026-05-06",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/199.pdf"
+    }
+   ]
+  }
  },
  "2025/025-finance-income-taxes-act": {
   "status": "partly in force",
@@ -1190,6 +2405,47 @@
    "B01-07",
    "B02-04",
    "B04-11"
+  ],
+  "parts": {
+   "B01-01": [
+    {
+     "sections": "s 5, except s 5(1)(a) and (f)",
+     "date": "2025-12-08"
+    }
+   ],
+   "B01-04": [
+    {
+     "sections": "s 32, except the paragraphs dated in s 1",
+     "date": "2025-12-08"
+    }
+   ],
+   "B01-07": [
+    {
+     "sections": "s 31",
+     "date": "2025-12-08"
+    }
+   ],
+   "B02-04": [
+    {
+     "sections": "s 10",
+     "date": "2025-12-08"
+    }
+   ],
+   "B02-07": [
+    {
+     "sections": "s 25",
+     "date": null
+    }
+   ],
+   "B04-11": [
+    {
+     "sections": "s 42",
+     "date": "2025-02-01"
+    }
+   ]
+  },
+  "waiting": [
+   "section-025"
   ]
  },
  "2026/001-health-information-act": {
@@ -1207,10 +2463,10 @@
  "2026/005-land-transport-and-related-matters-act": {
   "status": "partly in force",
   "date": "2026-02-27",
-  "sections": "s 52 (B28-02) and s 2(c) to (h), (j), (o) to (q), (t) to (v): 2026-02-27. s 75: 2026-04-14. s 4, s 28 and the rest of s 2: 2026-05-04. s 26: 2026-06-01. Others on these dates and 2026-04-08 (S 78, 216, 219, 277, 352 of 2026; section lists from search snippets)",
+  "sections": "Six notices: 2026-02-27 (S 78/2026), 2026-04-08 (S 216/2026), 2026-04-14 (S 219/2026), 2026-05-04 (S 277/2026), 2026-06-01 (S 352/2026) and 2026-12-01 (S 889/2026)",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/078.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B09-06",
    "B20-02",
@@ -1220,15 +2476,115 @@
    "B22-11",
    "B28-01",
    "B28-02"
-  ]
+  ],
+  "parts": {
+   "B09-06": [
+    {
+     "sections": "s 93",
+     "date": "2026-05-04",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/277.pdf"
+    }
+   ],
+   "B20-02": [
+    {
+     "sections": "s 71",
+     "date": "2026-04-14",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/219.pdf"
+    }
+   ],
+   "B22-05": [
+    {
+     "sections": "s 28",
+     "date": "2026-05-04",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/277.pdf"
+    },
+    {
+     "sections": "s 26",
+     "date": "2026-06-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/352.pdf"
+    }
+   ],
+   "B22-06": [
+    {
+     "sections": "s 75",
+     "date": "2026-04-14",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/219.pdf"
+    }
+   ],
+   "B22-10": [
+    {
+     "sections": "Parts of s 2",
+     "date": "2026-02-27",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/078.pdf"
+    },
+    {
+     "sections": "s 4 and the rest of s 2",
+     "date": "2026-05-04",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/277.pdf"
+    }
+   ],
+   "B22-11": [
+    {
+     "sections": "Parts of s 2",
+     "date": "2026-02-27",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/078.pdf"
+    },
+    {
+     "sections": "The rest of s 2",
+     "date": "2026-05-04",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/277.pdf"
+    }
+   ],
+   "B28-01": [
+    {
+     "sections": "s 73",
+     "date": "2026-04-14",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/219.pdf"
+    }
+   ],
+   "B28-02": [
+    {
+     "sections": "s 52",
+     "date": "2026-02-27",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/078.pdf"
+    }
+   ],
+   "B28-12": [
+    {
+     "sections": "s 74",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls889.pdf"
+    }
+   ]
+  }
+ },
+ "2026/008-coastal-protection-and-other-amendments-act": {
+  "status": "partly in force",
+  "date": "2026-05-29",
+  "sections": null,
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/310.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
+  "findings": [
+   "B28-08"
+  ],
+  "parts": {
+   "B28-08": [
+    {
+     "sections": "s 25",
+     "date": "2026-05-29",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/310.pdf"
+    }
+   ]
+  }
  },
  "2026/009-tobacco-control-of-advertisements-and-sale-amendment-and-other-matters": {
-  "status": "partly in force",
+  "status": "in force",
   "date": "2026-05-01",
-  "sections": "Whole Act, including ss 4, 7 and 27, except s 34(c) and (d)",
+  "sections": "Whole Act. s 34(c) and (d): 2026-07-31",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/238.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B12-01",
    "B12-02",
@@ -1242,14 +2598,28 @@
  "2026/011-veterinary-practice-act": {
   "status": "partly in force",
   "date": "2026-08-01",
-  "sections": "s 2, Part 2, ss 14, 84: 2026-08-01. s 88(5): 2026-11-16. No start found for ss 23, 26, 29, 56 (B30-11, B30-13)",
-  "source": "https://sso.agc.gov.sg/Acts-Supp/11-2026/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "sections": "ss 2, 4 to 14 and 84: 2026-08-01. s 88(5): 2026-11-16. The rest had not started by 2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls532.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B30-11",
    "B30-13"
   ],
+  "parts": {
+   "B30-11": [
+    {
+     "sections": "s 29",
+     "date": null
+    }
+   ],
+   "B30-13": [
+    {
+     "sections": "ss 23, 26 and 56",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
    "section-023",
    "section-026",
@@ -1257,13 +2627,33 @@
    "section-056"
   ]
  },
+ "2026/012-securities-and-futures-amendment-act": {
+  "status": "in force",
+  "date": "2026-06-29",
+  "sections": null,
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/377.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
+  "findings": [
+   "B08-01"
+  ],
+  "parts": {
+   "B08-01": [
+    {
+     "sections": "s 8",
+     "date": "2026-06-29",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/377.pdf"
+    }
+   ]
+  }
+ },
  "2026/015-statutes-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2026-07-01",
-  "sections": "ss 15, 16(a): 2026-07-01. ss 16(b), (c) (R1-02, R2-04): 2026-10-01 (search snippet). s 18(e) (B25-01, B25-04) is in no list we saw",
+  "sections": "ss 2 to 6, 9, 10(1)(a), (b), (e), (3), (4), 11 to 15, 16(a), 17, 18(a), (b), 19 to 21: 2026-07-01. ss 10(1)(c), (2), 18(c): 2026-07-15. s 16(b), (c): 2026-10-01. s 8: 2026-01-01 and s 7: 2026-05-01, both fixed in the Act. s 18(e) had not started by 2026-12-22",
   "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B14-15",
    "B23-15",
@@ -1274,15 +2664,120 @@
    "B29-07",
    "R1-02",
    "R2-04"
+  ],
+  "parts": {
+   "B14-15": [
+    {
+     "sections": "s 20",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "B23-03": [
+    {
+     "sections": "s 20(1)(f)",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "B23-15": [
+    {
+     "sections": "s 20(1)(f)",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "B24-14": [
+    {
+     "sections": "s 17",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "B25-01": [
+    {
+     "sections": "s 18(e)",
+     "date": null
+    }
+   ],
+   "B25-04": [
+    {
+     "sections": "s 18(e)",
+     "date": null
+    }
+   ],
+   "B27-03": [
+    {
+     "sections": "s 20(10)",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "B29-06": [
+    {
+     "sections": "s 19",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "B29-07": [
+    {
+     "sections": "s 19",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "R1-02": [
+    {
+     "sections": "ss 15 and 16(a)",
+     "date": "2026-07-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    },
+    {
+     "sections": "s 16(b) and (c)",
+     "date": "2026-10-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ],
+   "R2-04": [
+    {
+     "sections": "s 16(b) and (c)",
+     "date": "2026-10-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/444.pdf"
+    }
+   ]
+  },
+  "waiting": [
+   "section-018"
   ]
+ },
+ "2026/016-cross-border-railways-border-control-co-location-act": {
+  "status": "in force",
+  "date": "2026-09-30",
+  "sections": null,
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls679.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
+  "findings": [
+   "B15-10"
+  ],
+  "parts": {
+   "B15-10": [
+    {
+     "sections": "s 69",
+     "date": "2026-09-30",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls679.pdf"
+    }
+   ]
+  }
  },
  "2026/017-skills-and-workforce-development-agency-act": {
   "status": "in force",
   "date": "2026-07-01",
-  "sections": "Date the agency was set up; section list not checked",
-  "source": "https://www.mom.gov.sg/newsroom/press-releases/2026/0624-appointment-of-inaugural-board-for-swda",
+  "sections": "Whole Act",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/414.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B01-01"
   ]
@@ -1290,10 +2785,10 @@
  "2026/018-road-traffic-miscellaneous-amendments-act": {
   "status": "partly in force",
   "date": "2026-12-01",
-  "sections": "Phone-holding offence (s 10, B28-04) and others: 2026-12-01. Drink and drug driving and the rest: early 2027",
-  "source": "https://www.mha.gov.sg/media-room/newsroom/commencement-of-amendments-to-the-road-traffic-act/",
+  "sections": "ss 2 to 10, 11(f) to (h), 12, 13(g), 16, 19(b) and (h), 20, 22, 23, 25 and 26, and s 24 at 12.01 am: 2026-12-01. The rest had not started by 2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf",
   "source_kind": "official",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "findings": [
    "B20-02",
    "B22-06",
@@ -1301,42 +2796,93 @@
    "B28-01",
    "B28-04"
   ],
+  "parts": {
+   "B20-02": [
+    {
+     "sections": "s 11(f) to (h)",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf"
+    },
+    {
+     "sections": "The rest of s 11",
+     "date": null
+    }
+   ],
+   "B22-06": [
+    {
+     "sections": "s 22",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf"
+    }
+   ],
+   "B27-08": [
+    {
+     "sections": "s 25",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf"
+    }
+   ],
+   "B28-01": [
+    {
+     "sections": "s 20",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf"
+    }
+   ],
+   "B28-04": [
+    {
+     "sections": "s 10",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf"
+    }
+   ],
+   "B28-05": [
+    {
+     "sections": "s 8",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls893.pdf"
+    }
+   ],
+   "B28-12": [
+    {
+     "sections": "s 21",
+     "date": null
+    }
+   ]
+  },
   "waiting": [
-   "section-008",
-   "section-020",
-   "section-021",
-   "section-025"
+   "section-021"
   ]
  },
  "2026/019-civil-defence-shelter-and-fire-safety-miscellaneous-amendments-act": {
-  "status": "unknown",
+  "status": "not in force",
   "date": null,
-  "sections": "Starts by Gazette notice (s 1). No notice found as at 2026-12-22",
-  "source": null,
-  "source_kind": null,
-  "checked": "2026-12-22",
+  "sections": "Starts by Gazette notice (s 1). The Gazette had published none by 2026-12-22",
+  "source": "https://www.egazette.gov.sg/gazettes/",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B24-08"
   ]
  },
  "2026/020-land-titles-strata-amendment-act": {
-  "status": "unknown",
+  "status": "not in force",
   "date": null,
-  "sections": "Starts by Gazette notice (s 1). No notice found as at 2026-12-22",
-  "source": null,
-  "source_kind": null,
-  "checked": "2026-12-22",
+  "sections": "Starts by Gazette notice (s 1). The Gazette had published none by 2026-12-22",
+  "source": "https://www.egazette.gov.sg/gazettes/",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B26-06"
   ]
  },
  "2026/021-scams-countermeasures-and-other-matters-act": {
-  "status": "unknown",
+  "status": "not in force",
   "date": null,
-  "sections": "Starts by Gazette notice (s 1). No notice found as at 2026-12-22",
-  "source": null,
-  "source_kind": null,
-  "checked": "2026-12-22",
+  "sections": "Starts by Gazette notice (s 1). The Gazette had published none by 2026-12-22",
+  "source": "https://www.egazette.gov.sg/gazettes/",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B22-01",
    "B22-04",
@@ -1348,13 +2894,36 @@
  "2026/022-health-sciences-authority-amendment-and-other-matters-act": {
   "status": "partly in force",
   "date": "2026-11-01",
-  "sections": "ss 3 to 5, 7 to 9, 11, 13 to 15, 17 to 44 (s 23, B15-01) and others",
-  "source": "https://sso.agc.gov.sg/Acts-Supp/22-2026/",
-  "source_kind": "search snippet",
-  "checked": "2026-12-22",
+  "sections": "Whole Act except ss 2, 6(b), (c), 10, 12(2), 16, 45(b), (c), 47 and 50(a), (b)",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls794.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B15-01"
-  ]
+  ],
+  "parts": {
+   "B15-01": [
+    {
+     "sections": "s 23",
+     "date": "2026-11-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls794.pdf"
+    }
+   ],
+   "B25-06": [
+    {
+     "sections": "s 46",
+     "date": "2026-11-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls794.pdf"
+    }
+   ],
+   "B25-09": [
+    {
+     "sections": "s 46",
+     "date": "2026-11-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls794.pdf"
+    }
+   ]
+  }
  },
  "2026/023-finance-income-taxes-act": {
   "status": "partly in force",
@@ -1371,34 +2940,66 @@
    "B04-02",
    "B04-09"
   ],
+  "parts": {
+   "B01-01": [
+    {
+     "sections": "s 4, except s 4(1)(d)",
+     "date": "2026-11-04"
+    }
+   ],
+   "B02-01": [
+    {
+     "sections": "s 13",
+     "date": "2026-11-04"
+    }
+   ],
+   "B02-06": [
+    {
+     "sections": "s 17",
+     "date": "2026-11-04"
+    }
+   ],
+   "B04-01": [
+    {
+     "sections": "s 13",
+     "date": "2026-11-04"
+    }
+   ],
+   "B04-02": [
+    {
+     "sections": "s 13",
+     "date": "2026-11-04"
+    }
+   ],
+   "B04-09": [
+    {
+     "sections": "s 32",
+     "date": "2027-07-01"
+    }
+   ]
+  },
   "waiting": [
-   "section-027",
-   "section-028",
-   "section-032",
-   "section-034",
-   "section-037",
-   "section-039",
-   "section-050"
+   "section-032"
   ]
  },
  "2026/024-financial-services-and-markets-amendment-act": {
-  "status": "unknown",
+  "status": "not in force",
   "date": null,
-  "sections": "Starts by Gazette notice (s 1). No notice found as at 2026-12-22",
-  "source": null,
-  "source_kind": null,
-  "checked": "2026-12-22",
+  "sections": "Starts by Gazette notice (s 1). The Gazette had published none by 2026-12-22",
+  "source": "https://www.egazette.gov.sg/gazettes/",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B04-06"
   ]
  },
  "2026/025-digital-infrastructure-act": {
-  "status": "unknown",
+  "status": "not in force",
   "date": null,
-  "sections": "Starts by Gazette notice (s 1). No notice found as at 2026-12-22",
-  "source": null,
-  "source_kind": null,
-  "checked": "2026-12-22",
+  "sections": "Starts by Gazette notice (s 1). The Gazette had published none by 2026-12-22",
+  "source": "https://www.egazette.gov.sg/gazettes/",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B30-03",
    "B30-04",
@@ -1408,18 +3009,65 @@
   ]
  },
  "2026/026-land-transport-and-related-matters-no-2-act": {
-  "status": "unknown",
-  "date": null,
-  "sections": "Starts by Gazette notice (s 1). No notice found as at 2026-12-22",
-  "source": null,
-  "source_kind": null,
-  "checked": "2026-12-22",
+  "status": "partly in force",
+  "date": "2026-12-01",
+  "sections": "ss 22, 25, 52(b), 53, 54, 56 to 60, 61(a), (c), 62, 66, 69, 70, 72, 73, 77, 78(a), (b), 79, 81, 82, 84 and 88(3): 2026-12-01. The rest had not started by 2026-12-22",
+  "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls890.pdf",
+  "source_kind": "official",
+  "checked": "2026-12-23",
   "findings": [
    "B14-07",
    "B22-05",
    "B22-10",
    "B22-11",
    "B22-15"
+  ],
+  "parts": {
+   "B14-07": [
+    {
+     "sections": "s 86",
+     "date": null
+    }
+   ],
+   "B22-05": [
+    {
+     "sections": "ss 16 and 17",
+     "date": null
+    }
+   ],
+   "B22-10": [
+    {
+     "sections": "ss 3 and 5",
+     "date": null
+    }
+   ],
+   "B22-11": [
+    {
+     "sections": "s 3",
+     "date": null
+    }
+   ],
+   "B22-15": [
+    {
+     "sections": "s 37",
+     "date": null
+    }
+   ],
+   "B28-12": [
+    {
+     "sections": "s 79",
+     "date": "2026-12-01",
+     "source": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls890.pdf"
+    }
+   ]
+  },
+  "waiting": [
+   "section-003",
+   "section-005",
+   "section-016",
+   "section-017",
+   "section-037",
+   "section-086"
   ]
  }
 }

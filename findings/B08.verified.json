@@ -3,7 +3,7 @@
   "id": "B08-01",
   "title": "As written, the formula for sharing insider-trading compensation can pay twice the cap",
   "kind": "contradiction",
-  "summary": "After a market-misconduct conviction or civil penalty, victims share compensation capped at the wrongdoer's profit. The Securities and Futures Act works out each share by comparing the victim's claim with the total of all OTHER claims, not all claims. If two victims each prove a claim as big as the cap, each gets the whole cap, 200% in total; with three such claims the total is 150%; with one claim the formula divides by zero. This looks like a drafting slip, and a court could read “other” out.",
+  "summary": "After a final market-misconduct conviction or final civil penalty order, the court may award compensation to claimants who file and prove their claims in time. Default judgments and consent orders do not qualify. For capped claims, the limit is the wrongdoer's profit or avoided loss, less relevant earlier awards. The Securities and Futures Act works out each share by comparing the victim's claim with the total of all OTHER qualifying claims. If two victims each prove a claim as big as the cap in one order, each gets the whole cap, 200% in total. With three such claims the total is 150%. With one claim the formula divides by zero. This looks like a drafting slip, and a court could read “other” out.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -31,10 +31,14 @@
    }
   ],
   "assumptions": [
-   "\"All other claims\" means the claims of everyone except the claimant whose share is being worked out.",
-   "\"The relationship A bears to B\" means the ratio A divided by B.",
-   "All claims are of the capped kind (s 234(2) or (2A)(a)(i)) and are dealt with in one order, so no earlier order reduces the cap.",
-   "The proven amounts in paragraph (a) are each at most the cap."
+   "All other claims means the claims of everyone except the claimant whose share is being worked out.",
+   "The relationship A bears to B means the ratio A divided by B.",
+   "All claims are of the capped kind under s 234(2) or (2A)(a)(i).",
+   "The court deals with them in one order, so no earlier order reduces the cap.",
+   "Each proven amount under s 236(3A)(a) is at most the cap.",
+   "Both claims in the two-claim results are positive.",
+   "The comparison under s 236L assumes a positive total.",
+   "The model uses whole monetary units and rounds division down."
   ],
   "example": "Profit (cap) = $100,000. Victims A and B each prove $100,000. A's share: lesser of $100,000 and $100,000 x (100,000 / 100,000) = $100,000. B's share is the same. Total $200,000 against a $100,000 cap. With three such claims each gets $100,000 x (100,000 / 200,000) = $50,000, total $150,000. Under the sister rule in s 236L (claim divided by ALL amounts proved) two victims get $100,000 x 100,000 / 200,000 = $50,000 each, total $100,000.",
   "innocent": "Probably a drafting slip. \"Pro-rated portion\" signals that shares should add up to the pot, so a court may well read \"all other claims\" as \"all claims\", or as all claims of the capped kind as distinct from uncapped ones. The s 234(6) cap also falls as orders are made, so orders made one after another could correct it. The order itself is discretionary (\"may\").",
@@ -43,13 +47,13 @@
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The words really say \"all other claims\", and the parallel rule in s 236L(7) says \"all amounts proved\". With two claimants the pro-rating never reduces anybody: both are paid in full however far they exceed the cap. Caveats: a court would probably read \"other\" out, the order is discretionary, and the cap falls if claims are settled by separate, successive orders (s 234(6)).",
-  "current": "unchanged since 2021. Act 12 of 2026, s 8, would let regulations modify s 236 for dual-listing boards. No start notice was found as of 22 December 2026 for that Act.",
+  "current": "The formula in s 236 is unchanged since 2021. Act 12 of 2026, s 8, took effect on 29 June 2026 under S 377/2026. It allows regulations to modify how s 236 applies to specified dual-listing boards to provide defences that meet the conditions in s 309H.",
   "lean": "B08_01",
   "theorems": [
-   "two_victims_paid_in_full: with two claims, each no bigger than the cap, both are paid in full",
+   "two_victims_paid_in_full: with two positive claims, each no bigger than the cap, both are paid in full",
    "two_victims_break_cap: whenever two such claims together exceed the cap, the payments together exceed it",
    "lone_victim_undefined: with only one claimant the ratio does not exist",
-   "sister_rule_within_pot: under the s 236L wording the payments never exceed the pot, for any list of claims",
+   "sister_rule_within_pot: under the s 236L wording the payments never exceed the pot for any list of claims with a positive total",
    "example_two: $100,000 cap, two $100,000 claims, $200,000 paid",
    "example_three: three such claims, $150,000 paid",
    "example_sister: under the sister rule, $50,000 each"
@@ -60,7 +64,7 @@
   "id": "B08-02",
   "title": "A company convicted of insider trading can pay a smaller penalty than one never convicted",
   "kind": "penalty",
-  "summary": "A criminal conviction for insider trading carries a fine of up to $500,000 for a company, per offence. A civil penalty for the same conduct, proved only on a balance of probabilities, can reach three times the profit or $2 million, whichever is more. Once the company has been convicted, the civil penalty action can no longer be started. Victims' claims, confiscation and jail for the people involved are separate.",
+  "summary": "A criminal conviction for insider trading carries a fine of up to $500,000 for a company, per offence. In a contested civil action, proof on a balance of probabilities permits a penalty of up to the greater of $2 million and three times the profit gained or loss avoided. Once the company has been convicted, the civil penalty action can no longer be started. Victims' claims, confiscation and jail for the people involved are separate.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -78,19 +82,22 @@
     "act": "securities-and-futures-act",
     "file": "section-232",
     "label": "Securities and Futures Act 2001, s 232(2)",
-    "quote": "If the court is satisfied on a balance of probabilities … a civil penalty of a sum not exceeding the greater of the following … $2 million"
+    "quote": "If the court is satisfied on a balance of probabilities that the person has contravened a provision in this Part, the court may make an order against the person for the payment of a civil penalty of a sum not exceeding the greater of the following:"
    },
    {
     "act": "securities-and-futures-act",
     "file": "section-233",
     "label": "Securities and Futures Act 2001, s 233(2)",
-    "quote": "An action under section 232 must not be commenced if the person has been convicted or acquitted in criminal proceedings for the contravention"
+    "quote": "An action under section 232 must not be commenced if the person has been convicted or acquitted in criminal proceedings for the contravention of any of the provisions in this Part, except where the person has been acquitted on the ground of the withdrawal of the charge against the person."
    }
   ],
   "assumptions": [
    "The offender is a corporation, which cannot be imprisoned.",
-   "One contravention, one charge.",
-   "Only the fine or civil penalty is compared; victims' compensation, confiscation of benefits, licence action and officers' liability are left out."
+   "The comparison concerns one contravention and one criminal charge if prosecuted.",
+   "Only the fine or civil penalty is compared, leaving out compensation, confiscation, licence action and officers' liability.",
+   "The civil alternative is a contested action under s 232(2) brought within six years without criminal prosecution.",
+   "There is no negotiated consent order.",
+   "The model expresses profit or avoided loss in whole dollars."
   ],
   "example": "A company makes $10,000,000 from one insider trade. Convicted: maximum fine 2 x $250,000 = $500,000, and s 233(2) then bars a civil penalty action. Not convicted, civil action instead: maximum 3 x $10,000,000 = $30,000,000. The civil ceiling is 60 times the criminal one.",
   "innocent": "The two tracks are deliberate alternatives and the Public Prosecutor's consent controls which is used. Prison is the real criminal sanction and the individuals behind the company face it. A convicted company still faces compensation claims under ss 234 and 236 and possible confiscation, and each trade can be a separate charge.",
@@ -102,7 +109,7 @@
   "current": "changed since 2021, but not on this point: Act 12 of 2024 s 89 edits the list of offences in s 333(2) that are not doubled for companies; s 221 is not on the old or new list. Sections 221, 232 and 233 are unchanged. Section 89 has been in force since 24 January 2025.",
   "lean": "B08_02",
   "theorems": [
-   "conviction_lowers_ceiling: for every profit, the ceiling without a conviction is at least 4 times the ceiling with one",
+   "conviction_lowers_ceiling: for every gain, the contested civil ceiling without prosecution is at least 4 times the criminal fine ceiling on conviction",
    "crime_can_pay: once the profit passes $500,000, the convicted company's maximum fine is less than the profit",
    "example_ten_million: $10 million profit gives $500,000 against $30 million"
   ],
@@ -112,7 +119,7 @@
   "id": "B08-03",
   "title": "Your brother buys trust company shares, and you can commit an offence",
   "kind": "oddity",
-  "summary": "Under the Trust Companies Act, nobody may become a 20% controller of a Singapore trust company without prior approval, and your relatives' shares count as yours. If you hold 15% and your brother buys 5%, you have contravened the rule without doing anything, and it is no defence that you did not intend it. The fine is up to $50,000. You can escape it by reporting in time and obeying the regulator's directions: within 14 days of his purchase if you knew of it and had no arrangement with him, or within 14 days of finding out if you did not.",
+  "summary": "Prior approval is required to become a 20% controller of a licensed trust company incorporated in Singapore. The shares or voting power of associates listed in s 16(4)(c), including siblings, count towards the threshold. If you hold 15% and your brother buys 5%, you can break the rule without doing anything. Lack of intent alone is no defence. The fine is up to $50,000. If you knew of the breach immediately, a defence requires no relevant agreement or arrangement with your brother and notice to the Monetary Authority of Singapore within 14 days of the breach. If initially unaware, you have 14 days from learning of the breach. In either case, you must follow the Authority's directions in time. A deadline falling on a Sunday or public holiday moves to the next day that is neither.",
   "provisions": [
    {
     "act": "trust-companies-act",
@@ -135,34 +142,50 @@
    {
     "act": "trust-companies-act",
     "file": "section-020",
-    "label": "Trust Companies Act 2005, s 20(3)",
-    "quote": "the contravention occurred as a result of an increase in the shareholding … within 14 days of the date of the contravention, notified the Authority"
+    "label": "Trust Companies Act 2005, s 20(2)(b)",
+    "quote": "within 14 days of becoming aware that the person had contravened that provision, notified the Authority of the contravention"
+   },
+   {
+    "act": "trust-companies-act",
+    "file": "section-020",
+    "label": "Trust Companies Act 2005, s 20(3)(c)",
+    "quote": "within 14 days of the date of the contravention, notified the Authority of the contravention"
    },
    {
     "act": "trust-companies-act",
     "file": "section-020",
     "label": "Trust Companies Act 2005, s 20(4)",
     "quote": "it is not a defence for a person charged with an offence in respect of a contravention of section 16(1) to prove that the person did not intend to or did not knowingly contravene that provision"
+   },
+   {
+    "act": "interpretation-act",
+    "file": "section-050",
+    "label": "Interpretation Act 1965, s 50(b)",
+    "quote": "if the last day of the period is a Sunday or a public holiday (which days are called in this section excluded days) the period includes the next following day not being an excluded day"
    }
   ],
   "assumptions": [
-   "The trust company is incorporated in Singapore and no approval or exemption was given.",
-   "\"Become\" a 20% controller covers crossing the line passively, as s 20(3) itself presupposes.",
-   "If the exclusion for approved directors at the end of s 16(3) applies to every kind of controller, you are not such a director."
+   "The trust company is licensed and incorporated in Singapore.",
+   "No prior approval or exemption was given.",
+   "Becoming a 20% controller includes crossing the threshold passively, as s 20(3) presupposes.",
+   "The holdings counted are distinct and include all relevant associates' shares.",
+   "You did not already qualify as a 20% controller through voting power.",
+   "The relative can buy the required shares in the model's units of 0.01% of issued shares.",
+   "The proof assumes day 14 is neither a Sunday nor a public holiday."
   ],
-  "example": "Before: you hold 15%, brother 4.9%, together 19.9%, so nothing is needed. After: brother buys 0.1%, together 20.0%. You are now a 20% controller without prior approval: offence, fine up to $50,000. He rings you the same day: you have 14 days from his purchase to report. He tells you nothing: you have 14 days from when you find out (s 20(2)).",
+  "example": "You hold 15% and your brother holds 4.9%, together 19.9%. He buys another 0.1%, taking you together to 20%. Without prior approval, you have committed an offence carrying a fine of up to $50,000. If you know immediately that you have broken the rule and have no relevant arrangement with him, notify the Authority within 14 days of the breach. If you only learn of the breach later, notify it within 14 days of learning of it. Count from the following day. If day 14 is a Sunday or public holiday, the deadline moves to the next day that is neither. For either defence, follow the Authority's directions within the time it sets.",
   "innocent": "Counting family holdings is ordinary anti-avoidance design, and Parliament foresaw this case by writing the defences in s 20(2) and (3). Your brother, whose associate you are, also crosses the line and is the more likely target.",
   "amended": "Searched all 2022 to 2026 Acts naming the Trust Companies Act (Acts 18 of 2022, 5, 12 and 42 of 2024, 24 of 2026): ss 16 and 20 are unchanged.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 20(3)(a) itself says the contravention can occur \"as a result of\" a relative's increase, so passive crossing is covered, and s 20(4) rules out lack of intent. The defences are narrow but real, and the summary states them. Foreseen by the drafters, but still surprising to a shareholder.",
-  "current": "ss 16 and 20 are unchanged since 2021. Act 12 of 2024, s 109, widens the regulator's power to exempt people from the Act (s 80(2)). No start notice was found for s 109; other parts of the Act started on 30 August 2024 and 24 January 2025.",
+  "current": "Sections 16 and 20 are unchanged since 2021. Section 80(2) already allowed exemptions from provisions of the Act. Act 12 of 2024, s 109, extended the power on 30 August 2024 to cover all requirements imposed by the Authority under the Act, including those outside written directions.",
   "lean": "B08_03",
   "theorems": [
-   "relative_can_make_you_contravene: whatever you hold, if the family is under 20% there is a purchase by a relative that puts you in contravention with your own holding unchanged",
-   "late_report_no_defence: if you knew at once and report after day 14, no defence is left, even with no arrangement",
-   "example_brother: you hold 15%, your brother goes from 4.9% to 5.0%, and you have contravened"
+   "relative_can_make_you_contravene: if your combined holdings with all associates are below 20%, a qualifying relative can buy enough to put you in breach without changing your own holding",
+   "late_report_no_defence: if you knew of the breach immediately and the deadline is not extended, reporting after day 14 defeats both notification defences in s 20",
+   "example_brother: you hold 15%, your brother goes from 4.9% to 5.0%, and you have contravened s 16(1)"
   ],
   "rechecked": "Confirmed ss 16 and 20 word for word; the title now names a trust company and says 'can', the summary gives both defences, and the 2024 change to the exemption power is recorded. Start dates checked on 22 December 2026."
  },
@@ -217,7 +240,7 @@
   "id": "B08-05",
   "title": "One law presumes knowledge “conclusively”, unless there is proof to the contrary",
   "kind": "contradiction",
-  "summary": "Under the Securities and Futures Act, for one defence about registers of interests, a person is “conclusively presumed” to know what their employee knew, but only “in the absence of proof to the contrary”. A conclusive presumption is normally one that proof cannot rebut, so the two phrases pull against each other. The same Act uses “conclusively presumed” without the exception in s 130(6). A court would probably let the proof in, leaving “conclusively” with nothing to do.",
+  "summary": "Under the Securities and Futures Act, for one defence about registers of interests, a person is “conclusively presumed” to know what their employee or agent knew, but only “in the absence of proof to the contrary”. This applies only if the employee or agent had duties or acted in relation to the person's interests in the specified investments concerned. A conclusive presumption is normally one that proof cannot rebut, so the two phrases pull against each other. The same Act uses “conclusively presumed” without the exception in s 130(6). A court would probably let the proof in, leaving “conclusively” with nothing to do.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -233,10 +256,12 @@
    }
   ],
   "assumptions": [
-   "\"Conclusively presumed\" has its usual legal meaning: evidence to the contrary is not allowed.",
-   "The words \"in the absence of proof to the contrary\" have their usual meaning: evidence to the contrary is allowed."
+   "A conclusive presumption means contrary proof cannot change the result.",
+   "The exception for proof to the contrary means such proof defeats the presumption.",
+   "The employee or agent has duties or acts in relation to the relevant interests in specified products under s 341(5).",
+   "The proof compares only the two readings of the presumption of awareness."
   ],
-  "example": "Your employee knew on 1 March about a holding you had to record; you can prove you learned of it on 20 March. Read \"conclusively\": you knew on 1 March, and your proof is useless. Read \"in the absence of proof to the contrary\": your proof stands, and you knew on 20 March. The defence in s 341(4) turns on which one wins.",
+  "example": "An employee responsible for your relevant holdings knew on 1 March about a holding you had to record. You prove that you failed to comply because you did not know about it, that you first learned of it on 20 March before the summons, and that you complied on 21 March. That is within 14 days of 20 March but more than 14 days after 1 March. If the presumption is conclusive, you are treated as knowing on 1 March and the defence fails. If contrary proof is allowed, your evidence establishes the later date and the defence succeeds.",
   "innocent": "A court would give effect to the exception, treating it as an ordinary rebuttable presumption, so \"conclusively\" is just a surplus word. It affects only regulations about registers of interests kept by licence holders and their representatives.",
   "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): s 341(5) and s 130(6) are unchanged.",
   "wow": 4,
@@ -255,7 +280,7 @@
   "id": "B08-06",
   "title": "Saying an investment is \"not capital protected\" looks like using a banned phrase",
   "kind": "oddity",
-  "summary": "It is an offence to use the term \"capital protected\" or \"principal protected\", in any language, in describing an investment product on offer or anywhere in its prospectus. The section has no exception for a product that truly is protected, or for a warning that it is not. The fine is up to $50,000, doubled for a company, plus a daily fine if the offence continues after conviction. A court might read the ban as covering only the use of the phrase as a label.",
+  "summary": "Section 309C bans using “capital protected”, “principal protected” or their derivatives in any language when describing or referring to a capital markets product that is, will be or has been the subject of an offer or intended offer to someone in Singapore. The ban covers the product's name, description, any representation of it and its prospectus. The section has no exception for a product that truly is protected, or for a warning that it is not. The fine is up to $50,000, doubled for a company, plus a daily fine if the offence continues after conviction. A court might read the ban as covering only the use of the phrase as a label.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -277,9 +302,12 @@
    }
   ],
   "assumptions": [
-   "\"Use the term\" includes using it in a negative sentence.",
+   "Using the term includes using it in a negative sentence.",
    "No exemption has been given under s 337.",
-   "The product is a capital markets product that is, will be or has been offered."
+   "The product is a capital markets product covered by s 309C.",
+   "The offer or invitation to someone in Singapore meets the conditions in s 309A(2).",
+   "The proof checks only the two exact English word pairs in a qualifying description or prospectus.",
+   "The proof compares initial fines only."
   ],
   "example": "Prospectus A says \"You may lose all your money\": no offence under s 309C. Prospectus B says \"This fund is NOT capital protected\": the term appears within a prospectus, so a company faces up to $100,000. Prospectus C truthfully calls a product backed by a full government guarantee \"capital protected\": same offence.",
   "innocent": "The blanket ban on a misleading label is deliberate, and it is easy to say the same thing in other words. A court might read \"use the term\" as applying it to the product as a label, and prosecuting an honest warning is unlikely. The regulator can grant exemptions.",
@@ -288,7 +316,7 @@
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Section 309C has no exception for truth or for negative statements, and no neighbouring section adds one. Caveats: a court might read \"use the term\" as applying it as a label, prosecution of an honest warning is unlikely, and the regulator can grant exemptions, which were not checked.",
-  "current": "changed since 2021, but not on this point: Act 12 of 2024 edits the list in s 333(2), which does not mention s 309C, and s 91 lets the Authority exempt an applicant from any provision of the Act. Section 309C is unchanged. No start notice was found for s 91; other parts of the Act started on 30 August 2024 and 24 January 2025.",
+  "current": "Section 309C is unchanged since 2021. Act 12 of 2024, s 89, took effect on 24 January 2025 and amended the list in s 333(2) without adding s 309C. Section 91 took effect on 30 August 2024 and allows the Authority, on application, to exempt a person from any provision of the Act or requirement it imposes under the Act.",
   "lean": "B08_06",
   "theorems": [
    "no_preface_helps: adding any words in front of the banned phrase, including \"not\", leaves the offence in place",
@@ -301,7 +329,7 @@
   "id": "B08-07",
   "title": "Hidden related-company shares: lowest court-set civil penalty is twice the criminal fine cap",
   "kind": "penalty",
-  "summary": "Under the Securities and Futures Act, a listed company's director who deliberately hides shareholdings in a related company cannot be charged under the serious offence, which covers only interests in the director's own company. The ordinary offence applies, with a fine of up to $25,000, plus up to $2,500 a day if it continues after conviction. If the regulator sues instead, the court may order a civil penalty of $50,000 to $2 million for the same silence. The parties can also agree other terms with the court's order.",
+  "summary": "Under the Securities and Futures Act, a listed company's director who deliberately hides a related-company shareholding covered only by section 133(1)(a)(ii) falls outside the serious offence. That offence covers certain interests in the director's own company and other securities and derivatives specified by the regulator. The ordinary offence applies, with a fine of up to $25,000, plus up to $2,500 a day if it continues after conviction. If the regulator sues instead, the court may order a civil penalty of $50,000 to $2 million for the same silence. The parties can also agree other terms with the court's order.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -335,13 +363,16 @@
    }
   ],
   "assumptions": [
-   "The corporation is a company and the person is a director, as s 133(2) requires for related-company interests.",
+   "The person is a director of a company with shares listed on an approved exchange.",
+   "The disclosure deadline has passed, including any extension.",
+   "No exemption applies.",
+   "The related-company holding triggers no separate serious disclosure offence.",
    "The silence is intentional or reckless.",
    "The daily fine for continuing after conviction ($2,500 a day) is left out.",
-   "The civil order is not made by consent under s 137ZD(3), where other terms can be agreed."
+   "The civil order is not made by consent under section 137ZD(3), where other terms can be agreed."
   ],
-  "example": "A director deliberately does not report shares in the parent company, a related corporation. Criminal court: s 134(1) lists only the (i) items, so s 134(2) applies, maximum $25,000. Civil court, lower standard of proof: minimum $50,000, maximum $2,000,000. If the hidden shares were in the director's own company, the criminal maximum would be $250,000 and 2 years' jail.",
-  "innocent": "The criminal limits were set lower on purpose because related-company holdings matter less to the market, and a conviction carries its own stigma. The regulator chooses the track with the Public Prosecutor's consent, and the civil route is optional.",
+  "example": "A director deliberately does not report shares in the parent company, a related corporation. Section 134(1) lists the (i) items in paragraphs (a) to (d) and paragraph (f), but leaves out (a)(ii). Section 134(2) therefore sets the criminal maximum at $25,000. In a civil case, the standard of proof is lower and the penalty ranges from $50,000 to $2,000,000. If the hidden shares were in the director's own company, the criminal maximum would be $250,000 and 2 years' jail.",
+  "innocent": "The Act sets different criminal limits for these disclosure failures. The regulator may bring a civil action with the Public Prosecutor's consent.",
   "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): ss 133, 134 and 137ZD are unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -360,7 +391,7 @@
   "id": "B08-08",
   "title": "Careless securities officer risks up to $100,000; lying to the stock exchange, $50,000",
   "kind": "penalty",
-  "summary": "Under the Securities and Futures Act, lying to the stock exchange with intent to deceive carries a fine of up to $50,000. An officer of a licensed firm who fails to take all reasonable steps to keep statements submitted under the Act accurate faces up to $100,000. Both sections carry up to 2 years' jail, but the officer can be jailed only if the failure was wilful, and has a defence if a competent person was in charge. A lie meant to move the market can be charged under other sections, with up to $250,000 and 7 years.",
+  "summary": "Under the Securities and Futures Act, a false or misleading report to an approved exchange, made with intent to deceive in one of the circumstances listed in section 330(1), carries a fine of up to $50,000. An officer of a firm holding a capital markets services licence who fails to take all reasonable steps to keep statements submitted under the Act accurate faces up to $100,000. Both sections carry up to 2 years' jail, but the officer can be jailed only if the failure was wilful. The officer has a defence if they prove reasonable grounds for believing someone else was responsible for accuracy, competent and able to do the job. A materially false statement likely to move the market can attract up to $250,000 and 7 years under other sections.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -389,18 +420,19 @@
   ],
   "assumptions": [
    "Both offenders are individuals.",
-   "The liar is not also an officer charged under s 332, and no other offence is charged.",
-   "The comparison is of the maximum fine only, not prison.",
-   "The officer cannot show that a competent person had been put in charge of the statements (s 332(2))."
+   "The false report falls within section 330(1).",
+   "The liar is not also an officer charged under section 332, and no other offence is charged.",
+   "The comparison is of maximum fines and prison terms.",
+   "The officer works for an entity listed in section 332(1) and cannot establish the reasonable-belief defence in section 332(2)."
   ],
-  "example": "Trader L sends the exchange a report he knows is false, to deceive it: maximum fine $50,000 (and up to 2 years). Officer C of a licensed firm did not check a statement the firm submitted under the Act, and it was wrong: maximum fine $100,000 (no prison unless wilful).",
-  "innocent": "Prison is the sharper sanction, and the liar can always face it while the careless officer usually cannot. Senior officers are held to a higher duty, and the statements covered differ: s 332 concerns those submitted under the Act. A serious liar would probably be charged with a heavier market-conduct or Penal Code offence.",
+  "example": "Trader L sends an approved exchange a report about a financial instrument that he knows is false, intending to deceive it. He faces up to $50,000 and 2 years' jail. Officer C of a firm holding a capital markets services licence failed to take all reasonable steps to check a statement the firm submitted under the Act, and it was wrong. C faces up to $100,000 and no prison unless the failure was wilful.",
+  "innocent": "The liar faces possible imprisonment. The officer can be jailed only if the court finds the failure was wilful. Section 332 covers statements submitted under the Act. Other market-conduct offences can carry heavier penalties.",
   "amended": "Searched every 2022 to 2026 Act that names the Act (including Acts 18 of 2022, 12 of 2024, 24 of 2025, 12, 21 and 24 of 2026): ss 330 and 332 are unchanged. Act 12 of 2024 replaced the neighbouring s 329 (careless information to the Authority), still at $50,000 for individuals.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The figures are right and Act 12 of 2024 did not touch either section. Caveats: the two sections cover different statements and different people, prison runs the other way unless the officer was wilful, and an officer has a defence if a competent person was in charge (s 332(2)).",
-  "current": "ss 330 and 332 are unchanged since 2021. Act 12 of 2024, s 88, replaced the neighbouring s 329 on careless information to the regulator, with up to $50,000 for individuals. No start notice was found for s 88; other parts of the Act started on 30 August 2024 and 24 January 2025.",
+  "current": "Sections 330 and 332 are unchanged since 2021. Section 88 of Act 12 of 2024, in force since 24 January 2025, replaced section 329 on information given to the regulator.",
   "lean": "B08_08",
   "theorems": [
    "officer_fine_double: wilful or merely careless, the officer's maximum fine is twice the liar's",
@@ -438,7 +470,7 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 268(1), (2) and (3) are all marked deleted, and s 270(2) still points to (1). Act 24 of 2025 edited s 268 and left the reference. Harmless in practice, since the progress report itself can still be sent. Regulations were not checked.",
-  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 155 adds a Companies Act reference to s 268(8) and leaves s 268(1) deleted and s 270(2) as quoted. We could not confirm a start date for s 155; other parts of the Act started on 6 May and 20 October 2026.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 155(c) adds a Companies Act reference to s 268(8) and leaves s 268(1) deleted and s 270(2) as quoted. Section 155(c) has been in force since 6 May 2026.",
   "lean": "B08_09",
   "theorems": [
    "target_absent: subsection (1) is not among the subsections of s 268 in force",
@@ -544,20 +576,23 @@
    }
   ],
   "assumptions": [
-   "The trust deed does not say otherwise (s 2(2)).",
-   "\"Infancy\" lasts until 21 for this Act; the text read does not define it.",
+   "The trust deed does not say otherwise (section 2(2)).",
+   "Infancy is treated as lasting until 21 for this Act.",
    "The young person has a vested interest in the income only, and the capital goes to someone else.",
-   "The marriage is valid. A marriage under 18 is void without a special licence (Women's Charter 1961, s 9).",
-   "The trust took effect on or after 1 September 1929 (s 33(6)), and the trustees have not already spent the savings on the young person."
+   "The marriage is valid.",
+   "Where section 9 of the Women's Charter applies, marriage below 18 requires a special marriage licence.",
+   "The trust took effect on or after 1 September 1929 (section 33(6)).",
+   "The trustees have not already spent the savings on the young person.",
+   "The accumulated amount is positive for the lost_iff theorem."
   ],
   "example": "Twins A and B each have a vested life interest in the income of a trust, with capital to a cousin afterwards. Each has $80,000 of accumulated income at age 20. A marries: the $80,000 is A's outright, and A's receipt is valid though still an infant. B does not marry and dies at 20: B's $80,000 joins the capital and goes to the cousin.",
-  "innocent": "An old English rule that treated marriage as the start of adult responsibilities. Trustees can still spend the savings on the young person at any time during infancy, and modern trust deeds usually exclude or vary this rule.",
+  "innocent": "Trustees may spend the savings for the young person's benefit during infancy while the interest continues. The trust deed may vary the statutory powers.",
   "amended": "Searched all 2022 to 2026 Acts naming the Trustees Act 1967 (Acts 30 of 2022, 42 of 2024, 13 of 2026): s 33 is not mentioned in any amendment found, so unchanged.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Section 33(3)(a)(i) gives the savings outright at 21 or on marriage before 21, and s 33(3)(b) sends them to the capital \"in any other case\", even though the income was vested. Section 33(5) treats an annuity the opposite way: there the savings go to the estate. Marriage under 18 needs a special licence (Women's Charter 1961, s 9), so the early route is mostly open from 18. Trust deeds can exclude the rule.",
-  "current": "s 33 is unchanged since 2021. Act 3 of 2022, s 6, only trims the wording of s 9 of the Women's Charter, so a marriage under 18 is still void without a special marriage licence. Act 3 of 2022 started in stages from 30 December 2022 to 2 January 2025.",
+  "current": "Section 33 is unchanged since 2021. Section 6 of Act 3 of 2022 amended the wording of section 9 of the Women's Charter. Where section 9 applies, a marriage is still void if either party is under 18 and there is no special marriage licence. Act 3 of 2022 started in stages from 30 December 2022 to 2 January 2025.",
   "lean": "B08_12",
   "theorems": [
    "lost_iff: the person or estate loses the savings exactly when they were trust income and the person died under 21 unmarried",

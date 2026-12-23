@@ -1,9 +1,9 @@
 [
  {
   "id": "B28-01",
-  "title": "Unescorted over-height lorry: normally a year's jail or more. Careless driving that kills: possibly a fine",
+  "title": "Unescorted over-height lorries normally mean jail. Fatal careless driving can mean just a fine",
   "kind": "penalty",
-  "summary": "Driving a heavy vehicle over 4.5 metres high without a police escort normally means at least one year in jail for a first offence, even if nothing is hit; only in exceptional circumstances can the court go lower, and it must still be jail. Careless driving that kills someone has no minimum for a sober first offender. The maximum is $10,000, 3 years' jail, or both, so a fine alone is legally possible, though courts can and do jail such drivers.",
+  "summary": "Driving a heavy vehicle over 4.5 metres high without a police escort normally means at least one year in jail for a first offence, even if nothing is hit. If exceptional circumstances make that minimum unjust for a qualifying first-time offender, the court must impose a shorter jail term. Careless driving that kills someone has no minimum jail term for a first offender without a related conviction for drink or drug driving or failing to provide a required specimen. The maximum is $10,000, 3 years' jail, or both, so a fine alone is legally possible.",
   "provisions": [
    {
     "act": "road-traffic-act",
@@ -31,25 +31,31 @@
    }
   ],
   "assumptions": [
-   "Both drivers are first offenders, aged 21 or over (younger offenders may get probation)",
-   "The careless driver is not also convicted of drink or drug driving",
-   "The vehicle is a 'heavy motor vehicle' under s 79(6) and no exemption order applies",
-   "The comparison is of the lowest sentence open to the court, not of typical sentences"
+   "Both drivers are first offenders aged 21 or over.",
+   "The lorry driver qualifies as a first-time offender under Criminal Procedure Code s 303A(5).",
+   "The careless driver is neither a repeat offender nor a serious offender under the Road Traffic Act.",
+   "The careless driver has no conviction under s 67 or s 70(4) for the same driving.",
+   "Both vehicles are driven on a road.",
+   "The lorry is a heavy motor vehicle under s 79(6) and no exemption order applies.",
+   "An escort by a duly appointed auxiliary police officer also counts.",
+   "The model uses whole-dollar fines and approximates each calendar year as 365 days.",
+   "The comparison concerns the lowest jail term open to the court, excluding driving bans and typical sentencing practice."
   ],
-  "example": "Driver A: lorry and load 4.51 m, no escort, nothing hit. Section 79(2)(a): 1 to 3 years' jail, plus up to $2,000. In exceptional circumstances the term can be under a year, but it must still be jail. At exactly 4.50 m: no offence under s 79. Driver B: careless driving, one death. Section 65(6)(a): up to $10,000 or up to 3 years or both, so a fine with no jail is legally open. The maximum jail term is 3 years for both.",
-  "innocent": "Over-height lorries can bring down bridges, so Parliament wanted a strong deterrent. Courts can and do jail careless drivers who kill, and a police escort makes the lorry legal.",
+  "example": "Driver A drives a lorry measuring 4.51 m with its load, without an escort, and hits nothing. Section 79(2)(a) normally requires 1 to 3 years' jail, plus a fine of up to $2,000. If exceptional circumstances make the minimum unjust for this qualifying first-time offender, the court must impose less than a year in jail. At exactly 4.50 m there is no offence under s 79. Driver B causes one death by careless driving. Section 65(6)(a) allows up to $10,000 or up to 3 years' jail or both, so a fine with no jail is possible. The ordinary maximum jail term is 3 years for both.",
+  "innocent": "The comparison covers fines and jail. Both drivers can face driving bans. A police or auxiliary police escort removes the offence under s 79.",
   "amended": "Section 79(2) penalties unchanged: Act 5 of 2026 s 73 and Act 18 of 2026 s 20 only touch disqualification. Section 65 was replaced by Act 2 of 2025 s 5 (in force 12 June 2025), keeping the first-offender maximum for death; Act 18 of 2026 s 8 does not change it. Act 5 of 2024 s 34 only adds a class of repeat offenders to Code s 303A(5).",
   "wow": 5,
   "confidence": 5,
   "verdict": "holds",
   "reason": "Both penalties are as quoted. Code s 303A makes it stronger: even in exceptional circumstances the court must still pass a jail sentence for a first over-height offence, only a shorter one. Careless driving causing death has no minimum and allows a fine alone.",
-  "current": "s 65 was replaced by Act 2 of 2025, s 5, in force since 12 June 2025, and the finding uses the new text. Section 79 is changed, but not on this point: Act 5 of 2026, s 73, and Act 18 of 2026, s 20, touch only the driving ban; we found no start date for either.",
+  "current": "s 65 was replaced by Act 2 of 2025, s 5, in force since 12 June 2025, and the finding uses the new text. Section 79 is changed, but not on this point: Act 5 of 2026, s 73, and Act 18 of 2026, s 20, changed only the driving ban, from 14 April and 1 December 2026.",
   "lean": "B28_01",
   "theorems": [
    "over_height_always_means_jail: every sentence allowed for a first over-height offence includes jail, even in exceptional circumstances",
    "normally_at_least_a_year: without exceptional circumstances it is at least one year",
-   "careless_death_can_be_fine_only: any fine from $1 to $10,000 with no jail is allowed for careless driving that kills",
-   "no_fine_only_sentence_for_height: a fine alone is never allowed for the over-height lorry",
+   "exceptional_below_a_year: if exceptional circumstances make the minimum unjust for a qualifying first-time offender, the jail term must be less than one year",
+   "careless_death_can_be_fine_only: any whole-dollar fine from $1 to $10,000 with no jail is allowed for the careless-driving offence under the stated assumptions",
+   "no_fine_only_sentence_for_height: a fine alone is never allowed for the over-height lorry under the stated assumptions",
    "one_centimetre: 4.50 m is no offence, 4.51 m is, and an escort removes it"
   ],
   "rechecked": "Confirmed s 79(2)(a), Code s 303A and the replaced s 65(6)(a), and that the 2026 edits touch only driving bans or grievous-hurt cases; the title now says 'unescorted' and 'normally'. Start dates checked on 22 December 2026."
@@ -82,11 +88,13 @@
   "assumptions": [
    "Both are individuals and first offenders",
    "The exhaust in the example breaks the construction, weight and equipment rules made under the Act",
+   "The taker has neither the owner's consent nor lawful authority",
+   "The taker cannot establish a reasonable belief that the taking was lawful or that the owner would have agreed if asked",
    "The taker is charged under s 96, not with theft under the Penal Code",
    "The vehicle offence is committed on or after 27 February 2026"
   ],
   "example": "A fits a non-compliant exhaust to his own car: up to $20,000, up to 24 months, or both. B drives away C's car without consent for a joyride, meaning to return it: up to $1,000 or up to 3 months. Ratio of the maximums: 20 times the fine, 8 times the jail.",
-  "innocent": "Section 96 is for taking without permission; a dishonest taker can be charged with theft of a motor vehicle and face up to 7 years under s 379A of the Penal Code. Modified vehicles can endanger everyone on the road, and workshops do it for profit.",
+  "innocent": "Intending to return the car does not rule out theft. A dishonest taker can be charged with theft of a motor vehicle and face up to 7 years under s 379A of the Penal Code. Modified vehicles can endanger everyone on the road, and workshops do it for profit.",
   "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. Section 5(7) changed by Act 5 of 2026 s 52, which raised it from $5,000 or 3 months to $20,000 or 2 years. No amendment to s 96 found.",
   "wow": 4,
   "confidence": 4,
@@ -97,7 +105,7 @@
   "theorems": [
    "every_joyrider_sentence_fits_the_exhaust: any sentence allowed for joyriding is also allowed for the illegal exhaust under the 2026 text",
    "exhaust_jail_beyond_any_joyrider: any jail term from 4 to 24 months is open for the exhaust and never for the joyride",
-   "ratios: the maximum jail term is 8 times higher and the maximum fine 20 times higher"
+   "ratios: the exhaust carries 8 times the maximum jail term and 20 times the maximum fine for joyriding"
   ],
   "rechecked": "Read s 52 of Act 5 of 2026 in full; the title now names the 2026 Act and says 'up to' twice, and the summary gives the older maximum, the unknown start date and the theft offence. Start dates checked on 22 December 2026."
  },
@@ -105,7 +113,7 @@
   "id": "B28-03",
   "title": "On paper, proving you meant to dodge road tax can shrink the maximum fine",
   "kind": "penalty",
-  "summary": "Using or keeping a vehicle on the road without a licence risks a fine of up to $2,000. If the court finds you intended to evade the tax, the fine is instead exactly 3 times the tax, and the tax for that period is no longer owed. When the tax is $666.66 or less, the proven evader's fine is below the $2,000 that a forgetful owner can face. The $2,000 is a ceiling, and prosecutors can choose a different charge.",
+  "summary": "Using or keeping a vehicle on the road without a licence risks a fine of up to $2,000. If the court finds you intended to evade the tax, the fine is instead exactly 3 times the tax. Section 17(2)(c) removes the keeper's liability under s 17(1) for that period. When the tax is $666.66 or less, the proven evader's fine is below the $2,000 that a forgetful owner can face. The $2,000 is a ceiling, and prosecutors can choose a different charge.",
   "provisions": [
    {
     "act": "road-traffic-act",
@@ -127,13 +135,16 @@
    }
   ],
   "assumptions": [
-   "The tax payable for the s 15(b) period is below $666.67",
-   "The two limbs are alternatives, as the word 'or' says",
+   "Both people keep vehicles that are not exempt from tax",
+   "Both have the same unpaid tax for the same period, measured in whole cents",
+   "The tax payable for the s 15(b) period is below $666.67 for the smaller-fine comparison",
+   "The two penalties are alternatives, as the word 'or' says",
    "The prosecution proceeds under s 15 only, not under s 29(1) or s 11(9)",
+   "The totals exclude any independent tax liability or additional order under s 29A",
    "The tax figure in the example is illustrative, not a prescribed rate"
   ],
-  "example": "Tax for the period: $100. Intent proved: fine = 3 x $100 = $300, and s 17(2)(c) removes the ordinary liability for that tax. Total $300. No intent proved: fine of up to $2,000, and the $100 tax is still owed. Total up to $2,100. On the fine alone the lines cross at $666.67 of tax; counting the tax too, they cross at $1,000.",
-  "innocent": "$2,000 is only a ceiling and a forgetful owner would usually get much less. The prosecution can choose not to prove intent, or charge s 29(1), whose maximum is also $2,000.",
+  "example": "Suppose the tax for the period is $100. With intent proved, the fine is 3 times $100, or $300. Section 17(2)(c) removes the keeper's liability under s 17(1), leaving $300 in this comparison. Without intent proved, the fine is up to $2,000 and the $100 tax is still owed, making up to $2,100. The evader's fine first exceeds $2,000 at $666.67 of tax. Counting the tax under s 17(1) too, the totals are equal at $1,000.",
+  "innocent": "The court can order payment of certified tax arrears due under s 11(1)(b) in addition to the fine under s 15. Section 29A allows this even when intent is proved. The $2,000 fine is only a ceiling. Prosecutors can also charge under s 29(1), whose maximum is $2,000.",
   "amended": "No amendment to s 15 or s 17 of the Road Traffic Act found in any 2022 to 2026 Act (the sections 15 and 17 amended by Acts 5 and 26 of 2026 belong to other Acts). Section 29(1) keeps its $2,000 maximum.",
   "wow": 4,
   "confidence": 4,
@@ -174,12 +185,15 @@
    }
   ],
   "assumptions": [
-   "The vehicle is fully stationary for the whole time the phone is held",
-   "Only s 65B is considered; careless driving and the subsidiary Road Traffic Rules were not checked",
-   "The case arises on or after 1 December 2026"
+   "All three drivers use ordinary phones on a road or in a public place",
+   "None of the phones is a wearable device",
+   "Driver B remains fully stationary throughout the time the phone is held",
+   "The quoted penalties are for first offenders",
+   "Only s 65B is considered, without assessing careless driving or the subsidiary Road Traffic Rules",
+   "The examples arise on or after 1 December 2026"
   ],
   "example": "Driver A creeps forward at 1 km/h holding a phone that is switched off: an offence, up to $1,000 or 6 months or both. Driver B stops at a red light, types for 90 seconds and puts the phone down before moving: no offence under s 65B. Driver C taps a properly mounted phone at 90 km/h: no offence under s 65B, though careless driving may apply.",
-  "innocent": "This is deliberate: a stationary car is much less dangerous, and the clear line helps drivers. A driver who misses the green light or causes danger may be caught by other offences.",
+  "innocent": "Section 65B expressly requires the vehicle to be in motion. A driver who misses the green light or causes danger may be caught by other offences.",
   "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. Section 65B changed by Act 18 of 2026 s 10: 'Use of' became 'Holding', and operating the phone is no longer needed. The words 'while the vehicle is in motion' were not changed.",
   "wow": 4,
   "confidence": 5,
@@ -197,9 +211,9 @@
  },
  {
   "id": "B28-05",
-  "title": "Lorry hits a bus shelter: up to two years' jail. Carelessly bruises someone: one",
+  "title": "Heavy lorry hits a bus shelter, up to 2 years in jail. Carelessly bruises someone, up to 1 year",
   "kind": "penalty",
-  "summary": "A heavy lorry or bus driver who causes the vehicle to collide with a building or structure, including a bus shelter or pillar, can get up to $5,000, up to 2 years' jail, or both. Careless driving that causes hurt short of grievous hurt has half of each: up to $2,500, up to 12 months, or both. The structure offence does not mention carelessness or any minimum damage, though a driver who took proper care may have the general defence of accident.",
+  "summary": "A heavy lorry driver who causes the vehicle to collide with a building or structure, including a bus shelter or pillar, can get up to $5,000, up to 2 years' jail, or both. The same applies to a driver of a public service vehicle classified as a bus under the Second Schedule. For first offenders, careless driving that causes hurt short of grievous hurt carries half of each maximum, up to $2,500, up to 12 months, or both. The structure offence does not mention carelessness or any minimum damage, though a driver who took proper care may have the general defence of accident.",
   "provisions": [
    {
     "act": "road-traffic-act",
@@ -221,19 +235,22 @@
    }
   ],
   "assumptions": [
-   "First offences by a sober driver",
-   "The person suffers hurt but not grievous hurt, and the driver was careless, not reckless or dangerous",
+   "The main comparison uses first offenders",
+   "The repeat comparisons use the ordinary repeat-offender limits under each section",
+   "No enhanced punishment under s 67A applies",
+   "The driver has no additional conviction under s 67 or s 70(4) for the same driving",
+   "In the bruising example the person suffers hurt short of grievous hurt, and the driver was careless rather than reckless or dangerous",
    "The driver is charged under s 65A in the first case and s 65 in the second",
    "The lorry is a heavy motor vehicle under s 79(6), such as a goods vehicle over 2,500 kg unladen"
   ],
-  "example": "The same lorry, two outcomes. It taps a bus shelter pillar: up to $5,000 and 24 months. It carelessly knocks down a pedestrian, who is bruised: up to $2,500 and 12 months. For repeat offenders, s 65A allows up to 5 years, more than the 4 years for careless driving causing grievous hurt.",
-  "innocent": "Section 65A is aimed at tall vehicles striking bridges, where a collapse could kill many. Courts can set a small fine for a scratched pillar, and a driver who took proper care may rely on the accident defence in s 80 of the Penal Code. If the injury is grievous, careless driving also carries up to 2 years, and dangerous driving carries more.",
+  "example": "The same lorry, two outcomes. It taps a bus shelter pillar and the driver faces up to $5,000 and 24 months. It carelessly knocks down a pedestrian, who is bruised, and the driver faces up to $2,500 and 12 months. Before any increase under s 67A, the repeat maxima are 5 years under s 65A and 4 years for careless driving causing grievous hurt.",
+  "innocent": "After two or more specified convictions, s 67A allows a court to increase the punishment if needed to protect the public or prevent further offences. The 4-year limit for careless driving causing grievous hurt can then rise to 10 years. Section 65A is outside that rule. A driver who took proper care may rely on the accident defence in s 80 of the Penal Code.",
   "amended": "Searched every 2022 to 2026 Act for 'Road Traffic Act 1961'. No amendment to s 65A found. Section 65 was replaced by Act 2 of 2025 s 5, in force since 12 June 2025 (the date given in Act 18 of 2026 s 8(d)); the $2,500 and 12 months for hurt stayed, and Act 18 of 2026 s 8 does not change them.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Checked against the replaced s 65. The structure offence is double on both fine and jail for a first offender, and its words need neither carelessness nor a minimum of damage. The title says 'bruises' because grievous hurt also carries up to 2 years.",
-  "current": "changed since 2021, but not on this point: Act 2 of 2025, s 5, rewrote s 65 from 12 June 2025 with the same maximums for hurt; Act 18 of 2026, s 8, changes only the extra penalties for grievous hurt and some wording. Section 65A is unchanged. Act 18 of 2026, s 8, is due in early 2027.",
+  "current": "Changed since 2021. Act 2 of 2025, s 5, rewrote s 65 from 12 June 2025 with the same maximums for hurt. Act 18 of 2026, s 8, increased the extra jail terms for grievous hurt from 1 December 2026. It also adds s 63A to the repeat-offender provisions and changes some wording. Section 65A is unchanged.",
   "lean": "B28_05",
   "theorems": [
    "shelter_allows_every_hurt_sentence: every sentence allowed for carelessly hurting a person is also allowed for hitting a shelter, for first and repeat offenders",
@@ -244,9 +261,9 @@
  },
  {
   "id": "B28-06",
-  "title": "Breaking a small water main: up to three months' jail. A Board fence: up to three years",
+  "title": "Damaging a small main risks 3 months in jail under s 47A(1), a PUB fence 3 years under s 47",
   "kind": "contradiction",
-  "summary": "The offence of damaging a water main under 300 mm wide carries up to 3 months' jail and $40,000. Damaging any property of the Public Utilities Board carries up to 3 years, though a lower fine of $10,000. Digging with a machine without first checking the Board's plans also carries up to 3 years, even if nothing is hit. A small main is Board property too, so prosecutors could use the 3-year offence for it as well.",
+  "summary": "Under s 47A(1), damaging a water main under 300 mm in diameter carries up to 3 months' jail and $40,000. Damaging any property of the Public Utilities Board carries up to 3 years under s 47, though a lower fine of $10,000. Digging with a machine where a Board pipe could be disturbed without first obtaining the relevant plans or records also carries up to 3 years, even if nothing is hit. A small main is Board property too, so prosecutors could use the 3-year offence under s 47 for it as well.",
   "provisions": [
    {
     "act": "public-utilities-act",
@@ -281,17 +298,20 @@
   ],
   "assumptions": [
    "The fence and the main both belong to the Board",
-   "The defence of reasonable precautions is not made out",
-   "Comparison is of maximum sentences under each section"
+   "The defence of reasonable precautions and due diligence is not made out",
+   "The comparison uses maximum sentences under each specified provision",
+   "The diameter comparison is confined to s 47A(1) and uses whole millimetres",
+   "The excavation could interfere with a Board main or pipe",
+   "The person digging did not obtain the relevant plans or records from the Board"
   ],
-  "example": "Fence: s 47, up to $10,000 and 36 months. 299 mm main: s 47A(1)(a), up to $40,000 and 3 months. 300 mm main: s 47A(1)(b), up to $200,000 and 36 months. Digging with a machine without checking plans and hitting nothing: s 57, up to $50,000 and 36 months. So jail exposure under s 47A jumps 12 times for 1 mm, and the smaller main is the only one of the four with a 3-month cap.",
-  "innocent": "The fine for a small main is four times the s 47 fine, and contractors are usually companies, for which only the fine matters. Prosecutors can also use s 47 or s 57 for the same incident.",
+  "example": "For a fence, s 47 allows up to $10,000 and 36 months. For a 299 mm main, s 47A(1)(a) allows up to $40,000 and 3 months. For a 300 mm main, s 47A(1)(b) allows up to $200,000 and 36 months. Digging with a machine without obtaining the required plans or records and hitting nothing carries up to $50,000 and 36 months under s 57. The maximum jail term under s 47A(1) rises twelvefold for 1 mm.",
+  "innocent": "The maximum fine for a small main under s 47A(1) is four times the s 47 fine. Section 47A(2) separately allows up to $200,000 or 3 years' jail or both, regardless of diameter, if damage interferes with water production or supply by an installation that supplies the Board or belongs to it or is under its management or control. Sections 47 and 57 can also apply to the same incident.",
   "amended": "Act 27 of 2023 ss 13 and 14 add cost rules to ss 47 and 47A but leave the penalties. Act 38 of 2024 s 43(g) rewrites the checks required by s 57(1)(a) and (b), not the penalty. Act 8 of 2026 does not change these penalties.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The jail terms are as quoted and the 1 mm step is real. But the fine for a small main is four times the fence fine, and because a small main is also Board property the prosecutor could use s 47 and its three years instead.",
-  "current": "changed since 2021, but not on this point: Act 27 of 2023, ss 13, 14 and 19 add rules on repair costs to ss 47 and 47A, and Act 38 of 2024, s 43(g) widens the checks needed before digging in s 57(1). The fines and jail terms are the same. The 2023 changes have been in force since 1 January 2024; no start notice was found for s 43(g).",
+  "current": "changed since 2021, but not on this point: Act 27 of 2023, ss 13, 14 and 19 add rules on repair costs to ss 47 and 47A, and Act 38 of 2024, s 43(g) will widen the checks needed before digging in s 57(1). The fines and jail terms are the same. The 2023 changes have been in force since 1 January 2024; s 43(g) starts on 1 January 2027.",
   "lean": "B28_06",
   "theorems": [
    "small_main_has_lower_jail_than_a_fence: for every pipe under 300 mm, the maximum jail is one twelfth of that for any other Board property, or for digging without checking plans",
@@ -305,7 +325,7 @@
   "id": "B28-07",
   "title": "Read literally, the State takes your van, then sends itself the receipt",
   "kind": "reference",
-  "summary": "After property is requisitioned under a 1985 law for emergencies and exercises, a receipt offering compensation must go 'to the person by whom it was requisitioned'. Read literally, that is the authority that took it, not the owner. The Act then calls whoever gets the receipt the 'claimant', with 4 weeks to ask for more. It looks like a drafting slip that a court would read as the owner, and s 26 uses the same odd phrase for the person who is paid.",
+  "summary": "After property is requisitioned under a 1985 law for emergencies and exercises, a receipt offering compensation must go 'to the person by whom it was requisitioned'. Read literally, that is the authority that took it. The Act then calls whoever gets the receipt the 'claimant', with 4 weeks from receipt to ask for more. It looks like a drafting slip that a court might resolve by referring to the compensation rules. Section 26 uses similar wording for the person who received compensation.",
   "provisions": [
    {
     "act": "requisition-of-resources-act",
@@ -342,8 +362,8 @@
    "'By whom' is read in its ordinary grammatical sense: the person who did the requisitioning",
    "The property was requisitioned by a competent authority under s 12"
   ],
-  "example": "An authority requisitions Mr Tan's van. Who requisitioned it? The authority. Section 28(1) literally sends the receipt to the authority, and s 28(3) makes the recipient the claimant. Mr Tan, the owner who must be paid under s 21(4), is not named in s 28. Changing 'by whom' to 'from whom' fixes it. Section 28(2) repeats the same words for the damage notice.",
-  "innocent": "A court would read this as a drafting slip and send the receipt to the owner. Section 26 uses the same phrase for the person who received the compensation, which shows what the drafter meant. No one is likely to lose money.",
+  "example": "An authority requisitions Mr Tan's van. Who requisitioned it? The authority. Section 28(1) literally sends the receipt to the authority, and s 28(3) makes the recipient the claimant. Mr Tan, the owner who must be paid for use of the van under s 21(4), is not named in s 28. Changing 'by whom' to 'from whom' would identify Mr Tan in this example if he handed over the van himself. Section 28(2) uses the same wording for the damage notice.",
+  "innocent": "Section 26 suggests a drafting slip, but the text alone does not establish how a court would resolve it or whether anyone has lost compensation. The person handing over the property need not be its owner.",
   "amended": "Act 10 of 2024 ss 14 and 15 (ss 41, 46), Act 13 of 2024 s 50 (ss 2, 3, 10, 11), Act 30 of 2024 s 118 (s 27) and Act 5 of 2025 s 4(49) (s 4) amend other sections. No amendment to s 28 found.",
   "wow": 3,
   "confidence": 4,
@@ -386,24 +406,29 @@
    }
   ],
   "assumptions": [
-   "The refinancing would be a loan raised under this Act, not under another borrowing law",
-   "Effective interest is yield times face value, as s 5(3) says",
-   "The figures are invented; Singapore is not said to be near the limit"
+   "The refinancing would be a loan raised under this Act",
+   "The Minister personally designates it as refinancing a previous borrowing under this Act",
+   "The loan is smaller than the total securities issued under this Act and redeemed or maturing in the same year",
+   "The borrowing figures exclude securities the Monetary Authority of Singapore lends or holds for lending under s 5(2)(b)",
+   "Effective interest is the sum of each outstanding security's yield to maturity multiplied by its face value",
+   "The interest test counts effective interest paid or payable in the preceding financial year",
+   "For the cheaper-loan comparison, the old yield is positive and the new yield is nonnegative",
+   "The figures are invented and do not suggest Singapore is near the limit"
   ],
-  "example": "Outstanding: $80 billion at 6.5%, so effective interest last year = $5.2 billion, above $5 billion. This year $10 billion falls due. Replacing it with a $9.9 billion loan at 2% would cut annual interest from $650 million to $198 million on that slice. Section 5(2) lifts the $90 billion test for this loan, but s 5(1)(b) still says 'must not'. Had last year's interest been exactly $5 billion, the loan would be allowed.",
+  "example": "Suppose $80 billion is outstanding at 6.5%, so effective interest last financial year was $5.2 billion, above $5 billion. This year $10 billion falls due. Replacing it with a $9.9 billion loan at 2% would cut annual interest from $650 million to $198 million on that slice. The Minister personally designates the loan as refinancing. It qualifies for the s 5(2)(a) exemption and would be below $90 billion even without it. Section 5(1)(b) still says 'must not'. Had last year's interest been exactly $5 billion, the loan would pass both s 5 borrowing limits.",
   "innocent": "It may be a deliberate hard brake: at that point the State should repay from other funds. Other laws may allow borrowing, and Parliament can amend the limit.",
   "amended": "Only Act 8 of 2026 s 25 was found; it replaces one paragraph on coastal works in the s 2 definition of nationally significant infrastructure. Section 5 unchanged.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 5(2) excuses refinancing only from paragraph (a), and s 5(1) blocks the loan if either condition is met. It may be a deliberate hard brake, it covers only loans under this Act, and the example figures are invented.",
-  "current": "changed since 2021, but not on this point: Act 8 of 2026, s 25, only rewords the coastal works in the s 2 definition. Section 5 is unchanged. We did not find a start date for Act 8 of 2026.",
+  "current": "changed since 2021, but not on this point: Act 8 of 2026, s 25, only rewords the coastal works in the s 2 definition. Section 5 is unchanged. Section 25 has been in force since 29 May 2026.",
   "lean": "B28_08",
   "theorems": [
-   "over_the_interest_cap_nothing_is_allowed: once last year's interest is over $5 billion, no loan of any size or purpose is allowed under this Act",
-   "cheaper_loan_still_banned: any smaller loan at the same or a lower yield would cut the interest bill and is still banned",
-   "same_loan_fine_at_the_cap: with interest at $5 billion or less, every refinancing loan passes",
-   "example_numbers: $80 billion at 6.5% costs $5.2 billion; the swap cuts one slice from $650 million to $198 million and is not allowed"
+   "over_the_interest_cap_nothing_is_allowed: once last financial year's effective interest is over $5 billion, no loan of any size or purpose is allowed under this Act",
+   "cheaper_loan_still_banned: with a positive old yield, a smaller loan at the same or a lower nonnegative yield would cut the interest bill and is still banned above the interest cap",
+   "same_loan_fine_at_the_cap: at or below $5 billion, every refinancing satisfying both conditions in s 5(2)(a) passes the s 5 limits",
+   "example_numbers: $80 billion at 6.5% costs $5.2 billion, and the swap cuts one slice from $650 million to $198 million but is still prohibited"
   ],
   "rechecked": "Confirmed that s 5(2) lifts only paragraph (a) and that s 5 was never amended; the title and summary now limit the ban to loans under this one Act. Start dates checked on 22 December 2026."
  },
@@ -509,7 +534,7 @@
   "id": "B28-11",
   "title": "Under the 1905 Railways Act, a lost horse: up to $350. A lost car: up to $200",
   "kind": "oddity",
-  "summary": "The Railways Act 1905 is still on the books. If a railway it covers is liable for losing your horse, it owes at most $350. For your car it owes at most $200. You can lift either limit by declaring a higher value first. The Act does not cover rapid transit lines such as the MRT or the new kind of cross-border railway, which have their own Acts.",
+  "summary": "The Railways Act 1905 is still on the books. If a railway it covers is liable for losing your horse, it owes at most $350. For your car it owes at most $200. To lift the horse's limit, declare a higher value at delivery. The railway may charge extra. For the car, declare the higher value in writing at delivery and pay 1% of the excess over $200. The Act does not cover rapid transit lines such as the MRT or cross-border railways governed by their own Act.",
   "provisions": [
    {
     "act": "railways-act",
@@ -525,24 +550,27 @@
    }
   ],
   "assumptions": [
-   "The railway is one the 1905 Act covers; s 1 excludes MRT-type rapid transit systems and cross-border railways under their own Acts",
+   "The railway is one the 1905 Act covers",
+   "Section 1 excludes rapid transit systems and cross-border railways governed by their own Acts",
    "No higher value was declared for the horse or the car",
-   "The railway is otherwise liable, and gave the written receipt that s 38(1) requires for a car"
+   "The railway is otherwise liable",
+   "A railway clerk or station master took custody of the car and the sender obtained a written acknowledgment",
+   "The model uses whole dollars and assumes recovery cannot exceed the proved value"
   ],
-  "example": "Car worth $100,000, value not declared: at most $200. Horse worth $1,000, value not declared: at most $350. The horse is worth $150 more. Below $200 of value the two are treated the same.",
+  "example": "For a $100,000 car with no higher value declared, the limit is $200. For a $1,000 horse with no higher value declared, the limit is $350. The horse's statutory ceiling is $150 higher. At values of $200 or less, the model gives both the same maximum recovery.",
   "innocent": "These are old amounts nobody updated. The owner can declare a higher value and pay extra, and the Act covers little today because modern lines have their own Acts.",
   "amended": "Act 21 of 2025 ss 69 and 70 removed caning from ss 86 and 87, so Parliament touched the Act recently, but ss 37 and 38 are unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The horse and car limits are exactly as written. The reader's headline that jumping from a moving train costs at most $20 was dropped: s 89 also punishes a rash act likely to endanger your own safety with up to $100 or 6 months' jail. The Act covers few railways today and a higher value can be declared.",
-  "current": "changed since 2021, but not on this point: Act 21 of 2025, ss 69 and 70, removes caning from ss 86 and 87. Sections 37 and 38 are unchanged. Those two sections have been in force since 17 August 2026.",
+  "current": "Changed since 2021, but not on this point. Act 21 of 2025, ss 69 and 70, removes caning from ss 86 and 87 of the Railways Act. Sections 37 and 38 are unchanged. Sections 69 and 70 of Act 21 of 2025 commenced on 17 August 2026.",
   "lean": "B28_11",
   "theorems": [
-   "horse_owner_never_worse: for the same value, the horse owner never gets less than the car owner",
-   "horse_owner_better_iff: the horse owner gets more exactly when the value is above $200",
-   "gap_is_150: from $350 of value upwards, the horse is always worth $150 more",
-   "example_numbers: a $100,000 car pays $200; a $1,000 horse pays $350"
+   "horse_owner_never_worse: at the same value, the modelled maximum recovery for a horse is at least as high as for a car",
+   "horse_owner_better_iff: the modelled maximum recovery for a horse is higher exactly when the common value exceeds $200",
+   "gap_is_150: at the same value of $350 or more, the modelled maximum recovery for a horse is $150 higher",
+   "example_numbers: the modelled maximum recovery is $200 for a $100,000 car and $350 for a $1,000 horse"
   ],
   "rechecked": "Both amounts, the declared-value exception and the exclusion of modern lines confirmed; the title now names the 1905 Act and says 'up to' for both. Start dates checked on 22 December 2026."
  },
@@ -590,7 +618,7 @@
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Both sections apply to a bus and disagree on deadline and penalty. The reader's taxi example was replaced: a driver who hires a taxi is himself its 'owner' under s 2, so a bus company with an employed driver is the clean case. In practice the police can just use s 81.",
-  "current": "changed since 2021, but not on this point: Act 18 of 2026, s 21, replaces s 81 and keeps the 14 days (counted from service of a notice) and the same maximums, now in s 81B(7); Acts 5 and 26 of 2026 make small edits to s 81. Section 107 is unchanged. Section 21 of Act 18 of 2026 is due in early 2027, so s 81 as quoted is still the law as far as we could find; no start notice was found for Act 26 of 2026.",
+  "current": "changed since 2021, but not on this point: Act 18 of 2026, s 21, replaces s 81 and keeps the 14 days (counted from service of a notice) and the same maximums, now in s 81B(7); Act 5 of 2026, s 74, and Act 26 of 2026, s 79, made small edits to s 81 on 1 December 2026. Section 107 is unchanged. Section 21 of Act 18 of 2026 had not started by 22 December 2026 and is due in early 2027.",
   "lean": "B28_12",
   "theorems": [
    "missing_81_means_missing_107: anyone who misses the 14-day deadline has also missed the 7-day one",
@@ -668,7 +696,7 @@
    "Section 6 and Article 155 are read as they stand in the current text",
    "No claim is made about which articles of today's Constitution came from Malaysia"
   ],
-  "example": "Section 6(1): start with the whole Constitution of Malaysia. Section 6(3): remove listed parts, for example Article 13 and Articles 14 to 18. Section 6(4): swap the office-holders, king to President, Malaysian Prime Minister to Singapore's. Article 155: let the Attorney-General merge what applies into one reprint, which is then the authentic text.",
+  "example": "Section 6(1) continues the applicable Malaysian provisions, with changes needed for Singapore's independence. Section 6(3) removes listed parts, for example Article 13 and Articles 14 to 18. Section 6(4) transfers the king's powers to Singapore's President and the Malaysian Prime Minister's powers to Singapore's Prime Minister. Article 155 lets the Attorney-General, with the President's authority, merge the applicable texts into one reprint. It is the authentic text from its specified date until a later reprint replaces it.",
   "innocent": "This was a sensible bridge when independence came suddenly in August 1965. The merged reprint is now simply Singapore's Constitution, so this is history more than a problem.",
   "amended": "Searched 2022 to 2026 Acts for 'Republic of Singapore Independence Act': no mention. Section 6 unchanged.",
   "wow": 4,

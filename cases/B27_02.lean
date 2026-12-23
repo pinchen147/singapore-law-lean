@@ -15,19 +15,19 @@ inductive Resolution
   | directorOrStaff -- appointing or dismissing a director or any member of the staff
   | other
 
-/-- Section 10(11): 200 votes a share on directors and staff, otherwise the same as an ordinary share. -/
+/-- Section 10(11): 200 votes a share on appointments and dismissals, otherwise the same as an ordinary share. -/
 def votesPerManagementShare : Resolution → Nat
   | .directorOrStaff => 200
   | .other => 1
 
 def managementVotes (r : Resolution) (m : Nat) : Nat := votesPerManagementShare r * m
 
-/-- In every compliant newspaper company, of any size, management shares win every vote on directors and staff. -/
+/-- Management shares outvote ordinary shares on appointing or dismissing directors or staff. -/
 theorem management_always_wins (m o : Nat) (h : Compliant m o) :
     o < managementVotes .directorOrStaff m := by
   unfold Compliant at h; simp only [managementVotes, votesPerManagementShare]; omega
 
-/-- They always hold more than two-thirds of all the votes cast. -/
+/-- On those resolutions management shares carry more than two-thirds of the votes. -/
 theorem always_over_two_thirds (m o : Nat) (h : Compliant m o) :
     2 * (managementVotes .directorOrStaff m + o) < 3 * managementVotes .directorOrStaff m := by
   unfold Compliant at h; simp only [managementVotes, votesPerManagementShare]; omega
@@ -37,9 +37,9 @@ theorem break_even (m o : Nat) :
     o < managementVotes .directorOrStaff m ↔ m + o < 201 * m := by
   simp only [managementVotes, votesPerManagementShare]; omega
 
-/-- With 1 management share and 99 ordinary: 200 votes to 99 on staff, 1 vote to 99 on anything else. -/
+/-- With 1 management share and 99 ordinary: 200 votes to 99 on appointments or dismissals, 1 vote to 99 on anything else. -/
 theorem hundred_shares : Compliant 1 99 ∧ managementVotes .directorOrStaff 1 = 200 ∧
-    managementVotes .other 1 < 99 := by
+    managementVotes .other 1 = 1 := by
   unfold Compliant; decide
 
 #print axioms management_always_wins

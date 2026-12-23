@@ -1,54 +1,92 @@
 /-!
 # Read literally, a pawnshop that pays a loan by bank transfer commits an offence
 
-Provisions: Pawnbrokers Act 2015, s 72(2); Currency Act 1967, s 13(1), (2) and (3).
-
-Assumptions: "legal tender" has its Currency Act meaning; no waiver under s 43 or s 46; notes and coins
-are undamaged and still current. Amounts in cents.
+Pawnbrokers Act 2015, ss 4, 43, 46 and 72(2). Currency Act 1967, ss 13, 18 and 29.
+The Act applies, no waiver applies, and "legal tender" has its Currency Act meaning.
+Amounts are in cents. The two predicates identify usable notes and coins by face value.
+These are current, issued or deemed issued by the Authority, have not been illegally
+dealt with and are not subject to an applicable written refusal.
 -/
 namespace B06_10
 
-/-- One part of a payout. -/
+structure Currency where
+  note : Nat → Prop
+  coin : Nat → Prop
+
+/-- A notes component lists the face value of each note actually tendered. -/
 inductive Part where
-  | notes (cents : Nat)
+  | notes (faces : List Nat)
   | coins (face count : Nat)
   | bankTransfer (cents : Nat)
 
 def value : Part → Nat
-  | .notes c => c
+  | .notes faces => faces.sum
   | .coins f n => f * n
   | .bankTransfer c => c
 
-/-- Currency Act s 13: notes for any amount; coins up to 20 times their face value; nothing else. -/
-def isLegalTender : Part → Bool
-  | .notes _ => true
-  | .coins f n => decide (f * n ≤ 20 * f)
-  | .bankTransfer _ => false
-
 def total (ps : List Part) : Nat := (ps.map value).sum
 
-/-- Pawnbrokers Act s 72(2): an advance in any manner other than legal tender is an offence. -/
-def Offence (ps : List Part) : Prop := ∃ p ∈ ps, isLegalTender p = false
+def ValidPart (money : Currency) (p : Part) : Prop :=
+  0 < value p ∧ match p with
+    | .notes faces => ∀ f ∈ faces, 0 < f ∧ money.note f
+    | .coins f _ => 0 < f ∧ money.coin f
+    | .bankTransfer _ => True
 
-/-- A payout with any bank transfer in it, of any size, is an offence. -/
-theorem any_transfer_is_offence (ps : List Part) (c : Nat) (h : Part.bankTransfer c ∈ ps) :
-    Offence ps := ⟨_, h, rfl⟩
+def Valid (money : Currency) (ps : List Part) : Prop :=
+  0 < total ps ∧ ∀ p ∈ ps, ValidPart money p
 
-/-- For every loan amount there is a lawful way to pay it (notes) and an unlawful one (transfer). -/
-theorem same_amount_two_results (c : Nat) :
-    (total [.notes c] = c ∧ ¬ Offence [.notes c]) ∧
-    (total [.bankTransfer c] = c ∧ Offence [.bankTransfer c]) := by
-  refine ⟨⟨by simp [total, value], ?_⟩, by simp [total, value], .bankTransfer c, by simp, rfl⟩
-  rintro ⟨p, hp, h⟩
-  simp at hp; subst hp; exact Bool.noConfusion h
+/-- Count each denomination across the entire payment, even if split into batches. -/
+def coinCount (f : Nat) : List Part → Nat
+  | [] => 0
+  | .coins g n :: ps => (if g = f then n else 0) + coinCount f ps
+  | _ :: ps => coinCount f ps
 
-/-- Coins stop being legal tender at the 21st coin, whatever the denomination. -/
-theorem twenty_coin_limit (f n : Nat) (hf : 0 < f) : isLegalTender (.coins f n) = true ↔ n ≤ 20 := by
-  simp only [isLegalTender, decide_eq_true_eq]
-  rw [Nat.mul_comm f n]
+def withinLimit (f : Nat) (ps : List Part) : Prop :=
+  f * coinCount f ps ≤ 20 * f
+
+/-- On valid inputs, s 72(2) read literally with Currency Act s 13. -/
+def Offence (money : Currency) (ps : List Part) : Prop :=
+  Valid money ps ∧ ((∃ c, Part.bankTransfer c ∈ ps) ∨
+    (∃ f, 0 < f ∧ money.coin f ∧ ¬ withinLimit f ps))
+
+theorem any_transfer_is_offence (money : Currency) (ps : List Part) (c : Nat)
+    (valid : Valid money ps) (h : Part.bankTransfer c ∈ ps) :
+    0 < c ∧ Offence money ps :=
+  ⟨(valid.2 _ h).1, valid, Or.inl ⟨c, h⟩⟩
+
+def PayableInNotes (money : Currency) (c : Nat) : Prop :=
+  ∃ faces : List Nat, faces.sum = c ∧ ∀ f ∈ faces, 0 < f ∧ money.note f
+
+theorem same_amount_two_results (money : Currency) (c : Nat) (pos : 0 < c)
+    (payable : PayableInNotes money c) :
+    (∃ faces, total [.notes faces] = c ∧ Valid money [.notes faces] ∧
+      ¬ Offence money [.notes faces]) ∧
+    (total [.bankTransfer c] = c ∧ Offence money [.bankTransfer c]) := by
+  obtain ⟨faces, sum, good⟩ := payable
+  constructor
+  · refine ⟨faces, by simp [total, value, sum], ?_, ?_⟩
+    · simp [Valid, ValidPart, total, value, sum, pos]
+      exact good
+    · rintro ⟨_, ⟨v, hv⟩ | ⟨f, _, _, over⟩⟩
+      · simp at hv
+      · exact over (by simp [withinLimit, coinCount])
+  · have valid : Valid money [.bankTransfer c] := by
+      simp [Valid, ValidPart, total, value, pos]
+    exact ⟨by simp [total, value], (any_transfer_is_offence money _ c valid (by simp)).2⟩
+
+theorem twenty_coin_limit (f : Nat) (ps : List Part) (hf : 0 < f) :
+    withinLimit f ps ↔ coinCount f ps ≤ 20 := by
+  unfold withinLimit
+  rw [Nat.mul_comm f]
   exact Nat.mul_le_mul_right_iff hf
+
+theorem split_coins (money : Currency) (issued : money.coin 50) :
+    Offence money [.coins 50 20, .coins 50 1] := by
+  refine ⟨?_, Or.inr ⟨50, by decide, issued, by simp [withinLimit, coinCount]⟩⟩
+  simp [Valid, ValidPart, total, value, issued]
 
 #print axioms any_transfer_is_offence
 #print axioms same_amount_two_results
 #print axioms twenty_coin_limit
+#print axioms split_coins
 end B06_10

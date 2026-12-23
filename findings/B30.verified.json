@@ -3,7 +3,7 @@
   "id": "B30-01",
   "title": "Presidential silence: a disputed gag order can stand, an agreed one lapses",
   "kind": "order",
-  "summary": "Under the 2025 racial harmony law the Minister can order a person to stop speaking on a topic, and the President must then confirm the order. If the Council and the Cabinet both want it confirmed, 30 days of presidential silence makes it lapse. If the Council wants it cancelled but the Cabinet wants it confirmed, 30 days of silence confirms it. In the first case the President is legally bound to confirm, so silence should never happen.",
+  "summary": "Under the 2025 racial harmony law the Minister can prohibit a person from addressing an audience on a specified topic, subject to presidential review. If the Council and the Cabinet both want the order confirmed, 30 days of presidential silence after receipt of the Council's recommendation makes it lapse. If the Council wants it cancelled but the Cabinet wants it confirmed, 30 days of silence after confirmation is sought confirms it. In the first case the President is legally bound to confirm, so silence should never happen.",
   "provisions": [
    {
     "act": "2025/010-maintenance-of-racial-harmony-act",
@@ -20,8 +20,14 @@
    {
     "act": "constitution-of-the-republic-of-singapore",
     "file": "article-021a",
+    "label": "Constitution, Art 21A(1)(a)",
+    "quote": "after his assent, concurrence, approval or confirmation is sought"
+   },
+   {
+    "act": "constitution-of-the-republic-of-singapore",
+    "file": "article-021a",
     "label": "Constitution, Art 21A(5)(a)",
-    "quote": "If in any particular case the President fails to signify his decision within the specified period, the President is deemed to have, at the end of that period — … given the assent, concurrence, approval or confirmation sought in that case"
+    "quote": "If in any particular case the President fails to signify his decision within the specified period, the President is deemed to have, at the end of that period —\n\n(a) subject to paragraph (c), given the assent, concurrence, approval or confirmation sought in that case"
    },
    {
     "act": "constitution-of-the-republic-of-singapore",
@@ -38,11 +44,15 @@
   ],
   "assumptions": [
    "The Minister does not revoke the order meanwhile.",
-   "The Cabinet advises confirmation in both cases, so confirmation is what is sought from the President.",
+   "The Cabinet advises confirmation in both cases.",
+   "The Cabinet seeks confirmation on the day the President receives the Council's recommendation.",
+   "Neither body proposes variations.",
+   "The order remains within its specified duration.",
    "The 30-day period in Article 21A is neither shortened nor extended.",
+   "The deadline falls on neither a Sunday nor a public holiday.",
    "Silence means the President does nothing at all."
   ],
-  "example": "Case A: Council says confirm, Cabinet says confirm. The President must confirm (s 34(2)) but does nothing for 30 days after receiving the recommendation. Section 34(4)(b) applies: the order lapses. Case B: Council says cancel, Cabinet says confirm. The President has a real choice (s 34(3)) but does nothing for 30 days. Article 21A(5)(a) deems the confirmation given, so s 34(4)(a)(ii) is met and the order stands. The only change is that the Council objected.",
+  "example": "In Case A the Council and Cabinet both say confirm. The President must confirm under s 34(2) but does nothing for 30 days after receiving the recommendation. The order lapses under s 34(4)(b). In Case B the Council says cancel and the Cabinet says confirm. The President has a real choice under s 34(3) but remains silent for 30 days after confirmation is sought. Article 21A(5)(a) deems confirmation given, so s 34(4)(a)(ii) is met and the order stands. The only change is that the Council objected.",
   "innocent": "In Case A the President has no discretion and is legally bound to confirm, so silence should never happen; the lapse is a safeguard against drift. The deeming rule in Case B is the Constitution's general rule for discretionary powers, so that silence cannot block the Cabinet.",
   "amended": "Searched the 2022 to 2026 Acts for 'Maintenance of Racial Harmony Act'. Only Act 9 of 2025 (the matching Constitution amendment) and this Act mention it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus. Act 9 of 2025, s 3, put the reference to the 2025 Act into Article 21A(2)(a)(iv), and s 5 replaced Article 22I. The same words were put into s 12(4) of the Maintenance of Religious Harmony Act 1990 by s 49(t) of the 2025 Act.",
   "wow": 4,
@@ -61,7 +71,7 @@
   "id": "B30-02",
   "title": "Insulting someone's race can be a crime without public-order risk; religion usually not",
   "kind": "contradiction",
-  "summary": "Under the 2025 racial harmony law, knowingly insulting a person because of their race is an offence with up to 5 years' jail, whether or not it threatens public order. The matching offence for religion also carries up to 5 years, but an ordinary person commits it only if the insult would threaten public peace or order. Religious leaders face it without that test. An insult about religion can still be a lesser offence under harassment law.",
+  "summary": "Under the 2025 racial harmony law, knowingly insulting a person in Singapore because of their race can bring up to 5 years' jail, whether or not it threatens public peace or order. The matching offence for insulting someone's religion also carries up to 5 years, but an ordinary speaker commits it only if the insult would threaten public peace or order. Religious leaders face it without that test. An insult about religion can still be a lesser offence under harassment law.",
   "provisions": [
    {
     "act": "2025/010-maintenance-of-racial-harmony-act",
@@ -95,14 +105,19 @@
    }
   ],
   "assumptions": [
-   "The speaker is not a religious leader.",
-   "The insult is knowing, is heard by its target, is not private and is not likely to threaten public peace.",
-   "The insult is about religion only, not also about race.",
-   "The words are said on or after 15 September 2026, when the last of these changes started.",
-   "Other offences, such as harassment, are left out."
+   "Compare two otherwise equivalent remarks directed at a person in Singapore.",
+   "One insults the person because of their race.",
+   "The other insults the religion of a person singled out by religion.",
+   "In each case the speaker knowingly makes the remark and knows the relevant insult is likely.",
+   "The target hears the remark in public.",
+   "No defence applies, including the defences for private conduct or pointing out harmful matters in good faith to remedy them.",
+   "At the bus stop the speaker is not a religious leader.",
+   "Neither insult at the bus stop would threaten public peace or public order anywhere in Singapore.",
+   "The words are said on or after 15 September 2026.",
+   "The comparison excludes other offences such as harassment."
   ],
-  "example": "At a bus stop, A sneers at B: a few words mocking B's race, with nobody else stirred up. Section 40(2) is met: up to 5 years' jail. Now the words mock B's religion instead. Section 17F(2) fails because A is not a religious leader. Section 17F(4) fails because there is no threat to public peace. Penal Code s 298 once covered both race and religion, but the 2019 Act removed religion from it and the 2025 Act deleted it.",
-  "innocent": "Religious debate and criticism need more room than remarks about race, which nobody chooses. The 2019 Act deliberately set a higher bar for ordinary speakers than for religious leaders. A face-to-face insult may still be an offence under the Protection from Harassment Act 2014, s 3 (up to $5,000 and 6 months) or s 4 (up to $5,000). Both race and religion insults in private can have a defence, and a trivial insult may be excused under s 95 of the Penal Code.",
+  "example": "At a bus stop in Singapore, A knowingly insults B because of B's race. The insult would threaten neither public peace nor public order. Section 40(2) still applies, with up to 5 years' jail. Now A knowingly insults B's religion instead. Section 17F(2) fails because A is not a religious leader. Section 17F(4) fails because the insult would threaten neither public peace nor public order. Penal Code s 298 once covered both race and religion, but the 2019 Act removed religion from it and the 2025 Act deleted it.",
+  "innocent": "Both laws provide defences for certain private or domestic conduct and for pointing out harmful matters in good faith to remedy them. A trivial insult may be excused under s 95 of the Penal Code. A face-to-face insult may still be an offence under the Protection from Harassment Act 2014. The ordinary first-offence maximum under s 3 is $5,000 or 6 months' jail or both. Under s 4 it is $5,000. Section 8 increases penalties for repeat offences, and ss 8A and 8B allow higher penalties in some cases involving vulnerable victims or intimate partners.",
   "amended": "Act 10 of 2025, s 49(z) to (zb), changes s 17F(7), (8) and (10) (the defences) but leaves the public-order test in s 17F(4)(d) and the leader test in s 17F(2)(d). Its s 52 deletes Penal Code Chapter 15, which held s 298. Act 23 of 2025 rewords ss 3(1) and 4(1) of the Protection from Harassment Act to add sexual words and humiliation, without changing the penalties. No other later Act found.",
   "wow": 4,
   "confidence": 4,
@@ -111,17 +126,17 @@
   "current": "new since 2021: Act 10 of 2025 has been in force since 15 September 2026, and s 17F, from Act 31 of 2019, since 1 November 2022. Before that, s 298 of the Penal Code covered both race and religion, with up to 3 years' jail.",
   "lean": "B30_02",
   "theorems": [
-   "religion_implies_race: any facts that make a religious insult criminal also make a racial insult criminal",
-   "differ_iff: the two laws part company exactly when the speaker is not a religious leader and public order is not threatened",
-   "bus_stop: the example, criminal if about race and not under s 17F if about religion"
+   "religion_implies_race: if the religious insult meets the offence test, a matching race-based insult with the same knowledge meets the racial offence test",
+   "differ_iff: once the other elements are met and defences excluded, the tests differ exactly when the speaker is not a religious leader and the insult would threaten neither public peace nor public order",
+   "bus_stop: the racial insult meets s 40(2) and the religious insult falls outside s 17F(2) and (4)"
   ],
   "rechecked": "Confirmed s 40(2) and s 17F(2) and (4) with the 2025 edits; softened the title, put the harassment-law caveat in the summary, and recorded the older Penal Code rule and the 2025 harassment amendments. Start dates checked on 22 December 2026."
  },
  {
   "id": "B30-03",
-  "title": "Cloud company fine caps in a 2026 Act not yet started: emergency order $50,000, no licence $100,000",
+  "title": "As written, cloud firms face up to $50,000 for defiance, $100,000 plus daily fines unlicensed",
   "kind": "penalty",
-  "summary": "Under the Digital Infrastructure Act 2026, which has not started, the Minister can order a company to act when a threat to a major cloud or data centre service puts Singapore in serious and imminent danger. A company that refuses without reasonable excuse can be fined up to $50,000. A company that operates such a service without a licence can be fined up to $100,000, plus up to $10,000 a day after conviction. For people the ranking reverses: defying the order can also bring up to 10 years' jail, and that can reach company officers.",
+  "summary": "Under the Digital Infrastructure Act 2026, which has not started, the Minister can order a company to act when a threat to a major cloud or data centre service puts Singapore in serious and imminent danger. A company that refuses without reasonable excuse can be fined up to $50,000. A company that provides such a service without a required licence can be fined up to $100,000, plus up to $10,000 for each day or part-day the offence continues after conviction. For individuals, only defying the order carries jail, up to 10 years. That can include company officers.",
   "provisions": [
    {
     "act": "2026/025-digital-infrastructure-act",
@@ -149,22 +164,25 @@
    }
   ],
   "assumptions": [
-   "The offender is a company, which can be fined but not jailed.",
-   "It has no reasonable excuse.",
-   "Only the company's own punishment is compared. Its officers can be liable too."
+   "Each company commits one offence and can be fined but cannot be jailed.",
+   "The Minister's order is valid and the company has no reasonable excuse for defying it.",
+   "Both services meet the statutory tests for a major service.",
+   "No exemption or transitional permission applies.",
+   "Continuing days include parts of days after conviction.",
+   "Only the company's own punishment is compared."
   ],
-  "example": "Company P provides a major cloud service without a licence and carries on for 30 days after conviction: maximum $100,000 + 30 x $10,000 = $400,000. Company Q ignores the Minister's emergency certificate for the same 30 days: maximum fine $50,000, with no daily fine. If Q earns the $100 million a year that makes a cloud service \"major\", $50,000 is 0.05% of that revenue.",
-  "innocent": "The real threat in s 18 is jail of up to 10 years, which can reach the company's officers under s 54 if they were involved or failed to take reasonable steps to stop it. For people, s 18 is by far the harsher offence. A licensed company also risks its licence, and a separate penalty of up to 10% of turnover if the same failure breaks a licence condition.",
+  "example": "Company P provides a major cloud service without a required licence and carries on for 30 days after conviction. Its maximum fine is $100,000 + 30 × $10,000 = $400,000. Company Q ignores the Minister's emergency order for the same 30 days. Its maximum fine is $50,000, with no daily fine. Q's regulated cloud service averaged $100 million a year from Singapore users over the preceding three years. Losing it would likely disrupt many businesses in Singapore. The $50,000 fine is 0.05% of that annual average.",
+  "innocent": "An officer can face up to 10 years' jail under ss 18 and 54 for knowingly taking part in the offence. An officer can also be liable for failing to take all reasonable steps to prevent or stop it if they knew or ought reasonably to have known that the offence or one of the same type would be or was being committed. A licensed company that also breaks a licence condition risks its licence. If it continues providing the service, a separate financial penalty can reach the higher of $1 million and 10% of its annual Singapore turnover.",
   "amended": "Searched the 2022 to 2026 Acts for 'Digital Infrastructure Act'. Only the Act itself (No. 25 of 2026) mentions it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The maximum fines are as stated, and s 18(4) has no higher fine for companies. Caveat: s 18(4) also carries up to 10 years' jail, which can reach company officers under s 54, so for people it is much the harsher offence. A licensed company convicted under s 18 can also lose its licence.",
-  "current": "not started: created by Act 25 of 2026; no start notice was found as of 22 December 2026, and the ministry expects it to start in stages in 2027.",
+  "current": "Act 25 of 2026 requires a Gazette notice to start. None had been published by 22 December 2026, so it has not started. In October 2026 the ministry said it expected the Act to start in stages in 2027.",
   "lean": "B30_03",
   "theorems": [
-   "no_licence_at_least_double: for any number of days, the company's maximum fine for having no licence is at least double that for defying the order",
-   "tiny_share_of_revenue: a cloud provider with $100 million or more of yearly Singapore revenue risks at most 0.05% of it by defying the order",
+   "no_licence_at_least_double: for any number of continuing days, the company's maximum fine for operating without a required licence is at least double that for defying the order",
+   "tiny_share_of_revenue: the $50,000 fine is at most 0.05% of annual revenue averaging at least $100 million from Singapore users over the preceding three years",
    "thirty_days: $400,000 against $50,000 thirty days after conviction",
    "people_reversed: for a human offender only defiance carries jail"
   ],
@@ -172,21 +190,21 @@
  },
  {
   "id": "B30-04",
-  "title": "In a 2026 Act not yet started, ignoring the data centre regulator costs a company more than lying",
+  "title": "As written, the fine cap for ignoring a data centre notice can be ten times that for lying",
   "kind": "penalty",
-  "summary": "Under the Digital Infrastructure Act 2026, which has not started, the regulator can ask a company for information to decide if its building counts as a data centre. A company that ignores the request and keeps operating can be fined up to $100,000, plus up to $5,000 a day after conviction. Answering with a deliberate lie is an offence with a fine of up to $10,000. For the people responsible, lying can also bring up to 12 months' jail, and a court might treat a false answer as no answer.",
+  "summary": "Under the Digital Infrastructure Act 2026, which has not started, the regulator can ask a company for information to decide if its facility counts as a data centre. A company that fails without reasonable excuse to provide required information by the deadline and keeps operating can be fined up to $100,000, plus up to $5,000 for each day or part-day the offence continues after conviction. Knowingly giving false information to the Authority carries a fine of up to $10,000. For the people responsible, lying can also bring up to 12 months' jail, and a court might treat a false answer as no answer.",
   "provisions": [
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-034",
     "label": "Digital Infrastructure Act 2026, s 34(3)",
-    "quote": "fails to comply with a notice given under subsection (2) … shall be liable on conviction to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $5,000 for every day"
+    "quote": "Any person (whether located in or outside Singapore) who —\n\n(a) without reasonable excuse, fails to comply with a notice given under subsection (2); and\n\n(b) continues, after the expiry of the period specified in the notice, to operate the structure or group of structures, shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $5,000 for every day or part of a day during which the offence continues after conviction."
    },
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-051",
     "label": "Digital Infrastructure Act 2026, s 51(1)",
-    "quote": "which the person knows to be false or does not believe to be true"
+    "quote": "A person must not make any statement, or furnish any particulars, information or document, to the Authority under a provision of this Act or any subsidiary legislation made thereunder which the person knows to be false or does not believe to be true."
    },
    {
     "act": "2026/025-digital-infrastructure-act",
@@ -196,19 +214,22 @@
    }
   ],
   "assumptions": [
-   "The offender is a company, which can be fined but not jailed.",
-   "A false statement to an authorised officer under s 34 counts as one made \"to the Authority\" under s 51.",
-   "The liar replies in time and in full form, and the false reply is charged under s 51 rather than as a failure to comply with the notice.",
-   "Neither company is separately charged with operating without a licence (s 23) or with intentionally suppressing information (s 51(2))."
+   "Each offender is a company, which can be fined but cannot be jailed.",
+   "Both notices are valid and require information unprotected by s 34(4).",
+   "A's deadline has expired without an extension.",
+   "A has no reasonable excuse and continues operating after the deadline.",
+   "B's reply to the authorised officer counts as a statement to the Authority under s 51.",
+   "B replies on time and in the required form and is charged only with making a false statement.",
+   "Neither company is separately charged with operating without a licence or intentionally suppressing information."
   ],
-  "example": "Two companies each get a notice asking for the power capacity of a building. Company A does not reply and keeps running it: maximum fine $100,000. Company B replies on time, on the right form, that the capacity is 2.9 MW when it knows it is 5 MW (the licensing line is 3 MW): maximum fine $10,000, one tenth. A is also exposed to $5,000 a day after conviction; B is not.",
-  "innocent": "Lying carries up to 12 months' jail and silence under s 34 carries none, so for individuals and responsible officers lying is the graver offence. A false reply may also count as failing to provide the information asked for. Deliberately suppressing information is punished like lying (s 51(2)). Either company can still be charged with operating without a licence.",
+  "example": "Two companies receive notices asking for the critical IT load of otherwise qualifying facilities. This is the maximum power each facility is designed to supply to its IT and network equipment. Company A has no reasonable excuse, misses the deadline and keeps operating. Its maximum fine is $100,000. Company B replies to the Authority on time, stating 2.9 MW when it knows the load is 5 MW. The threshold is 3 MW. On the false-statement charge alone, B's maximum fine is $10,000, one tenth of A's. Only A faces an additional $5,000 for each day or part-day the offence continues after conviction.",
+  "innocent": "Lying carries up to 12 months' jail and silence under s 34 carries none. A false reply may also count as failing to provide the information requested. Deliberately suppressing required information is punished like lying under s 51(2). Either company could separately face an unlicensed-operation charge if the licensing requirements apply and no exemption or transitional permission protects it.",
   "amended": "Searched the 2022 to 2026 Acts for 'Digital Infrastructure Act'. Only the Act itself (No. 25 of 2026) mentions it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus. The same pattern appears in s 14(3) for cloud and data centre service providers.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The caps are as stated for companies. Caveats: lying carries up to 12 months' jail for the people responsible; a court could treat a false answer as also failing to provide the information, which would bring back the $100,000 cap; and the fine for silence applies only if the company keeps operating the building.",
-  "current": "not started: created by Act 25 of 2026; no start notice was found as of 22 December 2026, and the ministry expects it to start in stages in 2027.",
+  "current": "Act 25 of 2026 requires a Gazette notice to start. None had been published by 22 December 2026, so it has not started. In October 2026 the ministry said it expected the Act to start in stages in 2027.",
   "lean": "B30_04",
   "theorems": [
    "silence_ten_times: for any number of days, the maximum fine for silence is at least ten times that for lying",
@@ -219,15 +240,15 @@
  },
  {
   "id": "B30-05",
-  "title": "In a 2026 Act not yet started, one more staff shareholder can create 100 reportable “5% controllers”",
+  "title": "As written, one more staff shareholder can create 100 reportable “5% controllers”",
   "kind": "cliff",
-  "summary": "Under the Digital Infrastructure Act 2026, which has not started, a licensed data centre company must report within 7 days of learning that someone has become a “5% controller”. You are one if you and your “associates” together hold 5%, and two employees of the same employer are automatically associates. So on these words, when staff shareholdings add up to 5%, every staff shareholder becomes a 5% controller, however tiny the stake. Regulations can exempt groups of people.",
+  "summary": "Under the Digital Infrastructure Act 2026, which has not started, a licensed data centre company must report in writing within 7 days of learning that someone has become or ceased to be a “5% controller”. You are one if, alone or with your associates, you hold at least 5% of the voting shares or control at least 5% of the voting power. Employees of the same employer are automatically associates. So when staff shareholdings reach 5%, every staff shareholder qualifies, however tiny their stake. Regulations can exclude groups of people from the definition of associates.",
   "provisions": [
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-030",
-    "label": "Digital Infrastructure Act 2026, s 30(1), \"5% controller\"",
-    "quote": "means a person who, alone or together with that person’s associates — … holds 5% or more of the total equity interests in that licensee"
+    "label": "Digital Infrastructure Act 2026, s 30(1), 5% controller",
+    "quote": "“5% controller”, in relation to a licensee, means a person who, alone or together with that person’s associates —\n\n(a) holds 5% or more of the total equity interests in that licensee; or\n\n(b) is in a position to control 5% or more of the voting power in that licensee"
    },
    {
     "act": "2026/025-digital-infrastructure-act",
@@ -238,30 +259,42 @@
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-033",
+    "label": "Digital Infrastructure Act 2026, s 33(a) and (b)",
+    "quote": "(a) a person has become a 5% controller of the licensee;\n\n(b) a person has ceased to be a 5% controller of the licensee"
+   },
+   {
+    "act": "2026/025-digital-infrastructure-act",
+    "file": "section-033",
     "label": "Digital Infrastructure Act 2026, s 33",
-    "quote": "a person has become a 5% controller of the licensee … the licensee must inform the Authority in writing within 7 days after becoming aware of that fact"
+    "quote": "the licensee must inform the Authority in writing within 7 days after becoming aware of that fact"
    },
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-040",
     "label": "Digital Infrastructure Act 2026, s 40(2)",
-    "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts: … $1 million; … 10% of the licensee’s annual turnover in Singapore"
+    "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts:\n\n(a) $1 million;\n\n(b) 10% of the licensee’s annual turnover in Singapore."
    }
   ],
   "assumptions": [
-   "The licensee is a company with 1,000,000 voting shares, and the staff hold their voting shares directly.",
-   "No staff member has any other associate who holds shares.",
-   "No regulations under s 32(8) remove colleagues from the list of associates, and none under s 31(1) disregard staff shares. None were available to check.",
-   "The company knows its staff shareholdings, so it is \"aware\"."
+   "The licensee is a company with a fixed total of 1,000,000 voting shares.",
+   "All the employees work for the same employer and hold their shares directly.",
+   "Each voting share carries one vote.",
+   "No employee or associate controls additional votes or has other holdings counted under s 31.",
+   "No employee has another associate with shares outside the group.",
+   "The incoming and outgoing shares are traded with unrelated outsiders.",
+   "No regulations exclude colleagues as associates or disregard staff shares.",
+   "The company knows about the staff holdings and changes as they happen.",
+   "No exemption or deadline extension applies.",
+   "The comparison counts only changes in the controller status of these employees."
   ],
-  "example": "Each employee holds 500 shares, or 0.05%. With 99 staff shareholders the group holds 49,500 shares = 4.95%, so nobody is a 5% controller and nothing is reported. A 100th employee gets 500 shares: 50,000 shares = exactly 5%. Each of the 100 now holds 5% \"together with associates\", so 100 people have become 5% controllers and each must be reported within 7 days. If one leaves and sells, the total is 4.95% and 100 people have ceased to be controllers, which is also reportable (s 33(b)). Failing to report falls under s 40(1)(c): up to $1 million or 10% of Singapore turnover, whichever is higher.",
+  "example": "Each employee holds 500 shares, or 0.05%. With 99 staff shareholders the group holds 49,500 shares, or 4.95%. None of these employees is a 5% controller. A 100th employee buys 500 shares from an unrelated outsider. The group now holds 50,000 shares, exactly 5%. All 100 become 5% controllers. The company must report them within 7 days of learning this. If one leaves and sells all 500 shares to an unrelated outsider, the remaining group holds 4.95%. All 100 cease to be controllers, which is also reportable under s 33(b). If the company fails to report and continues operating, s 40 allows a penalty up to the higher of $1 million and 10% of annual Singapore turnover.",
   "innocent": "The same wide list of associates is used in other laws on control of critical companies, such as the Significant Investments Review Act 2024 and the Public Utilities Act 2001, and catches people acting through others. Regulations can exempt groups under s 32(8), and one letter could report everyone.",
   "amended": "Searched the 2022 to 2026 Acts for 'Digital Infrastructure Act'. Only the Act itself (No. 25 of 2026) mentions it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 32(1)(h) makes all colleagues associates and s 30(1) adds associates' shares together, so every staff shareholder is credited with the whole staff holding. The duty is on the company, not the staff. Caveat: regulations under s 31(1) or s 32(8) can take colleagues or staff shares out, and we could not check whether any exist.",
-  "current": "not started: created by Act 25 of 2026; no start notice was found as of 22 December 2026, and the ministry expects it to start in stages in 2027.",
+  "current": "Act 25 of 2026 requires a Gazette notice to start. None had been published by 22 December 2026, so it has not started. In October 2026 the ministry said it expected the Act to start in stages in 2027.",
   "lean": "B30_05",
   "theorems": [
    "credited_with_all: each employee is credited with the shares of all the staff together",
@@ -273,9 +306,9 @@
  },
  {
   "id": "B30-06",
-  "title": "Under a 2026 Act not yet started, not asking where a password borrower is can count against you",
+  "title": "Under a 2026 Act as passed, skipping a password borrower’s location check can count against you",
   "kind": "oddity",
-  "summary": "Under a 2026 Act that has not started, as far as we could find, lending someone the username or password of a designated online account counts as supplying the account. If you did not take reasonable steps to find out who they are and where they physically are, the court must presume, until you prove otherwise, that you had reasonable grounds to believe the account would be used for crime. A person who had reasonable grounds to believe the purpose was lawful commits no offence. The maximum for a first conviction is $10,000 and 3 years' jail.",
+  "summary": "Under a 2026 Act that has not started, lending someone a username or password they can use to obtain control of a designated online account counts as supplying the account. If you fail to take reasonable steps to establish their physical location, a court must presume, until you prove otherwise, that you had reasonable grounds to believe the account would be used to commit or help commit a crime. You commit no offence if, when lending it, you had reasonable grounds to believe the purpose was lawful. An individual faces up to $10,000 or 3 years' jail or both on a first conviction, with possible additional caning for knowing involvement in a scam.",
   "provisions": [
    {
     "act": "2026/021-scams-countermeasures-and-other-matters-act",
@@ -303,32 +336,35 @@
    }
   ],
   "assumptions": [
-   "The account is on a service designated under s 20(1) of the Online Criminal Harms Act 2023. The list of designated services was not in the corpus.",
+   "The account is on a service designated under s 20(1) of the Online Criminal Harms Act 2023.",
    "The password lets the borrower take control of the account.",
-   "The person offers no evidence to rebut the presumption.",
-   "The charge is the kind that says the person had reasonable grounds to believe the account would be used for an offence (s 39GA(1)(b)(i))."
+   "The charge concerns use of the account to commit or facilitate an offence under s 39GA(1)(b)(i).",
+   "Acting for gain includes seeking any gain for oneself or another person, even if it never materialises.",
+   "The checks and grounds for believing the purpose lawful are assessed when the account is lent."
   ],
-  "example": "Tan texts his social media password to a freelancer he met online, so she can post for his shop. He knows her purpose but never asks where she is. Section 39GA(1)(a) is met (lending). Section 39GA(2)(b)(i) is met (no steps on physical location), so reasonable grounds to believe in criminal use are presumed. Tan must then show he had good reason to believe the use was lawful; if he does, he commits no offence. If he had taken reasonable steps on her identity, location and purpose and gained nothing, there would be no presumption.",
-  "innocent": "There is a full defence if the person had reasonable grounds to believe the purpose was lawful (s 39GA(3)), which honest sharers can usually show. The presumption is copied from the 2024 SIM card offences and is aimed at people who sell accounts to scam syndicates. Repeat offenders face up to $20,000 and 5 years, and someone who knew of a scam can also be caned.",
+  "example": "Tan texts his social media password to a freelancer he met online so she can post for his shop. He knows her purpose but takes no steps to find out where she physically is. Lending the account falls under s 39GA(1)(a). The missing location check triggers the presumption under s 39GA(2)(b)(i). Tan may rebut it or show that, when lending the account, he had reasonable grounds to believe the purpose was lawful. The presumption would not arise if he had taken reasonable steps to establish her identity, physical location and purpose and had not acted for any gain to himself or anyone else, whether realised or not.",
+  "innocent": "The prosecution can prove knowledge or reasonable grounds independently even if the presumption does not arise or is rebutted. Section 39GA(3) provides a separate lawful-purpose defence. An individual faces up to $10,000 or 3 years' jail or both on a first conviction, and up to $20,000 or 5 years or both on a subsequent conviction. Knowing the account would be used to commit or facilitate a scam offence can additionally attract up to 12 strokes of the cane.",
   "amended": "Searched the 2022 to 2026 Acts for the 1906 Act. Act 16 of 2024 created Part 6A on SIM cards with the same 'physical location' wording; Act 21 of 2026 extends it to online accounts. No later change found. No start date was found for Act 21 of 2026.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 39GA(2)(b)(i) requires reasonable steps on identity and physical location, and s 39A(4)(a) treats handing over a password as supplying the account. Caveat: s 39GA(3) clears anyone who had reasonable grounds to believe the purpose was lawful, so an honest sharer who can explain should be safe. It covers only services the authorities have designated.",
-  "current": "not started: created by Act 21 of 2026; no start notice was found as of 22 December 2026.",
+  "current": "Act 21 of 2026 requires a Gazette notice to start. None had been published by 22 December 2026, so it has not started.",
   "lean": "B30_06",
   "theorems": [
-   "location_alone_enough: skipping the location check alone triggers the presumption, whatever else was done",
-   "escape_iff: the presumption is avoided only with no gain and with checks on identity, location and purpose",
-   "lawful_grounds_save: reasonable grounds to believe the purpose was lawful defeat the charge"
+   "location_alone_enough: failing to take reasonable steps to establish physical location triggers the presumption regardless of other checks",
+   "escape_iff: the presumption does not arise exactly when the lender did not act for gain and took reasonable steps to establish identity, physical location and purpose",
+   "lawful_grounds_save: reasonable grounds to believe the purpose was lawful defeat the charge even with independent proof of the fault element",
+   "rebuttal_without_other_proof: rebutting the presumption defeats the charge if there is no independent proof of the fault element",
+   "independent_proof_suffices: even when no presumption arises, independent proof can establish the offence if the lawful-purpose defence does not apply"
   ],
   "rechecked": "Confirmed new ss 39A(4) and 39GA(1) to (6); reworded the title, which had said crime itself was 'presumed foreseeable', and put the lawful-purpose defence, first-conviction limit and unknown start date in the summary. Start dates checked on 22 December 2026."
  },
  {
   "id": "B30-07",
-  "title": "Under a 2026 Act not yet started, software can issue takedown orders backed by two years' jail",
+  "title": "Under a 2026 Act yet to start, software can issue takedown orders backed by up to 2 years’ jail",
   "kind": "oddity",
-  "summary": "A 2026 Act that has not started, as far as we could find, will let a computer program give a direction to take down online content, on its own assessment that a crime has been, or is likely to have been, committed. The law then treats the direction as given by a human officer. An individual who ignores a direction to stop communicating, without reasonable excuse, faces up to $20,000 and 2 years' jail. A responsible officer must have authorised the program, and the recipient can ask a human officer to reconsider.",
+  "summary": "A 2026 Act that has not started will let a computer program give a direction to take down online content. Under s 6(4)(a), the program must assess that a specified offence has been or is likely to have been committed and that online activity is or is likely to be helping to commit it. The law treats the direction as given by a human officer. An individual who ignores a direction to stop communicating without reasonable excuse faces up to $20,000 and 2 years' jail. A responsible officer must be responsible for the program, and the recipient can ask a human officer to reconsider.",
   "provisions": [
    {
     "act": "2026/021-scams-countermeasures-and-other-matters-act",
@@ -359,41 +395,41 @@
    "Section 19 of Act 21 of 2026 is in force.",
    "The recipient has no reasonable excuse for ignoring the direction."
   ],
-  "example": "Human route, s 6(1)(a): an officer must reasonably suspect that an offence has been committed. Program route, s 6(4)(a): the program must assess that an offence has been, or is likely to have been, committed. The Act does not require a human to look at that post first. Either way the direction is the same: an individual who ignores a stop communication direction without reasonable excuse faces up to $20,000 and 2 years.",
-  "innocent": "A responsible officer, such as a Permanent Secretary, the head of a public agency, the Commissioner of Police or another officer appointed by a Minister, must have authorised the program. The recipient can ask a designated officer to reconsider (s 16) and can appeal. Scam sites appear faster than people can review them.",
+  "example": "Under s 6(1)(a), a designated officer must reasonably suspect that a specified offence has been committed and that online activity is helping to commit it. Under s 6(4)(a), the program must assess that the offence has been or is likely to have been committed and that online activity is or is likely to be helping to commit it. The Act does not require a human to look at the post first. Either way, an individual who ignores a stop communication direction without reasonable excuse faces up to $20,000 and 2 years' jail.",
+  "innocent": "The responsible officer can be a Permanent Secretary, the chief executive of a public authority or the Commissioner of Police who authorised the program's use by the relevant officers. A Minister can also appoint another public officer to be responsible. The recipient can ask a designated officer to reconsider within 30 days and can appeal if the direction is upheld or replaced. Separate rules cover online activity preparing for or helping to commit a scam or malicious cyber activity offence.",
   "amended": "Searched the 2022 to 2026 Acts for 'Online Criminal Harms Act'. Act 21 of 2026 is the source of s 6(4) to (6). Act 10 of 2025, s 51, only adds an item to the First Schedule. Section 50 is unchanged.",
   "wow": 5,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "New s 6(4) and (5) say this in terms, and s 50 applies to any Part 2 direction. Caveat: a responsible officer must have authorised the program, and the recipient can ask a designated officer to reconsider, though the order stands meanwhile (s 16(3)). Two years' jail applies only to individuals given a stop communication direction. There is nothing here to prove in Lean: the surprise is the rule itself.",
-  "current": "not started: created by Act 21 of 2026; no start notice was found as of 22 December 2026. Sections 16 and 50 of the Online Criminal Harms Act 2023 are in force and are not amended.",
+  "current": "not started: created by Act 21 of 2026; no start notice had been published by 22 December 2026. Sections 16 and 50 of the Online Criminal Harms Act 2023 are in force and are not amended.",
   "lean": "",
   "theorems": [],
   "rechecked": "Confirmed new s 6(4) to (6) and the s 50(6)(a) penalty; the title now names the 2026 Act, and the summary states the safeguards and that the start date is unknown. Start dates checked on 22 December 2026."
  },
  {
   "id": "B30-08",
-  "title": "In a 2026 Act not yet started, a data centre licence breach costs more than an ignored order",
+  "title": "A 2026 Act yet to start sets a higher cap for data centre licence breaches than ignored orders",
   "kind": "penalty",
-  "summary": "Under the Digital Infrastructure Act 2026, which has not started, a data centre licensee that breaks a licence condition or misses an efficiency requirement can be ordered to pay up to $1 million or 10% of its Singapore turnover, whichever is higher. If it ignores a written order from the regulator, the penalty for that is capped at $100,000. Where the order only repeats an existing duty, breach of that duty can still be punished at the high cap, and the licence can be revoked either way.",
+  "summary": "Under the Digital Infrastructure Act 2026, which has not started, a data centre licensee that breaks a licence condition or misses an efficiency requirement without reasonable excuse can be ordered to pay up to $1 million or 10% of its annual Singapore turnover, whichever is higher. Ignoring a written direction under s 38(1) without reasonable excuse carries a maximum financial penalty of $100,000. In each case the licensee must keep operating the data centre after the breach. If the direction repeats an existing duty, breaking that duty can still attract the higher cap. The licence can be revoked either way.",
   "provisions": [
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-040",
     "label": "Digital Infrastructure Act 2026, s 40(2)",
-    "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts: … $1 million; … 10% of the licensee’s annual turnover in Singapore"
+    "quote": "order the licensee to pay a financial penalty of an amount not exceeding the higher of the following amounts:\n\n(a) $1 million;\n\n(b) 10% of the licensee’s annual turnover in Singapore."
    },
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-040",
     "label": "Digital Infrastructure Act 2026, s 40(3)",
-    "quote": "On the occurrence of a failure to comply mentioned in subsection (1)(e) … order the licensee to pay a financial penalty of an amount not exceeding $100,000"
+    "quote": "order the licensee to pay a financial penalty of an amount not exceeding $100,000"
    },
    {
     "act": "2026/025-digital-infrastructure-act",
     "file": "section-040",
-    "label": "Digital Infrastructure Act 2026, s 40(1)(e)",
-    "quote": "fails, without reasonable excuse, to comply with a written direction issued under section 38(1)"
+    "label": "Digital Infrastructure Act 2026, s 40(1)(e) and closing words",
+    "quote": "fails, without reasonable excuse, to comply with a written direction issued under section 38(1), and continues, after the contravention or failure to comply, to operate the data centre that is the subject of the DC licence."
    },
    {
     "act": "2026/025-digital-infrastructure-act",
@@ -403,18 +439,22 @@
    }
   ],
   "assumptions": [
-   "The licensee's annual turnover in Singapore is $500 million.",
-   "The two failures are penalised separately, and the direction is about something, such as an audit, that is not itself a licence condition or a duty in the Act.",
-   "Only the financial penalty is compared."
+   "The example uses annual Singapore turnover of $500 million.",
+   "The licensee keeps operating the licensed data centre after each failure.",
+   "There is no reasonable excuse for missing an efficiency requirement or ignoring the written direction under s 38(1).",
+   "The two failures are penalised separately.",
+   "The direction requires something, such as an audit, that is not itself a licence condition or another duty under the Act.",
+   "Only maximum financial penalties are compared.",
+   "The model uses whole dollars of turnover and rounds down any fractional dollar in the penalty ceiling."
   ],
-  "example": "Licensee with $500 million turnover in Singapore. Failure 1: it breaks a licence condition. Maximum penalty = the higher of $1,000,000 and 10% x $500,000,000 = $50,000,000. Failure 2: it is ordered in writing under s 38(1) to carry out an audit and ignores the order. Maximum penalty = $100,000. Defying the order costs at most 1/500 of breaking the condition. Even a small licensee faces a cap 10 times lower for defiance ($100,000 against $1,000,000).",
+  "example": "A licensee has $500 million in annual Singapore turnover and keeps operating after each failure. It breaks a licence condition. The maximum penalty is the higher of $1,000,000 and 10% of $500,000,000, or $50,000,000. It also ignores a written direction under s 38(1) to carry out an audit, without reasonable excuse. The maximum is $100,000, or 1/500 of the maximum for breaking the condition. Even where the $1 million minimum cap applies, the direction carries only a tenth of that maximum.",
   "innocent": "Directions often enforce an underlying duty, and the breach of that duty can still be punished at the high cap. The regulator can also suspend or revoke the licence for ignoring a direction. The low cap may cover purely administrative orders.",
   "amended": "Searched the 2022 to 2026 Acts for 'Digital Infrastructure Act'. Only the Act itself (No. 25 of 2026) mentions it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "Sections 40(2) and (3) split the caps exactly this way, and s 20 repeats it. Caveat: many directions only repeat a duty that already exists, such as following a code of practice (s 37(6)), and breach of that duty can still be punished at the high cap. The regulator can also suspend or revoke the licence.",
-  "current": "not started: created by Act 25 of 2026; no start notice was found as of 22 December 2026, and the ministry expects it to start in stages in 2027.",
+  "current": "not started: created by Act 25 of 2026; no start notice had been published by 22 December 2026, and the ministry expects it to start in stages in 2027.",
   "lean": "B30_08",
   "theorems": [
    "condition_ten_times: whatever the turnover, breaking a condition risks at least ten times the penalty for defying an order",
@@ -425,47 +465,50 @@
  },
  {
   "id": "B30-09",
-  "title": "Under a 2026 Act not yet started, leaking a scam order risks more than ignoring it, for individuals",
+  "title": "For individuals, leaking a scam order could carry a higher initial fine than ignoring it",
   "kind": "penalty",
-  "summary": "Under a 2026 Act that has not started, as far as we could find, police can order a service provider to cut off a suspected scammer, and the provider must keep the order confidential. An individual provider who ignores the order faces up to $20,000 and 12 months' jail, plus up to $2,000 a day after conviction. One who tells somebody about it faces up to $125,000 and 3 years. For a company the ranking flips: up to $1 million for ignoring it, up to $250,000 for leaking it.",
+  "summary": "Under a 2026 Act that has not started, police can order a service provider to restrict a suspected scammer's service. An individual provider who ignores the order without reasonable excuse faces up to $20,000 and 12 months' jail. Disclosing information in it without lawful permission or requirement and without reasonable excuse carries up to $125,000 and 3 years. For a company the initial maximum is $1 million for ignoring the order and $250,000 for leaking it. Continued noncompliance after conviction adds up to $2,000 for an individual or $100,000 for a company for each day or part of a day.",
   "provisions": [
    {
     "act": "2026/021-scams-countermeasures-and-other-matters-act",
     "file": "section-007",
     "label": "Protection from Scams Act 2025, new s 6F(2)(a), inserted by Act 21 of 2026, s 7",
-    "quote": "in the case of an individual, to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both"
+    "quote": "in the case of an individual, to a fine not exceeding $20,000 or to imprisonment for a term not exceeding 12 months or to both and, in the case of a continuing offence, to a further fine not exceeding $2,000 for every day or part of a day during which the offence continues after conviction"
    },
    {
     "act": "2026/021-scams-countermeasures-and-other-matters-act",
     "file": "section-007",
     "label": "Protection from Scams Act 2025, new s 6F(2)(b), inserted by Act 21 of 2026, s 7",
-    "quote": "in any other case, to a fine not exceeding $1 million"
+    "quote": "in any other case, to a fine not exceeding $1 million and, in the case of a continuing offence, to a further fine not exceeding $100,000 for every day or part of a day during which the offence continues after conviction."
    },
    {
     "act": "2026/021-scams-countermeasures-and-other-matters-act",
     "file": "section-007",
     "label": "Protection from Scams Act 2025, new s 6M(6), inserted by Act 21 of 2026, s 7",
-    "quote": "in the case of an individual, to a fine not exceeding $125,000 or to imprisonment for a term not exceeding 3 years or to both; or … in any other case, to a fine not exceeding $250,000"
+    "quote": "in the case of an individual, to a fine not exceeding $125,000 or to imprisonment for a term not exceeding 3 years or to both; or\n\n(b) in any other case, to a fine not exceeding $250,000."
    }
   ],
   "assumptions": [
    "The individual personally provides the service, for example a sole trader who hosts websites.",
+   "The service limitation order remains in force throughout the period compared.",
    "There is no reasonable excuse in either case.",
-   "One breach each; daily fines after conviction are left out."
+   "Neither the order, written law nor a court requires or allows the disclosure.",
+   "The example compares the initial penalties for one breach each.",
+   "The continuing fines count each day or part of a day the offence continues after conviction."
   ],
-  "example": "Sole trader: ignores the order, maximum $20,000 and 12 months. Obeys it but tells a friend what it says: maximum $125,000 and 3 years. The leak is 6.25 times the fine and 3 times the jail. Company: ignores the order, maximum $1,000,000. Obeys it but leaks it: maximum $250,000. The leak is a quarter of the fine.",
+  "example": "Compare the initial penalties. A sole trader who ignores the order faces up to $20,000 and 12 months' jail. One who obeys it but unlawfully tells a friend what it says faces up to $125,000 and 3 years. The leak carries 6.25 times the maximum fine and 3 times the maximum jail term. A company faces up to $1,000,000 for ignoring the order and $250,000 for leaking it. The leak carries a quarter of the maximum fine.",
   "innocent": "A leak can tip off a scam syndicate and spread private bank data, so a heavy cap makes sense. Most providers are companies, so the individual figures will rarely matter. Continued defiance after conviction adds up to $2,000 a day for an individual.",
   "amended": "Searched the 2022 to 2026 Acts for 'Protection from Scams Act' and 'Scams (Countermeasures)'. Act 21 of 2026 is the only amending Act and is the source of these words: no later change. It starts on a date the Minister notifies; no start date was found.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The four maximum penalties are as stated. Caveat: few providers are individuals, and one who keeps ignoring the order after conviction adds $2,000 a day, which passes the leaker's fine on day 53, though never the leaker's 3 years' jail.",
-  "current": "not started: created by Act 21 of 2026; no start notice was found as of 22 December 2026.",
+  "current": "not started: created by Act 21 of 2026; no start notice had been published by 22 December 2026.",
   "lean": "B30_09",
   "theorems": [
-   "individual_leak_worse_iff: for an individual, leaking carries the higher fine until 52 days after conviction, and ignoring passes it from day 53",
-   "company_flips: for a company, ignoring the order always risks at least four times the fine for leaking it",
-   "individual_ratios: for an individual at conviction, the leak carries 6.25 times the fine and 3 times the jail"
+   "individual_leak_worse_iff: for an individual, leaking carries the higher maximum fine through 52 days or parts of days of continued noncompliance after conviction. Ignoring the order carries the higher maximum from the 53rd.",
+   "company_flips: for a company, ignoring the order always carries at least four times the maximum fine for leaking it",
+   "individual_ratios: for an individual at conviction, the leak carries 6.25 times the maximum fine and 3 times the maximum jail term"
   ],
   "rechecked": "Confirmed new ss 6A, 6F and 6M; the title no longer needs the summary to be true, and the daily fine and unknown start date are now stated. Start dates checked on 22 December 2026."
  },
@@ -473,7 +516,7 @@
   "id": "B30-10",
   "title": "Racial insult at home: it can be a crime to your spouse's face",
   "kind": "oddity",
-  "summary": "The racial insult offence in the 2025 racial harmony law, with up to 5 years' jail, has a defence for private and domestic talk. The defence works only if the speaker could not reasonably have expected the insulted person to hear. So an insult whispered to a cousin about your spouse can be excused, but the same words said to your spouse alone in the kitchen cannot use that defence. No charge can be brought without the Public Prosecutor's consent, and the spouse can agree to settle.",
+  "summary": "The racial insult offence in the 2025 racial harmony law, with up to 5 years' jail, has a defence for private or domestic talk. The speaker must reasonably have expected only the participants to hear and could not reasonably have expected the person insulted to hear. So an insult whispered to a cousin about your spouse can be excused, but the same words said to your spouse alone in the kitchen cannot use that defence. The Public Prosecutor must bring or consent to the prosecution. The person insulted can settle the offence, but once investigations start or charges are brought, the Public Prosecutor must consent to settlement too.",
   "provisions": [
    {
     "act": "2025/010-maintenance-of-racial-harmony-act",
@@ -505,8 +548,8 @@
    "The words are not said in good faith to get racist material removed (s 40(6)).",
    "The Public Prosecutor consents to the case (s 44)."
   ],
-  "example": "Mixed-race couple. In the kitchen, with nobody else present, X insults Y's race to Y's face. Paragraphs (a) and (b) of the defence are met, but (c) fails because X knew Y would hear. No private-talk defence: up to 5 years. Instead X says the same words by phone to a cousin while Y is abroad. All three paragraphs can be met, so there is a defence.",
-  "innocent": "Being insulted to your face is the harm the law targets, and home is where some of the worst abuse happens. The victim can agree to settle the case (s 48(1)(e) makes it compoundable by the person insulted), and the Public Prosecutor must consent to any charge. A trivial insult may also be excused under s 95 of the Penal Code (slight harm), which applies to offences in other Acts.",
+  "example": "A mixed-race couple are alone in their kitchen in Singapore. X insults Y to Y's face because of Y's race. Paragraphs (a) and (b) of the defence are met, but (c) fails because X knew Y would hear. The private-talk defence fails and X faces up to 5 years' jail. Instead X says the same words privately by phone to a cousin while Y is elsewhere in Singapore. X reasonably expects only the two callers to hear and has no reasonable reason to expect Y to hear. All three paragraphs can be met.",
+  "innocent": "The accused must prove the private-talk defence is more likely than not to apply. The person insulted can agree to settle the offence under s 48(1)(e). Once investigations start or charges are brought, settlement requires the Public Prosecutor's consent under s 241(2) of the Criminal Procedure Code. A trivial insult may also be excused under s 95 of the Penal Code, which covers harm so slight that no person of ordinary sense and temper would complain.",
   "amended": "Searched the 2022 to 2026 Acts for 'Maintenance of Racial Harmony Act'. Only Act 9 of 2025 (the matching Constitution amendment) and this Act mention it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus.",
   "wow": 3,
   "confidence": 5,
@@ -515,16 +558,16 @@
   "current": "new since 2021: created by Act 10 of 2025, in force since 15 September 2026.",
   "lean": "B30_10",
   "theorems": [
-   "to_the_face_never: however private the room, there is no private-talk defence if the insulted person was expected to hear",
-   "behind_the_back: in private talk confined to its parties, the defence turns only on whether the insulted person would hear"
+   "to_the_face_never: however private the room, there is no private-talk defence if the speaker could reasonably have expected the person insulted to hear",
+   "behind_the_back: if the talk was private or domestic and the speaker reasonably expected only the participants to hear, the defence turns on whether the speaker could reasonably have expected the person insulted to hear"
   ],
   "rechecked": "Confirmed s 40(2), (5) and (7), s 44 and the settlement rule; the title now says 'can', and the prosecutor's consent, settlement and Penal Code s 95 are recorded. Start dates checked on 22 December 2026."
  },
  {
   "id": "B30-11",
-  "title": "As written, a new vet law not yet started has no exception for diagnosing your own goldfish",
+  "title": "A section of the new vet law yet to start has no owner exception for diagnosing your goldfish",
   "kind": "oddity",
-  "summary": "A section of the Veterinary Practice Act 2026 that has not started, as far as we could find, bans anyone but a qualified vet from practising veterinary medicine, which includes diagnosing or treating an animal in ways vets usually do. The maximum is $50,000 and 12 months' jail. It has exceptions for vet students, supervised helpers, inoculators and licensed research premises, but none for owners treating their own pets. “Animal” covers fish, shellfish and even eggs. Ordinary home care is probably not something vets “usually” do, and the Minister can exempt owners.",
+  "summary": "A section of the Veterinary Practice Act 2026 that has not started bans anyone but a qualified vet from practising veterinary medicine, which includes diagnosing or treating an animal in ways vets usually do. The maximum is $50,000 and 12 months' jail. It has exceptions for vet students, supervised helpers, inoculators and licensed research premises, but none for owners treating their own pets. “Animal” covers fish, shellfish and even eggs. Ordinary home care is probably not something vets “usually” do, and the Minister can exempt owners.",
   "provisions": [
    {
     "act": "2026/011-veterinary-practice-act",
@@ -552,22 +595,29 @@
    }
   ],
   "assumptions": [
-   "Working out what disease an animal has and dosing it for that disease is something \"usually carried out or given by veterinarians\".",
-   "No vet supervises. Diagnosis cannot be done by a supervised helper anyway (s 29(5) and (7)).",
-   "No exemption order for owners has been made under s 86. None was available to check."
+   "Diagnosing this disease and giving this treatment are things veterinarians usually do.",
+   "The owner is neither a qualified vet nor a veterinary student acting in training.",
+   "The fish is not kept or used for licensed scientific purposes.",
+   "The owner's registration or practising certificate is not suspended under Part 5.",
+   "Giving the medicine involves no prescription, surgery, inoculation or other act excluded under s 29(7).",
+   "All prescribed conditions for the acts being compared are met.",
+   "Any supervising vet is duly qualified.",
+   "No student act in the model is excluded by regulations under s 29(2).",
+   "No exemption under s 86 applies to the owner.",
+   "Lim acts without supervision in the first example."
   ],
-  "example": "Lim sees white spots on his goldfish, decides it is a parasite and adds medicine to the tank. If those are things vets usually do, he has diagnosed a disease and given medical treatment. He is not a vet, not a student under training, not an inoculation licensee and not a licensed laboratory. No exception in s 29(2) to (5) fits. Maximum: $50,000 and 12 months. If a vet told him the disease and supervised the dosing, s 29(5) could cover him.",
-  "innocent": "The definition covers only acts \"usually\" done by vets, so ordinary home care is arguably outside it, and the Minister can exempt owners under s 86. The old rule was wider: nobody without a licence could \"treat\" any animal (Animals and Birds Act 1965, s 53, maximum $10,000 and 12 months).",
+  "example": "Lim sees white spots on his goldfish, decides it is a parasite and adds medicine to the tank. If those are things vets usually do, he has diagnosed a disease and given medical treatment. He is not a vet or a student in training. No vet supervises him, and he is not keeping the fish for licensed scientific work. No exception in s 29(2) to (5) fits. He faces up to $50,000 and 12 months' jail. If a qualified vet diagnosed the disease and supervised the dosing, s 29(5) could cover the dosing.",
+  "innocent": "The definition covers only acts usually done by vets, so ordinary home care is arguably outside it. The Minister can exempt owners under s 86. The older rule generally barred anyone other than an authorised officer from treating an animal or bird without a licence. It carried up to $10,000 and 12 months' jail, subject to exemptions under ss 53 and 79 of the Animals and Birds Act 1965.",
   "amended": "Searched the 2022 to 2026 Acts for 'Veterinary Practice Act'. Only the Act itself (No. 11 of 2026) mentions it. Its s 89 will delete only s 4(5) and s 7(1)(k). The provisions quoted are unchanged. No start date was found in the corpus. Its s 88(1)(b) deletes s 53 of the Animals and Birds Act 1965, the older ban with a $10,000 cap.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Section 29 has no exception for owners, and diagnosis is an \"excluded act\" that even a vet-supervised helper may not do. Caveat: the ban covers only acts \"usually\" done by vets, so ordinary home care is probably outside it, and the Minister can exempt owners under s 86. Whether a hobbyist's guess about a goldfish counts is open to argument. The older law was also strict about treatment.",
-  "current": "not started on this point: Act 11 of 2026 has partly been in force since 1 August 2026, but no start notice was found for s 29 as of 22 December 2026. Its s 88(1)(b) will delete the older ban in s 53 of the Animals and Birds Act 1965.",
+  "current": "not started on this point: Act 11 of 2026 has partly been in force since 1 August 2026, but s 29 had not started by 22 December 2026. Its s 88(1)(b) will delete the older ban in s 53 of the Animals and Birds Act 1965.",
   "lean": "B30_11",
   "theorems": [
-   "owner_never_diagnoses: someone who is neither a vet nor a student in training may never diagnose, supervised or not",
-   "owner_medicates_iff_supervised: such a person may give medical treatment exactly when a vet supervises"
+   "owner_never_diagnoses: under these assumptions, an owner who is neither a qualified vet nor a student in training cannot diagnose the disease, even under supervision",
+   "owner_medicates_iff_supervised: under these assumptions, that owner may give the medicine exactly when supervised by a duly qualified vet"
   ],
   "rechecked": "Confirmed ss 2, 3, 29 and 86 and the older 1965 ban; added 'as written' to the title and put the 'usually done by vets' limit, the exemption power and the unknown start date in the summary. Start dates checked on 22 December 2026."
  },
@@ -666,9 +716,9 @@
  },
  {
   "id": "B30-14",
-  "title": "In a 2026 Act not yet started, a private contract can block the data centre regulator's question",
+  "title": "Under a 2026 Act yet to start, a contract can block a data centre regulator's demand for data",
   "kind": "gap",
-  "summary": "Under the Digital Infrastructure Act 2026, which has not started, the regulator can order an operator to hand over information showing whether it needs a data centre licence. As written, the operator need not disclose anything that a contract requires it to keep confidential. Once an operator has a licence, the same Act says the opposite: a contract is no excuse. In an emergency, contracts are overridden too. Running a data centre without a licence is still an offence, and a court could disregard a sham clause.",
+  "summary": "Under the Digital Infrastructure Act 2026, which has not started, an authorised officer can demand information to establish whether a facility is a data centre. Under s 34, the operator need not disclose information a contract requires it to keep confidential. A contract is no excuse under s 47 when the officer checks a licensee's compliance. Section 18 also overrides contractual secrecy for emergency measures addressing serious and imminent threats to Singapore arising from a threat to the continued provision of a major foundational digital infrastructure service. Operating without a licence remains a separate offence, subject to exemptions and transitional arrangements.",
   "provisions": [
    {
     "act": "2026/025-digital-infrastructure-act",
@@ -696,22 +746,25 @@
    }
   ],
   "assumptions": [
-   "The contract is genuine and enforceable, and its confidentiality clause covers the information asked for.",
+   "The contract is genuine and enforceable, and its confidentiality clause covers the information requested.",
    "The contract has no exception for disclosure to regulators.",
+   "The notice is valid and its deadline has passed.",
+   "The operator keeps operating the facility after the deadline.",
+   "There is no other reasonable excuse or applicable exemption.",
    "The Authority has no other source for the information."
   ],
-  "example": "An operator runs a 4 MW building (the licensing line is 3 MW). Its customer contract says the building's power capacity is confidential. The regulator sends a notice asking for the capacity. Without the clause: silence plus continued operation is an offence, up to $100,000. With the clause: s 34(4) says the operator is not obliged to disclose it, so there is no failure to comply.",
-  "innocent": "This power applies before anyone is known to be regulated, so a light touch may be deliberate, and s 14(4) repeats it for cloud services. Many commercial contracts let parties disclose to regulators. A court could ignore a sham clause, and the offence of operating without a licence remains.",
+  "example": "A private operator runs an otherwise qualifying Singapore facility with a critical IT load of 4 MW, above the 3 MW threshold. This is the power capacity designed for its IT and network equipment. A valid s 34 notice asks for that load. Without a confidentiality clause or another reasonable excuse, silence and continued operation after the deadline risk a fine of up to $100,000, plus up to $5,000 for each day or part of a day the offence continues after conviction. An enforceable customer contract requiring that load to be kept confidential removes the duty to disclose it under s 34(4).",
+  "innocent": "Section 34 lets an officer check whether a facility qualifies as a data centre. Section 14(4) provides similar protection when checking whether a service qualifies as a major foundational digital infrastructure service. Many contracts allow disclosure to regulators. A court could disregard a sham clause. The clause does not excuse operating without a required licence.",
   "amended": "Searched the 2022 to 2026 Acts for 'Digital Infrastructure Act'. Only the Act itself (No. 25 of 2026) mentions it: unchanged. It starts on a date the Minister notifies; no start date was found in the corpus.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Section 34(4) lets a contract excuse silence, while s 47(3) says a contract is no excuse once the operator is licensed, and s 18(3) overrides contracts in an emergency. So the drafters knew how to exclude contracts and did not do so here. Caveat: a court could disregard a sham clause, many contracts allow disclosure to regulators, and running a data centre without a licence is still an offence.",
-  "current": "not started: created by Act 25 of 2026; no start notice was found as of 22 December 2026, and the ministry expects it to start in stages in 2027.",
+  "current": "not started: created by Act 25 of 2026; no start notice had been published by 22 December 2026, and the ministry expects it to start in stages in 2027.",
   "lean": "B30_14",
   "theorems": [
-   "contract_excuses_iff: of the three powers to demand information, a contract is an excuse only under the one used before anyone is licensed",
-   "clause_flips_result: the same silence about the same building is an offence without the clause and no offence with it"
+   "contract_excuses_iff: of the three powers compared, only the s 34 notice to establish whether a facility is a data centre recognises contractual confidentiality as an excuse",
+   "clause_flips_result: with continued operation and no other excuse, the same silence breaches s 34 without the clause and does not breach it with the clause"
   ],
   "rechecked": "Confirmed ss 34(4), 47(3) and 18(3); shortened the title and put the unlicensed-operation offence and the sham-clause caveat in the summary. Start dates checked on 22 December 2026."
  },

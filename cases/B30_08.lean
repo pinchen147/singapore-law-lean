@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 Breaking a data centre licence condition: up to 10% of turnover. Ignoring a written order: up to $100,000.
 Provisions: Digital Infrastructure Act 2026, s 40(1), (2) and (3); the same split is in s 20.
 Assumptions: the ignored direction is not itself a licence condition or another duty in the Part;

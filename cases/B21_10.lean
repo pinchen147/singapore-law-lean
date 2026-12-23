@@ -1,47 +1,65 @@
 /-!
 # A careless fire that endangers lives can bring less jail than one scorching property
 
-Provisions: Penal Code 1871, s 285(1)(a) to (f), s 285(2)(a) to (e).
-
-Assumptions: the fire occurred and was caused rashly or negligently; only s 285 is charged, under the paragraph with
-the highest maximum. Jail is in months, fines in dollars; `none` means the section states no limit on the fine.
+Penal Code 1871, ss 44 and 285. A fire occurred after the accused rashly or negligently
+caused or substantially contributed to the risk of it. Only s 285 is compared.
+Each flag selects a supported ground under s 285(1) for comparison. An unselected ground
+may also fit the facts. We take the highest single jail ceiling among the selected grounds.
+Amounts are dollars and terms are months. Zero denotes no selected ground.
 -/
 namespace B21_10
 
-/-- What the fire did to other people and their property. -/
-structure Fire where
+structure Grounds where
+  /-- (a) Likely hurt or injury to another, even without danger to life. -/
+  likelyHurtOrInjury : Bool
+  /-- (b) Danger to human life. -/
   endangersLife : Bool
+  /-- (c) Damage or diminished value or utility of another's or government property. -/
   damagesProperty : Bool
-  hurts : Bool
+  /-- (d) Hurt or injury to another. Under s 44 injury includes illegally caused
+      harm to body, mind, reputation or property. This ground can overlap (c). -/
+  hurtOrInjury : Bool
+  /-- (e) Grievous hurt to another. -/
   grievousHurt : Bool
+  /-- (f) Death of another. -/
   kills : Bool
 
-/-- s 285(2): the longest jail term open on the facts. -/
-def maxJail (f : Fire) : Nat :=
-  if f.kills then 84 else if f.grievousHurt then 72 else if f.hurts then 36
-  else if f.damagesProperty then 18 else if f.endangersLife then 12 else 0
+def maxJail (g : Grounds) : Nat :=
+  if g.kills then 84 else if g.grievousHurt then 72 else if g.hurtOrInjury then 36
+  else if g.damagesProperty then 18 else if g.likelyHurtOrInjury || g.endangersLife then 12 else 0
 
-/-- s 285(2)(a) caps the fine at $5,000; paragraphs (b) to (e) state no cap. -/
-def fineCap (f : Fire) : Option Nat :=
-  if f.kills || f.grievousHurt || f.hurts || f.damagesProperty then none
-  else if f.endangersLife then some 5000 else some 0
+/-- None means s 285 states no numerical fine ceiling. -/
+def fineCap (g : Grounds) : Option Nat :=
+  if g.kills || g.grievousHurt || g.hurtOrInjury || g.damagesProperty then none
+  else if g.likelyHurtOrInjury || g.endangersLife then some 5000 else some 0
 
-/-- Nobody hurt: whatever else is true, 18 months is open exactly when somebody's property was damaged. -/
-theorem without_injury_property_decides (life prop : Bool) :
-    maxJail ⟨life, prop, false, false, false⟩ = 18 ↔ prop = true := by
-  cases life <;> cases prop <;> decide
+theorem without_injury_property_decides (likely life prop : Bool) :
+    maxJail ⟨likely, life, prop, false, false, false⟩ = 18 ↔ prop = true := by
+  cases likely <;> cases life <;> cases prop <;> decide
 
-/-- Once property is damaged, danger to life adds nothing to the maximum. -/
-theorem danger_to_life_adds_nothing (prop hurt grievous death : Bool) (h : prop = true) :
-    maxJail ⟨true, prop, hurt, grievous, death⟩ = maxJail ⟨false, prop, hurt, grievous, death⟩ := by
-  subst h; rfl
+theorem danger_to_life_adds_nothing (likely injury grievous death : Bool) :
+    maxJail ⟨likely, true, true, injury, grievous, death⟩ =
+    maxJail ⟨likely, false, true, injury, grievous, death⟩ := by
+  cases death <;> cases grievous <;> cases injury <;> rfl
 
-/-- Tenants nearly trapped, nothing of theirs burnt; against a singed doormat and no danger to anyone. -/
+theorem likely_injury_alone :
+    maxJail ⟨true, false, false, false, false, false⟩ = 12 ∧
+    fineCap ⟨true, false, false, false, false, false⟩ = some 5000 := by decide
+
+/-- If both (c) and (d) are selected, (d) has the higher ceiling. -/
+theorem overlapping_injury :
+    maxJail ⟨false, false, true, true, false, false⟩ = 36 := by decide
+
+/-- Charge (b) alone for the tenants and (c) alone for the doormat. -/
 theorem example_tenants_and_doormat :
-    maxJail ⟨true, false, false, false, false⟩ = 12 ∧ fineCap ⟨true, false, false, false, false⟩ = some 5000 ∧
-    maxJail ⟨false, true, false, false, false⟩ = 18 ∧ fineCap ⟨false, true, false, false, false⟩ = none := by decide
+    maxJail ⟨false, true, false, false, false, false⟩ = 12 ∧
+    fineCap ⟨false, true, false, false, false, false⟩ = some 5000 ∧
+    maxJail ⟨false, false, true, false, false, false⟩ = 18 ∧
+    fineCap ⟨false, false, true, false, false, false⟩ = none := by decide
 
 #print axioms without_injury_property_decides
 #print axioms danger_to_life_adds_nothing
+#print axioms likely_injury_alone
+#print axioms overlapping_injury
 #print axioms example_tenants_and_doormat
 end B21_10

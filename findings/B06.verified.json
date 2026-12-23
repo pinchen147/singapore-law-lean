@@ -25,9 +25,10 @@
    }
   ],
   "assumptions": [
-   "The prescribed amount C is set outside the Act. $150,000 is used only as an illustration; the result holds whenever C is larger than the total claimed (B).",
-   "The printed formula 'A C; B' in the text is read as (A / B) x C, the same layout as s 133(5)(c).",
-   "No nomination and no qualifying will, so s 150(10) applies."
+   "The prescribed amount C is set outside the Act. $150,000 is used only as an illustration. The unrounded formula increases each positive claim whenever C exceeds the total claimed (B).",
+   "The printed formula is read as (A / B) x C, the same layout as s 133(5)(c).",
+   "No nomination and no qualifying will, so s 150(10) applies.",
+   "The Lean model uses whole dollars and drops fractional dollars for illustration."
   ],
   "example": "C = $150,000. Policy pays $30,000. Two children each claim $15,000. A = 15,000, B = 30,000. Each gets 15,000 / 30,000 x 150,000 = $75,000. Total $150,000 from a $30,000 policy. Compare a $300,000 policy: each claims $150,000, gets 150,000 / 300,000 x 150,000 = $75,000, total $150,000, which is the sensible case. One child claiming alone on the $30,000 policy gets at most $30,000.",
   "innocent": "The formula was plainly meant for claims above the cap. Section 150(2)(b) says payments are made 'from the death benefits', which a court would read as an upper limit, and the insurer 'may' pay rather than must. The subsection still says the amount 'must be calculated' this way with no 'if the claims exceed C'.",
@@ -41,7 +42,7 @@
   "theorems": [
    "small_claims_never_cut: if the claims together are not above the prescribed amount, the formula never reduces any claim",
    "scaled_up_k_times: if the prescribed amount is at least k times the claims, every claim is scaled up at least k times",
-   "two_equal_claims_get_all: two equal claims of any size are together allotted the whole prescribed amount",
+   "two_equal_claims_get_all: two equal positive claims together receive the whole prescribed amount when it is an even number of dollars",
    "example_numbers: two $15,000 claims on a $30,000 policy come out at $75,000 each when C is $150,000, five times the policy"
   ],
   "rechecked": "Confirmed s 150(2), (10) and (11); the old title stated $75,000 as fact though it rests on an illustrative C, so the title no longer gives a number and the court's likely answer is in the summary."
@@ -50,7 +51,7 @@
   "id": "B06-02",
   "title": "After one beneficiary dies, the survivors' consent alone can't cancel an insurance trust",
   "kind": "gap",
-  "summary": "A policy owner who nominates a spouse or children under a trust can cancel it 'if, and only if' the listed consents are obtained. The beneficiaries' consent counts only 'so long as no nominee has died'. After one death, every survivor can agree and it is still not enough. The way out is a trustee other than the owner, whose consent alone is enough and whom the owner may appoint.",
+  "summary": "A policy owner who nominates a spouse or children under a trust can cancel it only with the required prior written consent and after meeting any prescribed requirements. The beneficiaries' consent counts only 'so long as no nominee has died'. After one death, every survivor can agree and it is still not enough. The owner may appoint an outside trustee whose prior written consent meets the consent requirement.",
   "provisions": [
    {
     "act": "insurance-act",
@@ -67,6 +68,12 @@
    {
     "act": "insurance-act",
     "file": "section-132",
+    "label": "Insurance Act 1966, s 132(7)(c)",
+    "quote": "such requirements for the revocation as may be prescribed by the Authority are satisfied"
+   },
+   {
+    "act": "insurance-act",
+    "file": "section-132",
     "label": "Insurance Act 1966, s 132(10)",
     "quote": "Any purported revocation of a nomination under subsection (2) in contravention of subsection (7)"
    },
@@ -74,15 +81,19 @@
     "act": "insurance-act",
     "file": "section-132",
     "label": "Insurance Act 1966, s 132(6)",
-    "quote": "On the death of any nominee, the nominee’s interest in the policy moneys … forms part of the nominee’s estate"
+    "quote": "On the death of any nominee, the nominee’s interest in the policy moneys, subject to any encumbrance created over, or any disposition of, the nominee’s interest while the nominee was alive, forms part of the nominee’s estate."
    }
   ],
   "assumptions": [
-   "The owner is the only trustee, so s 132(7)(b) and not (a) applies.",
-   "No outside trustee is appointed later."
+   "In the family example, the owner remains the only trustee, so s 132(7)(b) applies.",
+   "Any outside trustee in the alternative example is validly appointed.",
+   "All prescribed requirements for revocation are met.",
+   "Consent means prior written consent from someone legally entitled to give it.",
+   "For a nominee under 18, a parent or legal guardian other than the policy owner must give that consent.",
+   "The deceased child had neither pledged nor given away any part of the interest."
   ],
   "example": "Owner nominates wife and two adult children, 1/3 each. All alive: with three signatures the nomination can be revoked. One child dies: the wife and the other child both sign, but the condition 'so long as no nominee has died' is false, so there is no route under (b) and a revocation is void under (10). The dead child's third goes to that child's estate.",
-  "innocent": "Freezing may protect the dead nominee's estate, whose representatives are not given a consent role. The owner can also escape by appointing an outside trustee under s 132(12), whose consent is enough under s 132(7)(a)(i).",
+  "innocent": "Freezing may protect the dead nominee's estate, whose representatives are not given a consent role. The owner can appoint an outside trustee under s 132(12). That trustee's prior written consent satisfies s 132(7)(a)(i), but the owner must also meet any prescribed requirements under s 132(7)(c).",
   "amended": "Searched every 2022 to 2026 Act naming the Insurance Act 1966 (including Acts 18 of 2022, 12 and 37 of 2024, 24 of 2026). None amends section 132; unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -93,7 +104,7 @@
   "theorems": [
    "dead_nominee_freezes: with the owner as only trustee, once any nominee is dead no set of consents allows revocation",
    "dead_nominee_leaves_only_trustees: with outside trustees, a revocation after a death needs one of them to consent",
-   "outside_trustee_reopens: one consenting outside trustee is enough, whoever has died or objects",
+   "outside_trustee_reopens: one consenting outside trustee suffices when the prescribed requirements are met, whichever nominees have died or object",
    "example_family: a wife and two children can consent while all are alive, but not after one child dies"
   ],
   "rechecked": "Confirmed s 132(7), (10) and (12); both the sole-trustee and outside-trustee routes close to nominees after a death, and the summary now states the way out."
@@ -124,8 +135,11 @@
    }
   ],
   "assumptions": [
-   "Subsidiary regulations on appointing trustees and revoking are not in the text read and could add a condition (s 132(7)(c), (12)).",
-   "The new trustee is at least 18 (s 132(14))."
+   "Subsidiary regulations on appointing trustees and revoking are outside the text read (s 132(7)(c), (12)).",
+   "The new trustee is at least 18 and is validly appointed under s 132(12) and (14).",
+   "The owner meets all prescribed requirements for revocation.",
+   "Consent means prior written consent from someone legally entitled to give it.",
+   "For a nominee under 18, a parent or legal guardian other than the policy owner must give that consent."
   ],
   "example": "Husband nominates wife for 100% of a $500,000 policy and is his own trustee: revocation needs the wife's written consent (1 of 1). He then appoints a friend as an extra trustee. Now s 132(7)(a)(i) applies: the friend's consent alone meets the consent test and the wife's is not required.",
   "innocent": "A trustee owes duties to the nominees, so a friend who consents against the wife's interest could be sued for breach of trust. The Act's own consent test is still met. Regulations may also require notice to nominees.",
@@ -148,7 +162,7 @@
   "id": "B06-04",
   "title": "Marriage usually cancels your will and CPF nomination, but not your insurance nomination",
   "kind": "contradiction",
-  "summary": "Getting married automatically revokes a CPF nomination, and a will too unless it was made with that marriage in mind. The list of events that revoke an ordinary insurance nomination does not include marriage. So a policy naming an ex or a parent still pays them on death, unless the owner changes it.",
+  "summary": "Marriage automatically revokes a CPF nomination and ordinarily revokes a will unless the will expressly says it was made in contemplation of that marriage. Marriage itself does not revoke a revocable insurance nomination. A surviving nominee can therefore remain entitled to the insurance proceeds.",
   "provisions": [
    {
     "act": "wills-act",
@@ -182,11 +196,15 @@
    }
   ],
   "assumptions": [
-   "The will was not made in contemplation of the marriage (Wills Act s 13(2)).",
+   "The will does not say it was made in contemplation of the marriage (Wills Act s 13(2)).",
    "The insurance nomination is a revocable one under s 133(2), not a trust nomination.",
    "The owner takes no other step listed in s 133(7).",
    "The will is not made in exercise of a power of appointment (Wills Act s 13(1)).",
-   "No rule in Insurance or CPF regulations, which are outside the text read, changes this."
+   "No rule in Insurance or CPF regulations, which are outside the text read, changes this.",
+   "The former partner survives the owner.",
+   "The former partner has no separate right to the money under another document or the rules for inheritance without a will.",
+   "The CPF Board has effective notice of the marriage before payment.",
+   "The full stated amounts are available for distribution."
   ],
   "example": "Before marrying B, a person names former partner A for $200,000 CPF money, $200,000 of savings by will, and a $200,000 insurance policy. On marriage: the CPF nomination is revoked, the will is revoked, the insurance nomination stands. On death A receives $0 + $0 + $200,000.",
   "innocent": "Insurance is often bought for a specific person or debt, and the owner can revoke the nomination at any time under s 133(4). The difference may be a deliberate choice.",
@@ -195,11 +213,11 @@
   "confidence": 4,
   "verdict": "holds",
   "reason": "Checked sections 131 to 134: marriage appears nowhere among the events that revoke an insurance nomination, and section 133(8) puts the last nomination ahead of the Wills Act. The Wills Act and CPF Act both revoke on marriage in plain words. The difference may be deliberate, but the three results are real.",
-  "current": "changed since 2021, but not on this point: Act 36 of 2023 limits CPF nominations under s 25(1) to an 'applicable person' (a citizen, permanent resident or prescribed class), removes s 25(6A) and adds a notice condition to s 25(4A). Section 25(5)(a), Wills Act s 13 and Insurance Act s 133 are untouched. Act 36 of 2023 started in stages from 1 February to 1 July 2024.",
+  "current": "Changed since 2021, but the marriage rule remains. Act 39 of 2021 amended CPF Act s 25(6) and added s 25(6AA) to specify when the Board has notice of a marriage. Act 36 of 2023 limits nominations under s 25(1) to an 'applicable person' (a citizen, permanent resident or member of a prescribed class), removes s 25(6A) and adds a notice condition to s 25(4A). It started in stages from 1 February to 1 July 2024. CPF Act s 25(5)(a), Wills Act s 13 and Insurance Act s 133 are unchanged.",
   "lean": "B06_04",
   "theorems": [
-   "marriages_never_revoke_insurance: however many marriages follow, the insurance nomination stands",
-   "only_insurance_survives: for any amounts, after one marriage the person named before it receives exactly the insurance money",
+   "marriages_never_revoke_insurance: however many marriages follow, marriage itself never revokes the insurance nomination",
+   "only_insurance_survives: for any amounts, after one marriage outside the will exception, the model leaves the person named before it exactly the insurance money",
    "example_numbers: $600,000 before the wedding, $200,000 after"
   ],
   "rechecked": "Confirmed all three rules and read the 2023 CPF amendments, which leave s 25(5)(a) alone; the title now says 'usually' because a will made in contemplation of the marriage survives. Start dates checked on 22 December 2026."
@@ -208,7 +226,7 @@
   "id": "B06-05",
   "title": "In a shared crash, birthdays can decide which spouse's parents get both insurance payouts",
   "kind": "cliff",
-  "summary": "Take a couple with no children and no wills, who each insured themselves and named only the other. If both die and nobody can tell who died first, the younger is deemed to have survived unless a court orders otherwise. The older spouse's policy goes to the younger's estate, and the younger's own nomination lapses, so the younger's parents receive both payouts and the older's parents receive neither.",
+  "summary": "Take a couple with no descendants and no wills, who each insured themselves and named only the other. If both die and nobody can tell who died first, the younger is deemed to have survived unless a court orders otherwise. The older spouse's policy goes to the younger's estate, and the younger's own nomination lapses, so the younger's parents receive both payouts and the older's parents receive neither.",
   "provisions": [
    {
     "act": "insurance-act",
@@ -243,7 +261,7 @@
   ],
   "assumptions": [
    "Each spouse made a revocable nomination of the other under s 133(2) as sole beneficiary.",
-   "No wills, no children, parents of both alive, and no court order on the order of deaths.",
+   "No wills, no descendants, parents of both alive, and no court order on the order of deaths.",
    "Amounts are before debts and duties of the estates.",
    "Neither spouse is Muslim, since the Intestate Succession Act does not apply to the estate of a Muslim (s 2), and both are domiciled in Singapore (s 4)."
   ],
@@ -267,7 +285,7 @@
   "id": "B06-06",
   "title": "Loan shark's taped-up note can mean compulsory caning; a phoned death threat alone doesn't",
   "kind": "cliff",
-  "summary": "For a man of 50 or below convicted of loan shark harassment for the first time, caning is optional, up to 6 strokes, if nobody is hurt and no property is damaged. If property is damaged, at least 3 strokes are compulsory, and defacing property by sticking up a notice counts as damage. The caller can still get the same maximum caning, and a death threat can also be charged under the Penal Code with up to 10 years' jail.",
+  "summary": "Under ordinary sentencing rules, a man eligible for caning who is convicted of loan shark harassment for the first time faces up to 6 optional strokes if nobody is hurt and no property is damaged. If property is damaged, at least 3 strokes are compulsory, and defacing property by sticking up a notice counts as damage. The caller can still get the same maximum caning, and a death threat can also be charged under the Penal Code with up to 10 years' jail.",
   "provisions": [
    {
     "act": "moneylenders-act",
@@ -289,9 +307,11 @@
    }
   ],
   "assumptions": [
-   "First conviction under s 47(1) or (2); an adult man of 50 or below (Criminal Procedure Code 2010, s 325(1)).",
-   "The note is found to have 'defaced' the property.",
-   "The threat causes no hurt and no damage, and is charged under the Moneylenders Act."
+   "The example is a first conviction under s 47(1) or (2), with an ordinary sentence under s 47.",
+   "The offender is a man eligible for caning, aged at least 21 at conviction and no more than 50 when caned.",
+   "The general Lean comparisons also cover repeat convictions.",
+   "The note is found to have defaced the property and nobody is hurt.",
+   "The phone threat causes no hurt or damage and is charged under the Moneylenders Act."
   ],
   "example": "Collector 1 threatens on the phone to kill the borrower: minimum strokes 0, maximum 6. Collector 2 tapes 'pay up' to the front door: deemed damage, so minimum 3, maximum 6. Both face up to 5 years' jail.",
   "innocent": "Property attacks were the typical loan shark method, so a firm minimum was a policy choice, and a judge may still give the caller more strokes or jail. A court might hold that a removable note does not 'deface'. The death threat could also be charged under the Penal Code.",
@@ -303,9 +323,9 @@
   "current": "unchanged since 2021",
   "lean": "B06_06",
   "theorems": [
-   "threat_never_compulsory: however grave the threat, caning stays optional for first and repeat offenders if there is no hurt or damage",
-   "damage_always_compulsory: proven damage always brings a minimum of at least 3 strokes",
-   "note_beats_every_threat: the note has a higher minimum than any threat",
+   "threat_never_compulsory: however grave the phone threat, caning stays optional for first and repeat offenders if there is no hurt or damage",
+   "damage_always_compulsory: proven damage always brings a minimum of at least 3 strokes under the ordinary sentencing rules",
+   "note_beats_every_threat: the defacing notice has a higher minimum than any phone threat causing neither hurt nor damage",
    "first_offence_numbers: 0 to 6 strokes for the threat, 3 to 6 for the note"
   ],
   "rechecked": "Confirmed s 47(3) and (7) word for word with no later change; the title and summary now carry the limits, and a quote from an unrelated Penal Code amendment was removed."
@@ -348,8 +368,8 @@
    "He is a man of 50 or below.",
    "If he is the unlicensed moneylender himself, s 47(1) also covers acts done by someone on his behalf, so a s 47 charge would be open."
   ],
-  "example": "Repeat offender, victim hurt and door damaged. Does it himself: 2 to 9 years, $6,000 to $60,000, and 9 to 18 strokes, compulsory. Procures a 14-year-old to do it: 2 to 9 years, $6,000 to $60,000, and 0 to 12 strokes. The floor drops by 9 strokes and the ceiling by 6.",
-  "innocent": "For a first offender s 49 is harsher on jail (2-year minimum, 9-year maximum, against no minimum and 5 years). Prosecutors can also charge the adult under s 47 or for abetment (s 48), which brings back the higher caning.",
+  "example": "Repeat offender, victim hurt and door damaged. Both charges carry 2 to 9 years' imprisonment and a possible fine of $6,000 to $60,000. Doing it himself carries 9 to 18 compulsory strokes. Getting a 14-year-old to commit the offence carries up to 12 strokes, with no minimum. The floor drops by 9 strokes and the ceiling by 6.",
+  "innocent": "For a first offender s 49 is harsher on jail (2-year minimum, 9-year maximum, against no minimum and 5 years). Prosecutors could seek the higher caning range if the facts establish the adult's liability under s 47 or for abetment carrying the same punishment under Penal Code s 109.",
   "amended": "Searched every 2022 to 2026 Act naming the Moneylenders Act 2008, including Act 38 of 2023, Act 32 of 2024 and Act 2 of 2026. None amends section 47 or 49; unchanged. Criminal Law (Miscellaneous Amendments) Act 2025 (Act 21 of 2025) removes some compulsory caning minimums in the Penal Code but does not mention the Moneylenders Act.",
   "wow": 3,
   "confidence": 4,
@@ -369,7 +389,7 @@
   "id": "B06-08",
   "title": "Singapore's loan shark law names soya sauce as a way to damage property",
   "kind": "oddity",
-  "summary": "The harassment offence lists acts that are deemed to damage property for caning purposes. The list names paint, coffee and soya sauce, and it covers substances that wash off as well as ones that do not. A man of 50 or below who defaces property this way faces a compulsory minimum of 3 strokes on a first conviction.",
+  "summary": "The harassment offence lists acts that are deemed to damage property for caning purposes. The list names paint, coffee and soya sauce, and it covers substances that wash off as well as ones that do not. Under ordinary sentencing rules, a man eligible for caning who defaces property this way faces at least 3 compulsory strokes on a first conviction.",
   "provisions": [
    {
     "act": "moneylenders-act",
@@ -386,9 +406,10 @@
   ],
   "assumptions": [
    "The act is part of a loan shark harassment offence under s 47(1) or (2).",
-   "First conviction; offender is a man of 50 or below."
+   "This is a first conviction with an ordinary sentence under s 47.",
+   "The offender is a man eligible for caning, aged at least 21 at conviction and no more than 50 when caned."
   ],
-  "example": "Collector splashes soya sauce on a borrower's door. It wipes off, but 'delible' substances count, so property damage is deemed: 3 to 6 strokes. Without any deemed damage or hurt: 0 to 6 strokes.",
+  "example": "A collector defaces a borrower's door by splashing soya sauce on it. It wipes off, but washable substances count. With no hurt, the range is 3 to 6 strokes. With neither actual nor deemed damage and no hurt, the range is 0 to 6 strokes.",
   "innocent": "The list presumably reflects what harassers actually threw. Naming the substances prevents arguments that a washable stain is not damage.",
   "amended": "Searched every 2022 to 2026 Act naming the Moneylenders Act 2008, including Act 38 of 2023, Act 32 of 2024 and Act 2 of 2026. None amends section 47; unchanged. Criminal Law (Miscellaneous Amendments) Act 2025 (Act 21 of 2025) removes some compulsory caning minimums in the Penal Code but does not mention the Moneylenders Act.",
   "wow": 5,
@@ -457,7 +478,7 @@
   "id": "B06-10",
   "title": "Read literally, a pawnshop that pays a loan by bank transfer commits an offence",
   "kind": "oddity",
-  "summary": "A pawnbroker may only advance money 'that is legal tender'. The Currency Act says only notes and coins issued by the Authority are legal tender. Read literally, paying out by bank transfer can bring a fine of up to $20,000, up to 12 months' jail, or both. A court could read the words as just meaning Singapore money, and the Minister can waive the rule; we have not checked for waivers.",
+  "summary": "A pawnbroker may only advance money 'that is legal tender'. The Currency Act says only notes and coins issued by the Monetary Authority of Singapore are legal tender. Read literally, paying out by bank transfer exposes the company to a fine of up to $20,000. An officer personally liable under s 80 faces a fine of up to $20,000, up to 12 months' jail, or both. A court could read the words as just meaning Singapore money. The Minister can waive the rule, and we have not checked for waivers.",
   "provisions": [
    {
     "act": "pawnbrokers-act",
@@ -485,22 +506,31 @@
    }
   ],
   "assumptions": [
+   "The Pawnbrokers Act applies to the licensed company under s 4.",
    "No waiver certificate (s 43) or class waiver rules (s 46) apply. Those rules are outside the text read.",
-   "'Legal tender' has its Currency Act meaning."
+   "'Legal tender' has its Currency Act meaning.",
+   "The notes and coins are current and were issued or are treated as issued by the Monetary Authority of Singapore.",
+   "The currency has not been illegally dealt with.",
+   "The customer has given no applicable written notice refusing the currency offered.",
+   "Each payment component has a positive value.",
+   "Note amounts must be payable using actual valid notes.",
+   "The model counts all coins of each denomination across the whole payment.",
+   "An officer is personally liable only if the officer consented to the offence, knowingly allowed it or caused it through neglect."
   ],
-  "example": "A customer pawns a watch for $5,000. Paid in $50 notes: lawful. Paid by instant bank transfer at the customer's request: not notes or coins, so not legal tender, and an offence with a fine up to $20,000, 12 months' jail, or both.",
+  "example": "A customer pawns a watch for $5,000. Paying with 100 valid $50 notes meets the rule. On the literal reading, an instant bank transfer at the customer's request breaks it. The company faces a fine of up to $20,000. A personally liable officer faces a fine of up to $20,000, up to 12 months' jail, or both.",
   "innocent": "The likely aim is to stop payment in goods or vouchers. A court might read 'money that is legal tender' as meaning Singapore dollars, and the Minister can waive the rule for a class of pawnbrokers.",
   "amended": "Searched 2022 to 2026: Acts 6 and 32 of 2024 amend the Pawnbrokers Act 2015. Neither touches section 72 or 79; unchanged. Act 32 of 2024 changes section 43 (waivers) only as to the application fee. No Act found amends Currency Act s 13.",
   "wow": 4,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The words of section 72(2) and Currency Act section 13(1) fit together as the reader says, and other Acts define currency as 'notes and coins' that are legal tender. Caveats: a court could read the phrase as simply 'Singapore dollars', and class waiver rules under section 46 are outside the text read, so this must be presented as a literal reading, not as what pawnshops may do today. The Employment Act 1968 supports the literal reading: it requires a workman's salary in legal tender (s 56) and needs a separate section (s 63) to allow payment into a bank account.",
-  "current": "changed since 2021, but not on this point: Act 32 of 2024 s 10 rewords only the application fee for a waiver certificate in s 43(4)(c); ss 72 and 79 and Currency Act s 13 are unchanged. We did not find the date of that edit.",
+  "current": "changed since 2021, but not on this point: Act 32 of 2024 s 10 rewords only the application fee for a waiver certificate in s 43(4)(c); ss 72 and 79 and Currency Act s 13 are unchanged. That edit took effect on 25 November 2024.",
   "lean": "B06_10",
   "theorems": [
-   "any_transfer_is_offence: a payout that includes a bank transfer of any size breaches the literal rule",
-   "same_amount_two_results: for every loan amount, notes are lawful and a transfer of the same sum is not",
-   "twenty_coin_limit: coins of any one denomination stop being legal tender at the 21st coin"
+   "any_transfer_is_offence: a payout containing any positive bank transfer breaches the literal rule",
+   "same_amount_two_results: for any positive amount payable in valid notes, the model accepts notes and rejects a bank transfer of the same amount",
+   "twenty_coin_limit: the payment may include at most 20 coins of each denomination across all its parts",
+   "split_coins: paying with 20 and then 1 more 50-cent coin in the same payout exceeds the limit"
   ],
   "rechecked": "Confirmed both sections and the default penalty; Employment Act ss 56 and 63 support the literal reading, and the possible waiver and other reading are now in the summary. Start dates checked on 22 December 2026."
  },
@@ -508,7 +538,7 @@
   "id": "B06-11",
   "title": "Under the Moneylenders Act, keeping a credit report risks more than leaking it",
   "kind": "penalty",
-  "summary": "A licensed moneylender who does not dispose of a rejected applicant's credit report on time can face up to $30,000, 12 months' jail, or both. One who unlawfully discloses the same information faces up to $20,000, 6 months, or both, under the same Act. Other laws can add to the penalty for a leak: under the Personal Data Protection Act, a knowing leak by staff can bring up to 2 years' jail.",
+  "summary": "A licensed moneylender who fails without reasonable excuse to dispose of a rejected applicant's credit report on time faces a fine of up to $30,000. Unlawfully disclosing the same information carries a maximum fine of $20,000 under the Moneylenders Act. For individuals personally liable, the maximum jail terms are 12 months and 6 months respectively. Both a fine and jail are possible. Under the Personal Data Protection Act, staff who disclose personal data knowing their employer has not authorised it can face up to 2 years' jail.",
   "provisions": [
    {
     "act": "moneylenders-act",
@@ -548,12 +578,13 @@
    }
   ],
   "assumptions": [
-   "No reasonable excuse for the late disposal (s 67(3)).",
-   "The disclosure is outside the exceptions in s 69(3) and, once in force, (3A).",
-   "Only penalties under the Moneylenders Act 2008 are compared."
+   "There is no reasonable excuse for the late disposal under s 67(3).",
+   "The disclosure falls outside the exceptions in s 69(3) and (3A).",
+   "Only penalties under the Moneylenders Act 2008 are compared.",
+   "The jail terms apply to individuals personally liable for the offences."
   ],
-  "example": "Licensee A leaves the report in a drawer past the deadline: maximum $30,000 and 12 months. Licensee B disposes of the report on time but first tells a friend what it said: maximum $20,000 and 6 months. A's maximum is 1.5 times the fine and twice the jail.",
-  "innocent": "Section 67 allows a 'reasonable excuse' defence and s 69(4) does not. Someone who keeps and then leaks can be charged for both.",
+  "example": "Licensee A leaves the report in a drawer past the deadline without reasonable excuse. Licensee B disposes of it on time but first discloses its contents to a friend. A's maximum fine is $30,000 against B's $20,000. For officers personally liable under s 89, the maximum jail terms are 12 and 6 months respectively. That is 1.5 times the fine and twice the jail.",
+  "innocent": "Section 67 allows a reasonable excuse defence and s 69(4) does not. Someone who keeps the report too long and then leaks it can be charged for both acts. Section 40 of the Interpretation Act generally prevents double punishment for the same offence under different laws.",
   "amended": "Searched every 2022 to 2026 Act naming the Moneylenders Act 2008, including the Moneylenders (Amendment) Act 2023 (Act 38 of 2023) and Act 32 of 2024. Act 38 of 2023, s 15 changes the s 67(1) deadline from the same day to within one business day; its ss 15 and 16 leave the penalties in ss 67(3) and 69(4) unchanged. The amended deadline starts when the Minister appoints a date; the commencement date is not in the text read.",
   "wow": 3,
   "confidence": 5,
@@ -616,7 +647,7 @@
   "id": "B06-13",
   "title": "Lend a friend $100 for $101 and you're presumed a moneylender until disproved",
   "kind": "oddity",
-  "summary": "On its words, the law presumes that anyone outside the excluded list who lends money for a larger sum back is a moneylender, until the contrary is proved. There is no minimum amount and no exception for friends or family, and until it is disproved the loan looks unenforceable. The presumption should be easy to rebut, because a moneylender is someone who carries on a business of lending. It is not a finding of guilt.",
+  "summary": "On its words, the law presumes that anyone outside the excluded list who lends money in exchange for a larger repayment is a moneylender, until the contrary is proved. There is no minimum amount and no exception for friends or family. Unless an exception applies, an unlicensed, non-exempt lender cannot enforce the loan while the presumption stands. The lender can rebut it by showing they neither run a moneylending business nor present themselves as running one. The presumption is not a finding of guilt.",
   "provisions": [
    {
     "act": "moneylenders-act",
@@ -628,7 +659,7 @@
     "act": "moneylenders-act",
     "file": "section-002",
     "label": "Moneylenders Act 2008, s 2, “unlicensed moneylender”",
-    "quote": "who is presumed to be a moneylender under section 3; and … who is not a licensee or an exempt moneylender"
+    "quote": "who is presumed to be a moneylender under section 3; and\n\n(b) who is not a licensee or an exempt moneylender"
    },
    {
     "act": "moneylenders-act",
@@ -645,16 +676,19 @@
   ],
   "assumptions": [
    "The lender has no licence or exemption and is not an excluded moneylender.",
-   "The lender has not (yet) disproved the presumption."
+   "The lender has not yet disproved the presumption.",
+   "The exception in s 19(4) does not apply.",
+   "The amount lent is positive.",
+   "Repayment means the amount agreed in exchange for the loan."
   ],
-  "example": "Lend $100, get back $100: s 3 does not apply. Lend $100, get back $101: presumed a moneylender, and the loan cannot be enforced unless the lender proves the contrary. The separate offence of carrying on an unlicensed moneylending business has a minimum fine of $30,000.",
-  "innocent": "The presumption only shifts the burden. A one-off loan to a friend is not a business, and showing that defeats both consequences.",
+  "example": "Lend $100 on an agreement to repay $100 and s 3 does not apply. Agree on $101 instead and the lender is presumed to be a moneylender. Under the stated assumptions, the lender cannot enforce the loan unless they prove the contrary. The separate offence of carrying on an unlicensed moneylending business carries a minimum fine of $30,000 for an individual.",
+  "innocent": "A genuinely private one-off loan may help rebut the presumption. The lender must show they neither run a moneylending business nor present themselves as running one. Section 19(4) also excludes unlicensed lenders who are not ordinarily resident in Singapore and conduct their Singapore moneylending business through a licensed or exempt agent.",
   "amended": "Searched every 2022 to 2026 Act naming the Moneylenders Act 2008, including the Moneylenders (Amendment) Act 2023 (Act 38 of 2023) and Act 32 of 2024. Act 32 of 2024, s 9 changes only the pawnbroker entry in the excluded list; sections 3 and 19 are unchanged.",
   "wow": 4,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Section 3 has no minimum amount and no exception for friends or a single loan, and the definition of 'unlicensed moneylender' is built on that presumption, so the loan is unenforceable until it is rebutted. Caveat: the presumption is easy to rebut, since a moneylender must carry on a business, and the $30,000 fine applies only to carrying on that business. The claim is about the starting presumption, not guilt.",
-  "current": "changed since 2021, but not on this point: in s 2, Act 38 of 2023 adds a definition of 'business day' and Act 32 of 2024 rewords the pawnbroker entry in the excluded list. Sections 3 and 19 are untouched. Act 38 of 2023 has been in force since 1 March 2024; we did not find the date of the 2024 edit.",
+  "current": "changed since 2021, but not on this point: in s 2, Act 38 of 2023 adds a definition of 'business day' and Act 32 of 2024 rewords the pawnbroker entry in the excluded list. Sections 3 and 19 are untouched. Act 38 of 2023 has been in force since 1 March 2024; the 2024 edit took effect on 25 November 2024.",
   "lean": "B06_13",
   "theorems": [
    "one_dollar_is_enough: for a loan of any size, one extra dollar triggers the presumption and makes the loan unenforceable until rebutted",
@@ -668,7 +702,7 @@
   "id": "B06-14",
   "title": "Singapore's security law still has a special emergency power to protect rubber plants",
   "kind": "oddity",
-  "summary": "Once an area is proclaimed a security area under the Internal Security Act, the President may make regulations on a list of subjects. One is the movement of rubber and the protection of rubber plants. The same list covers food, water and the suspension of written law. The item adds nothing legally, because the President may already make any regulations desirable for public security.",
+  "summary": "Once an area is proclaimed a security area under the Internal Security Act, the President may make regulations on a list of subjects. One is the movement of rubber and the protection of rubber plants. The same list covers food, water and the suspension of written law. The general power already allows the President to make any regulations he considers desirable for public security in that area.",
   "provisions": [
    {
     "act": "internal-security-act",
@@ -686,8 +720,8 @@
   "assumptions": [
    "A proclamation under s 48 is in force."
   ],
-  "example": "If a security area were proclaimed and rubber regulations made, moving rubber against them could bring up to $2,000 or 3 years' jail. Without the item the power would still exist, because s 72(1) allows 'any regulations whatsoever'.",
-  "innocent": "It is a leftover from the plantation era and does no harm. The general power in s 72(1) covers rubber anyway.",
+  "example": "If a security area were proclaimed and rubber regulations made, moving rubber against them could bring a fine of up to $2,000, up to 3 years' jail, or both, if the regulations so provide. Without the item the power would still exist, because s 72(1) allows 'any regulations whatsoever'.",
+  "innocent": "The general power in s 72(1) already covers rubber regulations that the President considers desirable for public security. The regulations apply only within the proclaimed security area.",
   "amended": "Searched every 2022 to 2026 Act naming the Internal Security Act 1960. Act 26 of 2022, s 20 repeals section 79; none touches section 72. Unchanged.",
   "wow": 4,
   "confidence": 5,

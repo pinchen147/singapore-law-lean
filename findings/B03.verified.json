@@ -1,9 +1,9 @@
 [
  {
   "id": "B03-01",
-  "title": "As written, a child's single paid day of work ends the parents' child relief",
+  "title": "As written, a child's single paid day of work can end the parents' child relief",
   "kind": "cliff",
-  "summary": "A child may have up to $8,000 of income (say, dividends) and the parents keep their child relief. But on the words of the Act, if the child was engaged in any employment during the year, no deduction is allowed, whatever the pay. A working mother of a child dated before 2024 can also lose relief worth 15% of her earnings, far more than the $4,000 basic relief. Incapacitated children and apprentices under articles are treated differently, and the tax office may be gentler in practice.",
+  "summary": "A child may have up to $8,000 of income from dividends and the parents keep their child relief. But on the words of the Act, even one day in an ordinary job during the year ends the relief, whatever the pay. A working mother whose first child qualifies for the pre-2024 rate can also lose relief worth 15% of her earnings, far more than the $4,000 basic relief. Employment under articles or indentures is exempt from the work rule. Different rules apply to incapacitated children.",
   "provisions": [
    {
     "act": "2024/035-income-tax-amendment-act",
@@ -31,15 +31,21 @@
    }
   ],
   "assumptions": [
-   "The child is otherwise eligible (under 16 or in full-time study), unmarried and not incapacitated",
-   "The child is a Singapore citizen and the dates in para 5(1AA) fall on or before 31 December 2023, so the 15% rate still applies",
-   "One paid day under a contract of service is being 'engaged in any employment'",
-   "'No deduction is allowed in respect of any child' covers the working mother's deduction in para 5 as well as para 1",
-   "The mother claims the whole $4,000; the $80,000 and $50,000 caps are not reached",
-   "Her earnings carry little or no compulsory CPF relief, so chargeable income of $115,000 on $120,000 earned is realistic; other figures change the tax cost but not the loss of the relief"
+   "The year of assessment is 2025 or later.",
+   "The mother is a Singapore tax resident who is married, divorced or widowed.",
+   "She maintained her first eligible child in the preceding year.",
+   "The child is otherwise eligible, under 16 or in full-time study, unmarried and not incapacitated.",
+   "The child is a Singapore citizen and the applicable date in paragraph 5(1AA) falls on or before 31 December 2023.",
+   "The child's income excludes scholarships, bursaries and similar educational endowments.",
+   "Work means employment other than under articles or indentures, or carrying on a trade, business, profession or vocation.",
+   "One paid day under a contract of service counts as employment.",
+   "The ban on deductions covers the working mother's relief in paragraph 5 as well as the basic relief in paragraph 1.",
+   "The mother claims the whole $4,000 and neither the $80,000 nor the $50,000 cap is reached.",
+   "Her earnings carry little or no compulsory CPF relief, allowing chargeable income of $115,000 on earnings of $120,000.",
+   "The proof uses whole dollars and drops fractional dollars of relief."
   ],
   "example": "Mother earns $120,000, one child born 2012, year of assessment 2026. Child A has $8,000 of dividends and no job: deductions are $4,000 + 15% x $120,000 = $4,000 + $18,000 = $22,000. Child B has no other income and is paid $60 for one day in a shop: deductions are $0. If her chargeable income before these two reliefs is $115,000, all $22,000 sits in the 11.5% band, so the $60 job costs 11.5% x $22,000 = $2,530 of extra tax.",
-  "innocent": "The rule may be aimed at children who have started working life, and the Comptroller may in practice overlook holiday jobs. The words themselves have no minimum amount or duration, although the income limb beside them does.",
+  "innocent": "The Act sets no minimum pay or duration for the work rule. The tax office's published guidance includes part-time pay in the $8,000 income test and does not list a separate ban on holiday jobs.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). The job rule is live. Act 35 of 2024 s 34 raised the income limit from $4,000 (para 3A) to $8,000 (new para 3B) from year of assessment 2025 but repeated the 'any employment' limb unchanged. Act 30 of 2023 s 53 replaced the percentage relief with fixed sums ($8,000, $10,000, $12,000) only for children dated from 1 January 2024.",
   "wow": 4,
   "confidence": 4,
@@ -48,18 +54,18 @@
   "current": "changed: Act 35 of 2024 s 34 raised the income limit to $8,000 from year of assessment 2025 and repeated the job rule. Act 30 of 2023 s 53 replaced the percentage relief with fixed sums for children dated from 1 January 2024. The job rule is live.",
   "lean": "B03_01",
   "theorems": [
-   "any_job_removes_all_relief: whatever the pay, a child who worked brings no relief",
-   "idle_income_keeps_relief: a child with up to $8,000 of income and no job keeps the full relief",
-   "poorer_working_child_is_worse: for every mother, the working child brings at least $4,000 less relief than the child with $8,000 and no job",
+   "any_job_removes_all_relief: whatever the pay, work covered by paragraph 3B ends both deductions",
+   "idle_income_keeps_relief: a child with up to $8,000 of counted income and no covered work keeps the full relief",
+   "poorer_working_child_is_worse: the child who does covered work brings at least $4,000 less relief than the child with $8,000 of passive income",
    "example_sixty_dollar_job: $22,000 of relief against nothing, and $2,530 more tax"
   ],
   "rechecked": "Confirmed para 3B has no minimum pay or duration and redid the $2,530; added 'as written' to the title and the limits on the 15% relief to the summary, and lowered the score."
  },
  {
   "id": "B03-02",
-  "title": "As written, one tax rule spares disabled children who work; another does not",
+  "title": "As written, a disabled child who works can pass one tax relief test and fail another",
   "kind": "contradiction",
-  "summary": "Child tax relief stops if the child works. Paragraph 3B of the Income Tax Act's Fifth Schedule, added in 2024, applies that bar only to a child who is not disabled. Paragraph 3, rewritten in 2022, bars any child who works and mentions no exception. On the words both apply, so the exception does nothing for a disabled child who works. A court would probably prefer the newer rule, and a separate $7,500 deduction survives either way.",
+  "summary": "From the year of assessment 2025, paragraph 3B of the Income Tax Act's Fifth Schedule bars relief for a child who works only if the child is not incapacitated. Paragraph 3 bars relief for a child who works regardless of incapacity. Both exclude employment under articles or indentures. If both rules apply, paragraph 3 can cost a working mother her additional relief. A $7,500 deduction remains available under s 39(2)(e) either way.",
   "provisions": [
    {
     "act": "2022/033-income-tax-amendment-act",
@@ -87,18 +93,25 @@
    }
   ],
   "assumptions": [
-   "Paragraph 3 as replaced has no limit to particular years of assessment, and none is stated in it",
-   "Paragraphs 3 and 3B are each read as a separate bar, since each says when no deduction is allowed",
-   "The working mother's relief in para 5 is a deduction 'in respect of' the child"
+   "The year of assessment is 2025 or later.",
+   "The mother is a Singapore tax resident who is married, divorced or widowed.",
+   "She maintained her unmarried first eligible child in the preceding year.",
+   "The child is incapacitated by physical or mental infirmity and is a Singapore citizen.",
+   "The applicable date under paragraph 5(1AA) is on or before 31 December 2023.",
+   "The mother claims the entire deduction and neither the $80,000 nor the $50,000 cap binds.",
+   "Work means employment other than under articles or indentures, or carrying on a trade, business, profession or vocation.",
+   "Paragraph 3 has no stated limit on the years of assessment to which it applies.",
+   "The combined reading treats paragraphs 3 and 3B as separate grounds for denying relief.",
+   "The working mother's relief in paragraph 5 is a deduction in respect of the child."
   ],
   "example": "Mother earns $80,000; her only child, dated before 2024, is incapacitated and spends one paid week at a workshop. Under para 3B alone: the bar does not apply because the child is incapacitated, so she gets $7,500 + 15% x $80,000 = $7,500 + $12,000 = $19,500. Under para 3: the child was engaged in employment, so nothing is allowable under the Schedule. She gets $7,500 under s 39(2)(e) proviso (vi) and loses the $12,000.",
-  "innocent": "Paragraph 3 looks like the old rule for year of assessment 2009 whose year limit was lost when obsolete words were removed; a court would probably read 3A and 3B as the specific rule for current years. The separate $7,500 limits the harm to the working mother's relief.",
+  "innocent": "Paragraph 3 once included an income test for the year of assessment 2009. The 2022 amendment removed that test and retained the work rule without a year limit. The text does not settle whether a court would confine paragraph 3 to earlier years. The separate $7,500 deduction limits the loss to the working mother's additional relief.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). The conflict was made plainer by Act 33 of 2022 s 45(j), which replaced para 3 and dropped its only year reference. Act 35 of 2024 s 34 closed para 3A at 2024 and added 3B, again with the disability exception, and left para 3 alone. No later repeal of para 3 found.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Para 3 as replaced in 2022 has no year limit and no disability exception, and no later Act repeals or limits it, so on the words it catches a disabled child whom para 3B spares. Caveat: a court would probably treat paras 3A and 3B as the specific rule and give the exception effect. The $7,500 disability deduction survives under s 39(2)(e) proviso (vi), so only the percentage or fixed working mother's relief is at stake.",
-  "current": "changed: para 3 was replaced by Act 33 of 2022 s 45(j) (in force 4 November 2022) and para 3B added by Act 35 of 2024 s 34 (in force 27 November 2024). Later changes to s 39 and the Schedule do not touch the conflict, which is still there",
+  "current": "Paragraph 3 was replaced by Act 33 of 2022 s 45(j), in force on 4 November 2022. Act 35 of 2024 s 34 added paragraph 3B on 27 November 2024 for the year of assessment 2025 onwards. Later amendments leave the overlap in place.",
   "lean": "B03_02",
   "theorems": [
    "paragraphs_disagree: every disabled child who works is spared by para 3B and caught by para 3",
@@ -112,7 +125,7 @@
   "id": "B03-03",
   "title": "Stamp your home purchase papers one day late and the bill can double",
   "kind": "cliff",
-  "summary": "Under the Stamp Duties Act, a document signed in Singapore and stamped within 14 days costs only the duty. From day 15 the Act adds a penalty of $10 or the whole unpaid duty, whichever is greater, so the bill can double overnight. After three months the penalty is $25 or four times the duty, so the bill can reach five times the original. The Commissioner may reduce or cancel the penalty.",
+  "summary": "Under the Stamp Duties Act, a document made and first signed in Singapore costs only the duty if stamped within 14 days, unless a special rule applies. From day 15 the Act adds a penalty of $10 or the whole unpaid duty, whichever is greater, so the bill can double overnight. After three calendar months from the first signature, the penalty is $25 or four times the unpaid duty, whichever is greater. The bill can reach five times the original. The Commissioner may reduce or cancel the penalty.",
   "provisions": [
    {
     "act": "stamp-duties-act",
@@ -140,13 +153,16 @@
    }
   ],
   "assumptions": [
-   "The document is a sale of a $1,000,000 home, chargeable under First Schedule Article 3(a)(iii)(A) at 1%, 2% and 3% on the first $180,000, next $180,000 and next $640,000",
-   "No duty at all was paid before the late stamping",
-   "The Commissioner does not use the power in s 46(2) to reduce or remit",
-   "Day 14 is not a Sunday or public holiday (Interpretation Act 1965, s 50 would extend it)"
+   "The document is a sale of a $1,000,000 home, chargeable under First Schedule Article 3(a)(iii)(A) at 1%, 2% and 3% on the first $180,000, next $180,000 and next $640,000.",
+   "The document is made and first signed in Singapore and no special stamping rule applies.",
+   "No duty was paid before the late stamping.",
+   "The Commissioner does not use the power in s 46(2) to reduce or cancel the penalty.",
+   "Day 14 is not a Sunday or public holiday that would extend the deadline under s 50 of the Interpretation Act 1965.",
+   "The three calendar months run from first execution, with the next day counted as day 1.",
+   "The numerical proof assumes the three-month deadline falls on day 91."
   ],
   "example": "Duty on $1,000,000: 1% x $180,000 = $1,800; 2% x $180,000 = $3,600; 3% x $640,000 = $19,200; total $24,600. Stamped on day 14: pay $24,600. Stamped on day 15: $24,600 + $24,600 = $49,200. Stamped after three months: $24,600 + 4 x $24,600 = $123,000. One day costs $24,600.",
-  "innocent": "The section states maximum penalties and the Commissioner may reduce or remit them, and may well charge far less in practice. A strong deadline is deliberate. The surprise is that the starting figure does not depend on whether you are one day or eleven weeks late.",
+  "innocent": "The Commissioner may reduce or cancel the statutory penalties and may charge far less in practice. A strong deadline is deliberate. The surprise is that the starting figure is the same whether you are one day or ten weeks late.",
   "amended": "Section 46 and s 47: no change found in the 2022 to 2026 Acts. Act 22 of 2022 s 7 amended the First Schedule on trusts and entity interests, not the home rates in Article 3(a)(iii)(A). Acts 36 of 2022, 5 of 2025 and 20 of 2026 amend other sections. Duty rates can also be changed by order, which is not in this collection.",
   "wow": 4,
   "confidence": 5,
@@ -164,7 +180,7 @@
  },
  {
   "id": "B03-04",
-  "title": "A serviceman with several wives must nominate one, or no widow gets relief",
+  "title": "If a serviceman leaves several widows, only the one he nominated can deduct $750",
   "kind": "gap",
   "summary": "The wife of an operationally ready national serviceman can deduct $750. If he has more than one wife, he nominates which one. If he dies leaving more than one widow, only the widow he nominated qualifies, so if he never nominated anyone, none of them does.",
   "provisions": [
@@ -182,12 +198,14 @@
    }
   ],
   "assumptions": [
-   "The marriages are valid, as where a man may lawfully marry more than one wife",
-   "Both widows are Singapore citizens, taxable, and make no claim as parents under s 39(2)(n)",
-   "He was himself entitled to the serviceman deduction for the year, so s 39(2)(m)(vi) does not block the claim"
+   "The marriages are valid, as where a man may lawfully marry more than one wife.",
+   "Each widow is a Singapore citizen and tax resident who otherwise qualifies.",
+   "Each widow makes no claim as a parent under s 39(2)(n).",
+   "Each widow has room for the $750 deduction under the $80,000 limit in s 39A.",
+   "The serviceman was entitled to his own deduction for the year, so s 39(2)(m)(vi) does not block the claim."
   ],
   "example": "Serviceman A has one wife and dies: his widow deducts $750. Serviceman B has two wives, nominated Aisha, and dies: Aisha deducts $750, the other widow $0. Serviceman C has two wives, never filled in a nomination, and dies: no widow 'was nominated', so the total is $0. More widows, less relief.",
-  "innocent": "The amount is small and the Comptroller could accept evidence of whom he would have chosen. The nomination rule sensibly stops double claims. The Act just gives no fallback when the only person who can nominate is dead.",
+  "innocent": "The amount is small. The Act does not say that evidence of whom he would have chosen can substitute for an actual nomination. The nomination rule prevents double claims. The Act gives no fallback when the only person who can nominate is dead.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). Section 39 was amended in 2023, 2024, 2025 and 2026, but paragraph (m) was not touched.",
   "wow": 3,
   "confidence": 5,
@@ -207,7 +225,7 @@
   "id": "B03-05",
   "title": "Born just after midnight, 2024: mother's yearly tax relief can change by thousands",
   "kind": "cliff",
-  "summary": "Under the Income Tax Act, a working mother of a citizen child born by 31 December 2023 can deduct 15%, 20% or 25% of her earnings each year, depending on whether it is her first, second or later child. For a child born from 1 January 2024 it is a flat $8,000, $10,000 or $12,000. So a first child born minutes earlier gives more relief if she earns over about $53,333, and less if she earns under it. Caps apply, and the start date was a deliberate policy change.",
+  "summary": "For a Singapore citizen born to parents already married, the birth date can change the mother's tax relief. For a child born by 31 December 2023, a working mother can deduct 15%, 20% or 25% of her earnings for her first, second or later eligible child. For a child born from 1 January 2024, the corresponding sums from the year of assessment 2025 are $8,000, $10,000 or $12,000. Her total working mother's relief cannot exceed her earned income. For an only child, the earlier birth gives more relief above $53,333⅓ of earnings and less below that amount if earnings are positive. Other caps apply.",
   "provisions": [
    {
     "act": "2023/030-income-tax-amendment-act",
@@ -235,12 +253,16 @@
    }
   ],
   "assumptions": [
-   "Married parents, first child, citizen by birth, child otherwise eligible",
-   "The mother's earnings stay the same each year",
-   "The $80,000 total cap and $50,000 per-child cap are not reached",
-   "For the tax figure, chargeable income before this relief is $145,000"
+   "The comparison is for the year of assessment 2025 or later.",
+   "The mother is a Singapore tax resident who maintained her only child in the preceding year.",
+   "The parents were married when the child was born.",
+   "The child is a Singapore citizen by birth and otherwise eligible.",
+   "The proof uses whole dollars of earned income and measures relief in cents.",
+   "The mother's earnings stay the same each year in the annual examples.",
+   "The $80,000 total cap and $50,000 per-child cap are not reached.",
+   "For the tax example, chargeable income before this relief is $145,000 and tax is compared before rebates."
   ],
-  "example": "Mother earning $150,000 with chargeable income of $145,000 before this relief. Child born 11.59 pm on 31 December 2023: 15% x $150,000 = $22,500 a year. Child born 12.01 am on 1 January 2024: $8,000 a year. Difference: $14,500 of relief every year; chargeable income is $122,500 or $137,000, all of the gap in the 15% band, so $2,175 of tax a year. Mother earning $40,000: 15% is $6,000, so the later birth is worth $2,000 more relief. Break-even: $8,000 / 15% = $53,333.",
+  "example": "A mother earns $150,000 and has chargeable income of $145,000 before this relief. A first child born at 11.59 pm on 31 December 2023 gives her 15% x $150,000 = $22,500 a year. A birth at 12.01 am on 1 January 2024 gives her $8,000 a year. The difference is $14,500 of relief every year. Chargeable income is $122,500 or $137,000, all of the gap in the 15% band, so the tax difference is $2,175 a year. At $40,000 of earnings, 15% is $6,000, so the later birth is worth $2,000 more relief. The positive break-even point is $8,000 / 15% = $53,333⅓.",
   "innocent": "This is an ordinary policy change that needs a start date, and existing families were deliberately protected. Fixed sums help lower earners on purpose. The odd part is only how large and long-lasting the difference is between neighbours in one maternity ward.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). This rule was made by Act 30 of 2023 s 53. Later Acts did not alter paragraphs 5(1A) to 5(1AC).",
   "wow": 3,
@@ -250,18 +272,18 @@
   "current": "changed: created by Act 30 of 2023 s 53 (in force 30 October 2023); later Acts changed other paragraphs of the Schedule, not these",
   "lean": "B03_05",
   "theorems": [
-   "earlier_birth_better_iff: the earlier birth gives more relief exactly when the mother earns $53,334 or more",
-   "later_birth_better_iff: the later birth gives more exactly when she earns $53,333 or less",
-   "raise_counts_only_for_earlier_birth: each extra dollar earned adds 15 cents of relief for the earlier birth and nothing for the later",
+   "earlier_birth_better_iff: the earlier birth gives more relief exactly when the mother earns $53,334 or more in whole dollars",
+   "later_birth_better_iff: the later birth gives more relief exactly when she earns from $1 to $53,333 in whole dollars",
+   "raise_counts_only_for_earlier_birth: from $8,000 of earnings, each extra dollar adds 15 cents of relief for the earlier birth and nothing for the later birth",
    "example_two_births: $22,500 against $8,000 at $150,000 of earnings, and $2,175 of tax a year"
   ],
   "rechecked": "Confirmed the dates, sums and break-even and that later Acts leave paras 5(1A) to (1AC) alone; title softened to 'can', caps and purpose added, wow lowered to 3."
  },
  {
   "id": "B03-06",
-  "title": "Careless tax returns can mean prison; filing nothing for years means fines",
+  "title": "A careless tax return can mean three years in prison. Two years late can mean a $5,000 fine",
   "kind": "penalty",
-  "summary": "Someone who files a return but negligently leaves out some income faces double the undercharged tax plus a fine of up to $5,000, or up to three years in prison, or both. Someone who files nothing for two years or more faces double the assessed tax plus a fine of up to $5,000. For that second offence prison (up to six months) comes only if the fine is not paid. Fraud or trickery is a separate, heavier offence.",
+  "summary": "Someone who negligently leaves income out of a tax return faces a penalty of double the undercharged tax plus a fine of up to $5,000, up to three years in prison, or both. Someone who leaves a required return for a particular year of assessment outstanding for at least two years without reasonable excuse faces twice the tax assessed for that year plus a fine of up to $5,000. For that second offence, s 94A(3)(b) provides for up to six months in prison only for non-payment. Fraud or trickery is a separate, heavier offence.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -295,11 +317,14 @@
    }
   ],
   "assumptions": [
-   "The non-filer made no false statement, kept no false books and used no contrivance, so ss 96 and 96A are not engaged",
-   "The non-filer has not already been convicted for the same year, so the $100 a day in s 94A(2) does not run",
-   "Comparison is of maximum sentences"
+   "Each example concerns one conviction and compares the maximum sentences.",
+   "The non-filer was required to file under s 62 or s 71(1).",
+   "Any required notice was served personally or by registered post, except for a Gazette notice under s 62(1).",
+   "The non-filer made no false statement, kept no false books and used no trickery, so ss 96 and 96A do not apply.",
+   "The non-filer has no earlier conviction for the same year, so the $100 daily penalty in s 94A(2) does not apply.",
+   "Each person pays the fine and the financial penalty."
   ],
-  "example": "Ben owes tax of $20,000. He files on time but carelessly omits a freelance job, undercharging $100. Maximum: $200 penalty, $5,000 fine and 3 years in prison. Carl owes the same $20,000 and files nothing for two years. Maximum: $40,000 penalty and $5,000 fine; no prison sentence at all if he pays.",
+  "example": "Ben owes tax of $20,000. He files on time but carelessly omits a freelance job, undercharging $100. He faces a $200 penalty, a fine of up to $5,000 and up to three years in prison. Carl leaves a required return outstanding without reasonable excuse for at least two years. The Comptroller assesses $20,000 of tax for that year. Carl faces a $40,000 penalty and a fine of up to $5,000, with no prison sentence if he pays both.",
   "innocent": "The non-filer's money penalty is based on the whole tax bill, so it is usually much larger in dollars. The Comptroller can also estimate the tax when no return comes, so silence deceives nobody. Prison for a careless return is a ceiling, not a likely result.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). Sections 94A and 95 are not amended by any of them.",
   "wow": 4,
@@ -309,9 +334,9 @@
   "current": "changed since 2021, but not on this point: Act 30 of 2023 s 54 adds references to s 37S in s 96(2). Sections 94A, 95 and 96(1) are unchanged.",
   "lean": "B03_06",
   "theorems": [
-   "prison_ignores_the_tax_at_stake: however little the careless filer missed, only that person can be sentenced to prison, for longer than the non-filer risks by not paying",
-   "money_and_prison_disagree: when the non-filer had more tax at stake, the money and the prison terms point in opposite ways",
-   "example_ben_and_carl: 36 months for $100 undercharged; no direct prison for filing nothing on $20,000"
+   "prison_ignores_the_tax_at_stake: the maximum direct prison term for a careless return exceeds the six months specified in s 94A(3)(b) for non-payment, whatever the tax amounts",
+   "money_and_prison_disagree: when the non-filer had more tax at stake, the financial penalties and direct prison terms point in opposite ways",
+   "example_ben_and_carl: up to 36 months for $100 undercharged and no direct prison sentence for failing to file on $20,000 of assessed tax"
   ],
   "rechecked": "Confirmed both penalties, and that the s 76(8) route to prison covers only people excused from filing; added that fraud is a separate offence."
  },
@@ -366,7 +391,7 @@
   "id": "B03-08",
   "title": "Withholding tax but forgetting the notice can be punished harder than never withholding",
   "kind": "penalty",
-  "summary": "A payer who withholds tax from interest paid abroad but does not give the tax office the notice on time faces, on conviction, a penalty of three times the tax, plus a fine of up to $10,000, up to three years in prison, or both. A payer who never withholds at all owes the tax as a debt, with late charges and at most the general fine of up to $5,000. The rule is aimed at people who keep the money, but its words are not limited to them.",
+  "summary": "A payer who withholds tax from interest paid abroad but does not give the tax office the notice on time faces, on conviction, a penalty of three times the tax, plus a fine of up to $10,000, up to three years in prison, or both. A payer who never withholds at all owes the tax as a debt, with late charges if payment is overdue and at most the general fine of up to $5,000. The offence of missing the notice does not require the payer to have kept the money.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -400,13 +425,16 @@
    }
   ],
   "assumptions": [
-   "Interest of $10,000 is owed to a non-resident and $1,500 is the tax to be withheld",
-   "The first payer handed the $1,500 over on time but missed the notice",
-   "The second payer's failure is prosecuted at most under the general offence in s 94",
-   "The Comptroller neither compounds nor remits"
+   "Interest of $10,000 is owed to a non-resident and $1,500 is the tax to be withheld.",
+   "The first payer handed the $1,500 over on time but missed the notice deadline.",
+   "The second payer misses the payment deadline and leaves the whole tax unpaid.",
+   "The calculation uses a ceiling of 5% plus up to 15% in additional penalties.",
+   "The additional 1% per completed month applies only if the tax remains unpaid beyond 30 days after the deadline.",
+   "The second payer's failure is prosecuted at most under the general offence in s 94.",
+   "The Comptroller neither compounds nor remits."
   ],
   "example": "Fay withholds $1,500 and pays it over but forgets the notice. On conviction: 3 x $1,500 = $4,500, plus up to $10,000 or 3 years. Gus withholds nothing and says nothing. He owes the $1,500, plus late charges of at most 5% + 15% = $300, plus at most a $5,000 fine under s 94(2). Ceiling in money: $14,500 for Fay, $5,300 for Gus on top of the tax, and only Fay's offence carries a direct prison term.",
-  "innocent": "The target is a payer who takes tax out of someone's money and quietly keeps it, which is like stealing. Notice and payment are probably made together, so the pure 'paid but no notice' case should be rare, and s 45(7) allows compounding.",
+  "innocent": "The provision also covers a payer who deducts the tax, keeps it and misses the notice deadline. Notice and payment are probably made together, so the pure 'paid but no notice' case should be rare, and s 45(7) allows the Comptroller to settle the offence without prosecution.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). Act 33 of 2022 raised the rate for individuals and extended dates in s 45; Act 30 of 2023 s 40 changed a date in s 45(9). Subsections (3) and (5) are unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -450,7 +478,7 @@
    "At least one officer has been appointed or approved under the Act; the text does not show whether any holds office today",
    "Section 53 is not read as limited to collection stations, since it states no such limit"
   ],
-  "example": "A Singapore customs officer reasonably suspects a traveller of carrying drugs: arrest and search without warrant under s 25(1). A Malaysian officer approved under the 1958 Act has the same suspicion in Singapore: s 53 gives the same power. A Malaysian customs officer who has not been approved: no power under this Act.",
+  "example": "A Singapore customs officer reasonably suspects a traveller of unlawfully possessing a controlled drug. Section 25(1) permits arrest and search without a warrant. A Malaysian Federal Customs Officer approved under the 1958 Act has the same power in Singapore under s 53. A woman may be searched only by another woman. A Malaysian customs officer without the required appointment or approval gets no such power under the 1958 Act.",
   "innocent": "It is a practical cooperation law for cross-border railway and air cargo, the officers need the President's approval, and they are treated as Singapore public servants (s 6). It may have no one working under it now.",
   "amended": "No 2022 to 2026 Act mentions the States of Malaya Customs Duties Collection Act. Unchanged and not repealed there. Misuse of Drugs Act s 25(1) was amended by Act 12 of 2023 s 17, which only changed “a seizable offence” to “an arrestable offence”.",
   "wow": 4,
@@ -516,7 +544,7 @@
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "Section 36 opens 'Notwithstanding the provisions of the Criminal Procedure Code 2010', so the general 6-month limit does not cut the scale down. The arithmetic is right: 36 months is first reached at $1,600, and any unpaid fine of $300 or more can mean longer than a first assault. Caveat: these are ceilings, the court fixes what the justice of the case needs, and it compares prison for not paying with prison as a sentence. The Act may be dormant.",
-  "current": "unchanged since 2021 (the 1958 Act). Criminal Procedure Code s 319 changed, but not on this point: Act 32 of 2024, on release and payment. Those edits have been in force since 25 November 2024 and 30 December 2025.",
+  "current": "The 1958 Act is unchanged since 2021. Act 32 of 2024 amended Criminal Procedure Code s 319 on release and payment, effective 25 November 2024, without changing the six-month limit in s 319(1)(d)(iii).",
   "lean": "B03_10",
   "theorems": [
    "ceiling_from_1600: the three-year ceiling is reached exactly from a $1,600 fine",
@@ -528,7 +556,7 @@
  },
  {
   "id": "B03-11",
-  "title": "Sell over $18,000 of goods a year? As written, every sale needs a receipt",
+  "title": "Took over $18,000 for goods last year? As written, every payment needs a receipt",
   "kind": "cliff",
   "summary": "Under the Income Tax Act, a business that took more than $18,000 from selling goods in the previous year must issue a printed, serially numbered receipt for every sum it receives, and keep a duplicate. That is about $50 a day. For services the line is $12,000, about $33 a day. An accepted sales machine can replace receipts, and the Comptroller may waive the rule, so many sellers may be free of it.",
   "provisions": [
@@ -552,10 +580,14 @@
    }
   ],
   "assumptions": [
-   "The seller has no sales-recording machine accepted under s 67(2)",
-   "No waiver under s 67(4) covers the seller; any waiver by notice is outside this collection"
+   "The seller has no sales-recording machine accepted under s 67(2).",
+   "No waiver under s 67(4) covers the seller.",
+   "Both calendar years have 365 trading days.",
+   "Daily sales stay constant throughout both years.",
+   "Each cup is paid for separately.",
+   "The stall has no other receipts."
   ],
-  "example": "A kopi stall selling 34 cups a day at $1.50 takes $51 a day, or $18,615 a year: over $18,000, so next year every $1.50 cup needs its own numbered printed receipt and a duplicate, 12,410 pairs a year. A stall selling 32 cups a day takes $17,520: no receipts needed.",
+  "example": "A kopi stall selling 34 cups a day at $1.50 takes $51 a day, or $18,615 a year. That is over $18,000. If each cup is paid for separately, next year the stall must issue a numbered printed receipt for each payment and keep a duplicate, making 12,410 pairs a year. A stall selling 32 cups a day takes $17,520 and has no receipt duty under s 67(1)(b) on those figures.",
   "innocent": "The Comptroller can waive the rule for a person or a whole class and may have done so for small traders, and a cash register can replace receipts. The figures look like old ones that were never raised.",
   "amended": "Searched every 2022 to 2026 Act that names the Income Tax Act 1947 (main ones: Acts 33 of 2022, 30 of 2023, 35 of 2024, 25 of 2025, 23 of 2026). No amendment of s 67 of the Income Tax Act found.",
   "wow": 3,
@@ -566,9 +598,9 @@
   "lean": "B03_11",
   "theorems": [
    "goods_line_is_fifty_a_day: for whole-dollar daily takings the duty starts at exactly $50 a day",
-   "services_line_is_33_a_day: for services it starts at exactly $33 a day",
+   "services_line_is_33_a_day: for whole-dollar daily service receipts over 365 days, the duty starts at exactly $33 a day",
    "kopi_line_is_33_cups: at $1.50 a cup it starts at exactly 33 cups a day",
-   "example_kopi_stalls: 34 cups means 12,410 receipts a year, 32 cups means none"
+   "example_kopi_stalls: 34 separately paid cups a day means 12,410 receipts a year, 32 means none under s 67(1)(b)"
   ],
   "rechecked": "Confirmed s 67 is unchanged and the arithmetic; title now gives the Act's own $18,000 figure, and the machine and waiver exceptions are in the summary."
  },
@@ -607,14 +639,14 @@
    "Any current rate order is outside this collection; if none is in force, or the rate is zero, nothing is payable",
    "Exemptions under s 7 are ignored"
   ],
-  "example": "No rate order, or a 0% rate: an employer paying $10,000 a month owes $0. If an order set 2% (an invented figure), the same employer would owe $200 for that month, due by the 14th of the next month, with up to $1,000 or six months in prison for not paying. No Bill would be needed between the two.",
+  "example": "With no rate order or a 0% rate, an employer paying $10,000 a month owes $0. If an order set 2% (an invented figure), the same employer would owe $200 for that month, due by the 14th of the next month unless regulations allow a later date. On conviction for non-payment, the employer faces a fine of up to $1,000, up to six months in prison, or both. No Bill would be needed between the two.",
   "innocent": "Keeping an empty tax Act on the books is harmless and gives flexibility. The 2025 change only altered how notices are published, across many Acts at once. Its other half, on approved forms, may still be in use.",
   "amended": "Act 5 of 2025 s 4(43) amended s 12(2) and (3) on Gazette publication. No repeal, and no other change, found in 2022 to 2026 Acts.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 5 still charges every month from January 1965 with no end date, s 6(1) leaves the rate to the Minister's order, and Act 5 of 2025 s 4(43) amended s 12 without repealing anything. Caveat: whether any rate order is in force is outside this collection, so nobody should be told that tax is payable now. Nothing to prove in Lean.",
-  "current": "changed since 2021, but not on this point: Act 5 of 2025 s 4(43) alters only Gazette publication in s 12. Act 5 of 2025 has been in force since 9 March 2025.",
+  "current": "Act 5 of 2025 s 4(43) changed only the Gazette publication provisions in s 12 of the Payroll Tax Act. Section 4(43) has been in force since 9 March 2025.",
   "lean": "",
   "theorems": [],
   "rechecked": "Confirmed the charge and rate sections are untouched; the title no longer says 'updated in 2025', because the start date of that edit is not known. Start dates checked on 22 December 2026."
@@ -623,7 +655,7 @@
   "id": "B03-13",
   "title": "Swap your flat for a mansion: seller's duty can be based on the mansion",
   "kind": "penalty",
-  "summary": "At the rates in the 2021 text of the Stamp Duties Act, selling a home within a year of buying it costs the seller duty of 12% of the price. If the home is swapped instead, the duty on the person giving it up is worked out on whichever property in the swap is worth more. So the owner of the cheaper home can pay seller's duty on the value of a home that was never theirs. Rates and holding periods can be changed by order and may differ now.",
+  "summary": "At the rates in the 2021 text of the Stamp Duties Act, selling a home at its value within a year of buying it costs the seller duty of 12% of the price, rounded down to whole dollars. If the home is swapped instead, the duty on the person giving it up is worked out on whichever property in the swap is worth more. So the owner of the cheaper home can pay seller's duty on the value of the home they receive. For homes acquired from 4 July 2025, the first-year rate rose to 16%.",
   "provisions": [
    {
     "act": "stamp-duties-act",
@@ -645,23 +677,27 @@
    }
   ],
   "assumptions": [
-   "An order under s 22B keeps s 22A in force and covers both homes",
-   "The first owner bought on or after 11 March 2017 and swaps within one year",
-   "The home is wholly residential and no remission applies",
-   "Rates are those in the text in force on 31 December 2021"
+   "An order under s 22B keeps s 22A in force and covers both homes.",
+   "The seller bought the home from 11 March 2017 to 3 July 2025 and swaps it within one year.",
+   "The seller owns the entire home.",
+   "Both homes are wholly residential and no remission applies.",
+   "A cash sale is at the home's value.",
+   "Both values are positive multiples of $25, so 12% produces whole-dollar duty.",
+   "The alternative sales are genuine independent transactions outside s 33A.",
+   "Rates are those in the text in force on 31 December 2021."
   ],
   "example": "Rates in the text at 31 December 2021. Hana bought a $1,000,000 condo in March 2021 and gives it up eight months later. Sold for cash: 12% x $1,000,000 = $120,000. Swapped for a $3,000,000 house, with her paying $2,000,000 in cash: 12% x $3,000,000 = $360,000. If she had sold for cash and then bought the house, her seller's duty would still be $120,000. The swap triples it.",
-  "innocent": "Using the higher value stops people hiding the true price of a home inside a swap. Swaps of homes are rare, and a sensible adviser would use two sales. Buyer's duties are separate and are left out on both sides.",
+  "innocent": "Using the higher value stops people hiding the true price of a home inside a swap. Under s 33A, the Commissioner must counteract arrangements that reduce or avoid duty when the statutory conditions apply. Buyer's duties are separate and are left out on both sides.",
   "amended": "No 2022 to 2026 Act amends s 22A or 22B. Act 22 of 2022 s 7 amended the First Schedule on trusts and entity interests, not Article 3(bg). Rates and holding periods can be changed by order, which is not in this collection, so current figures may differ.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 22A(6) charges the disposing party on whichever property is of greater value, and Article 3(bg)(i)(B) gives 12% within a year. Section 22A(7) and (8) do not soften it. Caveat: it needs a s 22B order in force covering both homes, and rates and holding periods can be changed by order outside this collection, so the 12% must be shown as the 2021 figure.",
-  "current": "changed since 2021, but not on this point in any Act: Act 22 of 2022 changed other parts of the First Schedule; s 22A is unchanged. Rates and periods can be changed by order and were not checked",
+  "current": "Act 22 of 2022 changed other parts of the First Schedule. Section 22A is unchanged. Rates can be changed by Gazette notification and holding periods by order. For homes acquired on or after 4 July 2025, the first-year rate rose from 12% to 16% and the holding period from three to four years.",
   "lean": "B03_13",
   "theorems": [
    "swap_never_cheaper: a swap never costs less than a sale",
-   "swap_dearer_iff_trading_up: it costs more exactly when the home received is worth more",
+   "swap_dearer_iff_trading_up: before statutory rounding, the swap costs more exactly when the home received is worth more",
    "own_home_is_irrelevant: when trading up, the duty does not depend on the value of the home given up",
    "duty_can_exceed_the_home: if the other home is worth nine times as much or more, the duty exceeds the whole value of the home given up",
    "example_hana: $120,000 if sold, $360,000 if swapped"
@@ -672,7 +708,7 @@
   "id": "B03-14",
   "title": "Giving your building a name without official permission can be a crime",
   "kind": "oddity",
-  "summary": "Under the Property Tax Act, anyone who gives a name to a building, estate or street without the authority of the Street and Building Names Board can be fined up to $1,000. The Board may send someone in without notice to remove or destroy the name, even if nobody is prosecuted. If the culprit is not known or cannot be found in Singapore, the person who built or sold the property is presumed to have done it, unless they prove otherwise.",
+  "summary": "Under the Property Tax Act, anyone who gives a name to a building, estate or street without the authority of the Street and Building Names Board can be fined up to $1,000. The Board may authorise removal or destruction of the name without notice, even if nobody is prosecuted. Under s 64(2), a Board member or an authorised officer of a statutory authority needs the occupier's consent or six hours' prior notice to enter an occupied home. For the purpose of starting proceedings, if the person responsible is unknown or cannot be found in Singapore, the builder or seller is presumed responsible. If the builder or seller is also unknown or cannot be found in Singapore, the presumption falls on the owner or occupier. Either presumption can be disproved.",
   "provisions": [
    {
     "act": "property-tax-act",
@@ -697,7 +733,7 @@
    "A private house is a 'building' for this Part",
    "A sign such as 'Rose Cottage' gives a name to the building"
   ],
-  "example": "Ivan fixes a plaque reading 'Rose Cottage' to his gate with the Board's authority: no offence. Without it: a fine of up to $1,000, and an officer may come without notice and take the plaque down. If he ignores a written order to remove it: up to another $1,000, plus up to $50 for each day after conviction (s 52(5)).",
+  "example": "Ivan fixes a plaque reading 'Rose Cottage' to his gate with the Board's authority. He commits no offence. Without that authority, he faces a fine of up to $1,000, and the Board may authorise removal of the plaque from the gate without notice. If Ivan, as owner or occupier, ignores a written removal order served personally or by registered post, he faces on conviction up to another $1,000, plus up to $50 for each day the offence continues after conviction.",
   "innocent": "Emergency services, post and tax rolls need one agreed set of names, and the rule is aimed at developers. A nameplate on one house is unlikely to interest anyone. It is still surprising to find it in the Property Tax Act.",
   "amended": "Searched every 2022 to 2026 Act naming the Property Tax Act 1960. Part 6 is unchanged; Act 15 of 2026 s 3 still refers to the Street and Building Names Board working under Part 6 of this Act.",
   "wow": 3,
@@ -732,8 +768,8 @@
    "No postal law or licence condition overrides the Act; none was checked beyond this Act",
    "Annual value is roughly a year's rent"
   ],
-  "example": "A letter about your property tax in an envelope marked 'Property Tax': postage $0 by s 16(4). The same letter in a plain envelope: ordinary postage. A shed with an annual value of $18 ($1.50 a month): no tax. At $19: taxable.",
-  "innocent": "This is a courtesy from the days of paper returns, harmless, and little used now that people file online. The $18 line simply saves collecting tiny sums.",
+  "example": "A letter about your property tax sent to the Comptroller or Chief Assessor in an envelope marked 'Property Tax' qualifies for $0 postage under s 16(4). The same letter in a plain envelope does not qualify under that section. A shed with an annual value of $18 ($1.50 a month) pays no tax. At $19, the shed loses the s 6(5) exemption. Whether tax is payable depends on the applicable rate and any other exemption or remission.",
+  "innocent": "The text does not establish how often the post-free provision is used today. The $18 line simply saves collecting tiny sums.",
   "amended": "Searched every 2022 to 2026 Act naming the Property Tax Act 1960. Acts 33 of 2022, 30 of 2023, 3 of 2024 and 23 of 2026 amend other sections; ss 6(5) and 16(4) are unchanged.",
   "wow": 3,
   "confidence": 4,

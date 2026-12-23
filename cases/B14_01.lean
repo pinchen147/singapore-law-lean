@@ -1,10 +1,11 @@
 /-!
-# Refusing army leave can bring three years' jail; sacking the soldier, six months
+# Refusing army leave can mean up to 3 years in jail. Firing over a call-up, up to 6 months
 
 Provisions: Enlistment Act 1970, s 23(2) (leave not granted), s 22(4) (dismissal because of service).
 
-Assumptions: the two offences are compared by what a court may impose. Compensation of up to three
-months' pay under s 22(4) goes to the worker and is not part of the sentence.
+Assumptions: the worker must report for national service. The dismissal is solely or mainly
+because of the service duty and neither s 22(1)(d) nor (e) applies. We compare only the fine
+and jail ceilings in whole dollars and months, excluding compensation under s 22(4).
 -/
 namespace B14_01
 
@@ -29,9 +30,10 @@ def maxJail : Offence → Nat
   | .dismiss => 6
 
 /-- Fine, jail or both, within the maximums. -/
-def Allowed (o : Offence) (s : Sentence) : Prop := s.fine ≤ maxFine o ∧ s.jail ≤ maxJail o
+def Allowed (o : Offence) (s : Sentence) : Prop :=
+  s.fine ≤ maxFine o ∧ s.jail ≤ maxJail o ∧ (0 < s.fine ∨ 0 < s.jail)
 
-/-- Whatever a court may do to a boss who dismisses, it may also do to one who refuses leave. -/
+/-- Every nonzero combination within the dismissal ceilings fits within the leave ceilings. -/
 theorem leave_covers_dismissal (s : Sentence) (h : Allowed .dismiss s) :
     Allowed .refuseLeave s := by
   simp only [Allowed, maxFine, maxJail] at *; omega

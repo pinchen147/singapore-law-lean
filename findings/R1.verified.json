@@ -77,13 +77,13 @@
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-038",
-    "label": "Building Maintenance and Strata Management Act 2004, s 38(3A)",
+    "label": "Building (Strata Management) Act 2004, s 38(3A)",
     "quote": "The estimated expenses for matters under subsection (3)(d) and (e) must be included in an annual budget"
    },
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "section-038",
-    "label": "Building Maintenance and Strata Management Act 2004, s 38(3)",
+    "label": "Building (Strata Management) Act 2004, s 38(3)",
     "quote": "A management corporation must not disburse any moneys from its management fund other than for the purpose of"
    },
    {
@@ -95,7 +95,7 @@
    {
     "act": "building-maintenance-and-strata-management-act",
     "file": "legislative-history",
-    "label": "Building Maintenance and Strata Management Act 2004, Legislative History, Act 35 of 2017",
+    "label": "Building (Strata Management) Act 2004, Legislative History, Act 35 of 2017",
     "quote": "1 February 2019 (except sections 2(d) and (f), 15, 27(e), 53 and 58(a) and (c))"
    },
    {
@@ -112,17 +112,19 @@
    }
   ],
   "assumptions": [
-   "Section 27(e) of the 2017 Act was not started before 2026; Act 15 of 2026 deletes it and inserts the items afresh, which only makes sense if so.",
-   "The 2026 repair started on 1 October 2026."
+   "Section 27(e) of the 2017 Act did not start before its deletion in 2026.",
+   "The provisions adding paragraphs (d) and (e) started on 1 October 2026.",
+   "The proof uses the full list enacted in 2026, including paragraph (f), which had not started by 22 December 2026.",
+   "Whether paragraph (f) has started makes no difference to the vote on (d) and (e)."
   ],
-  "example": "The council plans a residents' party and hires a lawyer. As printed: items (d) and (e) do not exist, so the vote rule in (3A) and (3B) has nothing to apply to, and the spending must be justified under (b), the corporation's general powers. Since 1 October 2026: both are listed, as (d) and (e), and both need a budget approved by ordinary resolution.",
+  "example": "The council plans a social event for the benefit of all unit owners and occupiers and hires a lawyer for the management corporation. Before the repair, the special budget rules in (3A) and (3B) had no listed items to apply to. Spending needed another lawful basis, possibly (3)(a) for qualifying liabilities or (3)(b) for the corporation's powers and duties. Since 1 October 2026, both matters are listed. Their estimated expenses must go into an annual budget approved by ordinary resolution at the annual general meeting.",
   "innocent": "Staged commencement: (3A) and (3B) were idle, not harmful. Legal fees and events may well have been covered by (3)(b) already. Parliament has now repaired it.",
   "amended": "Changed by Act 15 of 2026, passed on 7 May 2026: s 15 deletes the unstarted s 27(e) of the 2017 Act and s 16 inserts s 38(3)(d), (e) and (f). It starts on a date set by Gazette notification. The Act is now called the Building (Strata Management) Act 2004.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds",
   "reason": "The gap is real in the 2020 Revised Edition, but the reader missed the repair: sections 15 and 16 of Act 15 of 2026 delete the unstarted paragraph and put the missing items into section 38(3). The finding now stands as history and the title says so. Parliament's own repair confirms that the items were missing.",
-  "current": "changed: Act 15 of 2026, ss 15 and 16, put the missing items into s 38(3), in force since 1 July 2026 in part and 1 October 2026 for the two items.",
+  "current": "The Building (Strata Management) Act 2004 (formerly Building Maintenance and Strata Management Act 2004) took its new name on 1 October 2025. Act 15 of 2026 deleted the unused 2017 amendment on 1 July 2026 and added paragraphs (d) and (e) to s 38(3) on 1 October 2026.",
   "lean": "R1_02",
   "theorems": [
    "vote_rule_was_empty: in the printed text no paragraph of section 38(3) at all triggers the budget vote",
@@ -134,7 +136,7 @@
   "id": "R1-03",
   "title": "Variable capital companies: funds wound up under company law repealed in 2020",
   "kind": "oddity",
-  "summary": "A variable capital company is a company form for investment funds. In the text as at 31 December 2021 it is wound up under Part 10 of the Companies Act, nearly all of which was repealed on 30 July 2020. One sentence keeps this working on purpose, by pointing to the old text as it stood just before repeal. Ordinary companies moved to a new insolvency Act. Parliament passed a modern version in 2019, but we found no notice that this part has started.",
+  "summary": "A variable capital company is a company form for investment funds. In the text as at 31 December 2021 it is wound up under Part 10 of the Companies Act, nearly all of which was repealed on 30 July 2020. One sentence keeps this working on purpose, by pointing to the old text as it stood just before repeal. Ordinary companies moved to a new insolvency Act. Parliament passed a modern version in 2019, and it has been in force since 1 April 2026.",
   "provisions": [
    {
     "act": "variable-capital-companies-act",
@@ -174,7 +176,7 @@
    }
   ],
   "assumptions": [
-   "The 2019 fix has not been started since 31 December 2021; no later start notice was found.",
+   "The finding describes the law before 1 April 2026, when the 2019 fix started.",
    "The finding does not say that new liquidators cannot qualify: whether section 9, kept alive only by section 2(3A), still lets anyone be approved is a legal question left open."
   ],
   "example": "Court winding up. Ordinary company: governed by the Insolvency, Restructuring and Dissolution Act 2018. VCC: governed by repealed Part 10 as it stood just before 30 July 2020. A licensed insolvency practitioner who is not also an approved liquidator falls outside section 129(1)(a) and needs the Court's leave, unless the section 129(2) exception for voluntary windings up applies.",
@@ -184,7 +186,7 @@
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Sections 2(3A), 129 and 130 say this. Nothing is broken: section 2(3A) deliberately freezes the old law. Section 526(2)(a) of the 2018 insolvency Act also keeps old approvals alive, but only for older cases listed there. The caveat is the date: the 2019 Act that would modernise this had not started by 31 December 2021, and our sources do not show whether it has started since.",
-  "current": "later Acts add definitions to s 2 but do not touch ss 2(3A), 129 or 130. The 2019 Act that would modernise them had not started on this point by 31 December 2021, and no later start notice was found as of 22 December 2026.",
+  "current": "later Acts add definitions to s 2 but do not touch ss 2(3A), 129 or 130. The 2019 Act, ss 43 to 48, moved these winding-up rules to the modern law from 1 April 2026.",
   "lean": "R1_03",
   "theorems": [
    "fund_always_uses_repealed_law: however late the winding up begins, a fund is governed by a version from before 30 July 2020",
@@ -195,9 +197,9 @@
  },
  {
   "id": "R1-04",
-  "title": "In 2021 the law punished misuse of a data right that had not started",
+  "title": "In 2021 the law listed an offence involving a data right that had not started",
   "kind": "reference",
-  "summary": "The Personal Data Protection Act makes it an offence, with up to $5,000, 12 months' jail, or both, to make a data porting request under section 26H for someone else without authority. The text as at 31 December 2021 has no section 26H: the right to move your data was passed in 2020 but left out when the offence started on 1 February 2021. We found no notice that the missing part has started as of 22 December 2026. This looks like staged commencement.",
+  "summary": "Section 51(1)(c) of the Personal Data Protection Act sets a maximum of $5,000, 12 months' jail or both for an unauthorised request under s 26H(1) to transfer another person's data to another organisation. Section 51(1A) excepts personal or domestic requests for the requester's own user activity or user-provided data that also contains someone else's data. The text at 31 December 2021 has no s 26H. Parliament passed the right to move your data in 2020 but left it out when the offence started on 1 February 2021. We found no notice that the missing Part had started as of 22 December 2026.",
   "provisions": [
    {
     "act": "personal-data-protection-act",
@@ -225,7 +227,10 @@
    }
   ],
   "assumptions": [
-   "Section 14 of the 2020 Act has not been started since the 2020 Revised Edition; no later start notice was found."
+   "Section 14 of the 2020 Act has not started since the 2020 Revised Edition, as far as the notices checked show.",
+   "A request can be made under a section only if that section is in force.",
+   "The future request meets the statutory definitions and requirements for a data porting request under s 26H(1).",
+   "The request concerns another person's data without that person's authority and falls outside the exception in s 51(1A)."
   ],
   "example": "Asking for someone else's data under section 21(1) without authority: offence, up to $5,000 or 12 months or both. Asking a company to port someone else's data under section 26H(1): same penalty in the text, but no request can be made 'under section 26H(1)' because it is not there, so the offence cannot be committed.",
   "innocent": "Staged commencement. The offence and review power were started early and wait for the Part they belong to.",
@@ -237,9 +242,9 @@
   "current": "ss 51 and 48H are unchanged. No start notice was found for s 14 of Act 40 of 2020, which adds s 26H, as of 22 December 2026.",
   "lean": "R1_04",
   "theorems": [
-   "porting_offence_cannot_be_committed: no request at all can amount to the porting offence in the printed Act",
+   "porting_offence_cannot_be_committed: no request can amount to the porting offence in the printed Act",
    "only_access_and_correction_remain: every offence left under section 51(1) is about access or correction",
-   "offence_wakes_up_with_the_part: once the missing Part starts, an unauthorised porting request is an offence"
+   "offence_wakes_up_with_the_part: once the missing Part starts, the modelled unauthorised porting request outside s 51(1A) constitutes an offence"
   ],
   "rechecked": "Confirmed ss 48H and 51, the start list, and Act 31 of 2022 s 24(3), which the earlier pass missed; the title is now dated to 2021, because a later start would not appear in our files. Start dates checked on 22 December 2026."
  },
@@ -247,7 +252,7 @@
   "id": "R1-05",
   "title": "Port law cited a missing boat section; a new law took its number",
   "kind": "reference",
-  "summary": "Three sections of the port authority Act speak of regulations under section 89C, and its definition of 'appointed officer' relies on section 89A. At the end of 2021 neither was there: the part on inland boats was passed in 2017 but not started. In 2024 another Act used the numbers 89A and 89C for special administration of transport firms, and that Act has been in force since April 2025. A 2025 Act moves the boat rules to 89H to 89J and corrects the references, but we could not confirm that this part has started.",
+  "summary": "Three sections of the port authority Act speak of regulations under section 89C, and its definition of 'appointed officer' relies on section 89A. At the end of 2021 neither was there: the part on inland boats was passed in 2017 but not started. In 2024 another Act used the numbers 89A and 89C for special administration of transport firms, and that Act has been in force since April 2025. A 2025 Act moves the boat rules to 89H to 89J and corrects the references, but this part has not started.",
   "provisions": [
    {
     "act": "maritime-and-port-authority-of-singapore-act",
@@ -290,7 +295,7 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "All four references were opened, and section 9 of the 2017 Act, which holds the boat rules, is in neither list of started sections, although the definition pointing to it started on 15 October 2021. The 2024 Act does use 89A to 89G for special administration, and the 2025 Act moves the boat rules to 89H to 89J and corrects every reference. The wrong-target stage exists only if the 2024 Act started before the 2025 Act.",
-  "current": "changed: Act 20 of 2024, which uses ss 89A to 89G, has been in force since 1 April 2025. Act 17 of 2025, s 6, inserts the boat rules as ss 89H to 89J; parts of it started on 1 February 2026, but no start notice was found for the parts quoted here.",
+  "current": "changed: Act 20 of 2024, which uses ss 89A to 89G, has been in force since 1 April 2025. Act 17 of 2025, s 6, inserts the boat rules as ss 89H to 89J; parts of it started on 1 February 2026, but the parts quoted here had not started by 22 December 2026.",
   "lean": "R1_05",
   "theorems": [
    "nothing_there_in_2021: as printed in 2021 every reference to a lettered section 89 leads nowhere",
@@ -403,7 +408,7 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 268(1) is printed as deleted, section 270(2) still depends on it, and no other provision redirects the reference. The rule in section 15(2) of the Interpretation Act about re-enacted provisions speaks of references in other laws, not in the same Act. Even if the newer half-yearly report in section 268A is read in, it does not exist for listed bonds or bonds under 12 months. The basic duty to report progress in section 270(1) survives.",
-  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 155 adds a cross-reference in s 268(8). Section 268(1) is still deleted and s 270(2) still points to it. We could not confirm a start date for s 155; other parts of the Act started on 6 May and 20 October 2026.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2025 s 155(c) adds a cross-reference in s 268(8). Section 268(1) is still deleted and s 270(2) still points to it. Section 155(c) has been in force since 6 May 2026.",
   "lean": "R1_07",
   "theorems": [
    "impossible_after_2016: once section 268(1) is deleted, no choice of report obeys section 270(2)",
@@ -447,7 +452,7 @@
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The two texts do differ, section 94 has no subsection (4) in either, and no Act from 2021 to 2026 found adds one or amends section 75. The reviser had no power to change the meaning (Revised Edition of the Laws Act 1983, s 4(1)), so a court would very probably read 94(3). The caveat: the printed number comes from our text copy and was not checked against the official PDF.",
-  "current": "changed since 2021, but not on this point: Act 1 of 2021 s 5 and Act 12 of 2024 s 32 add a subsection (1A) to s 94, and the first also replaces (3). There is still no s 94(4), and s 75 is unchanged. Act 1 of 2021 has been in force since 4 April 2024; no start notice was found for s 32 of Act 12 of 2024.",
+  "current": "changed since 2021, but not on this point: Act 1 of 2021 s 5 and Act 12 of 2024 s 32 add a subsection (1A) to s 94, and the first also replaces (3). There is still no s 94(4), and s 75 is unchanged. Act 1 of 2021 has been in force since 4 April 2024; s 32 of Act 12 of 2024 had not started by 22 December 2026.",
   "lean": "R1_08",
   "theorems": [
    "never_usable_as_printed: read literally, a statement made after the claim can be used on no charge anyone could face",
