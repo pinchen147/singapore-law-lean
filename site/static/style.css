@@ -372,7 +372,7 @@ footer{margin-top:clamp(4rem,8vw,6rem);border-top:1px solid var(--rule);padding-
 @media(min-width:48rem){footer p{text-align:justify}}
 footer a{margin-right:1.2rem;overflow-wrap:anywhere}
 footer .human,footer .report{color:var(--ink)}footer :is(.human,.report) a{margin-right:0}
-footer .signed{text-align:center;margin-top:1.4rem}
+footer .report{text-align:center;margin-top:1.4rem}footer .signed{text-align:center}
 footer .by{margin-right:0;color:var(--ink);text-decoration-color:currentColor}
 
 @media(max-width:47.99rem){
