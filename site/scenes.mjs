@@ -53,12 +53,13 @@ const letters = () => {
 };
 
 // ---- 5. One more tonne: the bill comes out of the chimney ------------------------------------------------------------
-const BILL = 'M330 330V200C330 48 620 48 620 200V506';
+const BILL = 'M330 330V200C330 48 620 48 620 200V506', TEETH = 'l17 -14l17 14l17 -14l17 14l17 -14l17 14l17 -14l17 14';
 const factory = () => {
   const strip = (cls, w) => `<path class="strip ${cls}" stroke-width="${w}" d="${BILL}"/>`;
-  const rows = [66, 48, 74, 40, 60, 74, 52].map((w, i) => flat(box(583, 214 + i * 29, w, 9), 'steel2')).join('');
-  return `<mask id="unrolled" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="600"><path class="strip reveal" stroke-width="150" pathLength="1" d="${BILL}v14"/></mask>` + field('chilli') + shadow(480, 560, 310)
-    + g(strip('edge', 142) + strip('sheet', 130) + rows + flat(box(583, 430, 74, 36), 'red') + pen('M552 508l17 -15l17 15l17 -15l17 15l17 -15l17 15l17 -15l17 15', 6), { mask: 'url(#unrolled)' })
+  // Each line of the bill: what for on the left, how much on the right. Then a rule and the total.
+  const rows = [40, 30, 46, 34, 42].map((w, i) => flat(box(576, 216 + i * 28, w, 8), 'steel2') + flat(box(644, 216 + i * 28, 20, 8), 'steel2')).join('');
+  return `<mask id="unrolled" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="600"><path class="strip reveal" stroke-width="150" pathLength="1" d="${BILL}v14"/></mask><clipPath id="torn"><path d="M0 600V-9H960V504H688${TEETH.replaceAll('l17', 'l-17')}V600z"/></clipPath>` + field('chilli') + shadow(480, 560, 310)
+    + g(g(strip('edge', 142) + strip('sheet', 130), { 'clip-path': 'url(#torn)' }) + rows + pen('M576 362h88', 4) + '<text class="owed" x="620" y="436">S$</text>' + pen(`M552 470V504${TEETH}V470`, 6), { mask: 'url(#unrolled)' })
     + g(shape('M262 262h136l22 178h-180z', 'cream', 6) + flat('M257 306h146l6 44h-158z', 'sea') + pen('M257 306h146M251 350h158', 3) + shape(box(246, 236, 168, 30, 8), 'cream', 6), 'stack')
     + shape('M196 556V440l76 -44v44l76 -44v44l76 -44v44h38v116z', 'night2', 6) + times(3, (i) => shape(box(232 + i * 68, 476, 40, 38, 3), 'mango', 3));
 };

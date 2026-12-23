@@ -7,7 +7,7 @@
 :is(.world,.mini) .ink{fill:var(--night)}:is(.world,.mini) .gleam{stroke:var(--paper)}
 :is(.world,.mini) .on-chilli{stroke:var(--chilli)}:is(.world,.mini) .on-sky{stroke:var(--sky)}:is(.world,.mini) .on-mango{stroke:var(--mango)}:is(.world,.mini) .on-steel{stroke:var(--steel)}:is(.world,.mini) .on-wood{stroke:var(--wood)}:is(.world,.mini) .on-paper{stroke:var(--paper)}:is(.world,.mini) .on-cream{stroke:var(--cream)}
 :is(.world,.mini) .pen.light,:is(.world,.mini) .pen.smoke{stroke:var(--paper)}:is(.world,.mini) .pen.red{stroke:var(--red)}:is(.world,.mini) .pen.strap{stroke:var(--mango)}:is(.world,.mini) .dashed{stroke-dasharray:12 13}
-:is(.world,.mini) .strip{stroke-linecap:butt}:is(.world,.mini) .sheet,:is(.world,.mini) .reveal{stroke:var(--paper)}:is(.world,.mini) .steel2{fill:var(--steel2)}
+:is(.world,.mini) .strip{stroke-linecap:butt}:is(.world,.mini) .sheet,:is(.world,.mini) .reveal{stroke:var(--paper)}:is(.world,.mini) .steel2{fill:var(--steel2)}.world .owed{fill:var(--red);font:800 62px/1 var(--sans);text-anchor:middle}
 
 /* The frame, the picture and the panel */
 .stage{border:3px solid var(--night);border-radius:var(--r3);overflow:hidden;background:var(--cream);color:var(--night)}
