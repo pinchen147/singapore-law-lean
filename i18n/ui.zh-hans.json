@@ -29,8 +29,6 @@
   "tile.years": "最高监禁{n}年",
   "tile.months": "最高监禁{n}个月",
   "tile.tax": "缴税{n}",
-  "hero.pause": "暂停",
-  "hero.play": "播放",
   "hero.others": "更多出人意料的发现",
   "hero.words": "法律怎么说",
   "hero.empty.title": "一字一句地读，新加坡的法令说了什么？",
@@ -223,6 +221,7 @@
   "source.collection": "Lexifina收集的文本",
   "source.lean": "Lean",
 
+  "footer.human": "法律当然不是数学。法律由人写成，法官也会按立法目的来理解，新加坡的法律本身就这样要求（{ref}）。我们在这里只照字面去读，看看会走到哪一步。换作法官，或许会更通情达理。",
   "footer.by": "{name}制作",
   "footer.copyright": "法令原文版权属新加坡政府所有（© Government of Singapore），取自电子宪报（e-Gazette），经新加坡政府准许转载。",
   "footer.gazette": "读者可到eGazette网站（https://www.egazette.gov.sg）查阅最新的电子宪报。",
@@ -233,7 +232,7 @@
   "404.text": "链接可能已过时或输入有误。请试试发现列表或法令索引。",
   "404.home": "回到首页",
 
-  "home.title": "{acts}部新加坡法令，{findings}项意想不到的结果，其中{proved}项附有Lean检查过的证明。",
+  "home.title": "如果一字一句照着新加坡的法律去做，会怎么样？我们用Lean找出答案。",
 
   "short.old-law-on-purpose": "特指旧法",
   "short.text-being-amended": "正在修改",

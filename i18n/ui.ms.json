@@ -29,8 +29,6 @@
   "tile.years": "Penjara hingga {n} tahun",
   "tile.months": "Penjara hingga {n} bulan",
   "tile.tax": "Cukai {n}",
-  "hero.pause": "Jeda",
-  "hero.play": "Mainkan",
   "hero.others": "Penemuan mengejutkan yang lain",
   "hero.words": "Apa kata undang-undang",
   "hero.empty.title": "Apa kata Akta-akta Singapura, perkataan demi perkataan?",
@@ -223,6 +221,7 @@
   "source.collection": "Koleksi teks oleh Lexifina",
   "source.lean": "Lean",
 
+  "footer.human": "Undang-undang sudah tentu bukan matematik. Manusia yang menulisnya, dan hakim mentafsirkannya mengikut tujuannya, seperti yang dikehendaki oleh undang-undang Singapura sendiri ({ref}). Di sini kami membaca kata-katanya secara harfiah, untuk melihat ke mana ia membawa. Seorang hakim mungkin lebih bertimbang rasa.",
   "footer.by": "Dihasilkan oleh {name}",
   "footer.copyright": "Teks statut ialah © Government of Singapore, diambil daripada e-Gazette dan diterbitkan semula dengan izin Pemerintah Singapura.",
   "footer.gazette": "Pembaca boleh menyemak laman web eGazette (https://www.egazette.gov.sg) untuk e-Gazette yang terkini.",
@@ -233,7 +232,7 @@
   "404.text": "Pautan itu mungkin sudah lama atau tersalah taip. Cuba senarai penemuan atau indeks Akta.",
   "404.home": "Ke halaman utama",
 
-  "home.title": "{acts} Akta Singapura, {findings} hasil yang mengejutkan, {proved} dengan bukti yang disemak oleh Lean.",
+  "home.title": "Apa yang berlaku jika anda mengikut undang-undang Singapura perkataan demi perkataan? Kami mencari jawapannya dengan Lean.",
 
   "short.old-law-on-purpose": "Merujuk undang-undang lama",
   "short.text-being-amended": "Sedang dipinda",

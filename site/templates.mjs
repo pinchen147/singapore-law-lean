@@ -232,6 +232,7 @@ ${body}
 <p>${t('footer.copyright')} ${t('footer.gazette')}</p>
 <p>${t('footer.independent')} ${t('footer.advice')}</p>
 <p><a href="https://www.egazette.gov.sg">egazette.gov.sg</a> <a href="${REPO}">github.com/pinchen147/singapore-law-lean</a></p>
+<p class="human">${t('footer.human', { ref: '@' }).replace('@', acts.some((a) => a.id === 'interpretation-act') ? `<a href="${base}acts/interpretation-act/" lang="en">Interpretation Act 1965, section 9A</a>` : '<span lang="en">Interpretation Act 1965, section 9A</span>')}</p>
 <p class="signed">${t('footer.by', { name: 'Pin Chen' }).replace('Pin Chen', '<a class="by" href="https://pinchen.me" lang="en">Pin Chen</a>')}</p>
 </footer>
 ${leanDialog}${body.includes('data-open') && !body.includes('class="sheet reading') ? `\n${reader}` : ''}
@@ -312,17 +313,18 @@ ${stageHtml(x, i) || card(x, `chart${i + 1}`) || `<div class="card"><h3>${t('her
 </div>`;
     };
     const icon = (d, cls = '') => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"${cls && ` class="${cls}"`}><path d="${d}"/></svg>`;
-    const heroHtml = () => {
+    const heroHtml = (totals) => {
       const lead = findings.length
-        ? `<h1>${t('home.title', { acts: num(acts.length), findings: num(findings.length), proved: num(findings.filter((f) => f.lean).length) })}</h1>`
+        ? `<h1>${t('home.title')}</h1>`
         : `<h1>${t('hero.empty.title')}</h1><p class="lede">${t('hero.empty.text')}</p>`;
-      if (!slides.length) return `<div class="wrap intro">${lead}</div>`;
-      if (slides.length === 1) return `<div class="wrap intro">${lead}</div><section class="hero wrap">${slideHtml(slides[0], 0)}</section>`;
-      return `<div class="vh">${lead}</div>
-<section class="hero wrap" id="hero" data-every="7000" aria-labelledby="hero-label"><span class="vh" id="hero-label">${t('hero.label')}</span>
+      const intro = `<div class="wrap intro">${lead}</div>
+${totals}`;
+      if (!slides.length) return intro;
+      if (slides.length === 1) return `${intro}<section class="hero wrap">${slideHtml(slides[0], 0)}</section>`;
+      return `${intro}
+<section class="hero wrap" id="hero" data-every="10000" data-hold="30000" aria-labelledby="hero-label"><span class="vh" id="hero-label">${t('hero.label')}</span>
 <div class="slides">${slides.map(slideHtml).join('\n')}</div>
-<div class="six js"><div class="six-top"><h2 id="six-label">${t('tile.title', { n: code === 'en' ? ['', '', 'Two', 'Three', 'Four', 'Five', 'Six'][slides.length] ?? slides.length : slides.length })}</h2>
-<button type="button" id="hero-play"><span class="when-on">${icon('M8 5v14M16 5v14')}<span class="vh">${t('hero.pause')}</span></span><span class="when-off">${icon('M8 5l11 7-11 7z', 'solid')}<span class="vh">${t('hero.play')}</span></span></button></div>
+<div class="six js"><div class="six-top"><h2 id="six-label">${t('tile.title', { n: code === 'en' ? ['', '', 'Two', 'Three', 'Four', 'Five', 'Six'][slides.length] ?? slides.length : slides.length })}</h2></div>
 <div class="jump" role="group" aria-labelledby="six-label">${slides.map((x, i) => `<button type="button"${i ? '' : ' aria-current="true"'}>${tile(x, { ...words, title: el('span', field(x.f, 'title')) })}<i></i></button>`).join('')}</div></div>
 <p class="vh" role="status" id="hero-status"></p>
 <div class="others nojs"><p>${t('hero.others')}</p><ul>${slides.slice(1).map(({ f }) => `<li><a href="${findingUrl(f)}"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</a></li>`).join('')}</ul></div>
@@ -415,8 +417,7 @@ ${answer('method.data', `${para('method.data.text')}${downloadLinks ? `<ul>${dow
 
     page('', {
       title: raw('site.name'), titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home', stage: slides.some((x) => sceneOf(x.finding)),
-      body: `${heroHtml()}
-<ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'coverage', acts.length)}${total('sections', totals.sections, 'coverage', acts.length)}${total('refs', totals.refs, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>
+      body: `${heroHtml(`<ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'coverage', acts.length)}${total('sections', totals.sections, 'coverage', acts.length)}${total('refs', totals.refs, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>`)}
 ${findingsHtml}
 ${refsHtml}
 ${actsHtml}

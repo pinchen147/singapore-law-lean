@@ -66,7 +66,7 @@ const plain = build('plain', '--sample', '--hero', path.join(TMP, 'no-hero.json'
 // The older hero.json, one slide with no list around it.
 fs.writeFileSync(path.join(TMP, 'one-hero.json'), JSON.stringify({ ...hero.slides[0], featured: hero.featured }));
 const single = fs.readFileSync(path.join(build('single', '--sample', '--hero', path.join(TMP, 'one-hero.json')), 'index.html'), 'utf8');
-if (!single.includes('class="slide on"') || !single.includes('class="card chart') || single.includes('id="hero-play"')) fail('hero', 'single', 'the older hero.json shape does not work');
+if (!single.includes('class="slide on"') || !single.includes('class="card chart') || single.includes('class="jump"')) fail('hero', 'single', 'the older hero.json shape does not work');
 const nothing = path.join(TMP, 'nothing'); // A copy of the builder with no data folder beside it.
 fs.mkdirSync(path.join(nothing, 'i18n'), { recursive: true });
 fs.copyFileSync(path.join(I18N, 'ui.en.json'), path.join(nothing, 'i18n/ui.en.json'));
@@ -328,33 +328,34 @@ const TOUR = `(async () => {
   const bad = [], hero = document.querySelector('#hero'), $ = (q) => hero.querySelector(q), dots = [...hero.querySelectorAll('.jump button')];
   const at = () => [...hero.querySelectorAll('.slide')].findIndex((s) => s.classList.contains('on')), wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const check = (ok, what) => { if (!ok) bad.push(what); };
-  const enter = () => hero.dispatchEvent(new PointerEvent('pointerenter', { pointerType: 'mouse' })), leave = () => hero.dispatchEvent(new PointerEvent('pointerleave', { pointerType: 'mouse' }));
-  const status = () => document.querySelector('#hero-status').textContent, play = $('#hero-play');
+  const box = $('.slides'), enter = () => box.dispatchEvent(new PointerEvent('pointerenter', { pointerType: 'mouse' })), leave = () => box.dispatchEvent(new PointerEvent('pointerleave', { pointerType: 'mouse' }));
+  const status = () => document.querySelector('#hero-status').textContent; check(!$('#hero-play'), 'there is a pause button');
   const moves = async () => { const a = at(); await wait(330); return at() !== a; };
-  const restart = () => { if (hero.classList.contains('playing')) play.click(); play.click(); };
-  await wait(5500); check(at() === 0, 'moved on too early');
-  await wait(2200); check(at() === 1, 'did not move on after 7 seconds');
+  const restart = async () => { hero.dataset.hold = '1'; dots[at()].click(); leave(); await wait(60); hero.dataset.hold = '900'; };
+  await wait(8500); check(at() === 0, 'moved on too early');
+  await wait(2200); check(at() === 1, 'did not move on after 10 seconds');
   check(status() === '', 'an automatic change was announced');
   check(dots.filter((d) => d.getAttribute('aria-current')).length === 1 && dots[1].getAttribute('aria-current') === 'true', 'the current tile is not marked');
   const line = () => hero.querySelector('.jump [aria-current] i').getAnimations().length === 1 && hero.getAnimations({ subtree: true }).filter((a) => a.animationName === 'next').length === 1;
   check(line(), 'the line on the current tile does not fill up');
-  hero.dataset.every = '200'; restart(); check(await moves(), 'play does not start it again');
+  check(+hero.dataset.hold >= 2 * hero.dataset.every, 'a chosen result does not stay longer');
+  hero.dataset.every = '200'; await restart(); check(await moves(), 'does not go on by itself');
   enter(); check(!(await moves()), 'does not pause on hover'); leave(); check(await moves(), 'does not go on after hover');
   Object.defineProperty(document, 'hidden', { value: true, configurable: true }); document.dispatchEvent(new Event('visibilitychange'));
   check(!(await moves()), 'does not pause in a hidden tab');
   delete document.hidden; document.dispatchEvent(new Event('visibilitychange')); check(await moves(), 'does not go on in a visible tab');
-  play.click(); check(!(await moves()) && !hero.classList.contains('playing'), 'the pause button does not pause'); check(!line(), 'the line still fills up when paused');
   const uses = {
     'a name': () => dots[2].click(),
     'the slider': () => { const s = $('.slider input'); s.value = 3; s.dispatchEvent(new Event('input', { bubbles: true })); },
   };
-  for (const [name, use] of Object.entries(uses)) { restart(); use(); leave(); check(!(await moves()), 'does not stop for good after ' + name); }
+  for (const [name, use] of Object.entries(uses)) { await restart(); use(); leave(); check(!(await moves()), 'does not stay longer after ' + name); check(line(), 'the line does not show the longer stay after ' + name); await wait(700); check(await moves(), 'does not go on again after ' + name); }
+  hero.dataset.hold = '30000';
   dots[3].click(); check(at() === 3 && status() === dots[3].textContent, 'a name does not open and announce its slide');
   const swipe = (dx, dy, target = $('.on .headline')) => { const T = (x, y) => new Touch({ identifier: 1, target, clientX: x, clientY: y }); target.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [T(200, 200)], changedTouches: [T(200, 200)] })); target.dispatchEvent(new TouchEvent('touchend', { bubbles: true, changedTouches: [T(200 + dx, 200 + dy)] })); };
   swipe(-90, 5); check(at() === 0, 'a swipe left does not open the next slide');
   swipe(90, 5); check(at() === 3, 'a swipe right does not open the previous slide');
   swipe(-60, 200); check(at() === 3, 'scrolling down changes the slide');
-  for (const b of hero.querySelectorAll('#hero-play, .jump button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim() || b.closest('[aria-hidden]'), 'a control has no name'); }
+  for (const b of hero.querySelectorAll('.jump button')) { const r = b.getBoundingClientRect(); check(r.width >= 30 && r.height >= 44, 'a control is too small to tap'); check(b.textContent.trim() || b.closest('[aria-hidden]'), 'a control has no name'); }
   return bad;
 })()`;
 // Moves every control of one card through every setting, as a reader would, and compares what the page shows with Lean.
@@ -442,7 +443,7 @@ const STAGE = (want) => `(async () => {
     scrollTo(0, 0); await new Promise((r) => requestAnimationFrame(r));
     const at = (q) => document.querySelector(q).getBoundingClientRect(), row = [...document.querySelectorAll('.jump button')].map((x) => Math.round(x.getBoundingClientRect().top));
     check(document.querySelectorAll('.jump').length === 1 && !document.querySelector('.dots') && new Set(row).size === 1, 'the names are not one row');
-    for (const q of ['.on .headline', '.on .stage', '.jump']) check(at(q).top >= at('.top').bottom - 1 && at(q).bottom <= 900, q + ' is not on the first screen: ends at ' + Math.round(at(q).bottom));
+    for (const q of ['h1', '.totals', '.on .headline', '.on .stage']) check(at(q).top >= at('.top').bottom - 1 && at(q).bottom <= 900, q + ' is not on the first screen: ends at ' + Math.round(at(q).bottom));
     const all = [...document.querySelectorAll('.stage')].map((x) => x.getBoundingClientRect().height); check(Math.max(...all) - Math.min(...all) <= 48, 'the scenes differ in height: ' + all.map(Math.round)); check(at('.jump').top - Math.max(...[...document.querySelectorAll('.stage')].map((x) => x.getBoundingClientRect().bottom)) <= 90, 'a gap above the names');
   }
   for (const x of $$('.label')) { const r = x.getBoundingClientRect(), u = scene.height / 600, i = x.matches('.l1') ? 608 : 352, mid = scene.left + scene.width / 2 + (i - 480) * u; check(r.left >= mid - 112 * u && r.right <= mid + 112 * u && r.top >= scene.top + 416 * u && r.bottom <= scene.top + 488 * u, 'a tag is too small for "' + text(x) + '"'); }
@@ -471,18 +472,17 @@ const drive = async (t, origin) => {
       if (!want.chart && !want.states) continue;
       const page = `/${lang} slide ${i + 1} (${want.finding}) at ${size}`;
       await t.go(`${origin}/${lang}`);
-      await t.run(`document.querySelectorAll('.jump button')[${i}].click(); document.querySelector('#hero-play').click(); new Promise((r) => setTimeout(r, 450))`);
+      await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
       if (!(await t.run("document.querySelector('#hero').classList.contains('playing')"))) fail('diagram', page, 'could not start the rotation');
       const scene = await t.run("!!document.querySelector('.slide.on .stage')"), still = scene && !want.chart?.[0].at(20)?.[0].match(/^60$/);
       if (real && !scene) fail('scene', page, 'has no drawing');
-      // Keyboard first: one key from the starting position must cross the line and stop the rotation.
+      // Keyboard first: one key from the starting position must cross the line.
       if (!still) {
       const now = "(document.querySelector('.on .board') ?? document.querySelector('.on .readouts')).innerText", before = await t.run(now);
       await t.send('Page.bringToFront');
       await t.run("(document.querySelector('.on .stage input') ?? document.querySelector('.on .slider input') ?? document.querySelector('.on .add') ?? document.querySelector('.on input')).focus()");
       await (await t.run("document.activeElement.tagName === 'BUTTON'") ? key(' ', 32) : key('ArrowRight', 39));
       if ((await t.run(now)) === before) fail('diagram', page, 'one key press changes nothing');
-      if (await t.run("document.querySelector('#hero').classList.contains('playing')")) fail('diagram', page, 'using it does not stop the rotation');
       }
       await t.go(`${origin}/${lang}`);
       await t.run(`document.querySelectorAll('.jump button')[${i}].click(); new Promise((r) => setTimeout(r, 450))`);
@@ -738,7 +738,7 @@ try {
     await t.run("document.querySelector('#hero').dataset.every = '200'; 1");
     await t.send('Page.bringToFront');
     for (let i = 0; i < 60 && !(await t.run("document.querySelector('#hero').contains(document.activeElement)")); i++) for (const type of ['keyDown', 'keyUp']) await t.send('Input.dispatchKeyEvent', { type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
-    const IDLE = "new Promise((r) => { const at = () => [...document.querySelectorAll('.slide')].findIndex((s) => s.classList.contains('on')), a = at(); setTimeout(() => r(at() === a), 7600); })";
+    const IDLE = "new Promise((r) => { const at = () => [...document.querySelectorAll('.slide')].findIndex((s) => s.classList.contains('on')), a = at(); setTimeout(() => r(at() === a), 10600); })";
     if (!(await t.run("document.querySelector('#hero').contains(document.activeElement)")) || !(await t.run(IDLE))) fail('hero', '/', 'does not pause on keyboard focus');
     await t.scheme('light'); await t.go(`${a.origin}/`);
     if (!(await t.run(IDLE))) fail('hero', '/', 'moves by itself with reduced motion');

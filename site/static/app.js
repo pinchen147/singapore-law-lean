@@ -188,7 +188,7 @@ $$('.diagram').forEach(diagram);
 const hero = $('#hero');
 if (hero) {
   const slides = $$('.slide', hero), names = $$('.jump button', hero), still = matchMedia('(prefers-reduced-motion: reduce)');
-  let now = 0, timer = 0, stopped = still.matches, hover = false, focus = false;
+  let now = 0, timer = 0, held = false, hover = false, focus = false; // held: the reader chose this one, so it stays longer.
   const show = (i) => {
     now = (i + slides.length) % slides.length;
     slides.forEach((s, k) => s.classList.toggle('on', k === now));
@@ -198,26 +198,26 @@ if (hero) {
   };
   const plan = () => {
     clearTimeout(timer);
-    hero.classList.toggle('playing', !stopped);
+    hero.classList.toggle('playing', !still.matches);
     hero.classList.remove('running');
-    if (stopped || hover || focus || document.hidden) return;
-    timer = setTimeout(() => { if (!$('dialog[open]')) show(now + 1); plan(); }, +hero.dataset.every);
+    if (still.matches || hover || focus || document.hidden) return;
+    const time = +(held ? hero.dataset.hold : hero.dataset.every);
+    timer = setTimeout(() => { if (!$('dialog[open]')) { held = false; show(now + 1); } plan(); }, time);
     // The line on the current tile fills up in the same time.
-    void hero.offsetWidth; hero.style.setProperty('--every', `${hero.dataset.every}ms`); hero.classList.add('running');
+    void hero.offsetWidth; hero.style.setProperty('--every', `${time}ms`); hero.classList.add('running');
   };
-  const stop = () => { stopped = true; plan(); };
+  const hold = () => { held = true; plan(); };
   // Only a change the reader asked for is announced.
-  const go = (i) => { stop(); show(i); $('#hero-status').replaceChildren(names[now].querySelector('.words').cloneNode(true)); };
+  const go = (i) => { show(i); hold(); $('#hero-status').replaceChildren(names[now].querySelector('.words').cloneNode(true)); };
   names.forEach((d, i) => d.addEventListener('click', () => go(i)));
-  $('#hero-play').addEventListener('click', () => { stopped = !stopped; focus = hover = false; plan(); });
   const box = $('.slides', hero);
-  for (const type of ['input', 'click', 'pointerdown']) box.addEventListener(type, stop);
-  hero.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hover = true; plan(); } });
-  hero.addEventListener('pointerleave', () => { hover = false; plan(); });
+  for (const type of ['input', 'click', 'pointerdown']) box.addEventListener(type, hold);
+  box.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hover = true; plan(); } });
+  box.addEventListener('pointerleave', () => { hover = false; plan(); });
   hero.addEventListener('focusin', (e) => { focus = e.target.matches(':focus-visible'); plan(); });
   hero.addEventListener('focusout', () => { focus = false; plan(); });
   document.addEventListener('visibilitychange', plan);
-  still.addEventListener('change', () => { if (still.matches) stop(); });
+  still.addEventListener('change', plan);
   // Swipe sideways, except where a sideways drag already means something.
   let from = null;
   box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll, .moves, .grab') ? null : e.touches[0]; }, { passive: true });
