@@ -371,7 +371,7 @@ dialog[open]{display:flex;margin-top:1.75rem}
 footer{margin-top:clamp(4rem,8vw,6rem);border-top:1px solid var(--rule);padding-block:1.6rem 3rem;color:var(--soft);display:grid;gap:.7rem;font-size:1rem}
 @media(min-width:48rem){footer p{text-align:justify}}
 footer a{margin-right:1.2rem;overflow-wrap:anywhere}
-footer .human{color:var(--ink)}footer .human a{margin-right:0}
+footer .human,footer .report{color:var(--ink)}footer :is(.human,.report) a{margin-right:0}
 footer .signed{text-align:center;margin-top:1.4rem}
 footer .by{margin-right:0;color:var(--ink);text-decoration-color:currentColor}
 

@@ -165,6 +165,11 @@ export function makeSite(data) {
     // One menu for the whole site: a summary, and a list of links or buttons. app.js adds the arrow keys.
     const pickerHtml = (cls, label, now, items) => `<details class="menu ${cls}"><summary><span class="label${cls === 'lang' ? ' vh' : ''}">${t(label)}: </span><span class="now">${now}</span></summary><ul>${items}</ul></details>`;
 
+    // Where readers tell us about mistakes. From a finding, the new issue starts with its number.
+    const report = (f) => t('report.text', { issue: '@1', pull: '@2' })
+      .replace('@1', `<a href="${REPO}/issues/new${f ? `?title=${encodeURIComponent(`${f.id}: `)}` : ''}">${t('report.issue')}</a>`)
+      .replace('@2', `<a href="${REPO}/pulls">${t('report.pull')}</a>`);
+
     // "What is Lean?": one false claim and the short proof against it, as in cases/Explainer.lean.
     const example = `<div class="example"><div><p class="claim">${t('lean.claim')}</p><p class="verdict">${t('lean.verdict')}</p><p>${t('lean.why')}</p></div>${lean.Explainer ? `<div><p class="as">${t('lean.same')}</p><pre class="lean" lang="en" tabindex="0"><code>${leanHtml(lean.Explainer)}</code></pre></div>` : ''}</div>
 <p>${t('lean.check')}</p>`;
@@ -231,6 +236,7 @@ ${body}
 <p>${t('footer.independent')} ${t('footer.advice')}</p>
 <p><a href="https://www.egazette.gov.sg">egazette.gov.sg</a> <a href="${REPO}">github.com/pinchen147/singapore-law-lean</a></p>
 <p class="human">${t('footer.human', { ref: '@' }).replace('@', acts.some((a) => a.id === 'interpretation-act') ? `<a href="${base}acts/interpretation-act/" lang="en">Interpretation Act 1965, section 9A</a>` : '<span lang="en">Interpretation Act 1965, section 9A</span>')}</p>
+<p class="report">${report()}</p>
 <p class="signed">${t('footer.by', { name: 'Pin Chen' }).replace('Pin Chen', '<a class="by" href="https://pinchen.me" lang="en">Pin Chen</a>')}</p>
 </footer>
 ${leanDialog}${body.includes('data-open') && !body.includes('class="sheet reading') ? `\n${reader}` : ''}
@@ -287,6 +293,7 @@ ${f.assumptions?.length ? part('finding.conditions', `<ul>${(conditions ?? f.ass
 ${caveat.text ? part('finding.caveat', el('p', caveat)) : ''}
 ${f.current ? part('finding.now', stillLaw(f)) : ''}
 ${part('finding.theorems', `${f.theorems?.length ? theorems(f) : ''}${code_}`, f.theorems?.length ? 'finding.theorems.note' : '')}
+<p class="report">${report(f)}</p>
 </div>`;
     };
 
@@ -416,7 +423,7 @@ ${answer('method.data', `${para('method.data.text')}${downloadLinks ? `<ul>${dow
 
     page('', {
       title: raw('site.name'), titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home', stage: slides.some((x) => sceneOf(x.finding)),
-      body: `${heroHtml(`<ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'coverage', acts.length)}${total('sections', totals.sections, 'coverage', acts.length)}${total('refs', totals.refs, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>`)}
+      body: `${heroHtml(`<ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'coverage', acts.length)}${total('sections', totals.sections, 'coverage', acts.length)}${total('refs', totals.refs - totals.outside - totals.unclear, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>`)}
 ${findingsHtml}
 ${refsHtml}
 ${actsHtml}
