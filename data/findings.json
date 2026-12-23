@@ -747,7 +747,7 @@
   ],
   "current": "unchanged since 2021",
   "wow": 5,
-  "caveat": "The rule stops parties from ferrying voters. Section 53(2) also lets any person employ a vehicle to convey 'himself or herself', so the grandmother could be seen as the one using the car. A prosecution needs the Public Prosecutor's consent (s 61(2)), and an Election Judge may excuse an act done in good faith through inadvertence or a similar cause (s 69).",
+  "caveat": "The rule stops parties from ferrying voters. Section 53(2) also lets any person employ a vehicle to convey 'himself or herself', so the grandmother could be seen as the one using the car. A prosecution needs the Public Prosecutor's consent (s 61(2)), and an Election Judge may excuse an act done in good faith through inadvertence or a similar cause (s 69). The government also said in 2019 that voters can \"be ferried in a private vehicle\", and that the offence is organising transport to induce people to vote (gov.sg, 14 August 2019).",
   "lean": "B16_03",
   "theorems": [
    "one_outsider_taints_any_trip: under the passenger-by-passenger reading, carrying one non-exempt voter makes the trip an illegal practice even if exempt relatives also travel",
@@ -1092,7 +1092,7 @@
   "id": "B22-14",
   "kind": "oddity",
   "title": "As written, dropping a paper flower from a drone indoors is a crime without a permit",
-  "summary": "For a first offence, a drone operator who discharges anything other than exhaust in flight can face up to $50,000, 2 years’ jail, or both, even indoors. Repeat offenders face up to $100,000, 5 years’ jail, or both. The Act states that it is no defence that nobody was hurt, nothing was damaged and no hazard was caused. A deliberate drop is defensible if the operator has a valid discharge permit and follows its terms. The Minister can also grant exemptions by order, and we could not check whether any covers small drones.",
+  "summary": "For a first offence, a drone operator who discharges anything other than exhaust in flight can face up to $50,000, 2 years’ jail, or both, even indoors. Repeat offenders face up to $100,000, 5 years’ jail, or both. The Act states that it is no defence that nobody was hurt, nothing was damaged and no hazard was caused. A deliberate drop is defensible if the operator has a valid discharge permit and follows its terms. The Minister can also grant exemptions by order, and I could not check whether any covers small drones.",
   "example": "At a wedding, a toy drone drops one paper flower onto a table inside the hall. Nobody is hurt and nothing is damaged. For a first offence, the operator faces up to $50,000, 2 years’ jail, or both. If a guest throws the same flower by hand, this section does not apply. The fine is $0. With a valid discharge permit, and dropping as it allows, the operator also has a defence.",
   "provisions": [
    {
@@ -1368,7 +1368,7 @@
   "id": "B27-03",
   "kind": "cliff",
   "title": "Delivering four letters for a friend looks like a crime, but three may be allowed",
-  "summary": "Carrying letters is a postal monopoly. The Act excuses up to 3 letters delivered for free, which seems to cover a friend; there is no such exception for 4. Conveying a letter without a licence and outside the exceptions carries up to $10,000, 3 years' jail, or both. Ministerial orders or licences for a class of people could change this, and we could not check them.",
+  "summary": "Carrying letters is a postal monopoly. The Act excuses up to 3 letters delivered for free, which seems to cover a friend; there is no such exception for 4. Conveying a letter without a licence and outside the exceptions carries up to $10,000, 3 years' jail, or both. Ministerial orders or licences for a class of people could change this, and I could not check them.",
   "example": "You ask a friend to drop off addressed wedding cards for free. With 3 cards, exception (a) applies on the reading that covers an unpaid friend. If it covers only the sender, the friend may commit an offence even with 1 card. With 4 cards, exception (a) fails on either reading. Under the stated assumptions, s 33(a) applies and s 52 allows up to $10,000, 3 years' jail, or both. If you deliver all 4 yourself, s 5(1)(d)(ii) exempts you.",
   "provisions": [
    {
@@ -2770,7 +2770,7 @@
   "id": "B06-10",
   "kind": "oddity",
   "title": "Read literally, a pawnshop that pays a loan by bank transfer commits an offence",
-  "summary": "A pawnbroker may only advance money 'that is legal tender'. The Currency Act says only notes and coins issued by the Monetary Authority of Singapore are legal tender. Read literally, paying out by bank transfer exposes the company to a fine of up to $20,000. An officer personally liable under s 80 faces a fine of up to $20,000, up to 12 months' jail, or both. A court could read the words as just meaning Singapore money. The Minister can waive the rule, and we have not checked for waivers.",
+  "summary": "A pawnbroker may only advance money 'that is legal tender'. The Currency Act says only notes and coins issued by the Monetary Authority of Singapore are legal tender. Read literally, paying out by bank transfer exposes the company to a fine of up to $20,000. An officer personally liable under s 80 faces a fine of up to $20,000, up to 12 months' jail, or both. A court could read the words as just meaning Singapore money. The Minister can waive the rule, and I have not checked for waivers.",
   "example": "A customer pawns a watch for $5,000. Paying with 100 valid $50 notes meets the rule. On the literal reading, an instant bank transfer at the customer's request breaks it. The company faces a fine of up to $20,000. A personally liable officer faces a fine of up to $20,000, up to 12 months' jail, or both.",
   "provisions": [
    {
@@ -3181,7 +3181,7 @@
   "id": "B09-03",
   "kind": "oddity",
   "title": "Under a 2025 law as written, donating biscuits brought back from holiday can be a crime",
-  "summary": "Under sections of the Food Safety and Security Act 2025 that have not started, food brought in for private consumption only may not be supplied, and supply includes donating. Giving it to a friend as part of a non-commercial personal relationship is outside the Act. Giving it to a food bank would be an offence even without intent, carrying up to $5,000, 3 months' jail, or both. If you knew or ought reasonably to have known the food was imported for private consumption only, the maximum would be $15,000 or 6 months' jail or both, rising to $30,000 or 12 months or both for a repeat offender. We could not check whether an exemption for charities will exist.",
+  "summary": "Under sections of the Food Safety and Security Act 2025 that have not started, food brought in for private consumption only may not be supplied, and supply includes donating. Giving it to a friend as part of a non-commercial personal relationship is outside the Act. Giving it to a food bank would be an offence even without intent, carrying up to $5,000, 3 months' jail, or both. If you knew or ought reasonably to have known the food was imported for private consumption only, the maximum would be $15,000 or 6 months' jail or both, rising to $30,000 or 12 months or both for a repeat offender. I could not check whether an exemption for charities will exist.",
   "example": "One box of biscuits bought abroad for yourself. Give it to your neighbour as a friend: section 8(5)(b), the Act does not extend to it. Drop the same box at a food bank: a donation, so a supply, so section 161(1) is met in full. The importer cannot use the due diligence defence (section 164(3)).",
   "provisions": [
    {
@@ -3290,7 +3290,7 @@
   "id": "B09-05",
   "kind": "oddity",
   "title": "A cracked phone screen can mean you failed to show your food licence",
-  "summary": "Under the Food Safety and Security Act 2025, a digital food licence covered by section 300 can be shown on a phone. It legally counts as not displayed if the officer cannot read the screen because of 'cracking, dimming, dirt or any other fault'. An individual who fails to show it without delay when lawfully asked faces up to $5,000 or 3 months' jail, or both. This section has no reasonable-excuse wording, although the next one does. General criminal defences may still help. The digital-display rule started on 28 November 2025. We could not establish when it applies to hawker licences.",
+  "summary": "Under the Food Safety and Security Act 2025, a digital food licence covered by section 300 can be shown on a phone. It legally counts as not displayed if the officer cannot read the screen because of 'cracking, dimming, dirt or any other fault'. An individual who fails to show it without delay when lawfully asked faces up to $5,000 or 3 months' jail, or both. This section has no reasonable-excuse wording, although the next one does. General criminal defences may still help. The digital-display rule started on 28 November 2025. I could not establish when it applies to hawker licences.",
   "example": "Assume a hawker has a digital licence covered by section 300. When an authorised officer asks, the hawker promptly displays it on a phone, complies with reasonable requests to help read, copy or scan it and refuses no reasonable direction to refresh it. With a readable screen, the licence counts as shown. If the same screen is too cracked to read and there is no other way to show the licence without delay, the hawker faces up to $5,000 or 3 months' jail, or both.",
   "provisions": [
    {
@@ -4365,7 +4365,7 @@
   "id": "B14-06",
   "kind": "oddity",
   "title": "The army exit-permit rule for teenagers never says it covers only boys",
-  "summary": "Under the Enlistment Act a “relevant child” may not leave Singapore without an exit permit. The definition covers any citizen or permanent resident from 13 to under 16 and a half, and says nothing about being male. On those words, unless an exemption applies, the child and each parent can be fined up to $2,000. Notices and regulations can exempt whole groups; we have not read them, so this is not advice that girls need a permit.",
+  "summary": "Under the Enlistment Act a “relevant child” may not leave Singapore without an exit permit. The definition covers any citizen or permanent resident from 13 to under 16 and a half, and says nothing about being male. On those words, unless an exemption applies, the child and each parent can be fined up to $2,000. Notices and regulations can exempt whole groups; I have not read them, so this is not advice that girls need a permit.",
   "example": "A 14-year-old girl who is a Singapore citizen flies to Bali with her two parents without a valid exit permit. Assuming no exemption applies, the words of s 32 expose her and each parent to a fine of up to $2,000, or up to $6,000 together.",
   "provisions": [
    {
@@ -4746,7 +4746,7 @@
   "id": "B16-04",
   "kind": "gap",
   "title": "The rule that spares women from caning is missing from the military courts' list",
-  "summary": "The Criminal Procedure Code says women and men over 50 shall not be caned. The Singapore Armed Forces Act lists the Code sections that apply in military courts. It includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, or 10 for anyone below 16. It says 'serviceman' includes a servicewoman. A court might still apply the bar, and an order or regulation we have not seen could add it.",
+  "summary": "The Criminal Procedure Code says women and men over 50 shall not be caned. The Singapore Armed Forces Act lists the Code sections that apply in military courts. It includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, or 10 for anyone below 16. It says 'serviceman' includes a servicewoman. A court might still apply the bar, and an order or regulation I have not seen could add it.",
   "example": "A servicewoman is absent without leave (s 22). A court martial may sentence 'the person' to up to 12 strokes, subject to Armed Forces Council confirmation and a medical certificate. If a civilian court convicted her of an offence that carries caning, s 325 would forbid even one stroke.",
   "provisions": [
    {
@@ -10454,7 +10454,7 @@
   "id": "B07-06",
   "kind": "gap",
   "title": "As written, two $15,000 gold sales to one customer in a day add up, but two purchases may not",
-  "summary": "Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, designated cash transactions above $20,000 normally require customer checks and a cash transaction report. The Act expressly adds together several sales to one customer in one day. Its rule for a secondhand dealer buying from a customer who is not a regulated dealer speaks only of 'a purchase'. On a reading that treats each purchase separately, two smaller purchases escape that test. Sales on different days are not added together under the same-day rule either. Regulations may fill the gap. We did not check them.",
+  "summary": "Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, designated cash transactions above $20,000 normally require customer checks and a cash transaction report. The Act expressly adds together several sales to one customer in one day. Its rule for a secondhand dealer buying from a customer who is not a regulated dealer speaks only of 'a purchase'. On a reading that treats each purchase separately, two smaller purchases escape that test. Sales on different days are not added together under the same-day rule either. Regulations may fill the gap. I did not check them.",
   "example": "Same shop, same customer, same day. The shop sells gold twice for $15,000 cash. The $30,000 total exceeds $20,000, so paragraph (b) applies. The shop instead buys gold from the customer twice for $15,000 cash. On this reading each purchase is tested alone, so neither is designated under paragraph (c). If the shop sells $15,000 on Monday and $15,000 on Tuesday, neither sale is designated under paragraphs (a) or (b). Both sales on Monday are caught.",
   "provisions": [
    {
@@ -10553,7 +10553,7 @@
   "id": "B07-08",
   "kind": "oddity",
   "title": "On the Act's words, selling 2% silver solder can make a shop a precious metals dealer",
-  "summary": "Under Singapore's precious metals law, any alloy with at least 2% silver by weight is on the list of precious metals. Unless excluded or exempt, a person whose business includes selling it must register as a dealer or face a fine of up to $75,000, up to 3 years' jail, or both. A continuing offence after conviction can attract a further fine of up to $7,500 per day or part of a day. The Act sets no minimum quantity or value for the alloy. Exemption orders and regulations can take people or activities out, and we did not check them.",
+  "summary": "Under Singapore's precious metals law, any alloy with at least 2% silver by weight is on the list of precious metals. Unless excluded or exempt, a person whose business includes selling it must register as a dealer or face a fine of up to $75,000, up to 3 years' jail, or both. A continuing offence after conviction can attract a further fine of up to $7,500 per day or part of a day. The Act sets no minimum quantity or value for the alloy. Exemption orders and regulations can take people or activities out, and I did not check them.",
   "example": "Silver is the only listed metal in these reels. A 100 g reel with 1.9 g of silver is 1.9% silver, below the 2% threshold. Selling it alone does not require registration. A 100 g reel with 2.0 g of silver is exactly 2% silver. It qualifies as a precious metal and selling it is regulated dealing. For an unregistered shop, 0.1 g of silver can make the difference between an ordinary sale and an offence carrying up to 3 years in jail. Under the 2021 text, a finished product had to derive at least 50% of its value from precious stones or metals unless another percentage was prescribed.",
   "provisions": [
    {
@@ -12248,7 +12248,7 @@
   "id": "B15-05",
   "kind": "contradiction",
   "title": "You may hire an untrained carer to nurse Grandma, but the carer can be fined",
-  "summary": "The Nurses and Midwives Act lets a family employ someone who is not a nurse to care for a relative or friend. The matching rule for the carer has no family exception. On its words, an unqualified person who carries out an act of nursing for pay faces a fine of up to $10,000. A repeat conviction can bring a fine of up to $20,000, six months in jail or both. The carer also may not keep the fee. A regulation could exempt carers, and we have not seen the regulations. Ordinary help with meals or washing falls outside the definition if it does not require the specified nursing skill and knowledge.",
+  "summary": "The Nurses and Midwives Act lets a family employ someone who is not a nurse to care for a relative or friend. The matching rule for the carer has no family exception. On its words, an unqualified person who carries out an act of nursing for pay faces a fine of up to $10,000. A repeat conviction can bring a fine of up to $20,000, six months in jail or both. The carer also may not keep the fee. A regulation could exempt carers, and I have not seen the regulations. Ordinary help with meals or washing falls outside the definition if it does not require the specified nursing skill and knowledge.",
   "example": "A family pays Maria, not a nurse, to manage Grandma's feeding tube. Family: s 28(1) would apply, but s 28(4)(b) exempts them from that offence. Maria: s 27(1) applies and, unless a regulation covers her, none of the exceptions in s 27(4) or (6) fits, so up to $10,000 for a first conviction and up to $20,000 or 6 months, or both, for a later one.",
   "provisions": [
    {
@@ -13030,7 +13030,7 @@
   "id": "B18-04",
   "kind": "oddity",
   "title": "A 2026 Act, not yet started, seems to bar showing others your own national health record",
-  "summary": "The Health Information Act 2026, which has not started, will let you open your own record in the national system. If you are at least 21 and have capacity, you can authorise another person to open it for you. Both must follow the access rules. But on its words, anyone outside the authorised users needs legal authority to disclose information from the system 'about any individual'. Consent alone is no defence. We found no clear exception for your own record. The maximum is $100,000, 4 years' jail, or both. A court or regulations may well say otherwise, and a copy you keep may fall outside the rule. The Ministry of Health expects the Act to start in early 2027.",
+  "summary": "The Health Information Act 2026, which has not started, will let you open your own record in the national system. If you are at least 21 and have capacity, you can authorise another person to open it for you. Both must follow the access rules. But on its words, anyone outside the authorised users needs legal authority to disclose information from the system 'about any individual'. Consent alone is no defence. I found no clear exception for your own record. The maximum is $100,000, 4 years' jail, or both. A court or regulations may well say otherwise, and a copy you keep may fall outside the rule. The Ministry of Health expects the Act to start in early 2027.",
   "example": "Li is 30 and has capacity. She opens her own record under s 17(1). She could authorise her sister to open it on her behalf under s 17(2)(c). Both methods comply with the access rules. Instead Li knowingly sends her sister a page reproducing the information from the national system. Li is not a user, and s 17 permits only access and collection. Without legal authority to send the page, she falls within s 40(2) on this reading. Her own consent does not help under s 40(7). If Li writes down what her doctor told her, s 40(5) protects her even if the words are identical.",
   "provisions": [
    {
@@ -14082,7 +14082,7 @@
   "id": "B22-12",
   "kind": "oddity",
   "title": "Rent on some old state land grants can rise at most 50% every 30 years",
-  "summary": "Under the State Lands Act 1920, rent under a grant issued under Part 1 was fixed until the end of 1914. It may be revised after 1 January 1915 and then every 30 years, and each new rent may not exceed the previous term's rent by more than 50%. Four full 50% increases give a mathematical ceiling of 5.0625 times the initial rent. Starting from $1, the greatest amount attainable in whole cents is $5.05. We did not check how many such grants still pay rent.",
+  "summary": "Under the State Lands Act 1920, rent under a grant issued under Part 1 was fixed until the end of 1914. It may be revised after 1 January 1915 and then every 30 years, and each new rent may not exceed the previous term's rent by more than 50%. Four full 50% increases give a mathematical ceiling of 5.0625 times the initial rent. Starting from $1, the greatest amount attainable in whole cents is $5.05. I did not check how many such grants still pay rent.",
   "example": "Start at $100 a year in 1914. The maximum rises to $150 in 1915, $225 in 1945, $337.50 in 1975 and $506.25 in 2005, fixed until about 2035. If no revision had been made throughout the entire term beginning in 1945, the most payable now would be $337.50, because each cap depends only on the previous term's rent. A lost step is never recovered.",
   "provisions": [
    {
@@ -16190,7 +16190,7 @@
   "id": "R1-04",
   "kind": "reference",
   "title": "In 2021 the law listed an offence involving a data right that had not started",
-  "summary": "Section 51(1)(c) of the Personal Data Protection Act sets a maximum of $5,000, 12 months' jail or both for an unauthorised request under s 26H(1) to transfer another person's data to another organisation. Section 51(1A) excepts personal or domestic requests for the requester's own user activity or user-provided data that also contains someone else's data. The text at 31 December 2021 has no s 26H. Parliament passed the right to move your data in 2020 but left it out when the offence started on 1 February 2021. We found no notice that the missing Part had started as of 22 December 2026.",
+  "summary": "Section 51(1)(c) of the Personal Data Protection Act sets a maximum of $5,000, 12 months' jail or both for an unauthorised request under s 26H(1) to transfer another person's data to another organisation. Section 51(1A) excepts personal or domestic requests for the requester's own user activity or user-provided data that also contains someone else's data. The text at 31 December 2021 has no s 26H. Parliament passed the right to move your data in 2020 but left it out when the offence started on 1 February 2021. I found no notice that the missing Part had started as of 22 December 2026.",
   "example": "Asking for someone else's data under section 21(1) without authority: offence, up to $5,000 or 12 months or both. Asking a company to port someone else's data under section 26H(1): same penalty in the text, but no request can be made 'under section 26H(1)' because it is not there, so the offence cannot be committed.",
   "provisions": [
    {

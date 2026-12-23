@@ -2,7 +2,7 @@
 
 What happens if you follow Singapore law word for word?
 
-We formalized Singapore's Constitution and 551 more of its laws in [Lean 4](https://lean-lang.org), a program that checks proofs. For every law, Lean holds its sections and the sections they point to. For 314 surprising results, it also holds the logic of the rule.
+I formalized Singapore's Constitution and 551 more of its laws in [Lean 4](https://lean-lang.org), a program that checks proofs. For every law, Lean holds its sections and the sections they point to. For 314 surprising results, it also holds the logic of the rule.
 
 Read the results at **[singapore-law-lean.pinchen.me](https://singapore-law-lean.pinchen.me)**, in English, 简体中文, 繁體中文, Bahasa Melayu and தமிழ்.
 
@@ -21,10 +21,10 @@ Read the results at **[singapore-law-lean.pinchen.me](https://singapore-law-lean
 
 ## What a proof does and does not show
 
-Lean proves that a result follows from the words, under the conditions listed with each finding. It cannot tell you whether we read the law correctly, or what a court would decide. Section 9A of the Interpretation Act tells judges to read a law for its purpose. We take the words literally, to see where they lead.
+Lean proves that a result follows from the words, under the conditions listed with each finding. It cannot tell you whether I read the law correctly, or what a court would decide. Section 9A of the Interpretation Act tells judges to read a law for its purpose. I take the words literally, to see where they lead.
 
 - **The main text is the law on 31 December 2021**, in the 2020 Revised Edition. Acts passed from 2022 to 2026 were checked for changes to each finding.
-- **Not covered:** regulations, court decisions, and Acts we could not get or have not added yet. At least 23 more Acts are missing.
+- **Not covered:** regulations, court decisions, and Acts I could not get or have not added yet. At least 23 more Acts are missing.
 - **A result is not a mistake.** Many are deliberate. Each page says what a lawyer would answer.
 - No lawyer has reviewed this. It is not legal advice, and it is not affiliated with the Government of Singapore.
 
@@ -34,7 +34,7 @@ Lean proves that a result follows from the words, under the conditions listed wi
 |---|---|
 | `acts/` | One Lean file for each law: its sections and its cross-references |
 | `cases/` | The proofs behind the findings |
-| `findings/` | Every candidate, including those we rejected, with the reason |
+| `findings/` | Every candidate, including those I rejected, with the reason |
 | `data/` | What the site is built from |
 | `i18n/` | Text in five languages |
 | `site/` | The website |

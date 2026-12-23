@@ -178,7 +178,7 @@ const chartPages = Object.entries(awkward).map(([name, chart]) => {
     const h = fs.readFileSync(file, 'utf8');
     if (!SAY[x.status].test(h)) fail('start date', p, `does not show "${x.status}"`);
     if (x.source_kind === 'official' ? !h.includes(`href="${esc(x.source)}"`) : x.source && h.includes(`href="${esc(x.source)}"`)) fail('start date', p, x.source_kind === 'official' ? `no source link for ${act}` : `links ${x.source}, which nobody opened`);
-    if (x.source && x.source_kind !== 'official' && !h.includes('We saw this in a search result but did not open the official page.')) fail('start date', p, 'does not say the source was not opened');
+    if (x.source && x.source_kind !== 'official' && !h.includes(enUi['start.unopened'])) fail('start date', p, 'does not say the source was not opened');
   }
 }
 // The numbers on the home page, counted again from the data and the Lean files. Faults and other missing targets never share a total.
