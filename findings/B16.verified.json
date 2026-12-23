@@ -148,7 +148,7 @@
    "No Election Judge grants an exception under s 69."
   ],
   "example": "Ben may drive his mother to the polling station. If the exemption applies separately to each passenger, knowingly taking his grandmother or sister on the same trip is an illegal practice. On conviction, he faces a fine of up to $2,000 and loses his voting rights for 3 years. Ben's mother may drive her own mother under the family exemption.",
-  "innocent": "The rule stops parties from ferrying voters. Section 53(2) also lets any person employ a vehicle to convey 'himself or herself', so the grandmother could be seen as the one using the car. A prosecution needs the Public Prosecutor's consent (s 61(2)), and an Election Judge may excuse an act done in good faith through inadvertence or a similar cause (s 69).",
+  "innocent": "The rule stops parties from ferrying voters. Section 53(2) also lets any person employ a vehicle to convey 'himself or herself', so the grandmother could be seen as the one using the car. A prosecution needs the Public Prosecutor's consent (s 61(2)), and an Election Judge may excuse an act done in good faith through inadvertence or a similar cause (s 69). The government also said in 2019 that voters can \"be ferried in a private vehicle\", and that the offence is organising transport to induce people to vote (gov.sg, 14 August 2019).",
   "amended": "Searched 2022-2026 Acts for 'Presidential Elections Act'. The main amending Act is Act 9 of 2023; Act 34 of 2024 adds rules on manipulated online advertising. Neither amends s 53 or s 61. Unchanged.",
   "wow": 5,
   "confidence": 5,
@@ -167,7 +167,7 @@
   "id": "B16-04",
   "title": "The rule that spares women from caning is missing from the military courts' list",
   "kind": "gap",
-  "summary": "The Criminal Procedure Code says women and men over 50 shall not be caned. The Singapore Armed Forces Act lists the Code sections that apply in military courts. It includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, or 10 for anyone below 16. It says 'serviceman' includes a servicewoman. A court might still apply the bar, and an order or regulation we have not seen could add it.",
+  "summary": "The Criminal Procedure Code says women and men over 50 shall not be caned. The Singapore Armed Forces Act lists the Code sections that apply in military courts. It includes 320 and 326 to 332, but skips 325, the section with that bar. It allows up to 12 strokes for offences such as absence without leave, or 10 for anyone below 16. It says 'serviceman' includes a servicewoman. A court might still apply the bar, and an order or regulation I have not seen could add it.",
   "provisions": [
    {
     "act": "singapore-armed-forces-act",

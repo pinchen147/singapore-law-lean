@@ -199,7 +199,7 @@
   "id": "R1-04",
   "title": "In 2021 the law listed an offence involving a data right that had not started",
   "kind": "reference",
-  "summary": "Section 51(1)(c) of the Personal Data Protection Act sets a maximum of $5,000, 12 months' jail or both for an unauthorised request under s 26H(1) to transfer another person's data to another organisation. Section 51(1A) excepts personal or domestic requests for the requester's own user activity or user-provided data that also contains someone else's data. The text at 31 December 2021 has no s 26H. Parliament passed the right to move your data in 2020 but left it out when the offence started on 1 February 2021. We found no notice that the missing Part had started as of 22 December 2026.",
+  "summary": "Section 51(1)(c) of the Personal Data Protection Act sets a maximum of $5,000, 12 months' jail or both for an unauthorised request under s 26H(1) to transfer another person's data to another organisation. Section 51(1A) excepts personal or domestic requests for the requester's own user activity or user-provided data that also contains someone else's data. The text at 31 December 2021 has no s 26H. Parliament passed the right to move your data in 2020 but left it out when the offence started on 1 February 2021. I found no notice that the missing Part had started as of 22 December 2026.",
   "provisions": [
    {
     "act": "personal-data-protection-act",
@@ -421,7 +421,7 @@
   "id": "R1-08",
   "title": "Self-incrimination rule points to an offence number that does not exist",
   "kind": "reference",
-  "summary": "If a person warns that a forced statement might incriminate them, it cannot be used against them in a criminal case, except for an offence 'under section 94(4)'. Section 94 has no subsection (4). The Act as passed in 2019 said 94(3), the real offence of not taking reasonable care to avoid giving false information; our copy of the 2020 Revised Edition says 94(4). A court would very probably read it as 94(3).",
+  "summary": "If a person warns that a forced statement might incriminate them, it cannot be used against them in a criminal case, except for an offence 'under section 94(4)'. Section 94 has no subsection (4). The Act as passed in 2019 said 94(3), the real offence of not taking reasonable care to avoid giving false information; my copy of the 2020 Revised Edition says 94(4). A court would very probably read it as 94(3).",
   "provisions": [
    {
     "act": "payment-services-act",

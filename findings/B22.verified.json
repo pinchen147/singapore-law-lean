@@ -627,7 +627,7 @@
   "id": "B22-12",
   "title": "Rent on some old state land grants can rise at most 50% every 30 years",
   "kind": "oddity",
-  "summary": "Under the State Lands Act 1920, rent under a grant issued under Part 1 was fixed until the end of 1914. It may be revised after 1 January 1915 and then every 30 years, and each new rent may not exceed the previous term's rent by more than 50%. Four full 50% increases give a mathematical ceiling of 5.0625 times the initial rent. Starting from $1, the greatest amount attainable in whole cents is $5.05. We did not check how many such grants still pay rent.",
+  "summary": "Under the State Lands Act 1920, rent under a grant issued under Part 1 was fixed until the end of 1914. It may be revised after 1 January 1915 and then every 30 years, and each new rent may not exceed the previous term's rent by more than 50%. Four full 50% increases give a mathematical ceiling of 5.0625 times the initial rent. Starting from $1, the greatest amount attainable in whole cents is $5.05. I did not check how many such grants still pay rent.",
   "provisions": [
    {
     "act": "state-lands-act",
@@ -724,7 +724,7 @@
   "id": "B22-14",
   "title": "As written, dropping a paper flower from a drone indoors is a crime without a permit",
   "kind": "oddity",
-  "summary": "For a first offence, a drone operator who discharges anything other than exhaust in flight can face up to $50,000, 2 years’ jail, or both, even indoors. Repeat offenders face up to $100,000, 5 years’ jail, or both. The Act states that it is no defence that nobody was hurt, nothing was damaged and no hazard was caused. A deliberate drop is defensible if the operator has a valid discharge permit and follows its terms. The Minister can also grant exemptions by order, and we could not check whether any covers small drones.",
+  "summary": "For a first offence, a drone operator who discharges anything other than exhaust in flight can face up to $50,000, 2 years’ jail, or both, even indoors. Repeat offenders face up to $100,000, 5 years’ jail, or both. The Act states that it is no defence that nobody was hurt, nothing was damaged and no hazard was caused. A deliberate drop is defensible if the operator has a valid discharge permit and follows its terms. The Minister can also grant exemptions by order, and I could not check whether any covers small drones.",
   "provisions": [
    {
     "act": "air-navigation-act",
@@ -779,7 +779,7 @@
   "id": "B22-15",
   "title": "On its words, the 2022 EV charger law never makes a repeat inspection late",
   "kind": "gap",
-  "summary": "The Electric Vehicles Charging Act 2022 requires repeat inspections of a charger 'at intervals of not less than' a prescribed period. That sets the shortest gap allowed, not the longest, so on its words a re-check is never late. The first re-check, 'after the end of' a period, has no latest date either. The Act does say chargers must be 'periodically inspected', and we did not check the regulations. A 2026 Act replaces the rule with 'on or before the date of expiry', but it had not started by 22 December 2026.",
+  "summary": "The Electric Vehicles Charging Act 2022 requires repeat inspections of a charger 'at intervals of not less than' a prescribed period. That sets the shortest gap allowed, not the longest, so on its words a re-check is never late. The first re-check, 'after the end of' a period, has no latest date either. The Act does say chargers must be 'periodically inspected', and I did not check the regulations. A 2026 Act replaces the rule with 'on or before the date of expiry', but it had not started by 22 December 2026.",
   "provisions": [
    {
     "act": "2022/043-electric-vehicles-charging-act",
