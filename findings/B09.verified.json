@@ -1,33 +1,33 @@
 [
   {
     "id": "B09-01",
-    "title": "Under a 2025 law not yet started, a 31st egg makes holiday groceries an unlicensed import",
+    "title": "Bringing a 31st egg into Singapore can mean up to 12 months in jail",
     "kind": "cliff",
-    "summary": "Under sections of the Food Safety and Security Act 2025 that have not started, as far as we could find, one traveller may bring in food for private consumption without a licence if it weighs at most 15 kg and includes at most 30 eggs. All the conditions must be met, so a 31st egg takes the whole load outside the exemption. Unlicensed import would carry up to $5,000, 3 months' jail, or both, even without intent. The Singapore Food Agency's limit today is also 30 eggs, under older rules. The Minister can change the number.",
+    "summary": "The Animals and Birds Act says a 'bird' includes its eggs, and nobody may import a bird without a licence. The Singapore Food Agency lets each traveller bring in 30 chicken eggs from approved places for personal use. Above that you need a permit. Importing without a licence carries up to $10,000, 12 months' jail, or both. A 2025 Act will write the 30-egg limit into law and lower the maximum for people who had no reason to know the rule, to $5,000, 3 months' jail, or both. Those rules have not started. In November 2026 the agency said the current limits still apply.",
     "provisions": [
+      {
+        "act": "animals-and-birds-act",
+        "file": "section-002",
+        "label": "Animals and Birds Act 1965, s 2",
+        "quote": "“bird” includes domestic fowls, ducks, geese, turkeys, guinea fowls and pigeons of any age or sex and the eggs thereof"
+      },
+      {
+        "act": "animals-and-birds-act",
+        "file": "section-008",
+        "label": "Animals and Birds Act 1965, s 8(1)",
+        "quote": "a person must not import or tranship any animal, bird or veterinary biologics, except in accordance with a licence issued in that behalf by the Director-General"
+      },
+      {
+        "act": "animals-and-birds-act",
+        "file": "section-008",
+        "label": "Animals and Birds Act 1965, s 8(3)",
+        "quote": "liable on conviction to a fine not exceeding $10,000 or to imprisonment for a term not exceeding 12 months or to both"
+      },
       {
         "act": "2025/007-food-safety-and-security-act",
         "file": "section-044",
         "label": "Food Safety and Security Act 2025, s 44(1)(c)(ii)",
         "quote": "if any of the food is eggs — it is a clutch of not more than 30 eggs, or another number of eggs that is prescribed"
-      },
-      {
-        "act": "2025/007-food-safety-and-security-act",
-        "file": "section-044",
-        "label": "Food Safety and Security Act 2025, s 44(1)(d)",
-        "quote": "is imported by a single person who is an individual"
-      },
-      {
-        "act": "2025/007-food-safety-and-security-act",
-        "file": "section-043",
-        "label": "Food Safety and Security Act 2025, s 43(2)(a)",
-        "quote": "any food, or any prepacked food additive preparation, that is imported for private consumption"
-      },
-      {
-        "act": "2025/007-food-safety-and-security-act",
-        "file": "section-042",
-        "label": "Food Safety and Security Act 2025, s 42(1)",
-        "quote": "eggs and egg products"
       },
       {
         "act": "2025/007-food-safety-and-security-act",
@@ -37,28 +37,28 @@
       }
     ],
     "assumptions": [
-      "Sections 42 to 48 of the Act have started. No start notice for them was found.",
-      "No order under section 44(5) has set another number, and no exemption under section 320 or 321 applies.",
-      "The traveller has no import licence and consignment permit.",
-      "The food is for the traveller's own use and is not food of higher regulatory concern.",
-      "No due diligence defence under section 67 is made out."
+      "The eggs are chicken eggs in their shells, from a place the Singapore Food Agency approves, for the traveller's own use.",
+      "The traveller has no licence or permit, and nobody with one is importing the eggs for them.",
+      "The Singapore Food Agency's 30-egg limit is the only exception that applies.",
+      "For the comparison with the 2025 Act, sections 42 to 48 are treated as started and no other number has been set."
     ],
-    "example": "Tray of 30 eggs, 2 kg, one traveller: private consumption, Part 3 does not apply, no offence. Add one egg: 31 is more than 30, the exemption fails, and with no licence and permit section 48 applies: up to $5,000 or 3 months. A couple carrying 60 eggs: 30 each is fine, all 60 carried by one of them is an offence.",
-    "innocent": "Every allowance needs a line, the Minister can change the number by order, and a prosecutor would be unlikely to charge over one egg. The figures are maximums. A traveller who took all care and was caught out by something outside his control has a defence (section 67). If he knew, or should have known, that eggs are import-controlled, section 47 allows up to $15,000 or 6 months instead.",
-    "amended": "Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
+    "example": "One traveller with a tray of 30 eggs is within the limit. With 31 eggs and no permit, the maximum is $10,000, 12 months' jail, or both. A couple with 60 eggs may carry 30 each, but if one of them carries all 60, that person is over the limit.",
+    "innocent": "The Act itself sets no number. Thirty is the Singapore Food Agency's published limit, and we have not seen the order behind it. These are maximums, and a prosecutor would be unlikely to charge over one egg. Under the 2025 Act, a first offender who knew or should have known that eggs are controlled would face up to $15,000 or 6 months.",
+    "amended": "Animals and Birds Act: s 8 is amended only by Act 7 of 2025, s 322, for which no start notice was found. Searched the 2022 to 2026 Acts for this Act's name. Amended by Acts 2, 5, 9 and 15 of 2026 only in sections 35(6), 3(1) (motor vehicle), 4(3)(f) and 116(1)(d). The quoted sections are unchanged.",
     "wow": 5,
     "confidence": 4,
     "verdict": "holds with caveat",
-    "reason": "Sections 42 to 44, 47, 48, 67 and 320 were read in full. All the conditions in section 44(1) must be met, so a 31st egg takes the whole load out of the exemption. Caveats: the Minister can change the number by order, there is a due diligence defence for causes outside the traveller's control (section 67), and $5,000 or 3 months is only the strict-liability maximum. The Act dates from 2025; its quoted sections are unchanged since it was passed. The start date is set by Gazette notice and could not be checked in the text.",
-    "current": "created by Act 7 of 2025, which is only partly in force. No start notice was found for the sections quoted as of 22 December 2026, and the Singapore Food Agency says the existing personal import limits still apply.",
+    "reason": "Rebuilt on the law in force. Sections 42 to 44, 47, 48, 67 and 320 were read in full. All the conditions in section 44(1) must be met, so a 31st egg takes the whole load out of the exemption. Caveats: the Minister can change the number by order, there is a due diligence defence for causes outside the traveller's control (section 67), and $5,000 or 3 months is only the strict-liability maximum. The Act dates from 2025; its quoted sections are unchanged since it was passed. The start date is set by Gazette notice and could not be checked in the text.",
+    "current": "Section 8 of the Animals and Birds Act is as quoted. Section 322 of Act 7 of 2025 will take eggs for food out of it, but that section has not started. The Singapore Food Agency's page of 2 November 2026 says the Act is being brought in by phases and the current limits on food for private consumption continue to apply. A Singapore Food Agency document of August 2024 on hatching eggs states the same maximum.",
     "lean": "B09_01",
     "theorems": [
-      "over_thirty_eggs_is_always_an_offence: with more than 30 eggs and no licence and permit, the import is an offence whatever else is in the bag and however light it is",
-      "the_line_is_exactly_at_thirty: for any lawful personal load, changing only the number of eggs makes it an offence exactly when there are more than 30",
-      "thirty_fine_thirty_one_not: a 2 kg load with 30 eggs is lawful, with 31 it is not",
+      "today_the_line_is_at_thirty: without a licence, the maximum is 12 months exactly when there are more than 30 eggs",
+      "today_a_licence_is_enough: with a licence, any number of eggs is allowed",
+      "the_line_is_exactly_at_thirty: under the 2025 Act, changing only the number of eggs in a lawful personal load makes it an offence exactly when there are more than 30",
+      "the_2025_law_cuts_the_maximum: for the offence that needs no knowledge, the 2025 Act's maximum jail term is a quarter of today's",
       "sharing_the_eggs_saves_the_couple: 60 eggs split 30 each is lawful, all 60 carried by one person is an offence"
     ],
-    "rechecked": "Confirmed ss 42 to 48 and 67; the Act dates from 2025 and may not have started, so the title and summary now say so. Start dates checked on 22 December 2026."
+    "rechecked": "23 December 2026: read ss 2, 7 and 8 of the Animals and Birds Act, ss 44, 47, 48 and 322 of Act 7 of 2025, gazette notice S 709/2025, SFA's list of food for private consumption and SFA's hatching egg conditions of August 2024."
   },
   {
     "id": "B09-02",

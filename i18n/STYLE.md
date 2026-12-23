@@ -62,3 +62,4 @@ The owner on "One more tonne, and tax applies from the first.": "this sentence a
 - Name the thing: tonnes of carbon, income tax, a postal licence. Never "the first", "the excuse", "the line" or "either way" without saying what it refers to.
 - Write whole sentences with a verb. A clever short line that needs the picture to explain it fails.
 - Test: read it aloud, alone, to someone who has not seen the page. If they ask "what?", rewrite it.
+- Name the place and the person. Write "in Singapore", not "here", and say who the rule is about.

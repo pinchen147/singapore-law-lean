@@ -48,26 +48,6 @@ const shuts = (box, button) => {
 // ---- "What is Lean?" ----
 const lean = $('#lean');
 {
-  const reveal = $('.reveal', lean), n = { a: 3, b: 5 };
-  const draw = () => {
-    for (const k of ['a', 'b']) {
-      const box = $(`[data-num=${k}]`, lean);
-      $('output', box).textContent = n[k];
-      $$(`.${k} .pair`, lean).forEach((p, i) => p.classList.toggle('in', i < (n[k] - 1) / 2));
-      for (const x of $$('button', box)) x.disabled = n[k] + +x.dataset.by < 1 || n[k] + +x.dataset.by > 11;
-    }
-    $('.total', lean).textContent = n.a + n.b;
-  };
-  for (const x of $$('[data-by]', lean)) x.addEventListener('click', () => { n[x.closest('[data-num]').dataset.num] += +x.dataset.by; draw(); });
-  $('#prove', lean).addEventListener('click', () => {
-    lean.classList.add('proved');
-    reveal.replaceChildren($('template', lean).content.cloneNode(true));
-    const dare = $('.dare button', reveal);
-    dare.addEventListener('click', () => { $('.no', reveal).hidden = false; });
-    quiet(dare, !keys); dare.focus({ preventScroll: true });
-  });
-  lean.addEventListener('close', () => { lean.classList.remove('proved'); reveal.replaceChildren(); Object.assign(n, { a: 3, b: 5 }); draw(); }); // Next time it starts again.
-  draw();
   $('#what').addEventListener('click', () => shows(lean, $('#what')));
   shuts(lean, $('.x', lean));
 }
@@ -199,12 +179,8 @@ if (hero) {
   const plan = () => {
     clearTimeout(timer);
     hero.classList.toggle('playing', !still.matches);
-    hero.classList.remove('running');
     if (still.matches || hover || focus || document.hidden) return;
-    const time = +(held ? hero.dataset.hold : hero.dataset.every);
-    timer = setTimeout(() => { if (!$('dialog[open]')) { held = false; show(now + 1); } plan(); }, time);
-    // The line on the current tile fills up in the same time.
-    void hero.offsetWidth; hero.style.setProperty('--every', `${time}ms`); hero.classList.add('running');
+    timer = setTimeout(() => { if (!$('dialog[open]')) { held = false; show(now + 1); } plan(); }, +(held ? hero.dataset.hold : hero.dataset.every));
   };
   const hold = () => { held = true; plan(); };
   // Only a change the reader asked for is announced.

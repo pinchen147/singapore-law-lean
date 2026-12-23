@@ -81,7 +81,7 @@ const heroData = real ? JSON.parse(fs.readFileSync(path.join(SITE, '../data/hero
 const expectedIn = (code) => heroData.slides.map((s) => {
   const file = path.join(I18N, `ui.${code}.json`), own = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
   const say = (k, vars = {}) => (own[k] || enUi[k]).replace(/\{(\w+)\}/g, (_, v) => vars[v]);
-  const term = (m) => (m === 0 ? say('diagram.none') : m % 12 ? say(m === 1 ? 'diagram.month' : 'diagram.months', { n: m }) : say(m === 12 ? 'diagram.year' : 'diagram.years', { n: m / 12 }));
+  const term = (m) => (m === 0 ? say('diagram.none') : m % 12 || m === 12 ? say(m === 1 ? 'diagram.month' : 'diagram.months', { n: m }) : say(m === 12 ? 'diagram.year' : 'diagram.years', { n: m / 12 }));
   const said = (v) => v[code] ?? v.en;
   if (s.chart) return { finding: s.finding, own: s.chart.scenarios.map((c) => c.drop && format(c.points[c.drop[1]][0])), chart: s.chart.scenarios.map((c) => c.points.map((p) => s.chart.readouts.map((r) => format(p[r.column], r)))), strip: s.chart.strip && s.chart.scenarios.map((c) => c.points.map((p) => p[s.chart.strip.column])) };
   if (!s.diagram) return { finding: s.finding };
@@ -102,12 +102,12 @@ const panelWants = (s, code) => {
   const say = (k, v = {}) => own[k].replace(/\{(\w+)\}/g, (_, x) => v[x]), count = (n) => say(`scene.${name}.n`, { n: n.toLocaleString('en-SG') });
   if (s.chart) {
     const { points, drop } = s.chart.scenarios[0], kept = name === 'payday' ? 2 : 1;
-    return { name, two: drop.map((k) => [count(points[k][0]), money(points[k][kept])]), why: say(`scene.${name}.why`), note: say(`scene.${name}.note`), days: name === 'payday' ? points.map((q) => [count(q[0]), money(q[2]), q[2]]) : null, drop: drop[1], best: points[drop[0]][kept] };
+    return { name, two: drop.map((k) => [count(points[k][0]), money(points[k][kept])]), why: say(`scene.${name}.why`), note: say(`scene.${name}.note`), days: name === 'payday' ? points.filter((q) => q[0] <= 72).map((q) => [count(q[0]), money(q[2]), q[2], money(q[1]), q[0]]) : null, drop: drop[1], best: points[drop[0]][kept] };
   }
   const d = s.diagram, two = PAIRS[s.finding].map((k) => d.states[k]), said = (v) => v[code] ?? v.en;
   if (two[0].bad || !two[1].bad || two[0].jail >= two[1].jail) fail('scene', s.finding, 'the two sides are the wrong way round');
   if (d.stepper && Object.entries(d.states).some(([k, x]) => x.bad !== +k >= +PAIRS[s.finding][1])) fail('scene', s.finding, 'the line is not where the drawing puts it');
-  const jail = (m) => (!m ? say('scene.nojail') : m % 12 ? say(m === 1 ? 'diagram.month' : 'diagram.months', { n: m }) : say(m === 12 ? 'diagram.year' : 'diagram.years', { n: m / 12 }));
+  const jail = (m) => (!m ? say('scene.nojail') : m % 12 || m === 12 ? say(m === 1 ? 'diagram.month' : 'diagram.months', { n: m }) : say(m === 12 ? 'diagram.year' : 'diagram.years', { n: m / 12 }));
   const label = (k) => (d.stepper ? count(+k) : said(d.choices[0].options.find((o) => o.value === k.split(',')[0]).label));
   return { name, two: PAIRS[s.finding].map((k, i) => [label(k), jail(two[i].jail)]), why: say(`scene.${name}.why`), note: say(`scene.${name}.note`, { real: money(two[0].fine), candy: money(two[1].fine) }) };
 };
@@ -211,7 +211,7 @@ const LAYOUT = `(() => {
   if (document.documentElement.scrollWidth > w) out.push('page scrolls sideways');
   const name = (e) => e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '');
   for (const e of document.querySelectorAll('body *')) {
-    if (e.closest('pre, .scroll, .vh, .skip, .off, details:not([open]) > :not(summary), .jump, .sections, .stroke, .world') || !e.getClientRects().length) continue;
+    if (e.closest('pre, .scroll, .vh, .skip, .off, details:not([open]) > :not(summary), .jump, .sections, .stroke, .world, .bill') || !e.getClientRects().length) continue;
     const r = e.getBoundingClientRect();
     if (r.width && (r.right > w + 1 || r.left < -1)) out.push(name(e) + ' leaves the screen');
     if (!e.closest('svg') && getComputedStyle(e).display !== 'inline' && e.scrollWidth > e.clientWidth + 2 && e.clientWidth && !e.querySelector('.stage') && !e.matches('.stage, .scene') && !['INPUT', 'SELECT'].includes(e.tagName)) out.push(name(e) + ' text overflows its box');
@@ -336,8 +336,6 @@ const TOUR = `(async () => {
   await wait(2200); check(at() === 1, 'did not move on after 10 seconds');
   check(status() === '', 'an automatic change was announced');
   check(dots.filter((d) => d.getAttribute('aria-current')).length === 1 && dots[1].getAttribute('aria-current') === 'true', 'the current tile is not marked');
-  const line = () => hero.querySelector('.jump [aria-current] i').getAnimations().length === 1 && hero.getAnimations({ subtree: true }).filter((a) => a.animationName === 'next').length === 1;
-  check(line(), 'the line on the current tile does not fill up');
   check(+hero.dataset.hold >= 2 * hero.dataset.every, 'a chosen result does not stay longer');
   hero.dataset.every = '200'; await restart(); check(await moves(), 'does not go on by itself');
   enter(); check(!(await moves()), 'does not pause on hover'); leave(); check(await moves(), 'does not go on after hover');
@@ -348,7 +346,7 @@ const TOUR = `(async () => {
     'a name': () => dots[2].click(),
     'the slider': () => { const s = $('.slider input'); s.value = 3; s.dispatchEvent(new Event('input', { bubbles: true })); },
   };
-  for (const [name, use] of Object.entries(uses)) { await restart(); use(); leave(); check(!(await moves()), 'does not stay longer after ' + name); check(line(), 'the line does not show the longer stay after ' + name); await wait(700); check(await moves(), 'does not go on again after ' + name); }
+  for (const [name, use] of Object.entries(uses)) { await restart(); use(); leave(); check(!(await moves()), 'does not stay longer after ' + name); await wait(700); check(await moves(), 'does not go on again after ' + name); }
   hero.dataset.hold = '30000';
   dots[3].click(); check(at() === 3 && status() === dots[3].textContent, 'a name does not open and announce its slide');
   const swipe = (dx, dy, target = $('.on .headline')) => { const T = (x, y) => new Touch({ identifier: 1, target, clientX: x, clientY: y }); target.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [T(200, 200)], changedTouches: [T(200, 200)] })); target.dispatchEvent(new TouchEvent('touchend', { bubbles: true, changedTouches: [T(200 + dx, 200 + dy)] })); };
@@ -428,7 +426,7 @@ const STAGE = (want) => `(async () => {
   const count = { payday: [7, 7], kidney: [1, 10], letters: [3, 4], eggs: [30, 31] }[want.name], drawn = { payday: '.heap rect', kidney: 'path:not(.ground)', letters: 'g', eggs: 'ellipse' }[want.name];
   if (count) check($$('.side').map((x) => x.querySelectorAll('svg ' + drawn).length).join() === count.join(), 'the small pictures show the wrong number');
   check(!$('.quiz, fieldset, [data-guess]'), 'asks a question');
-  check(!/\\d/.test($('.world').textContent), 'a number is written in the drawing');
+  check(!/\\d/.test($('.world')?.textContent ?? ''), 'a number is written in the drawing');
   const red = getComputedStyle($$('.side strong')[1]).color; check(red !== getComputedStyle($$('.side strong')[0]).color, 'the surprising number is not marked');
   const scene = $('.scene').getBoundingClientRect(), box = card.getBoundingClientRect();
   if (innerWidth >= 1200 && document.documentElement.lang === 'en-SG') check(box.height <= 560, 'is ' + Math.round(box.height) + ' px tall');
@@ -439,22 +437,28 @@ const STAGE = (want) => `(async () => {
     const y = $('.why').getBoundingClientRect(); check(y.top >= s[1].bottom - 1 || Math.max(w[1].right, w[3].right) <= y.left + 1, key + ': the numbers touch the sentence');
   };
   fits('at first');
+  // The bite sticks out of a banknote on purpose, so only the day written on it is measured.
+  check($$('.bill').every((x) => { const r = document.createRange(); r.selectNodeContents(x); const a = r.getBoundingClientRect(), b = x.getBoundingClientRect(); return a.left >= b.left && a.right <= b.right && a.top >= b.top && a.bottom <= b.bottom; }), 'a day does not fit on its banknote');
   if (innerWidth >= 1200) {
     scrollTo(0, 0); await new Promise((r) => requestAnimationFrame(r));
     const at = (q) => document.querySelector(q).getBoundingClientRect(), row = [...document.querySelectorAll('.jump button')].map((x) => Math.round(x.getBoundingClientRect().top));
     check(document.querySelectorAll('.jump').length === 1 && !document.querySelector('.dots') && new Set(row).size === 1, 'the names are not one row');
-    for (const q of ['h1', '.totals', '.on .headline', '.on .stage']) check(at(q).top >= at('.top').bottom - 1 && at(q).bottom <= 900, q + ' is not on the first screen: ends at ' + Math.round(at(q).bottom));
+    for (const q of ['h1', '.how', '.totals', '.on .headline', '.on .scene']) check(at(q).top >= at('.top').bottom - 1 && at(q).bottom <= 900, q + ' is not on the first screen: ends at ' + Math.round(at(q).bottom));
     const all = [...document.querySelectorAll('.stage')].map((x) => x.getBoundingClientRect().height); check(Math.max(...all) - Math.min(...all) <= 48, 'the scenes differ in height: ' + all.map(Math.round)); check(at('.jump').top - Math.max(...[...document.querySelectorAll('.stage')].map((x) => x.getBoundingClientRect().bottom)) <= 90, 'a gap above the names');
   }
-  for (const x of $$('.label')) { const r = x.getBoundingClientRect(), u = scene.height / 600, i = x.matches('.l1') ? 608 : 352, mid = scene.left + scene.width / 2 + (i - 480) * u; check(r.left >= mid - 112 * u && r.right <= mid + 112 * u && r.top >= scene.top + 416 * u && r.bottom <= scene.top + 488 * u, 'a tag is too small for "' + text(x) + '"'); }
+  for (const x of $$('.label')) { const scene = $('.scene').getBoundingClientRect(), r = x.getBoundingClientRect(), u = scene.height / 600, i = x.matches('.l1') ? 608 : 352, mid = scene.left + scene.width / 2 + (i - 480) * u; check(r.left >= mid - 112 * u && r.right <= mid + 112 * u && r.top >= scene.top + 416 * u && r.bottom <= scene.top + 488 * u, 'a tag is too small for "' + text(x) + '"'); }
   if (want.days) {
     const slider = $('input'), [less, more] = $$('[data-by]'), live = () => two()[1], tall = box.height, cut = () => parseFloat($$('.heap')[1].style.clipPath.slice(6));
     check([...$$('button'), slider].every((x) => { const r = x.getBoundingClientRect(); return r.width >= 40 && r.height >= 40; }), 'a control is too small');
     const at = (v, how) => {
-      const [day, kept, amount] = want.days[v]; check(live()[0] === day && live()[1] === kept, how + ' day ' + day + ' shows ' + live());
+      const [day, kept, amount, tax, n] = want.days[v]; check(live()[0] === day && live()[1] === kept, how + ' day ' + day + ' shows ' + live());
       check(two()[0].join() === want.two[0].join(), 'the 60th day changes'); check(Math.abs(cut() - (100 - amount / 700)) < .02, day + ': the pile is ' + cut());
       check((getComputedStyle($$('.side strong')[1]).color === red) === (v >= want.drop && amount < want.best), day + ': the colour is wrong'); check(text({ textContent: slider.getAttribute('aria-valuetext') }).includes(kept), day + ' is not announced');
-      const s = $('.scene').getBoundingClientRect(), k = $('.case').getBoundingClientRect(); check((k.left + k.right) / 2 > s.left && (k.left + k.right) / 2 < s.right && k.top >= s.top, day + ': the briefcase is out of the picture');
+      const all = $$('.bill'), taxed = card.classList.contains('taxed');
+      check(all.length === 72 && all.every((x, i) => text(x) === String(i + 1) && x.classList.contains('in') === i < n), day + ': the calendar shows the wrong days');
+      check(taxed === (n > 60) && taxed === (tax !== want.days[0][3]), day + ': the notes are bitten on the wrong days');
+      check(text($('.cal-days')) === day && text($('.cal-tax strong')) === tax, day + ': the top of the calendar shows ' + text($('.cal-top')));
+      check($('.cal').getBoundingClientRect().bottom <= $('.turns').getBoundingClientRect().top + 1 && $('.cal-top').scrollWidth <= $('.cal-top').clientWidth, day + ': the calendar does not fit');
       check(Math.abs(card.getBoundingClientRect().height - tall) < 1, 'the height changes'); 
     };
 
@@ -525,14 +529,9 @@ const popup = async (t, origin) => {
       if (after[2] !== 24) bad(`${how}: the page moved to ${after[2]}`);
     }
     await click(...(await centre('#what')));
-    // Odd numbers only, sums that are right, nothing beyond the question before "Prove it", and a refusal after it.
-    const steps = await t.run(`(() => { const d = document.querySelector('#lean'), q = (x) => d.querySelector(x), out = [], n = (k) => +q('[data-num=' + k + '] output').textContent, seen = (k) => [...d.querySelectorAll('.' + k + ' .pair')].filter((x) => x.classList.contains('in')).length;
-      const right = () => n('a') % 2 === 1 && n('b') % 2 === 1 && +q('.total').textContent === n('a') + n('b') && seen('a') * 2 + 1 === n('a') && seen('b') * 2 + 1 === n('b');
-      if (!right() || n('a') !== 3 || n('b') !== 5) out.push('opens with the wrong sum'); if (q('.reveal').textContent.trim()) out.push('gives the proof away');
-      for (const k of ['a', 'b']) for (const by of ['2', '-2']) for (let i = 0; i < 7; i++) { q('[data-num=' + k + '] [data-by="' + by + '"]').click(); if (!right()) out.push('wrong sum at ' + n('a') + ' + ' + n('b')); }
-      q('#prove').click(); if (!q('.reveal .no').hidden) out.push('refuses before the claim'); if (q('.num').getClientRects().length) out.push('the numbers stay after the proof');
-      q('.dare button').click(); if (q('.no').hidden) out.push('does not refuse the false claim'); if (!d.contains(document.activeElement)) out.push('loses the focus'); return out; })()`);
-    for (const x of steps) bad(x);
+    // One still picture: pairs, and one left over on each side that becomes a pair in the sum. Nothing to press but the close button.
+    const still = await t.run("(() => { const d = document.querySelector('#lean'), n = [...d.querySelectorAll('.sum circle')], x = (c) => +c.getAttribute('cx'); return [d.querySelectorAll('button').length, n.filter((c) => x(c) < 140).length, n.filter((c) => x(c) > 140 && x(c) < 320).length, n.filter((c) => x(c) > 320).length, d.querySelectorAll('.one').length, d.querySelector('.sum svg').textContent].join(); })()");
+    if (still !== '1,3,5,8,4,3+5=8') bad(`the picture shows ${still}`);
     if (w > 1000 && (await t.run("(() => { const b = document.querySelector('#lean .body'); return b.scrollHeight - b.clientHeight; })()")) > 1) bad('the proof needs scrolling on a desktop screen');
     await t.run(AXE); for (const x of await t.run(axeRun())) fail('accessibility', `${at}, popup open`, x);
     for (const x of await t.run(LAYOUT)) fail('overflow', `${at}, popup open`, x);
@@ -646,7 +645,7 @@ const steady = async (t, origin) => {
 };
 // Each drawing in every language, and its moment: once when it comes into view, again on a click, never with reduced motion.
 const scenes = async (t, origin) => {
-  const RUNS = "document.getAnimations().filter((a) => a.effect.target.closest('.world') && a.playState === 'running')", wait = (ms) => t.run(`new Promise((r) => setTimeout(r, ${ms}))`);
+  const RUNS = "document.getAnimations().filter((a) => a.effect.target.closest('.world, .cal') && a.playState === 'running')", wait = (ms) => t.run(`new Promise((r) => setTimeout(r, ${ms}))`);
   const pick = (i) => t.run(`document.querySelectorAll('.jump button')[${i}].click(); document.querySelector('.on .scene').scrollIntoView({ block: 'center' })`);
   for (const [w, h] of [[390, 844], [1440, 900]]) {
     await t.size(w, h); await t.scheme('light', 'reduce');
@@ -660,7 +659,7 @@ const scenes = async (t, origin) => {
     }
     await t.scheme('light', 'no-preference'); await t.go(`${origin}/`);
     for (const [i, s] of heroData.slides.entries()) {
-      const bad = (x) => fail('scene', `/ ${s.finding} at ${w}`, x), look = "[...document.querySelectorAll('.on .world :is(g, path, p)')].map((x) => { const r = x.getBoundingClientRect(); return [r.left, r.top, r.width].map(Math.round) + getComputedStyle(x).opacity; }).join(';')";
+      const bad = (x) => fail('scene', `/ ${s.finding} at ${w}`, x), look = "[...document.querySelectorAll('.on .world :is(g, path, p), .on .bill')].map((x) => { const r = x.getBoundingClientRect(), c = getComputedStyle(x); return [r.left, r.top, r.width].map(Math.round) + c.opacity + c.backgroundColor; }).join(';')";
       await t.send('Page.bringToFront'); await pick(i); await wait(250); if (!(await t.run(`${RUNS}.length`))) bad('does not play when it comes into view');
       await wait(3200); if (await t.run(`${RUNS}.length`)) bad('never comes to rest'); const rest = await t.run(look);
       await t.run("document.querySelector('.on .scene').click()"); await wait(200); if (!(await t.run(`${RUNS}.length`))) bad('does not replay on a click'); if ((await t.run(look)) === rest) bad('nothing changes while it plays');

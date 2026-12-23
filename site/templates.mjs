@@ -147,7 +147,7 @@ export function makeSite(data) {
     const actLink = (id, name) => (actById.has(id) ? `<a href="${base}acts/${id}/"${enAttr}>${esc(name)}</a>` : en(name));
     const findingUrl = (f) => `${base}findings/${slug(f.id)}/`;
 // The Act and the section behind a finding: what hero.json names for a headline, or else the first words quoted. Act names stay in English.
-    const cites = new Map(slides.map((x) => [x.f, x.cite]));
+    const cites = new Map([...slides.map((x) => [x.f, x.cite]), ...Object.entries(hero.cites ?? {}).map(([id, c]) => [findings.find((f) => f.id === id), c])]);
     const from = (f) => {
       const c = cites.get(f), p = f.provisions?.[0];
       if (!c && !p) return '';
@@ -161,20 +161,17 @@ export function makeSite(data) {
     // One menu for the whole site: a summary, and a list of links or buttons. app.js adds the arrow keys.
     const pickerHtml = (cls, label, now, items) => `<details class="menu ${cls}"><summary><span class="label${cls === 'lang' ? ' vh' : ''}">${t(label)}: </span><span class="now">${now}</span></summary><ul>${items}</ul></details>`;
 
-    // "What is Lean?": odd + odd = even, tried with a few numbers and then proved for all of them, as in cases/Explainer.lean.
+    // "What is Lean?": odd + odd = even, one still picture and the proof in words, as in cases/Explainer.lean.
     const proof = `<a href="${REPO}/blob/main/cases/Explainer.lean">${t('lean.file')}</a>`;
-    // Dots in pairs, up to 11 on each side. The one left over stands nearest the middle: above on the left, below on the right.
-    const dots = (side) => `<g class="${side < 0 ? 'a' : 'b'}">${Array.from({ length: 5 }, (_, i) => { const x = 270 + side * (90 + i * 40); return `<g class="pair"><circle cx="${x}" cy="28" r="16"/><circle cx="${x}" cy="70" r="16"/></g>`; }).join('')}<circle class="one" cx="${270 + side * 48}" cy="${side < 0 ? 28 : 70}" r="16"/></g>`;
-    const number = (id, n) => `<span class="num" data-num="${id}"><button type="button" data-by="-2"><span aria-hidden="true">−</span><span class="vh">${t('lean.less')}</span></button><output>${n}</output><button type="button" data-by="2"><span aria-hidden="true">+</span><span class="vh">${t('lean.more')}</span></button></span><span class="any">${t('lean.any')}</span>`;
+    // 3 + 5 = 8 in dots. Each odd number is pairs and one left over, in red; in the sum the two left over stand together.
+    const dot = (x, y, one) => `<circle${one ? ' class="one"' : ''} cx="${x}" cy="${y}" r="15"/>`, pairs = (...xs) => xs.map((x) => dot(x, 24) + dot(x, 64)).join('');
+    const sum = `<svg viewBox="0 0 540 136" role="img" aria-label="3 + 5 = 8">${pairs(50)}${dot(90, 64, 1)}${pairs(190, 230)}${dot(270, 64, 1)}${pairs(370, 410, 450)}${dot(490, 24, 1)}${dot(490, 64, 1)}${[[70, 3], [140, '+'], [230, 5], [320, '='], [430, 8]].map(([x, c]) => `<text x="${x}" y="126">${c}</text>`).join('')}</svg>`;
     const leanDialog = `<dialog id="lean" aria-labelledby="lean-title"><div class="inside">
 <header><h2 id="lean-title">${t('nav.lean')}</h2><button type="button" class="x"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span class="vh">${t('lean.close')}</span></button></header>
 <div class="body"><p>${t('lean.tag')}</p><p class="claim">${t('lean.claim')}</p>
-<div class="sum"><svg viewBox="0 0 540 98" aria-hidden="true">${dots(-1)}${dots(1)}</svg>
-<p>${number('a', 3)}<b>+</b>${number('b', 5)}<b>=</b><output class="total">8</output><span class="any">${t('lean.even')}</span></p></div>
-<div class="before"><p>${t('lean.try')}</p><button type="button" class="btn" id="prove">${t('lean.prove')}</button></div>
-<div class="reveal" role="status"></div>
-<template><p>${t('lean.why')}</p><p class="holds"><strong>${t('lean.verdict')}</strong></p><p class="dare"><button type="button" class="btn">${t('lean.odd')}</button> <strong class="no" hidden>${t('lean.no')}</strong></p>
-<p>${t('lean.law')} ${proof}</p></template></div>
+<div class="sum">${sum}</div>
+<p>${t('lean.why')}</p><p><strong>${t('lean.verdict')}</strong></p>
+<p>${t('lean.law')} ${proof}</p></div>
 </div></dialog>`;
 
     // The box that a finding or a reference opens in. app.js fills it from the row and from the finding's own page.
@@ -315,7 +312,7 @@ ${stageHtml(x, i) || card(x, `chart${i + 1}`) || `<div class="card"><h3>${t('her
     const icon = (d, cls = '') => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"${cls && ` class="${cls}"`}><path d="${d}"/></svg>`;
     const heroHtml = (totals) => {
       const lead = findings.length
-        ? `<h1>${t('home.title')}</h1>`
+        ? `<h1>${t('home.title')}</h1><p class="how">${t('home.how')}</p>`
         : `<h1>${t('hero.empty.title')}</h1><p class="lede">${t('hero.empty.text')}</p>`;
       const intro = `<div class="wrap intro">${lead}</div>
 ${totals}`;
@@ -325,7 +322,7 @@ ${totals}`;
 <section class="hero wrap" id="hero" data-every="10000" data-hold="30000" aria-labelledby="hero-label"><span class="vh" id="hero-label">${t('hero.label')}</span>
 <div class="slides">${slides.map(slideHtml).join('\n')}</div>
 <div class="six js"><div class="six-top"><h2 id="six-label">${t('tile.title', { n: code === 'en' ? ['', '', 'Two', 'Three', 'Four', 'Five', 'Six'][slides.length] ?? slides.length : slides.length })}</h2></div>
-<div class="jump" role="group" aria-labelledby="six-label">${slides.map((x, i) => `<button type="button"${i ? '' : ' aria-current="true"'}>${tile(x, { ...words, title: el('span', field(x.f, 'title')) })}<i></i></button>`).join('')}</div></div>
+<div class="jump" role="group" aria-labelledby="six-label">${slides.map((x, i) => `<button type="button"${i ? '' : ' aria-current="true"'}>${tile(x, { ...words, title: el('span', field(x.f, 'title')) })}</button>`).join('')}</div></div>
 <p class="vh" role="status" id="hero-status"></p>
 <div class="others nojs"><p>${t('hero.others')}</p><ul>${slides.slice(1).map(({ f }) => `<li><a href="${findingUrl(f)}"${field(f, 'title').attr}>${esc(field(f, 'title').text)}</a></li>`).join('')}</ul></div>
 </section>`;
@@ -349,8 +346,8 @@ ${totals}`;
 <p class="none" data-none role="status" hidden>${t(none)}</p>`;
 
     const findingsHtml = `<section id="findings" class="block wrap">
-<h2>${t('nav.findings')}</h2><p class="lede">${t('findings.intro')}</p>
-${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<ul class="three">${featured.map((f) => `<li><h3${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h3><p class="from">${from(f)}</p>${!ui.en[`featured.${slug(f.id)}`] || missing(`featured.${slug(f.id)}`) ? el('p', field(f, 'summary')) : `<p>${t(`featured.${slug(f.id)}`)}</p>`}<p><a href="${findingUrl(f)}"${opens(f)}>${t('findings.see')}<span class="vh">: ${esc(field(f, 'title').text)}</span></a></p></li>`).join('')}</ul>
+<h2>${findings.length ? t('findings.full', { n: num(findings.length) }) : t('nav.findings')}</h2><p class="lede">${t('findings.intro')}</p>
+${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<ul class="three">${featured.map((f) => `<li><h3${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h3><p class="from">${from(f)}</p>${ui.en[`featured.${slug(f.id)}.cost`] && !missing(`featured.${slug(f.id)}.cost`) ? `<p class="cost">${t(`featured.${slug(f.id)}.cost`)}</p>` : ''}${!ui.en[`featured.${slug(f.id)}`] || missing(`featured.${slug(f.id)}`) ? el('p', field(f, 'summary')) : `<p>${t(`featured.${slug(f.id)}`)}</p>`}<p><a href="${findingUrl(f)}"${opens(f)}>${t(f.lean ? 'hero.link' : 'hero.link.words')}<span class="vh">: ${esc(field(f, 'title').text)}</span></a></p></li>`).join('')}</ul>
 <div class="list" data-first="${FIRST}"><div class="titled"><h3>${t('findings.all')}</h3>${search('find', 'findings.search')}</div><div class="bar js"><div class="chips" role="group" aria-labelledby="kind-label"><span class="vh" id="kind-label">${t('findings.filter')}</span>${chip('kind', '', t('filter.all'), findings.length)}${kinds.map((k) => chip('kind', k, kindName(k), findings.filter((f) => f.kind === k).length)).join('')}</div></div>
 <ul class="rows" id="rows">${findings.map(row).join('\n')}</ul>
 ${listEnd(findings.length, 'findings.none')}</div>`}

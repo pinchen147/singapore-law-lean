@@ -1,9 +1,7 @@
 {
   "site.name": "Undang-undang Singapura dalam Lean",
   "site.description": "Apa yang berlaku jika anda mengikut Akta-akta Singapura perkataan demi perkataan? Hasil yang mengejutkan, setiap satunya dengan kata-kata undang-undang yang tepat, dan kebanyakannya dengan bukti yang diterima oleh penyemak bukti Lean.",
-
   "skip": "Terus ke kandungan",
-
   "nav.label": "Utama",
   "nav.findings": "Penemuan",
   "nav.references": "Rujukan",
@@ -11,11 +9,8 @@
   "nav.coverage": "Liputan",
   "nav.lean": "Apa itu Lean?",
   "nav.sections": "Bahagian halaman ini",
-
   "lang.label": "Bahasa",
-
   "sample.banner": "Data contoh. Setiap Akta, angka dan penemuan di halaman ini direka semata-mata.",
-
   "hero.link": "Lihat undang-undang dan buktinya",
   "hero.link.words": "Lihat kata-kata yang tepat",
   "hero.label": "Penemuan yang mengejutkan",
@@ -25,7 +20,7 @@
   "tile.b15-02": "Beli buah pinggang untuk anak anda",
   "tile.b27-03": "Hantar {n} pucuk surat bagi pihak kawan",
   "tile.b23-04": "Keluarkan {n} tan karbon",
-  "tile.b09-01": "Bawa masuk {n} biji telur, di bawah undang-undang baharu",
+  "tile.b09-01": "Bawa {n} biji telur ke Singapura",
   "tile.years": "Penjara hingga {n} tahun",
   "tile.months": "Penjara hingga {n} bulan",
   "tile.tax": "Cukai {n}",
@@ -33,12 +28,10 @@
   "hero.words": "Apa kata undang-undang",
   "hero.empty.title": "Apa kata Akta-akta Singapura, perkataan demi perkataan?",
   "hero.empty.text": "Kami sedang membaca setiap Akta dan menyemak bahagian yang mengejutkan dengan Lean, program yang menerima sesuatu bukti hanya apabila setiap langkahnya sah. Penemuan akan muncul di sini setelah lulus semakan.",
-
   "chart.scenarios": "Senario",
   "chart.move": "Gerakkan peluncur: {label}",
   "chart.table": "Lihat angkanya",
   "chart.computed": "Setiap titik dikira daripada peraturan itu dalam Lean.",
-
   "diagram.jail": "Tempoh penjara paling lama",
   "diagram.fine": "Denda tertinggi",
   "diagram.none": "Tiada",
@@ -48,7 +41,6 @@
   "diagram.years": "Hingga {n} tahun",
   "diagram.upto": "Hingga {amount}",
   "diagram.computed": "Setiap hasil di sini dikira daripada peraturan itu dalam Lean.",
-
   "totals.label": "Jumlah",
   "totals.acts": "Akta dibaca",
   "totals.sections": "Seksyen",
@@ -56,9 +48,9 @@
   "totals.findings": "Penemuan",
   "totals.theorems": "Teorem Lean",
   "totals.pending": "Belum siap",
-
   "findings.intro": "Setiap penemuan datang daripada kata-kata sesebuah Akta. Buka satu untuk melihat kata-kata yang tepat, angkanya dan bila ia terpakai.",
-  "findings.all": "Semua penemuan",
+  "findings.full": "Semua {n} penemuan",
+  "findings.all": "Senarai penuh",
   "findings.filter": "Jenis penemuan",
   "findings.search": "Cari penemuan",
   "findings.none": "Tiada penemuan yang sepadan. Kosongkan carian atau pilih jenis lain.",
@@ -67,10 +59,7 @@
   "findings.open": "Buka halaman penuh",
   "findings.loading": "Memuatkan butiran",
   "findings.failed": "Butiran tidak dapat dimuatkan. Sila buka halaman penuh.",
-  "findings.see": "Lihat perbandingan",
-
   "filter.all": "Semua",
-
   "kind.cliff": "Lonjakan mendadak",
   "kind.penalty": "Hukuman terbalik",
   "kind.contradiction": "Percanggahan",
@@ -78,7 +67,6 @@
   "kind.order": "Urutan penting",
   "kind.reference": "Rujukan hilang",
   "kind.oddity": "Keganjilan",
-
   "finding.back": "Semua penemuan",
   "finding.numbers": "Contoh",
   "finding.conditions": "Bila ini terpakai",
@@ -108,7 +96,6 @@
   "finding.copied": "Pautan disalin",
   "finding.previous": "Penemuan sebelumnya",
   "finding.next": "Penemuan seterusnya",
-
   "start.title": "Tarikh kuat kuasa Akta lebih baharu yang terlibat, disemak pada {date}:",
   "start.on": "Berkuat kuasa sejak {date}",
   "start.in": "Berkuat kuasa sebahagiannya, termasuk bahagian yang digunakan di sini",
@@ -118,7 +105,6 @@
   "start.none": "Tiada notis kuat kuasa ditemui",
   "start.source": "Sumber: {host}",
   "start.unopened": "Kami melihat maklumat ini dalam hasil carian tetapi tidak membuka halaman rasminya.",
-
   "refs.caution": "Ini tafsiran kami sendiri terhadap teks itu, bukan dapatan rasmi.",
   "refs.count": "{broken} daripada {total} rujukan sudah rosak, dalam {acts} Akta. Rujukan itu menunjuk kepada sesuatu yang telah dipindahkan, dimansuhkan atau tidak pernah wujud.",
   "refs.empty": "Semakan rujukan belum diterbitkan.",
@@ -136,7 +122,6 @@
   "refs.absent": "Tidak wujud",
   "refs.repealed": "Dimansuhkan",
   "refs.moved": "Berpindah",
-
   "reason.old-law-on-purpose": "Akta itu memang merujuk kepada undang-undang lama, sebelum ia diubah",
   "reason.text-being-amended": "Kata-kata itu sedang dipinda, jadi sasarannya memang akan berubah atau ditambah",
   "reason.misread-by-the-checker": "Penyemak kami tersalah baca kata-kata itu",
@@ -145,13 +130,11 @@
   "reason.added-later": "Ditambah atau diubah selepas 31 Disember 2021, iaitu tarikh teks kami",
   "reason.spent": "Dibuang kerana tujuannya sudah selesai",
   "reason.renumbered": "Sasarannya kini mempunyai nombor baharu",
-
   "where.section": "Seksyen {n}",
   "cite.one": "seksyen {a}",
   "cite.two": "seksyen {a} dan {b}",
   "where.article": "Perkara {n}",
   "where.schedule": "Jadual {n}",
-
   "acts.intro": "Setiap Akta yang kami baca. Sifar di bawah penemuan bermakna kami tiada apa-apa untuk dilaporkan; ia tidak bermakna Akta itu bebas daripada kesilapan.",
   "acts.filter": "Topik",
   "acts.search": "Cari Akta",
@@ -165,7 +148,6 @@
   "acts.next": "Seterusnya",
   "acts.none": "Tiada Akta yang sepadan. Kosongkan carian atau pilih topik lain.",
   "acts.empty": "Senarai Akta belum diterbitkan.",
-
   "topic.tax": "Cukai",
   "topic.cpf": "CPF dan simpanan",
   "topic.housing": "Perumahan",
@@ -175,7 +157,6 @@
   "topic.crime": "Jenayah",
   "topic.business": "Perniagaan",
   "topic.other": "Lain-lain",
-
   "act.back": "Semua Akta",
   "act.edition": "Teks yang digunakan: {edition}, undang-undang pada 31 Disember 2021.",
   "act.findings": "Penemuan dalam Akta ini",
@@ -189,7 +170,6 @@
   "act.changed.sections": "Seksyen yang diubah",
   "act.changed.repeals": "Memansuhkan Akta ini",
   "act.lean": "Buka struktur Akta ini dalam Lean",
-
   "method.title": "Apakah yang boleh dibuktikan Lean?",
   "method.intro": "Lean ialah penyemak bukti matematik. Beri ia satu peraturan dan beberapa syarat, dan ia menerima kesimpulan hanya jika setiap langkahnya sah. Ia tidak dapat memberitahu anda sama ada kami membaca undang-undang dengan betul, atau apa yang akan diputuskan mahkamah.",
   "method.which": "Undang-undang mana yang diliputi?",
@@ -216,24 +196,20 @@
   "method.check.3": "Semak setiap bukti. Setiap fail sepatutnya memaparkan PASS.",
   "method.sources": "Sumber",
   "method.lede": "Bagaimana kami menulis sebahagian daripada Akta-akta Singapura dalam Lean, dan apa yang ditunjukkan dan tidak ditunjukkan oleh sesuatu bukti.",
-
   "source.egazette": "eGazette Pemerintah Singapura",
   "source.collection": "Koleksi teks oleh Lexifina",
   "source.lean": "Lean",
-
   "footer.human": "Undang-undang sudah tentu bukan matematik. Manusia yang menulisnya, dan hakim mentafsirkannya mengikut tujuannya, seperti yang dikehendaki oleh undang-undang Singapura sendiri ({ref}). Di sini kami membaca kata-katanya secara harfiah, untuk melihat ke mana ia membawa. Seorang hakim mungkin lebih bertimbang rasa.",
   "footer.by": "Dihasilkan oleh {name}",
   "footer.copyright": "Teks statut ialah © Government of Singapore, diambil daripada e-Gazette dan diterbitkan semula dengan izin Pemerintah Singapura.",
   "footer.gazette": "Pembaca boleh menyemak laman web eGazette (https://www.egazette.gov.sg) untuk e-Gazette yang terkini.",
   "footer.independent": "Ini projek bebas. Ia tiada kaitan dengan Pemerintah Singapura dan tidak disokong olehnya.",
   "footer.advice": "Ini bukan nasihat undang-undang, dan tiada peguam yang pernah menyemaknya.",
-
   "404.title": "Tiada halaman di alamat ini",
   "404.text": "Pautan itu mungkin sudah lama atau tersalah taip. Cuba senarai penemuan atau indeks Akta.",
   "404.home": "Ke halaman utama",
-
-  "home.title": "Apa yang berlaku jika anda mengikut undang-undang Singapura perkataan demi perkataan? Kami mencari jawapannya dengan Lean.",
-
+  "home.title": "Apa yang berlaku jika anda mengikut undang-undang Singapura perkataan demi perkataan?",
+  "home.how": "Kami mencari jawapannya dengan Lean.",
   "short.old-law-on-purpose": "Merujuk undang-undang lama",
   "short.text-being-amended": "Sedang dipinda",
   "short.misread-by-the-checker": "Tersalah baca oleh penyemak",
@@ -242,23 +218,13 @@
   "short.added-later": "Ditambah kemudian",
   "short.spent": "Tidak diperlukan lagi",
   "short.renumbered": "Dinomborkan semula",
-
   "lean.close": "Tutup",
   "lean.claim": "Ganjil + ganjil = genap.",
   "lean.file": "Lihat bukti ini dalam Lean",
   "lean.tag": "Atur cara yang menyemak bukti.",
   "lean.verdict": "Lean menyemak setiap langkah bukti ini. Bukti ini benar bagi semua nombor ganjil.",
   "lean.why": "Setiap nombor ganjil terdiri daripada pasangan dan satu baki. Apabila dua nombor ganjil ditambah, dua baki itu menjadi satu pasangan. Jadi jumlahnya sentiasa genap.",
-  "lean.less": "Nombor ganjil yang lebih kecil",
-  "lean.more": "Nombor ganjil yang lebih besar",
-  "lean.any": "mana-mana ganjil",
-  "lean.even": "genap",
-  "lean.try": "Cubalah nombor sepanjang hari, anda tetap tidak akan habis mencubanya.",
-  "lean.prove": "Buktikan",
-  "lean.odd": "Kata jumlahnya ganjil",
-  "lean.no": "Lean menolak dakwaan itu.",
   "lean.law": "Kami menyemak kesan sesuatu undang-undang dengan cara yang sama. Lean tidak dapat mengesan jika kami tersalah baca undang-undang itu, jadi kami tunjukkan kata-katanya yang tepat.",
-
   "scene.payday.more": "Kerja sehari lagi",
   "scene.payday.less": "Kurang sehari",
   "scene.kidney.why": "Membayar penderma untuk mendapatkan buah pinggang ialah jenayah, tidak kira siapa yang memerlukannya. Tempoh penjara maksimum lebih pendek hanya jika buah pinggang itu untuk anda sendiri.",
@@ -267,7 +233,7 @@
   "scene.candy.why": "Menjual mana-mana satu kepada kanak-kanak ialah jenayah. Bagi kesalahan pertama, hanya gula-gula itu boleh membawa hukuman penjara.",
   "scene.candy.note": "Penjual yang melakukan kesalahan pertama boleh didenda hingga {real} kerana menjual rokok sebenar kepada kanak-kanak, dan hingga {candy} bagi gula-gula itu.",
   "scene.payday.n": "{n} hari",
-  "scene.payday.why": "Jika anda bekerja di sini hingga 60 hari dalam setahun, anda tidak membayar cukai pendapatan. Pada hari ke-61, gaji bagi semua 61 hari dikenakan cukai.",
+  "scene.payday.why": "Pelawat yang bekerja di Singapura hingga 60 hari dalam setahun tidak membayar cukai pendapatan. Jika dia bekerja 61 hari, gaji bagi semua 61 hari dikenakan cukai.",
   "scene.payday.note": "Bagi pelawat yang bukan pemastautin cukai, dengan gaji S$1,000 sehari. Pengarah, penghibur dan golongan profesional tertakluk pada peraturan lain, dan perjanjian cukai boleh mengubah hasil ini.",
   "scene.letters.n": "{n} pucuk surat",
   "scene.letters.why": "Seperti yang tertulis, anda boleh menghantar hingga 3 pucuk surat bagi pihak kawan secara percuma. Untuk menghantar 4 pucuk, anda memerlukan lesen.",
@@ -276,10 +242,12 @@
   "scene.factory.why": "Kilang yang mengeluarkan kurang daripada 25,000 tan karbon setahun tidak membayar cukai karbon. Pada 25,000 tan, kilang itu membayar cukai bagi setiap tan.",
   "scene.factory.note": "Bagi kilang yang sudah didaftarkan untuk cukai karbon, pada kadar 2026 sebanyak S$45 setan. Elaun pemerintah boleh mengurangkan bilnya.",
   "scene.eggs.n": "{n} biji telur",
-  "scene.eggs.why": "Anda boleh membawa masuk hingga 30 biji telur tanpa lesen. Dengan 31 biji, semua makanan yang anda bawa dikira diimport tanpa lesen.",
-  "scene.eggs.note": "Ini datang daripada sebahagian Akta 2025 yang, setakat carian kami, belum berkuat kuasa. Had sekarang juga 30 biji telur bagi setiap orang, tetapi kami belum menyemak hukuman sekarang.",
-
-  "featured.b16-03": "Dalam pilihan raya presiden, anda boleh memandu ibu bapa anda untuk mengundi tetapi, seperti yang tertulis, bukan nenek anda. Anda boleh didenda hingga S$2,000 dan hilang hak mengundi selama tiga tahun, kecuali mahkamah memutuskan dia membawa dirinya sendiri.",
-  "featured.b14-08": "Warga asing yang bekerja tanpa pas boleh dipenjara hingga 2 tahun. Majikannya boleh dipenjara hingga 12 bulan dan didenda lebih tinggi, atau dipenjara hingga 2 tahun jika pekerja itu juga pesalah imigresen.",
-  "featured.b16-01": "Pada hari mengundi atau sehari sebelumnya, cubaan memujuk seseorang supaya mengundi boleh membawa penjara hingga 12 bulan, seperti yang tertulis. Mahkamah boleh memutuskan bahawa peraturan itu meliputi kempen sahaja."
+  "scene.eggs.why": "Setiap pengembara boleh membawa 30 biji telur ke Singapura untuk kegunaan sendiri. Lebih daripada itu memerlukan permit, dan mengimport tanpanya ialah jenayah.",
+  "scene.eggs.note": "Ini undang-undang hari ini. Sebuah Akta 2025 akan memendekkan tempoh penjara maksimum bagi kesalahan pertama, tetapi peraturan telurnya belum berkuat kuasa.",
+  "featured.b16-03.cost": "Denda hingga S$2,000 dan tidak boleh mengundi selama 3 tahun",
+  "featured.b16-03": "Seperti yang tertulis, anda melanggar undang-undang jika anda dengan sengaja memandu nenek anda untuk mengundi dalam pilihan raya presiden. Memandu ibu bapa anda dibenarkan. Mahkamah boleh mengecualikan anda.",
+  "featured.b14-08.cost": "Pekerja: penjara hingga 2 tahun. Majikan: hingga 12 bulan.",
+  "featured.b14-08": "Warga asing yang bekerja tanpa pas berdepan hukuman penjara yang lebih lama daripada orang yang mengambilnya bekerja. Majikan boleh dipenjara hingga 2 tahun jika pekerja itu juga pesalah imigresen.",
+  "featured.b16-01.cost": "Penjara hingga 12 bulan",
+  "featured.b16-01": "Seperti yang tertulis, cubaan memujuk seseorang supaya mengundi ialah jenayah pada hari pilihan raya presiden dan sehari sebelumnya. Mahkamah boleh memutuskan bahawa peraturan itu meliputi kempen sahaja."
 }

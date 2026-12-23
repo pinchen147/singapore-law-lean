@@ -245,11 +245,11 @@
     "ta": "வரி."
    },
    "explanation": {
-    "en": "A visitor who is not a tax resident pays no income tax on up to 60 days’ work here in a year. On day 61, every dollar since day 1 is taxed. Stopping anywhere from day 61 to day 70 leaves them with less than stopping at day 60. Directors, entertainers and professionals have other rules, and a tax treaty can change this.",
-    "zh-hans": "访客如果不是纳税居民，一年内在这里工作不超过60天，这笔收入不用缴所得税。到了第61天，从第1天起赚的每一元都要缴税。只要是在第61天至第70天之间停止工作，到手的钱都比只做60天少。董事、演艺人员和专业人士另有规定，税务协定也可能改变结果。",
+    "en": "A visitor who is not a tax resident pays no income tax on up to 60 days’ work in Singapore in a year. On day 61, every dollar since day 1 is taxed. Stopping anywhere from day 61 to day 70 leaves them with less than stopping at day 60. Directors, entertainers and professionals have other rules, and a tax treaty can change this.",
+    "zh-hans": "访客如果不是纳税居民，一年内在新加坡工作不超过60天，这笔收入不用缴所得税。到了第61天，从第1天起赚的每一元都要缴税。只要是在第61天至第70天之间停止工作，到手的钱都比只做60天少。董事、演艺人员和专业人士另有规定，税务协定也可能改变结果。",
     "zh-hant": "非納稅居民的訪客，一年內在新加坡工作不超過60天，這筆收入不用繳所得稅。到了第61天，從第1天起賺的每一元都要課稅。做到第61天至第70天之間任何一天就結束，到手的錢都比只做60天還少。董事、演藝人員和專業人士另有規則，稅務協定也可能改變結果。",
-    "ms": "Pelawat yang bukan pemastautin cukai tidak perlu membayar cukai pendapatan jika bekerja di sini hingga 60 hari dalam setahun. Pada hari ke-61, setiap dolar yang diperoleh sejak hari pertama dikenakan cukai. Jika dia berhenti pada mana-mana hari dari hari ke-61 hingga hari ke-70, gaji bersihnya lebih rendah daripada jika dia berhenti pada hari ke-60. Pengarah, penghibur dan golongan profesional tertakluk pada peraturan lain, dan perjanjian cukai boleh mengubah hasil ini.",
-    "ta": "வரி நோக்கத்திற்கான சிங்கப்பூர்வாசி அல்லாத வருகையாளர், ஓர் ஆண்டில் இங்கு 60 நாள்கள் வரை செய்யும் வேலைக்கு வருமான வரி செலுத்த வேண்டியதில்லை. 61ஆம் நாளில், முதல் நாளிலிருந்து சம்பாதித்த ஒவ்வொரு வெள்ளிக்கும் வரி விதிக்கப்படும். 61ஆம் நாள் முதல் 70ஆம் நாள் வரை எந்த நாளில் வேலையை நிறுத்தினாலும், 60ஆம் நாளில் நிறுத்தியிருந்தால் கிடைப்பதைவிடக் குறைவாகவே கையில் மிஞ்சும். இயக்குநர்கள், கேளிக்கைக் கலைஞர்கள், நிபுணத்துவத் தொழிலர்கள் ஆகியோருக்கு வேறு விதிகள் உண்டு. வரி உடன்பாடும் இதை மாற்றக்கூடும்."
+    "ms": "Pelawat yang bukan pemastautin cukai tidak perlu membayar cukai pendapatan jika bekerja di Singapura hingga 60 hari dalam setahun. Pada hari ke-61, setiap dolar yang diperoleh sejak hari pertama dikenakan cukai. Jika dia berhenti pada mana-mana hari dari hari ke-61 hingga hari ke-70, gaji bersihnya lebih rendah daripada jika dia berhenti pada hari ke-60. Pengarah, penghibur dan golongan profesional tertakluk pada peraturan lain, dan perjanjian cukai boleh mengubah hasil ini.",
+    "ta": "வரி நோக்கத்திற்கான சிங்கப்பூர்வாசி அல்லாத வருகையாளர், ஓர் ஆண்டில் சிங்கப்பூரில் 60 நாள்கள் வரை செய்யும் வேலைக்கு வருமான வரி செலுத்த வேண்டியதில்லை. 61ஆம் நாளில், முதல் நாளிலிருந்து சம்பாதித்த ஒவ்வொரு வெள்ளிக்கும் வரி விதிக்கப்படும். 61ஆம் நாள் முதல் 70ஆம் நாள் வரை எந்த நாளில் வேலையை நிறுத்தினாலும், 60ஆம் நாளில் நிறுத்தியிருந்தால் கிடைப்பதைவிடக் குறைவாகவே கையில் மிஞ்சும். இயக்குநர்கள், கேளிக்கைக் கலைஞர்கள், நிபுணத்துவத் தொழிலர்கள் ஆகியோருக்கு வேறு விதிகள் உண்டு. வரி உடன்பாடும் இதை மாற்றக்கூடும்."
    },
    "chart": {
     "title": {
@@ -2173,18 +2173,18 @@
   {
    "finding": "B09-01",
    "sentence": {
-    "en": "Bring in a 31st egg and, under a new law, face up to",
-    "zh-hans": "带第31个蛋入境，按一项新法令，可被判处",
-    "zh-hant": "帶第31顆蛋入境，按一項新法，最高可判",
-    "ms": "Bawa masuk telur ke-31 dan, di bawah sebuah undang-undang baharu, anda boleh dihukum hingga",
-    "ta": "சிங்கப்பூருக்குள் 31ஆவது முட்டையைக் கொண்டுவந்தால், ஒரு புதிய சட்டத்தின்கீழ்"
+    "en": "Bring a 31st egg into Singapore and face up to",
+    "zh-hans": "带第31个蛋进新加坡，可被判处",
+    "zh-hant": "帶第31顆蛋進新加坡，最高可判",
+    "ms": "Bawa telur ke-31 ke Singapura dan anda boleh dihukum hingga",
+    "ta": "சிங்கப்பூருக்குள் 31ஆவது முட்டையைக் கொண்டுவந்தால்"
    },
    "number": {
-    "en": "3 months",
-    "zh-hans": "最高3个月",
-    "zh-hant": "3個月",
-    "ms": "3 bulan",
-    "ta": "3 மாதம் வரை"
+    "en": "12 months",
+    "zh-hans": "最高12个月",
+    "zh-hant": "12個月",
+    "ms": "12 bulan",
+    "ta": "12 மாதம் வரை"
    },
    "after": {
     "en": "in jail.",
@@ -2194,19 +2194,19 @@
     "ta": "சிறைத்தண்டனை விதிக்கப்படலாம்."
    },
    "explanation": {
-    "en": "Under a 2025 Act, a 31st egg makes the whole load an unlicensed import. The import part of that Act has not started, as far as we could find. Today’s limit is also 30 eggs a person, but we have not checked today’s penalty.",
-    "zh-hans": "根据2025年的一项法令，带到第31个蛋，整批都算无执照进口。据我们所能查到的资料，该法令的进口部分尚未生效。现行限额也是每人30个蛋，但我们没有查核现行刑罚。",
-    "zh-hant": "按2025年的一部法令，帶到第31顆蛋，整批都算無許可證進口。據我們所能查到的，該法令的進口部分尚未生效。現行上限也是每人30顆蛋，但我們沒有查核現行的刑罰。",
-    "ms": "Di bawah Akta yang diluluskan pada 2025, telur ke-31 menjadikan seluruh bawaan itu import tanpa lesen. Setakat carian kami, bahagian import dalam Akta itu belum berkuat kuasa. Had sekarang juga 30 biji telur bagi setiap orang, tetapi kami belum menyemak hukuman sekarang.",
-    "ta": "2025ஆம் ஆண்டுச் சட்டம் ஒன்றின்கீழ், 31ஆவது முட்டை சேர்ந்தால், கொண்டுவரும் முட்டைகள் அனைத்துமே உரிமமில்லா இறக்குமதி ஆகிவிடும். நாங்கள் கண்டறிந்தவரை, அந்தச் சட்டத்தின் இறக்குமதிப் பகுதி இன்னும் நடப்புக்கு வரவில்லை. இன்றைய வரம்பும் ஒருவருக்கு 30 முட்டைகள்தான். ஆனால் இன்றைய தண்டனையை நாங்கள் சரிபார்க்கவில்லை."
+    "en": "By law, a “bird” includes its eggs, and importing one without a licence is a crime. The Singapore Food Agency lets each traveller bring in 30 eggs for personal use. A 2025 Act will cut the maximum jail term for a first offence, but its egg rules have not started yet.",
+    "zh-hans": "按法律，“禽鸟”包括禽鸟的蛋，无执照进口就是犯罪。新加坡食品局允许每名旅客带30个蛋自用。2025年的一项法令会缩短初犯的最高刑期，但其中有关蛋的规定还没有生效。",
+    "zh-hant": "按法律，「禽鳥」包括禽鳥的蛋，無許可證進口就是犯罪。新加坡食品局允許每名旅客帶30顆蛋自用。2025年的一部法令會縮短初犯的最高刑期，但其中有關蛋的規定還沒有生效。",
+    "ms": "Menurut undang-undang, “burung” termasuk telurnya, dan mengimportnya tanpa lesen ialah jenayah. Agensi Makanan Singapura membenarkan setiap pengembara membawa 30 biji telur untuk kegunaan sendiri. Sebuah Akta 2025 akan memendekkan tempoh penjara maksimum bagi kesalahan pertama, tetapi peraturan telurnya belum berkuat kuasa.",
+    "ta": "சட்டப்படி, “பறவை” என்பதில் அதன் முட்டைகளும் அடங்கும்; உரிமமின்றி அவற்றை இறக்குமதி செய்வது குற்றம். சொந்தப் பயன்பாட்டுக்கு 30 முட்டைகள் கொண்டுவர ஒவ்வொரு பயணியையும் சிங்கப்பூர் உணவு அமைப்பு அனுமதிக்கிறது. 2025ஆம் ஆண்டுச் சட்டம் ஒன்று முதல் குற்றத்துக்கான உச்ச சிறைத்தண்டனையைக் குறைக்கும்; ஆனால் அதன் முட்டை விதிகள் இன்னும் நடப்புக்கு வரவில்லை."
    },
    "compare": {
     "title": {
-     "en": "Longest jail term for eggs in your luggage, under the new law",
-     "zh-hans": "按新法令，行李中带蛋的最高刑期",
-     "zh-hant": "按新法，行李中帶蛋的最高刑期",
-     "ms": "Tempoh penjara paling lama kerana telur dalam bagasi anda, di bawah undang-undang baharu",
-     "ta": "புதிய சட்டத்தின்கீழ், பயணப் பையில் உள்ள முட்டைகளுக்கான மிக நீண்ட சிறைத்தண்டனை"
+     "en": "Longest jail term for eggs in your luggage",
+     "zh-hans": "行李中带蛋的最高刑期",
+     "zh-hant": "行李中帶蛋的最高刑期",
+     "ms": "Tempoh penjara paling lama kerana telur dalam bagasi anda",
+     "ta": "பயணப் பையில் உள்ள முட்டைகளுக்கான மிக நீண்ட சிறைத்தண்டனை"
     },
     "unit": {
      "en": "months",
@@ -2241,13 +2241,13 @@
        "ms": "31 biji telur",
        "ta": "31 முட்டைகள்"
       },
-      "value": 3,
+      "value": 12,
       "display": {
-       "en": "Up to 3 months",
-       "zh-hans": "最高3个月",
-       "zh-hant": "最高3個月",
-       "ms": "Hingga 3 bulan",
-       "ta": "3 மாதங்கள் வரை"
+       "en": "Up to 12 months",
+       "zh-hans": "最高12个月",
+       "zh-hant": "最高12個月",
+       "ms": "Hingga 12 bulan",
+       "ta": "12 மாதங்கள் வரை"
       },
       "loss": true
      }
@@ -2255,11 +2255,11 @@
    },
    "diagram": {
     "title": {
-     "en": "Eggs in one traveller’s luggage, under the new law",
-     "zh-hans": "一名旅客行李中的蛋（按新法令）",
-     "zh-hant": "按新法，一名旅客行李中的蛋",
-     "ms": "Telur dalam bagasi seorang pengembara, di bawah undang-undang baharu",
-     "ta": "புதிய சட்டத்தின்கீழ், ஒரு பயணியின் பையில் உள்ள முட்டைகள்"
+     "en": "Eggs in one traveller’s luggage",
+     "zh-hans": "一名旅客行李中的蛋",
+     "zh-hant": "一名旅客行李中的蛋",
+     "ms": "Telur dalam bagasi seorang pengembara",
+     "ta": "ஒரு பயணியின் பையில் உள்ள முட்டைகள்"
     },
     "stepper": {
      "label": {
@@ -2297,18 +2297,18 @@
      "ta": "உரிமமின்றி அனுமதி உண்டு"
     },
     "bad": {
-     "en": "The whole load is an unlicensed import",
-     "zh-hans": "整批都算无执照进口",
-     "zh-hant": "整批都算無許可證進口",
-     "ms": "Seluruh bawaan itu ialah import tanpa lesen",
-     "ta": "முட்டைகள் அனைத்துமே உரிமமில்லா இறக்குமதி"
+     "en": "Over the limit without a permit",
+     "zh-hans": "超过限额而没有准证",
+     "zh-hant": "超過上限而沒有准證",
+     "ms": "Melebihi had tanpa permit",
+     "ta": "அனுமதிச் சீட்டு இல்லாமல் வரம்பை மீறியது"
     },
     "note": {
-     "en": "All the food together must also weigh 15 kg or less. This part of the 2025 Act has not started, as far as we could find.",
-     "zh-hans": "所有食品加起来也不得超过15公斤。据我们所能查到的资料，2025年法令的这个部分尚未生效。",
-     "zh-hant": "所有食品合計也不得超過15公斤。據我們所能查到的，2025年法令的這一部分尚未生效。",
-     "ms": "Jumlah berat semua makanan juga mesti 15 kg atau kurang. Setakat carian kami, bahagian ini dalam Akta 2025 belum berkuat kuasa.",
-     "ta": "எல்லா உணவுப் பொருள்களின் மொத்த எடையும் 15 கிலோகிராம் அல்லது அதற்குக் குறைவாக இருக்க வேண்டும். நாங்கள் கண்டறிந்தவரை, 2025ஆம் ஆண்டுச் சட்டத்தின் இந்தப் பகுதி இன்னும் நடப்புக்கு வரவில்லை."
+     "en": "Thirty is the Singapore Food Agency’s limit for personal use. The eggs must also come from an approved place.",
+     "zh-hans": "30个是新加坡食品局的自用限额。蛋也必须来自获准的来源地。",
+     "zh-hant": "30顆是新加坡食品局的自用上限。蛋也必須來自核准的來源地。",
+     "ms": "Tiga puluh ialah had Agensi Makanan Singapura untuk kegunaan sendiri. Telur itu juga mesti datang dari tempat yang diluluskan.",
+     "ta": "30 என்பது சொந்தப் பயன்பாட்டுக்கான சிங்கப்பூர் உணவு அமைப்பின் வரம்பு. முட்டைகள் அங்கீகரிக்கப்பட்ட இடத்திலிருந்தும் வர வேண்டும்."
     },
     "states": {
      "0": {
@@ -2468,61 +2468,61 @@
      },
      "31": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "32": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "33": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "34": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "35": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "36": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "37": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "38": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "39": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      },
      "40": {
       "bad": true,
-      "jail": 3,
-      "fine": 5000
+      "jail": 12,
+      "fine": 10000
      }
     }
    },
    "cite": {
-    "act": "Food Safety and Security Act 2025",
+    "act": "Animals and Birds Act 1965",
     "sections": [
-     "44",
-     "48"
+     "8(1)",
+     "8(3)"
     ]
    }
   }
@@ -2531,5 +2531,14 @@
   "B16-03",
   "B14-08",
   "B16-01"
- ]
+ ],
+ "cites": {
+  "B16-01": {
+   "act": "Presidential Elections Act 1991",
+   "sections": [
+    "26(1)",
+    "62(1)(a)"
+   ]
+  }
+ }
 }

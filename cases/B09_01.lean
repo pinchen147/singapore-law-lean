@@ -1,13 +1,40 @@
 /-!
-# Under a 2025 law not yet started, a 31st egg makes holiday groceries an unlicensed import
+# Bringing a 31st egg into Singapore can mean up to 12 months in jail
 
-Provisions: Food Safety and Security Act 2025, ss 42(1), 43(2)(a), 44(1), 44(3), 48(1), 48(3)(a).
+Part 1, the law today: Animals and Birds Act 1965, ss 2 and 8(1), (3). A "bird" includes its eggs, and importing one
+without a licence is an offence. The Act sets no number. The 30 eggs for personal use are the Singapore Food Agency's
+published limit, taken here as the only import without a licence that is allowed.
 
-Assumptions: the sections quoted are treated as in force, though no start notice was found as of December 2026; no order under s 44(5) has changed the limits; no exemption under
-s 320 or 321; every item is an import-controlled item; no defence under s 67 is made out.
+Part 2, a 2025 law: Food Safety and Security Act 2025, ss 42(1), 43(2)(a), 44(1), 44(3), 48(1), 48(3)(a). These sections have
+not started (Singapore Food Agency, 2 November 2026). Assumptions: they are in force; no order under s 44(5) has changed the limits; no
+exemption under s 320 or 321; every item is an import-controlled item; nobody with a licence and permit is importing for the
+traveller; no defence under s 67 is made out.
 Weight in grams. One `Load` is everything one person brings in on one occasion.
 -/
 namespace B09_01
+
+/-! ## Part 1: the law today -/
+
+/-- The Singapore Food Agency's limit for one traveller's own use. -/
+def personalLimit : Nat := 30
+
+/-- Importing eggs outside the personal limit and without a licence. -/
+def OffenceToday (eggs : Nat) (licence : Bool) : Prop := personalLimit < eggs ∧ licence = false
+
+instance (n : Nat) (l : Bool) : Decidable (OffenceToday n l) := by unfold OffenceToday; infer_instance
+
+/-- Animals and Birds Act s 8(3): the longest jail term, in months. -/
+def maxJailToday (eggs : Nat) (licence : Bool) : Nat := if OffenceToday eggs licence then 12 else 0
+
+/-- Without a licence, the longest jail term is 12 months exactly when there are more than 30 eggs. -/
+theorem today_the_line_is_at_thirty (n : Nat) : maxJailToday n false = 12 ↔ 30 < n := by
+  by_cases h : 30 < n <;> simp [maxJailToday, OffenceToday, personalLimit, h]
+
+theorem today_thirty_fine_thirty_one_not : maxJailToday 30 false = 0 ∧ maxJailToday 31 false = 12 := by decide
+
+theorem today_a_licence_is_enough (n : Nat) : maxJailToday n true = 0 := by simp [maxJailToday, OffenceToday]
+
+/-! ## Part 2: the 2025 law -/
 
 /-- What one importer brings in on one occasion, and the licences held. -/
 structure Load where
@@ -66,6 +93,19 @@ theorem sharing_the_eggs_saves_the_couple :
     (¬ StrictOffence (tray 30) ∧ ¬ StrictOffence (tray (60 - 30))) ∧ StrictOffence (tray 60) := by
   decide
 
+/-- s 48(3)(a): the longest jail term under the 2025 law when the traveller did not know, in months. -/
+def maxJailUnder2025Law (l : Load) : Nat := if StrictOffence l then 3 else 0
+
+/-- For every tray over the limit, the 2025 law's maximum for that offence is a quarter of today's. -/
+theorem the_2025_law_cuts_the_maximum (n : Nat) (h : 30 < n) :
+    4 * maxJailUnder2025Law (tray n) = maxJailToday n false := by
+  have hs : StrictOffence (tray n) := over_thirty_eggs_is_always_an_offence _ h rfl
+  simp [maxJailUnder2025Law, hs, maxJailToday, OffenceToday, personalLimit, h]
+
+#print axioms the_2025_law_cuts_the_maximum
+#print axioms today_the_line_is_at_thirty
+#print axioms today_thirty_fine_thirty_one_not
+#print axioms today_a_licence_is_enough
 #print axioms over_thirty_eggs_is_always_an_offence
 #print axioms the_line_is_exactly_at_thirty
 #print axioms thirty_fine_thirty_one_not

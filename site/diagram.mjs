@@ -33,7 +33,7 @@ export function diagramCard(d, { t, pick, raw, la, esc }, id) {
   const list = (of) => [...new Set(Object.values(states).map(of))];
   const verdictOf = (key) => d.verdicts?.[key] ?? (states[key].bad ? d.bad : d.safe);
   const verdicts = [...new Set(Object.keys(states).map(verdictOf))], jails = list((x) => x.jail), fines = list((x) => x.fine);
-  const jail = (m) => { const y = m % 12 === 0, n = y ? m / 12 : m, key = `diagram.${y ? 'year' : 'month'}${n === 1 ? '' : 's'}`; return m ? `<span${la(key)}>${esc(raw(key, { n }))}</span>` : `<span>${t('diagram.none')}</span>`; };
+  const jail = (m) => { const y = m % 12 === 0 && m > 12, n = y ? m / 12 : m, key = `diagram.${y ? 'year' : 'month'}${n === 1 ? '' : 's'}`; return m ? `<span${la(key)}>${esc(raw(key, { n }))}</span>` : `<span>${t('diagram.none')}</span>`; };
   const fine = (n) => (n ? `<span${la('diagram.upto')}>${esc(raw('diagram.upto', { amount: format(n, { prefix: 'S$' }) }))}</span>` : `<span>${t('diagram.none')}</span>`);
   const stack = (name, items, on) => `<span class="stack" data-stack="${name}">${items.map((h, i) => (i === on ? h : h.replace(/^<span/, '<span class="off"'))).join('')}</span>`;
   const longest = Math.max(...jails) || 1, share = (m) => +((m / longest) * 100).toFixed(3);

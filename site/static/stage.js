@@ -17,18 +17,23 @@ for (const card of document.querySelectorAll('.stage')) {
   const c = JSON.parse($('script', card).textContent), slider = $('input', card), steps = card.querySelectorAll('[data-by]');
   const live = $('.worse', card), number = $('.name span', live) ?? $('.name', live), status = $('[role=status]', card), last = c.kept.length - 1;
   const heap = (side, amount) => { $('.heap', side).style.clipPath = `inset(${(100 - amount / 700).toFixed(2)}% -4px -2px -4px)`; };
+  const bills = card.querySelectorAll('.bill');
+  bills.forEach((b, i) => b.style.setProperty('--i', i)); // The page's security policy blocks style attributes, not this.
+  const days = $('.cal-days span', card) ?? $('.cal-days', card);
   let now = c.day;
   const show = (next, tell) => {
     now = Math.min(last, Math.max(0, next));
-    const [day, kept, amount] = c.kept[now], [x, y] = c.at[now];
+    const [day, kept, amount, tax] = c.kept[now];
     number.textContent = number.textContent.replace(/\d+/, day);
     $('strong', live).textContent = kept;
     heap(live, amount);
     card.classList.toggle('taxed', now >= c.drop);
     card.classList.toggle('lost', now >= c.drop && amount < c.best);
-    $('.case', card).style.transform = `translate(${x}px,${y}px)`;
-    // A phone shows only the middle of the staircase, so there the picture follows the briefcase.
-    card.style.setProperty('--pan', Math.max(-300, Math.min(300, 480 - x)));
+    days.textContent = days.textContent.replace(/\d+/, day);
+    $('.cal-tax strong', card).textContent = tax;
+    bills.forEach((bill, i) => bill.classList.toggle('in', i < day));
+    // The tax runs back from the last day worked to day 1.
+    card.style.setProperty('--day', day);
     slider.value = now;
     slider.setAttribute('aria-valuetext', $('p', live).textContent);
     for (const b of steps) b.setAttribute('aria-disabled', now + +b.dataset.by < 0 || now + +b.dataset.by > last);

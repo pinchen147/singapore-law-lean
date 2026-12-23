@@ -19,28 +19,10 @@ const candy = () => field('mango') + flat(box(-270, 470, 1500, 150), 'wood') + p
   + pack(630, 'chilli', 'cream', 'chilli', shape('M-22 363l-26 -19v38zM22 363l26 -19v38z', 'chilli', 3) + shape(disc(0, 363, 24), 'chilli', 3) + pen('M-10 377q-6 -20 10 -30M4 381q-4 -20 10 -30', 5, 'gleam'))
   + g(shape(disc(630, 92, 17), 'mango', 5) + shape(box(516, 106, 228, 26, 8), 'steel', 6) + times(4, (i) => limb(`M${[536, 586, 674, 724][i]} 136V446`, 10, 'steel', 4)) + shape(box(506, 446, 248, 26, 8), 'steel', 6), 'cage');
 
-// ---- 2. Day 61: every step is what is left after tax -----------------------------------------------------------------
-/** [left, top, width] of each step. The heights are the take-home pay that Lean calculated. */
-export const stairs = (points, plot = 2) => {
-  const low = Math.min(...points.map((p) => p[plot])), high = Math.max(...points.map((p) => p[plot])), wide = 1040 / points.length;
-  return points.map((p, i) => [+(i * wide - 40).toFixed(1), +(488 - ((p[plot] - low) / (high - low || 1)) * 288).toFixed(1), +wide.toFixed(1)]);
-};
-/** Where the briefcase leans on each day: on the edges of the steps, and clear of the cliff once it has gone over. */
-const HALF = 74, slope = (steps) => (steps.at(-2)[1] - steps.at(-1)[1]) / steps[0][2];
-export const stand = (steps, drop) => steps.map(([x, y, w], i) => { const cx = Math.max(x + w / 2, i >= drop ? steps[drop][0] + HALF : 0); return [+cx.toFixed(1), +(y - slope(steps) * (cx - x) - 5).toFixed(1)]; });
-const note = (x, y, r, cls) => g(move(x, y, shape('M-38 -18q19 -9 38 0t38 0v36q-19 9 -38 0t-38 0z', 'pandan', 4) + shape(disc(0, 0, 9), 'paper', 3), { r }), cls);
-const payday = ({ points, drop }) => {
-  // The stairs go on past both edges of the picture, however wide it is.
-  const steps = stairs(points), step = steps.at(-2)[1] - steps.at(-1)[1], more = Math.ceil(290 / steps[0][2]);
-  const past = (from, way) => Array.from({ length: more }, (_, i) => [+(from[0] + way * (i + 1) * from[2]).toFixed(1), +(from[1] - way * (i + 1) * step).toFixed(1), from[2]]);
-  const before = past(steps[0], -1).reverse(), after = past(steps.at(-1), 1), edge = (list) => list.map(([x, y, w]) => `L${x} ${y}h${w}`).join('');
-  const [, last, wide] = steps[drop[0]], [at, low] = steps[drop[1]];
-  return field('sky') + shape(`M${before[0][0]} 640${edge([...before, ...steps, ...after])}V640z`, 'cream', 6)
-    + pen(`M${at + 6} ${last}h${wide * 8}`, 5, 'pen red dashed') + pen(`M${at} ${last + 2}V${low}`, 9, 'pen red')
-    + g(move(at + HALF, low, note(-150, -206, -18, 'n0') + note(-62, -282, 14, 'n1') + note(70, -262, 24, 'n2')), 'notes')
-    + g(move(0, 0, g(times(4, (i) => shape(box(-42 + [0, 5, -4, 2][i], -112 - i * 17, 84, 17, 3), 'pandan', 4) + flat(box(-9 + [0, 5, -4, 2][i], -111 - i * 17, 18, 15), 'paper'))
-      + pen('M-20 -86v-10q0 -8 8 -8h24q8 0 8 8v10', 8) + shape(box(-54, -88, 108, 86, 10), 'chilli', 6) + pen('M-52 -50h104', 3) + shape(box(-11, -60, 22, 20, 4), 'mango', 3), 'case-in'), { r: +(-Math.atan(slope(steps)) * 180 / Math.PI).toFixed(1) }), 'case');
-};
+// ---- 2. Day 61: a wall calendar with one banknote for each day worked. It is HTML, so the days are text and fit any width ----
+/** Six rows of twelve, so day 60 ends a row and day 61 starts the next. It goes past day 71, where working on pays again. */
+export const DAYS = 72;
+export const calendar = (days, tax) => `<div class="cal" aria-hidden="true"><div class="rings">${times(6, () => '<b></b>')}</div><p class="cal-top"><span class="cal-days">${days}</span> <span class="cal-tax">${tax}</span></p><div class="cal-grid">${times(DAYS, (n) => `<span class="bill">${n + 1}</span>`)}</div></div>`;
 
 // ---- 3. One kidney, two tags -----------------------------------------------------------------------------------------
 const kidney = () => {
@@ -120,7 +102,7 @@ export const symbol = (name) => `<svg class="mini" viewBox="0 -4 80 68" aria-hid
 
 export const SCENES = {
   'B12-01': { name: 'candy', draw: candy },
-  'B01-01': { name: 'payday', draw: payday },
+  'B01-01': { name: 'payday' },
   'B15-02': { name: 'kidney', draw: kidney },
   'B27-03': { name: 'letters', draw: letters },
   'B23-04': { name: 'factory', draw: factory },

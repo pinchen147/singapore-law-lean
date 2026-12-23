@@ -2,7 +2,7 @@
 // each with a small picture, a label and a number, then a sentence that says why, then the condition in small type.
 // Everything is there from the start. Every number comes from data/hero.json, where Lean calculated it.
 import { format } from './chart.mjs';
-import { SCENES, stairs, stand, symbol } from './scenes.mjs';
+import { SCENES, DAYS, calendar, symbol } from './scenes.mjs';
 
 export const sceneOf = (finding) => SCENES[finding]?.name;
 
@@ -23,7 +23,7 @@ export function tile(x, { t, pick, esc, title }) {
   if (!name) { const n = pick(x.number); return `<span class="words"><span>${title}</span>${n.text ? ` <strong${n.attr}>${esc(n.text)}</strong>` : ''}</span>`; }
   const n = s ? s.points[s.drop[1]][0] : d.stepper && Math.min(...Object.keys(d.states).filter((k) => d.states[k].bad).map(Number));
   const jail = d && d.states[n ? n : name === 'kidney' ? 'child' : 'candy,child'].jail;
-  const cost = s ? t('tile.tax', { n: format(s.points[s.drop[1]][1], { prefix: 'S$' }) }) : jail % 12 ? t('tile.months', { n: jail }) : t('tile.years', { n: jail / 12 });
+  const cost = s ? t('tile.tax', { n: format(s.points[s.drop[1]][1], { prefix: 'S$' }) }) : jail % 12 || jail === 12 ? t('tile.months', { n: jail }) : t('tile.years', { n: jail / 12 });
   return `${symbol(name)}<span class="words"><span>${t(id, n ? { n: format(n, {}) } : {})}</span> <strong>${cost}</strong></span>`;
 }
 
@@ -32,7 +32,7 @@ export function stageCard(finding, x, { t, pick, raw, la, esc }, id) {
   const text = (v) => { const p = pick(v); return `<span${p.attr}>${esc(p.text)}</span>`; };
   const money = (n) => format(n, { prefix: 'S$' }), count = (n) => t(`scene.${name}.n`, { n: `\u2060${format(n, {})}` });
   // The longest jail term, with the number and its unit kept on one line.
-  const jail = (m) => { if (!m) return t('scene.nojail'); const y = m % 12 === 0, n = y ? m / 12 : m, w = `diagram.${y ? 'year' : 'month'}${n === 1 ? '' : 's'}`; return `<span${la(w)}>${esc(raw(w, { n })).replace(/(\d) /, '$1\u00a0')}</span>`; };
+  const jail = (m) => { if (!m) return t('scene.nojail'); const y = m % 12 === 0 && m > 12, n = y ? m / 12 : m, w = `diagram.${y ? 'year' : 'month'}${n === 1 ? '' : 's'}`; return `<span${la(w)}>${esc(raw(w, { n })).replace(/(\d) /, '$1\u00a0')}</span>`; };
   const option = (v) => text(d.choices[0].options.find((o) => o.value === v).label);
   let art = '', json = null, turns = '', two, note = null;
 
@@ -49,12 +49,14 @@ export function stageCard(finding, x, { t, pick, raw, la, esc }, id) {
   else {
     const [good, worse] = s.drop, move = esc(raw('chart.move', { label: pick(x.chart.readouts[0].label).text }));
     two = s.drop.map((k, i) => [cash(i && s.points[good][2]), count(s.points[k][0]), money(s.points[k][2])]);
-    json = { day: worse, drop: worse, kept: s.points.map((p) => [p[0], money(p[2]), p[2]]), best: s.points[good][2], at: stand(stairs(s.points), worse) };
+    const points = s.points.filter((p) => p[0] <= DAYS), tax = pick(x.chart.readouts[1].label);
+    json = { day: worse, drop: worse, kept: points.map((p) => [p[0], money(p[2]), p[2], money(p[1])]), best: s.points[good][2] };
+    art = calendar(count(s.points[worse][0]), `<span${tax.attr}>${esc(tax.text)}</span> <strong>${money(s.points[worse][1])}</strong>`);
     const button = (by, sign) => `<button type="button" data-by="${by}" aria-label="${esc(raw(`scene.payday.${by > 0 ? 'more' : 'less'}`))}"${la(`scene.payday.${by > 0 ? 'more' : 'less'}`)}>${sign}</button>`;
-    turns = `<div class="turns js">${button(-1, '−')}<input type="range" min="0" max="${s.points.length - 1}" value="${worse}" aria-label="${move}">${button(1, '+')}</div>`;
+    turns = `<div class="turns js">${button(-1, '−')}<input type="range" min="0" max="${json.kept.length - 1}" value="${worse}" aria-label="${move}">${button(1, '+')}</div>`;
   }
   return `<div class="stage ${name}" id="${id}" data-scene="${name}">
-<div class="scene"><div class="world"><svg viewBox="0 0 960 600" aria-hidden="true">${draw(s)}</svg>${art}</div>${turns}</div>
+<div class="scene">${draw ? `<div class="world"><svg viewBox="0 0 960 600" aria-hidden="true">${draw(s)}</svg>${art}</div>` : art}${turns}</div>
 <div class="board">${two.map(([picture, label, value], i) => `<div class="side${i ? ' worse' : ''}">${picture}<p><span class="name">${label}</span> <strong>${value}</strong></p></div>`).join('')}
 <div class="why"><p>${t(`scene.${name}.why`)}</p><p class="note">${note ?? t(`scene.${name}.note`)}</p></div></div>${json ? `\n<p class="vh" role="status"></p>\n<script type="application/json">${JSON.stringify(json).replace(/</g, '\\u003c')}</script>` : ''}
 </div>`;

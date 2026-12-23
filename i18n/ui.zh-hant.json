@@ -1,9 +1,7 @@
 {
   "site.name": "Lean裡的新加坡法律",
   "site.description": "如果一字一句照著新加坡的法令去做，會怎麼樣？這裡有出人意料的結果，每項都附上法律原文，大多數還附有通過Lean檢查的證明。",
-
   "skip": "跳到主要內容",
-
   "nav.label": "主選單",
   "nav.findings": "發現",
   "nav.references": "引用",
@@ -11,11 +9,8 @@
   "nav.coverage": "收錄範圍",
   "nav.lean": "Lean是什麼？",
   "nav.sections": "本頁各部分",
-
   "lang.label": "語言",
-
   "sample.banner": "範例資料。本頁的法令、數字和發現全屬虛構。",
-
   "hero.link": "看法律原文與證明",
   "hero.link.words": "看法律原文",
   "hero.label": "出人意料的發現",
@@ -25,7 +20,7 @@
   "tile.b15-02": "為子女買腎",
   "tile.b27-03": "替朋友送{n}封信",
   "tile.b23-04": "排放{n}公噸碳",
-  "tile.b09-01": "按新法，帶{n}顆蛋入境",
+  "tile.b09-01": "帶{n}顆蛋進新加坡",
   "tile.years": "最高監禁{n}年",
   "tile.months": "最高監禁{n}個月",
   "tile.tax": "繳稅{n}",
@@ -33,12 +28,10 @@
   "hero.words": "法律怎麼寫",
   "hero.empty.title": "逐字細讀，新加坡的法令說了什麼？",
   "hero.empty.text": "我們正在閱讀每一部法令，並用Lean檢查出人意料的部分。Lean是一個程式，只有每一步都推得出來，它才接受證明。發現通過檢查後，就會在這裡刊出。",
-
   "chart.scenarios": "情境",
   "chart.move": "移動滑桿：{label}",
   "chart.table": "看數字",
   "chart.computed": "圖上每一點都由Lean按規則計算得出。",
-
   "diagram.jail": "最高刑期",
   "diagram.fine": "最高罰款",
   "diagram.none": "無",
@@ -48,7 +41,6 @@
   "diagram.years": "最高{n}年",
   "diagram.upto": "最高{amount}",
   "diagram.computed": "這裡的每個結果都由Lean按規則計算得出。",
-
   "totals.label": "總計",
   "totals.acts": "已讀法令",
   "totals.sections": "條文數",
@@ -56,9 +48,9 @@
   "totals.findings": "發現",
   "totals.theorems": "Lean定理",
   "totals.pending": "待公布",
-
   "findings.intro": "每項發現都來自法令的文字。點開一項，就能看到原文、數字，以及它在什麼情況下適用。",
-  "findings.all": "所有發現",
+  "findings.full": "全部{n}項發現",
+  "findings.all": "完整清單",
   "findings.filter": "發現類別",
   "findings.search": "搜尋發現",
   "findings.none": "沒有符合的發現。請清除搜尋字詞，或改選其他類別。",
@@ -67,10 +59,7 @@
   "findings.open": "開啟完整頁面",
   "findings.loading": "正在載入詳情",
   "findings.failed": "詳情未能載入。請改為開啟完整頁面。",
-  "findings.see": "看比較",
-
   "filter.all": "全部",
-
   "kind.cliff": "斷崖式變化",
   "kind.penalty": "刑罰輕重倒置",
   "kind.contradiction": "自相矛盾",
@@ -78,7 +67,6 @@
   "kind.order": "先後有別",
   "kind.reference": "失效引用",
   "kind.oddity": "奇特規定",
-
   "finding.back": "所有發現",
   "finding.numbers": "例子",
   "finding.conditions": "什麼情況下適用",
@@ -108,7 +96,6 @@
   "finding.copied": "已複製連結",
   "finding.previous": "上一項發現",
   "finding.next": "下一項發現",
-
   "start.title": "相關較新法令的生效日期，查核日期為{date}：",
   "start.on": "自{date}起生效",
   "start.in": "部分生效，包括這裡用到的部分",
@@ -118,7 +105,6 @@
   "start.none": "未找到生效公告",
   "start.source": "來源：{host}",
   "start.unopened": "我們在搜尋結果裡看到這項資料，但沒有開啟官方網頁核實。",
-
   "refs.caution": "這是我們自己對文本的解讀，不是官方結論。",
   "refs.count": "{total}處引用當中，有{broken}處已經失效，分布在{acts}部法令。它們所指的條文已經移位、廢除，或從來不存在。",
   "refs.empty": "引用檢查的結果尚未公布。",
@@ -136,7 +122,6 @@
   "refs.absent": "並不存在",
   "refs.repealed": "已廢除",
   "refs.moved": "已移位",
-
   "reason.old-law-on-purpose": "法令特意指改動前的舊法律",
   "reason.text-being-amended": "這些文字正在修訂，所指的內容本來就會改動或新增",
   "reason.misread-by-the-checker": "我們的程式讀錯了文字",
@@ -145,13 +130,11 @@
   "reason.added-later": "在2021年12月31日（我們文本的日期）之後才新增或改動",
   "reason.spent": "已經完成作用，所以刪去",
   "reason.renumbered": "所指的內容已經換了編號",
-
   "where.section": "第{n}條",
   "cite.one": "第{a}條",
   "cite.two": "第{a}條及第{b}條",
   "where.article": "第{n}條",
   "where.schedule": "附表{n}",
-
   "acts.intro": "這裡列出我們讀過的每一部法令，也就是國會通過的法律。發現為零，只表示我們沒有可報告的內容，不表示該法令沒有錯誤。",
   "acts.filter": "主題",
   "acts.search": "搜尋法令",
@@ -165,7 +148,6 @@
   "acts.next": "下一頁",
   "acts.none": "沒有符合的法令。請清除搜尋字詞，或改選其他主題。",
   "acts.empty": "法令清單尚未公布。",
-
   "topic.tax": "稅務",
   "topic.cpf": "公積金與儲蓄",
   "topic.housing": "住房",
@@ -175,7 +157,6 @@
   "topic.crime": "犯罪",
   "topic.business": "商業",
   "topic.other": "其他",
-
   "act.back": "所有法令",
   "act.edition": "使用文本：{edition}，即2021年12月31日的法律。",
   "act.findings": "本法令的發現",
@@ -189,7 +170,6 @@
   "act.changed.sections": "有改動的條文",
   "act.changed.repeals": "廢除本法令",
   "act.lean": "開啟這部法令在Lean裡的結構",
-
   "method.title": "Lean能證明什麼？",
   "method.intro": "Lean是證明檢查器。給它一條規則和一些條件，只有每一步都推得出來，它才接受結論。至於我們有沒有讀對法律，或法院會怎樣裁決，它無法告訴你。",
   "method.which": "涵蓋哪些法律？",
@@ -216,24 +196,20 @@
   "method.check.3": "檢查每一個證明。每個檔案都應顯示PASS。",
   "method.sources": "資料來源",
   "method.lede": "我們怎樣用Lean寫出新加坡法令的部分內容，以及證明能說明什麼、不能說明什麼。",
-
   "source.egazette": "新加坡政府電子憲報（eGazette）",
   "source.collection": "Lexifina整理的文本集",
   "source.lean": "Lean",
-
   "footer.human": "法律當然不是數學。法律由人寫成，法官也會按立法目的來理解，新加坡的法律本身就這樣要求（{ref}）。我們在這裡只照字面去讀，看看會走到哪一步。換作法官，或許會更通情達理。",
   "footer.by": "{name}製作",
   "footer.copyright": "法律條文版權 © 新加坡政府，取自電子憲報（e-Gazette），經新加坡政府許可轉載。",
   "footer.gazette": "讀者可到電子憲報網站（https://www.egazette.gov.sg）查閱最新的電子憲報。",
   "footer.independent": "這是獨立項目，與新加坡政府沒有從屬關係，也未獲其認可。",
   "footer.advice": "本網站不構成法律意見，也未經律師審閱。",
-
   "404.title": "這個網址沒有頁面",
   "404.text": "連結可能已經過時，或輸入有誤。請試試發現清單或法令索引。",
   "404.home": "回到首頁",
-
-  "home.title": "如果一字一句照著新加坡的法律去做，會怎麼樣？我們用Lean找出答案。",
-
+  "home.title": "如果一字一句照著新加坡的法律去做，會怎麼樣？",
+  "home.how": "我們用Lean找出答案。",
   "short.old-law-on-purpose": "特指舊法",
   "short.text-being-amended": "正在修改",
   "short.misread-by-the-checker": "我們的檢查誤讀",
@@ -242,23 +218,13 @@
   "short.added-later": "後來加入",
   "short.spent": "已完成作用",
   "short.renumbered": "已重新編號",
-
   "lean.close": "關閉",
   "lean.claim": "奇數 + 奇數 = 偶數",
   "lean.file": "在Lean中看這個證明",
   "lean.tag": "一個檢查證明的程式。",
   "lean.verdict": "Lean檢查這個證明的每一步。它對所有奇數都成立。",
   "lean.why": "每個奇數都是一對一對，再多出一個。兩個奇數相加，多出的兩個正好湊成一對，所以和一定是偶數。",
-  "lean.less": "較小的奇數",
-  "lean.more": "較大的奇數",
-  "lean.any": "任何奇數",
-  "lean.even": "偶數",
-  "lean.try": "試上一整天，也試不完所有的數。",
-  "lean.prove": "證明它",
-  "lean.odd": "說和是奇數",
-  "lean.no": "Lean不接受這個說法。",
   "lean.law": "我們用同樣的方法檢查法律會推出什麼結果。Lean看不出我們有沒有誤讀法律，所以我們附上法律原文。",
-
   "scene.payday.more": "再做一天",
   "scene.payday.less": "少做一天",
   "scene.kidney.why": "付錢向捐贈者買腎，不論給誰用都是犯罪。只有腎是給自己用的，最高刑期才較短。",
@@ -267,7 +233,7 @@
   "scene.candy.why": "把其中任何一樣賣給小孩，都是犯罪。初犯時，只有賣香煙糖才可能坐牢。",
   "scene.candy.note": "初犯者把真香煙賣給小孩，最高可罰款{real}；賣香煙糖，最高可罰款{candy}。",
   "scene.payday.n": "{n}天",
-  "scene.payday.why": "一年內在這裡工作不超過60天，不用繳所得稅。做到第61天，61天的工資全部要課稅。",
+  "scene.payday.why": "訪客一年內在新加坡工作不超過60天，不用繳所得稅。做到第61天，61天的工資全部要課稅。",
   "scene.payday.note": "適用於日薪S$1,000、並非納稅居民的訪客。董事、演藝人員和專業人士另有規則，稅務協定也可能改變結果。",
   "scene.letters.n": "{n}封信",
   "scene.letters.why": "按條文字面，你可以免費替朋友送最多3封信。要送4封，就需要執照。",
@@ -276,10 +242,12 @@
   "scene.factory.why": "工廠一年的碳排放不到25,000公噸，不用繳碳稅。達到25,000公噸，每一公噸都要繳稅。",
   "scene.factory.note": "適用於已登記繳納碳稅的工廠，按2026年每公噸S$45的稅率計算。政府給予的配額可以減少稅款。",
   "scene.eggs.n": "{n}顆蛋",
-  "scene.eggs.why": "沒有許可證，最多可以帶30顆蛋入境。帶了31顆，你攜帶的所有食品都算無許可證進口。",
-  "scene.eggs.note": "這是2025年一部法令的部分條文；據我們所能查到的，這部分尚未生效。現行上限也是每人30顆蛋，但我們沒有查核現行的刑罰。",
-
-  "featured.b16-03": "總統選舉時，你可以開車載父母去投票，但按條文字面，不能載祖母去。你最高可被罰款S$2,000，並在三年內失去投票權，除非法院認為是她自己載自己去的。",
-  "featured.b14-08": "外國人沒有准證而工作，最高可監禁2年。老闆最高可監禁12個月，罰款也較高；如果工人同時違反移民法律，老闆最高可監禁2年。",
-  "featured.b16-01": "按條文字面，在投票日或前一天設法勸人投票，最高可監禁12個月。法院也可能裁定這項規定只針對競選活動。"
+  "scene.eggs.why": "每名旅客可以帶30顆蛋進新加坡自用。超過就需要准證，沒有准證而進口就是犯罪。",
+  "scene.eggs.note": "這是現行法律。2025年的一部法令會縮短初犯的最高刑期，但其中有關蛋的規定還沒有生效。",
+  "featured.b16-03.cost": "最高罰款S$2,000，3年內不能投票",
+  "featured.b16-03": "按條文字面，明知故犯開車載祖母去投總統選舉的票，是違法的。載父母去則可以。法院可能免除你的責任。",
+  "featured.b14-08.cost": "工人：最高監禁2年。老闆：最高監禁12個月。",
+  "featured.b14-08": "外國人沒有准證而工作，可能坐牢的時間比僱用他的人更長。如果工人同時違反移民法律，老闆最高可監禁2年。",
+  "featured.b16-01.cost": "最高監禁12個月",
+  "featured.b16-01": "按條文字面，在總統選舉投票日和前一天，設法勸人投票是犯罪。法院也可能裁定這項規定只針對競選活動。"
 }
