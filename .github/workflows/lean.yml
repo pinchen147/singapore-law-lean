@@ -1,0 +1,56 @@
+name: Lean build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: ${{ matrix.part }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [laws, findings]
+    defaults:
+      run:
+        shell: bash
+    env:
+      LC_ALL: C
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install the Lean version in lean-toolchain
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+          bin="$("$HOME/.elan/bin/lean" --print-prefix)/bin"
+          test -x "$bin/leanchecker"
+          echo "LEAN_BIN=$bin" >> "$GITHUB_ENV"
+          "$bin/lean" --version
+
+      - name: Check every law's sections and cross-references
+        if: matrix.part == 'laws'
+        run: scripts/check_acts.sh --replay
+
+      - name: Check the proof behind every finding
+        if: matrix.part == 'findings'
+        run: |
+          ls cases/*.lean | xargs -P 4 -n 10 ./check.sh | tee "$RUNNER_TEMP/findings.log"
+          want=$(ls cases/*.lean | wc -l)
+          got=$(grep -c '^PASS .*kernel replay: ok' "$RUNNER_TEMP/findings.log")
+          echo "$got of $want proof files passed, each replayed through the kernel"
+          test "$got" -eq "$want"
