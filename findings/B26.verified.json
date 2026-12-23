@@ -1,9 +1,9 @@
 [
  {
   "id": "B26-01",
-  "title": "Paying a ransom to free your own child can mean seven years' jail",
+  "title": "Paying a ransom to free your own child can mean up to seven years' jail",
   "kind": "oddity",
-  "summary": "Knowingly paying, negotiating or providing money for a ransom is itself a crime, with up to 7 years' imprisonment plus a fine. The Act has no exception for parents, spouses or the victim, though general defences such as a threat of instant death may protect some. Knowing about the kidnap and not telling the police, without a reasonable excuse, is a separate offence: up to $1,000, 12 months' jail or both.",
+  "summary": "Knowingly paying or funding a ransom to free someone wrongfully restrained or confined carries up to 7 years' imprisonment and a possible fine. So does negotiating to pay or helping with those negotiations. Negotiating to obtain the ransom is a separate offence carrying up to 10 years. The Act has no exception for parents, spouses or the victim, though general defences such as a threat of instant death may protect some. Knowing about the kidnapping and failing without reasonable excuse to tell the police immediately is a separate offence carrying up to $1,000, 12 months in jail, or both.",
   "provisions": [
    {
     "act": "kidnapping-act",
@@ -21,7 +21,7 @@
     "act": "kidnapping-act",
     "file": "section-009",
     "label": "Kidnapping Act 1961, s 9(1)",
-    "quote": "any person who is aware of the commission of or the intention of any other person to commit any offence under this Act shall … forthwith give information to a police officer"
+    "quote": "any person who is aware of the commission of or the intention of any other person to commit any offence under this Act shall, in the absence of reasonable excuse, the burden of proving which shall lie upon the person so aware, forthwith give information to a police officer"
    }
   ],
   "assumptions": [
@@ -29,7 +29,7 @@
    "No general Penal Code defence applies, such as s 94 (threat of instant death) or s 81 (avoiding greater harm)",
    "The authorities choose to charge"
   ],
-  "example": "A child is held for $100,000. Parent A pays: offence under s 5(2), up to 7 years and a fine. A friend who lends the $100,000 for it: same offence. Parent B refuses to pay and calls the police: no offence.",
+  "example": "A child is wrongfully confined for $100,000. Parent A knowingly pays the ransom and a friend knowingly lends the money for that purpose. Each faces up to 7 years' imprisonment and a possible fine under s 5(2). Parent B neither negotiates nor helps with negotiations, pays nothing, provides no funds and immediately informs police. Parent B commits neither offence.",
   "innocent": "Deliberate policy: if ransoms are never paid, kidnapping does not pay. Prosecutors have discretion, s 12 expects payers to appear as witnesses, and the Penal Code's general defences may cover a parent facing a threat of immediate death.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Only hits are lists naming the Act (Act 19 of 2023, Act 24 of 2023). Section 5 unchanged.",
   "wow": 5,
@@ -87,10 +87,13 @@
   "assumptions": [
    "Penalties compared are the maximum fines in this Act",
    "No approval for night work was given under s 18(2)",
-   "The ship and the worker are ones the Act covers"
+   "The ship and the worker are ones the Act covers",
+   "No exemption applies",
+   "There is one charge under each section breached",
+   "Totals add the separate maximum fines before any sentencing limit applies"
   ],
-  "example": "Age 15, put to work in a boiler at 2 a.m.: s 5 applies, maximum $5,000. Sections 18 and 19 do not apply because 15 is below the 16 to 17 band. Age 16, same job and hour: night work up to $10,000 plus hazardous work up to $10,000, so $20,000 across two charges. One birthday multiplies the maximum by four.",
-  "innocent": "The Act may assume nobody under 16 is ever aboard, so the later sections had no need to cover them. Merchant Shipping Act 1995 s 96 also restricts under-18s on ships (maximum $5,000), and general criminal law could add heavier penalties.",
+  "example": "Put a 15-year-old to work inside a boiler at 2 a.m. and s 5 carries a maximum fine of $5,000. Sections 18 and 19 do not apply because the worker is under 16. At age 16, the same job and hour carry separate maximum fines of $10,000 each. They add up to $20,000, but Criminal Procedure Code s 308(2) may prevent the court from imposing both full fines for the same act.",
+  "innocent": "Merchant Shipping Act 1995 s 52(2) expressly excludes ships covered by this Act from s 96. Other criminal laws may still apply.",
   "amended": "Searched every 2022-2026 Act for the Act's name and found no mention. Unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -102,15 +105,15 @@
    "under16_flat: for anyone under 16, the total stays $5,000 whatever the hour or danger of the work",
    "no_overlap: nobody is covered by both the minimum-age rule and the night or hazardous work rules",
    "child_at_most_half: the maximum for a child under 16 is never more than half that for a 16 or 17-year-old on night work",
-   "example_boiler: boiler work at 2 a.m. gives $5,000 at age 15 and $20,000 at age 16"
+   "example_boiler: the separate maximum fines for boiler work at 2 a.m. add up to $5,000 at age 15 and $20,000 at age 16"
   ],
   "rechecked": "Definition, all three offences and the similar $5,000 cap in Merchant Shipping Act s 96 confirmed, no amendment since 2021; title reworded to compare maximums, wow lowered."
  },
  {
   "id": "B26-03",
-  "title": "An uncertified ship can be fined less with 13 passengers than with none",
+  "title": "Sailing without certificates can mean a lower maximum fine with 13 passengers than with none",
   "kind": "cliff",
-  "summary": "A passenger ship (more than 12 passengers) that sails without safety certificates faces a fine of up to $500 per passenger. Any other ship faces up to $10,000 and can be detained. So with 13 to 19 passengers the maximum under this section is only $6,500 to $9,500, below the $10,000 for a ship carrying none, and the passenger-ship limb gives no detention power. A ship that is actually unsafe can be charged and detained under other sections.",
+  "summary": "If a passenger ship carrying more than 12 passengers sails without the required certificates, the owner or master faces a fine of up to $500 per passenger. For any other covered ship, the owner or master faces up to $10,000 and the ship may be detained. With 13 to 19 passengers the maximum under s 99 is only $6,500 to $9,500, below the $10,000 for a ship carrying none. Section 99 gives no power to detain a passenger ship. Other sections allow charges against the owner and master and detention of an unsafe ship.",
   "provisions": [
    {
     "act": "merchant-shipping-act",
@@ -142,14 +145,14 @@
    "The ship is not exempt",
    "Only the certificate offence in s 99 is charged"
   ],
-  "example": "12 passengers: not a passenger ship, maximum $10,000 plus detention. 13 passengers: 13 x $500 = $6,500. 19 passengers: $9,500. 20 passengers: $10,000, level again. Compare s 102: a certified ship that takes one passenger too many risks $10,000 or 2 years' jail, while the ship with no certificate and 13 passengers risks $6,500 and no jail under s 99.",
-  "innocent": "The per-head fine is meant to grow with large ships: 1,000 passengers gives $500,000. An unsafe ship can also be charged under s 110 ($50,000 or 2 years) and detained under s 113.",
+  "example": "With 12 passengers, the maximum fine is $10,000 and the ship may be detained. With 13 passengers, the maximum is 13 × $500 = $6,500. With 19 it is $9,500. With 20 it is back to $10,000. Under s 102, the owner or master of a certified passenger ship carrying one passenger too many faces up to $10,000 or up to 2 years in jail or both. With no certificate and 13 passengers, the owner or master faces up to $6,500 and no jail under s 99.",
+  "innocent": "The fine grows with passenger numbers. With 1,000 passengers the maximum is $500,000. For an unsafe ship in a Singapore port, or a Singapore ship in another port, the owner and master can each face up to $50,000 or up to 2 years in jail or both under s 110. Section 113 allows detention of the ship.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Act 17 of 2025 (s 9), Act 12 of 2023 (s 38), Act 5 of 2025 and Act 9 of 2026 (s 32) amend other provisions, not s 99, s 102 or the passenger ship definition. Unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds",
   "reason": "A passenger ship is one carrying more than 12 passengers, and s 99(3)(a) sets the maximum only by head count, so 13 to 19 passengers gives less than the $10,000 for any other ship. No minimum or alternative appears in s 99. Other charges, such as the unsafe ship offence in s 110, need more than a missing certificate.",
-  "current": "changed since 2021, but not on this point: Acts 12 of 2023, 17 of 2025 and 9 of 2026 changed other definitions in s 2(1). Section 99, s 102 and the passenger ship definition are untouched. All of Act 12 of 2023 had started by 1 June 2024, Act 9 of 2026 has been in force since 1 May 2026, and Act 17 of 2025 has partly started.",
+  "current": "Acts 12 of 2023, 17 of 2025 and 9 of 2026 changed other definitions in s 2(1). Sections 99 and 102 and the passenger ship definition are unchanged. All of Act 12 of 2023 had started by 1 June 2024. Section 32 of Act 9 of 2026 has been in force since 1 May 2026, and s 9(a) of Act 17 of 2025 since 1 February 2026.",
   "lean": "B26_03",
   "theorems": [
    "cheaper_than_empty_iff: the maximum fine is below an empty ship's exactly when there are 13 to 19 passengers",
@@ -162,7 +165,7 @@
   "id": "B26-04",
   "title": "A small salvage claim can be forced into the High Court, then denied costs",
   "kind": "contradiction",
-  "summary": "Unless settled or arbitrated, a salvage dispute can go to the District Court only if both sides consent, the property saved is worth $50,000 or less, and the claim is $50,000 or less. Everything else must go to the High Court. But a claimant who recovers $50,000 or less there gets no costs unless the court certifies the case was fit to be tried there.",
+  "summary": "Unless settled or arbitrated, a dispute between the person who provided salvage and the owner over how much to pay can go to the District Court only if both sides consent, the property saved is worth $50,000 or less, and the claim is $50,000 or less. Otherwise it must go to the High Court. But a claimant who recovers $50,000 or less there gets no costs unless the court certifies the case was fit to be tried there.",
   "provisions": [
    {
     "act": "merchant-shipping-act",
@@ -192,9 +195,10 @@
   "assumptions": [
    "The three conditions in s 168(1) are all required, as the word 'and' says",
    "The dispute was not settled by agreement or arbitration",
-   "The High Court gives no certificate"
+   "The High Court gives no certificate",
+   "The claimant recovers no more than the amount claimed"
   ],
-  "example": "You save a $2 million yacht and are owed $40,000. The yacht is worth over $50,000, so the District Court is closed. You sue in the High Court, win the full $40,000, and recover $0 costs. Win $50,001 and the bar disappears. Even for a $45,000 boat, the owner can close the District Court simply by not consenting.",
+  "example": "You save a $2 million yacht and are owed $40,000. The yacht is worth over $50,000, so the District Court is closed. You sue in the High Court, win the full $40,000, and recover $0 costs without a certificate. In a larger claim, recovering $50,001 removes the bar. Even for a $45,000 boat, the owner can close the District Court simply by not consenting.",
   "innocent": "The certificate is the safety valve: a judge should certify a case that had nowhere else to go. An earlier version may have read the three conditions as alternatives.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Act 12 of 2023, Acts 5 and 17 of 2025 and Act 9 of 2026 amend other provisions, not s 168. Unchanged.",
   "wow": 3,
@@ -206,7 +210,7 @@
   "theorems": [
    "forced_then_denied: if the property saved is worth over $50,000, every claim of $50,000 or less goes to the High Court and, uncertified, earns no costs",
    "refusal_forces_high_court: whatever the amounts, refusing consent sends the case to the High Court",
-   "example_yacht: a $40,000 claim on a $2,000,000 yacht gets no costs; recovering $50,001 does"
+   "example_yacht: a $40,000 recovery on a $2,000,000 yacht carries no costs without certification. A $50,001 recovery removes that statutory bar"
   ],
   "rechecked": "Confirmed s 168 and its link to the Admiralty Jurisdiction Act, with no later change to s 168; the title now says 'can', because a judge may certify the case and restore costs."
  },
@@ -250,9 +254,9 @@
  },
  {
   "id": "B26-06",
-  "title": "Condo windows that open are yours; sealed ones usually belong to everyone",
+  "title": "A sliding condo window can be yours while the fixed window beside it belongs to everyone",
   "kind": "oddity",
-  "summary": "In a strata building, an exterior window that is a louvre, casement or sliding window, or has any movable part, belongs to the individual unit. Every other exterior window is common property unless the strata title plan says otherwise. Two similar panes side by side can have different owners because one slides.",
+  "summary": "In a strata building, an exterior window that is a louvre, casement or sliding window, or has any movable part, belongs to the individual unit. Every other exterior window is common property unless the strata title plan says otherwise. Two separate windows side by side can have different owners because one slides.",
   "provisions": [
    {
     "act": "land-titles-strata-act",
@@ -264,25 +268,27 @@
     "act": "land-titles-strata-act",
     "file": "section-003",
     "label": "Land Titles (Strata) Act 1967, s 3(2)(b)",
-    "quote": "all other windows of a lot, proposed lot or non-strata lot that are located on any exterior wall … are common property, unless otherwise described in a strata title plan"
+    "quote": "all other windows of a lot, proposed lot or non-strata lot that are located on any exterior wall of the lot, proposed lot or (as the case may be) non-strata lot are common property, unless otherwise described in a strata title plan"
    }
   ],
   "assumptions": [
-   "The strata title plan is silent about windows"
+   "The strata title plan is silent about windows",
+   "The example concerns two separate exterior windows",
+   "A sealed window has no movable part and is neither a louvre nor a casement nor a sliding window"
   ],
-  "example": "Living room with two panes. Pane 1 slides: part of your lot. Pane 2 is fixed glass: common property, shared by all owners. Weld pane 1 shut and, read literally, it no longer has a movable part.",
+  "example": "Two separate exterior windows sit side by side. The sliding window is part of your lot. The fixed window is neither a louvre nor a casement nor a sliding window. It is common property because the strata title plan says nothing about it. The Act does not say whether welding a sliding window shut changes its classification.",
   "innocent": "Sensible line: owners operate and maintain opening windows, while fixed glass is effectively part of the facade.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Act 20 of 2026 (s 15) changes s 3(1) and adds s 3(3), leaving s 3(2) alone. Unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 3(2) sorts every exterior window into two classes, and only the second is subject to the strata title plan. The rule is about lots in strata developments and similar private buildings, so the title now says condo rather than flat.",
-  "current": "changed since 2021, but not on this point: Act 20 of 2026, s 15 edits definitions in s 3(1) and adds s 3(3) on approved forms. The window rule in s 3(2) is untouched. No start notice was found as of 22 December 2026 for Act 20 of 2026.",
+  "current": "changed since 2021, but not on this point: Act 20 of 2026, s 15 edits definitions in s 3(1) and adds s 3(3) on approved forms. The window rule in s 3(2) is untouched. Act 20 of 2026 had not started by 22 December 2026.",
   "lean": "B26_06",
   "theorems": [
    "common_iff_sealed: with a silent plan, a window is common property exactly when it is sealed",
    "plan_cannot_move_opening: an opening window belongs to the unit whatever the plan says",
-   "example_two_panes: the sliding pane is the unit's and the fixed pane beside it is common property"
+   "example_two_panes: the separate sliding window belongs to the unit and the fixed window beside it is common property"
   ],
   "rechecked": "Section 3(2) and the 2026 amendment confirmed; title now says 'usually', because a strata title plan can say otherwise for sealed windows. Start dates checked on 22 December 2026."
  },
@@ -324,21 +330,21 @@
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 84A(7) tells the court to order the sale unless an objecting owner will incur a loss, and s 84A(8)(a) defines loss with no minimum. Caveat: under s 84A(7A) the court can order a top-up if the sale committee consents, and that would easily cover $1. If the committee refuses a top-up order, s 84A(9)(b) says the sale must not be approved. Act 20 of 2026 keeps the same test.",
-  "current": "changed since 2021, but not on this point: Act 20 of 2026, s 2, for which no start notice was found as of 22 December 2026, would rewrite s 84A(7) and (8) with the same loss test and the same late-buyer rule, raise the top-up cap from 0.25% to 0.5% of proceeds (the $2,000 alternative stays), and lower the consent thresholds for buildings of 40 years or more.",
+  "current": "changed since 2021, but not on this point: Act 20 of 2026, s 2, which had not started by 22 December 2026, would rewrite s 84A(7) and (8) with the same loss test and the same late-buyer rule, raise the top-up cap from 0.25% to 0.5% of proceeds (the $2,000 alternative stays), and lower the consent thresholds for buildings of 40 years or more.",
   "lean": "B26_07",
   "theorems": [
-   "one_dollar: at any price paid, proceeds one dollar short are a loss and breaking even is not",
+   "one_dollar: for any positive price paid by an owner who did not buy after the committee signed the sale and purchase agreement, proceeds one dollar short are a financial loss and breaking even is not",
    "one_is_enough: one losing objector removes the duty to order the sale, however many others there are",
    "late_buyer_never_counts: an owner who bought after the sale was signed never counts as losing",
-   "example_1500000: $1,499,999 against $1,500,000 paid lifts the duty; $1,500,000 does not"
+   "example_1500000: $1,499,999 against $1,500,000 paid lifts the duty. $1,500,000 does not"
   ],
   "rechecked": "Read s 84A in full with every edit in Act 20 of 2026: the $1 loss test survives; the title now says 'as written' and the top-up that could cure the loss is in the summary. Start dates checked on 22 December 2026."
  },
  {
   "id": "B26-08",
-  "title": "When joint owners split at an en bloc meeting, the first-listed name wins",
+  "title": "When joint owners split at an en bloc meeting, the first-listed name can win",
   "kind": "oddity",
-  "summary": "At a collective-sale general meeting, if co-owners of a flat both vote, only the vote of the 'senior' is accepted. Seniority is not age or share: it is the order of names on the strata roll. If the bank holding the first mortgage votes, the owner's own vote is not counted at all. This covers votes at the meeting, such as electing the sale committee; signing the sale agreement is a separate step.",
+  "summary": "At a collective-sale general meeting, if both co-owners of a flat vote, only the vote of the one listed first counts, unless the first mortgage holder votes. The order follows the strata roll. Developments under s 84D or 84E instead use the records at the Land Titles Registry or the Registry of Deeds. If an eligible first mortgage holder shown on the strata roll votes on a proposal, neither owner's vote on it counts. This covers meeting votes, such as electing the sale committee. Signing the sale agreement is a separate step.",
   "provisions": [
    {
     "act": "land-titles-strata-act",
@@ -361,7 +367,11 @@
   ],
   "assumptions": [
    "The meeting is one governed by the Second Schedule",
-   "Both co-owners are present or represented and vote"
+   "Both co-owners are present or represented and vote",
+   "The examples concern a development that uses the strata roll",
+   "Everyone voting is eligible to vote",
+   "The bank is shown on the strata roll as the first mortgage holder",
+   "The first mortgage holder does not vote unless stated"
   ],
   "example": "Roll reads 'Tan, Lim'. Tan votes yes, Lim votes no: the flat counts as yes. Same couple, roll reads 'Lim, Tan': the flat counts as no. The bank then votes yes: neither owner's vote counts.",
   "innocent": "One flat needs one vote, and name order is an old company-law tie-breaker. These are meeting votes; signing the sale agreement is a separate step.",
@@ -370,11 +380,11 @@
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Paragraph 4(3) accepts only the vote of the senior co-owner who votes, and defines seniority by order on the strata roll. Paragraph 4(2) drops the owner's vote if the first mortgagee votes. Caveat: this governs votes at the general meeting, such as electing the sale committee. Agreeing in writing to the sale is a separate step.",
-  "current": "changed since 2021, but not on this point: Act 20 of 2026 s 11 changes who can call a meeting and adds a cross-reference in para 4(4). Paragraph 4(2) and (3) are untouched. The. No start notice was found as of 22 December 2026 for Act 20 of 2026.",
+  "current": "Act 20 of 2026 s 11 changes who can call a meeting and adds developments under s 84FC to the registry rule in paragraph 4(4). Paragraphs 4(2) and (3) are unchanged. Act 20 of 2026 had not started by 22 December 2026.",
   "lean": "B26_08",
   "theorems": [
    "first_name_wins: if the first name on the roll votes, no later co-owner can change the result",
-   "swap_flips: when two co-owners disagree, swapping their order on the roll always flips the vote",
+   "swap_flips: when the two co-owners disagree and no first mortgage holder votes, reversing their order reverses the flat's vote",
    "bank_displaces_owners: if the bank votes, the owners' votes make no difference",
    "example_tan_lim: 'Tan, Lim' counts as yes, 'Lim, Tan' as no, and the bank's yes counts over both"
   ],
@@ -444,11 +454,11 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 156(2) makes a claimant who rejected the offer and fell short of 20% more pay both sides' costs, even where damages exceeded the offer. Section 156(3) confirms the exception to the normal recovery of costs. It works like a settlement-offer rule, but the 20% margin means a claimant can beat the offer and still lose out.",
-  "current": "changed since 2021, but not on this point: Act 42 of 2022 and Acts 25 of 2024, 8 of 2026 and 20 of 2026 amend other sections of the Land Titles Act. Section 156 is untouched.",
+  "current": "Act 25 of 2021 s 147(p) replaced “plaintiff” with “claimant” in s 156(3) and (4). The settlement offer rule in s 156(2) is unchanged. Act 42 of 2022 and Acts 25 of 2024, 8 of 2026 and 20 of 2026 amend other sections of the Land Titles Act.",
   "lean": "B26_10",
   "theorems": [
    "beating_the_offer_can_lose: if both sides' costs reach a fifth of the offer, everyone who falls short ends with less than the offer they refused",
-   "last_dollar: for any offer that is a multiple of $5, the dollar that reaches 20% is worth both sides' costs plus $1",
+   "last_dollar: for any positive offer that is a multiple of $5, the dollar that reaches 20% is worth both sides' costs plus $1",
    "example_100000: with $30,000 costs a side, $119,999 leaves $59,999 and $120,000 leaves $120,000"
   ],
   "rechecked": "Confirmed s 156(2) to (4), the arithmetic and that s 156 is unedited; the summary now says what the fund is for, and the score is lowered because it resembles ordinary settlement-offer rules."
@@ -479,22 +489,25 @@
    }
   ],
   "assumptions": [
-   "The leases are registered and run 999 years or more, or are another estate the Minister has gazetted",
-   "The strata application meets the survey and notice steps and no valid objection is received"
+   "All flats have current registered leases of the same length.",
+   "The Minister has not specified another qualifying estate in the Gazette.",
+   "The applicable requirements of s 125 or s 126 are met, including written agreement, survey approval and notices.",
+   "No valid objection is received.",
+   "For a qualifying application, the Registrar registers it and issues the strata title certificates."
   ],
-  "example": "12 flats on 999-year leases. 3 owners agree: 3/12 = 25%, so the land passes to all the flat owners and the landowner receives $0. 2 owners agree: 16.7%, nothing happens. With leases of 998 years and no gazetted extension, the landowner must join in under s 125 or s 126.",
+  "example": "12 flats on 999-year leases. The owners of 3 flats agree in writing. That is 3/12 = 25%, so the landowner is deemed to agree. Once the application is registered and the certificates are issued, the land passes to all the flat owners without payment to the landowner. Agreement by the owners of 2 flats gives only 16.7%, below the threshold. With 998-year leases and no other qualifying estate specified in the Gazette, the landowner must join in under s 125 or s 126.",
   "innocent": "A landowner behind a 999-year lease has almost nothing of value left, so the rule tidies up old titles. The land goes to all flat owners, not only the 25%.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Act 20 of 2026 amends the s 125 heading and s 127, not s 125A. Unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "Section 125A(1) deems the landowner to have agreed 'without consideration' once owners of 25% of the flats agree, and ss 125(6) and 126(5) bind the remaining flat owners too. Caveat: the land goes to all the flat owners, not just the 25%. A landowner behind 999-year leases gives up little of value. The Registrar's public notice also leaves six weeks for a 'valid objection'.",
-  "current": "changed since 2021, but not on this point: Act 20 of 2026 s 25 only rewords the heading of s 125, and other sections of it deal with collective sales. Sections 125A and 126 are untouched. The. No start notice was found as of 22 December 2026 for Act 20 of 2026.",
+  "current": "Act 20 of 2026, s 25, only rewords the heading of s 125. Sections 125A and 126 are untouched. Act 20 of 2026 had not started by 22 December 2026.",
   "lean": "B26_11",
   "theorems": [
-   "three_to_one_against: the land passes even if three times as many flats are against it",
-   "below_999_never: with leases under 999 years, even all the owners together cannot trigger it",
-   "example_12_flats: 3 of 12 flats are enough and 2 are not; on 998-year leases, 12 are not"
+   "three_to_one_against: the land can pass even if the owners of three times as many flats oppose the transfer",
+   "below_999_never: without another qualifying estate specified in the Gazette, leases under 999 years cannot trigger s 125A",
+   "example_12_flats: the owners of 3 of 12 flats meet the threshold and the owners of 2 do not. On 998-year leases, even all 12 fall short."
   ],
   "rechecked": "Confirmed ss 125, 125A and 126 and the 2026 edits; retitled because the land goes to all flat owners, not only the 25%, and only on 999-year or gazetted leases; the objection window is now in the summary. Start dates checked on 22 December 2026."
  },
@@ -502,7 +515,7 @@
   "id": "B26-12",
   "title": "A ship's pilot who carelessly wrecks a tanker owes at most $1,000 plus the pilotage fee",
   "kind": "oddity",
-  "summary": "Every authorised pilot gives a $1,000 bond. The pilot is then not liable for neglect, lack of skill or incapacity beyond that $1,000 plus the pilotage fee for the voyage. The cap is the same for a scratched jetty and a wrecked tanker. The shipowner stays fully answerable for the damage, and the pilot can lose the licence.",
+  "summary": "Every authorised pilot must give a $1,000 bond. The pilot is then not liable for neglect, lack of skill or incapacity beyond that $1,000 plus the pilotage fee for the voyage. The cap is the same for a scratched jetty and a wrecked tanker. Compulsory pilotage leaves the master's or owner's ordinary liability unchanged, and the pilot can lose the licence.",
   "provisions": [
    {
     "act": "maritime-and-port-authority-of-singapore-act",
@@ -524,11 +537,12 @@
    }
   ],
   "assumptions": [
-   "The pilot is authorised, gave the bond, and the fault is negligence, not a deliberate act",
-   "A pilotage fee of $2,000 payable to the Authority is illustrative"
+   "The pilot is authorised, gave the bond, and the fault is negligence rather than a deliberate act.",
+   "A pilotage fee of $2,000 payable to the Authority is illustrative.",
+   "Damage means the amount otherwise recoverable from the pilot in whole dollars before applying s 72."
   ],
-  "example": "Damage of $5,000: pilot owes at most $1,000 + $2,000 = $3,000. Damage of $500 million: pilot owes at most $3,000. Several victims share that sum rateably under s 72(4).",
-  "innocent": "The shipowner stays fully answerable under s 71 and is insured. Nobody would work as a pilot with unlimited liability, and licences can still be suspended or cancelled.",
+  "example": "With a $2,000 pilotage fee, the pilot owes at most $1,000 + $2,000 = $3,000 for $5,000 of damage. For $500 million of damage, the ceiling is still $3,000. For claims arising from the same fault, the court may divide the amount the pilot pays into court among the claimants in proportion to their claims under s 72(4).",
+  "innocent": "Section 71 preserves ordinary liability during compulsory pilotage. Other statutory limits on the shipowner's liability may apply. These provisions do not establish insurance coverage. The pilot's licence can still be suspended or cancelled.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Amending Acts 28 and 31 of 2022, 20 of 2024 and 17 of 2025 do not touch ss 71 or 72. Unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -539,7 +553,7 @@
   "theorems": [
    "never_more: whatever the damage, the pilot owes at most $1,000 plus the fee",
    "disaster_size_irrelevant: once past the cap, the size of the disaster makes no difference",
-   "example_fee_2000: with a $2,000 fee, $5,000 and $500 million of damage both cost the pilot $3,000"
+   "example_fee_2000: with a $2,000 fee, $5,000 and $500 million of damage both give a $3,000 liability ceiling"
   ],
   "rechecked": "Confirmed ss 70 to 74 and that ss 71 and 72 are unedited; the title now says 'carelessly' and 'at most', and the summary says the shipowner stays liable."
  },
@@ -547,7 +561,7 @@
   "id": "B26-13",
   "title": "Co-workers' shares can make you a '5% controller' of a port company",
   "kind": "oddity",
-  "summary": "For port companies the authority has designated, two employees of the same employer are 'associates', and associates' holdings are added together. If a share increase takes your co-workers' stakes plus yours to 5%, you are a '5% controller' and must notify the port authority within 7 days. Failing to do so can mean a fine of up to $500,000, up to 3 years' jail, or both. There are defences for people who were unaware or had no arrangement with the buyer, if they then notify in time. Regulations may exempt co-workers; those were not checked.",
+  "summary": "For designated port companies, two employees of the same employer are 'associates', and their holdings are added together. If an increase on or after the effective designation date first takes your combined voting shares to 5%, you become a '5% controller'. You must give written notice to the port authority within 7 days after becoming a controller. Failure can mean a fine of up to $500,000, up to 3 years' jail, or both. Further fines can apply if the offence continues after conviction. There are defences for people who notify the authority in time. Regulations may exclude co-workers from the rule. Those regulations were not checked.",
   "provisions": [
    {
     "act": "maritime-and-port-authority-of-singapore-act",
@@ -575,35 +589,39 @@
    }
   ],
   "assumptions": [
-   "The company has been designated under s 86D",
-   "No regulation under s 86C(8) takes co-workers out of the definition"
+   "The company has been designated under s 86D.",
+   "No regulation under s 86C(8) excludes co-workers from the definition of associates.",
+   "Each person holds distinct voting shares and controls the same percentage of votes as their shareholding.",
+   "There are no other relevant associates, interests or sources of voting control.",
+   "An increase on or after the effective designation date first brings the group to 5% in the example.",
+   "No exemption applies."
   ],
-  "example": "You own 0.01%. 499 co-workers at the same firm own 0.01% each. Total 500 x 0.01% = 5%, so each of the 500 is a 5% controller with a duty to notify. With 499 holders in all the total is 4.99% and nobody has any duty.",
-  "innocent": "There are defences for people who were unaware and notify within 14 days, or who had no arrangement and notify within 7. The Authority may also exempt classes of people by regulation, which was not checked.",
+  "example": "You own 0.01%. Another 498 co-workers at the same firm own 0.01% each. Together you hold 4.99%, below the threshold. After designation takes effect, one more co-worker buys 0.01%. The total is now 500 x 0.01% = 5%, so each of the 500 becomes a 5% controller with a duty to notify.",
+  "innocent": "If you were unaware of the breach when it happened, you can claim a defence by notifying the Authority within 14 days after discovering it. If you knew about the breach, a second defence applies if an associate's increase caused it and you had no agreement or arrangement with that associate about acquiring, holding or disposing of interests or voting together. You must notify the Authority within 7 days after the breach. A continuing offence can attract a further fine of up to $50,000 for each day or part of a day after conviction. Exemptions were not checked.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Act 20 of 2024 (ss 30 to 34) widens Part 12A to 'designated entities', adds more kinds of associate in s 86C(1) and restates s 86E(1). It leaves s 86C(1)(h) as it was, so the result is the same. It starts on a date to be gazetted.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 86C(1)(h) makes any two employees of the same employer associates, and the 5% test adds associates' holdings. Caveat: s 86E gives real defences. One covers people who were unaware and notify within 14 days of finding out; the other covers associates' purchases with no arrangement, notified within 7 days. Regulations may also exempt classes of people and were not checked.",
-  "current": "changed since 2021, but not on this point: Act 20 of 2024 ss 30 to 34 and 45 widen the rules to 'designated entities' and restate s 86E(1), but leave s 86C(1)(h), the 5% line and the penalty as they were. The. Act 20 of 2024 has been in force since 1 April 2025.",
+  "current": "Act 20 of 2024, ss 30 to 34 and 45, widened the rules to designated entities and made the effective designation date part of the notice requirement. The co-worker rule, the 5% threshold and the penalty are unchanged. The Act came into force on 1 April 2025.",
   "lean": "B26_13",
   "theorems": [
-   "depends_on_total: for equal small stakes, being a controller depends only on the group's total, never on how small each stake is",
-   "example_500: 500 co-workers with 0.01% each are all 5% controllers; 499 are not"
+   "depends_on_total: for equal small stakes under these assumptions, the combined shareholding test is met at 5% or more but below 25%",
+   "example_500: 500 co-workers with 0.01% each are all 5% controllers. With 499 such holders, none meets the threshold."
   ],
   "rechecked": "Read ss 86A to 86I and the 2024 edits: the co-worker rule, 5% line and penalty stand; the summary now says the duty follows an increase in holdings and that exempting regulations were not checked. Start dates checked on 22 December 2026."
  },
  {
   "id": "B26-14",
-  "title": "As written, the deadline extension for damaged land can hardly ever add a day",
+  "title": "A land damage claim can have an extension limit earlier than its ordinary deadline",
   "kind": "gap",
-  "summary": "After the State temporarily occupies land, owners normally have 6 years from its return to claim for damage. The Board may extend that, but never past 6 years from when the right to compensation 'first arose'. For damage done before the 6 years start, the extension limit falls on or before the ordinary deadline. The extension still works for displacement and removal claims, and for damage that first appears later.",
+  "summary": "After the State temporarily occupies land, the 6 years to claim for damage start when the land is returned or the applicable occupation term expires, whichever comes first. The Board may grant an extension on the grounds in s 44(4), but never beyond 6 years from when the right to compensation first arose. If that right arose by the start of the ordinary period, the extension cannot add a day. Discovering damage later helps only if the right itself arose later.",
   "provisions": [
    {
     "act": "land-acquisition-act",
     "file": "section-044",
     "label": "Land Acquisition Act 1966, s 44(3)(c)",
-    "quote": "for a claim for other damage to any land — 6 years starting from the date that land is returned"
+    "quote": "6 years starting from the date that land is returned or the date the applicable period referred to in section 42(7) expires, if earlier"
    },
    {
     "act": "land-acquisition-act",
@@ -619,11 +637,12 @@
    }
   ],
   "assumptions": [
-   "The damage happened during the occupation, so the right first arose no later than the start of the six years",
-   "The land was returned on time"
+   "For the no-extension result, the right to compensation first arose by the start of the ordinary six-year period.",
+   "The claim is otherwise eligible and s 44A does not disqualify it.",
+   "The calculation tests the statutory time limit alone, without deciding whether the Board would grant an extension."
   ],
-  "example": "Wall damaged 1 March 2020; land returned 1 March 2022. Ordinary deadline: about 1 March 2028. Longest possible extension: about 1 March 2026, two years before the ordinary deadline. An owner who is a day late has a right to ask for an extension the Board has no power to give.",
-  "innocent": "The extension still works for displacement claims (2 years) and removed objects (1 year), and perhaps for damage that first appears after the land is returned.",
+  "example": "A wall is damaged on 1 March 2020. Assume the right to compensation first arises that day. The land is returned when the occupation term ends on 1 March 2022. The ordinary deadline is about 1 March 2028. The extension limit is about 1 March 2026, two years earlier. The ordinary deadline still applies, but the Board cannot give an owner who misses it an extra day.",
+  "innocent": "The Board may grant an extension on application if a qualifying mistake or other reasonable cause explains the delay, or if the delay does not materially prejudice the Collector. The shorter deadlines for displacement claims (2 years) and removal claims (1 year) can leave room for an extension. The Act does not say that discovering damage starts a new six-year period.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Only cross-references found (Act 42 of 2022, Act 27 of 2024, Act 8 of 2026). Section 44 unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -632,17 +651,17 @@
   "current": "unchanged since 2021",
   "lean": "B26_14",
   "theorems": [
-   "no_useful_extension: if the damage came before the six years started, no permitted extension goes past the ordinary deadline",
-   "helps_iff: an extension can help only if the right first arose after the six years had started",
-   "example_two_years: damage two years before the land's return leaves the extension limit two years short of the deadline"
+   "no_useful_extension: if the right arose by the start of the six years, no extension can go past the ordinary deadline",
+   "helps_iff: the time limit leaves room for an extension exactly when the right first arose after the ordinary six years started",
+   "example_two_years: a right arising two years before the land is returned at the end of the term leaves the extension limit two years short of the ordinary deadline"
   ],
   "rechecked": "Re-read ss 42 to 44A, unedited since 2021: even if the right arises only when the land is returned, the limit equals the deadline and adds nothing; the title is softened and the cases where it works are in the summary."
  },
  {
   "id": "B26-15",
-  "title": "Forced glue-sniffing rehab stops at 12 months; the limit for volunteers is unclear",
+  "title": "Glue-sniffing rehab has a 12-month limit by order and a 6-month limit for volunteers",
   "kind": "contradiction",
-  "summary": "A volunteer 'must not be detained' for more than 6 months. Yet the Review Committee may extend any inmate's stay by up to 3 months at a time, with no stated number of times. The overall 12-month cap names only people sent there by order. So either volunteers can never be extended, or their stay has no fixed ceiling. A court may well prefer the 6-month limit.",
+  "summary": "Section 17(3) says a volunteer must not be detained in that centre for more than 6 months. As an inmate's detention approaches expiry, the Review Committee may order extensions in writing of up to 3 months at a time if it considers further treatment or rehabilitation necessary. A shorter voluntary stay can be extended within 6 months. The question is whether the extension power can override that limit. The separate 12-month ceiling expressly covers people admitted by order.",
   "provisions": [
    {
     "act": "intoxicating-substances-act",
@@ -664,11 +683,13 @@
    }
   ],
   "assumptions": [
-   "'Inmate' includes volunteers, since s 2 defines it as any person detained in an approved centre",
-   "The s 17(5) power overrides the 6-month limit in s 17(3)"
+   "The definition of inmate in s 2 includes volunteers detained in an approved centre.",
+   "The calculations start with 6 months and use full 3-month extensions.",
+   "Each written extension meets the Review Committee's conditions in s 17(5).",
+   "The calculation allowing longer voluntary stays assumes hypothetically that s 17(5) overrides s 17(3)."
   ],
-  "example": "Ordered inmate: 6 months + 3 + 3 = 12 months, then must be freed. Volunteer: 6 months + 3 + 3 + 3 = 15 months, and nothing in s 17(6) stops it. If s 17(3) wins instead, a volunteer can never be extended, and the two subsections contradict each other for volunteers.",
-  "innocent": "A court would probably treat 6 months as a hard limit for volunteers, so that s 17(5) covers only ordered inmates. The prescribed terms for voluntary admission may also settle it.",
+  "example": "An inmate admitted by order can stay for 6 months plus two 3-month extensions, or 6 months plus three 2-month extensions. Both total 12 months. A volunteer who starts with 3 months could receive another 3 months within the 6-month limit. If that limit prevails, a volunteer already detained for 6 months cannot stay longer under an extension. A 15-month stay would require reading the extension power as overriding that limit.",
+  "innocent": "The six-month limit and the extension power can both apply to volunteers whose initial stays are shorter than six months. Section 17(5) does not expressly say that it overrides s 17(3). Prescribed terms for voluntary admission may also matter.",
   "amended": "Searched every 2022-2026 Act for the Act's name. Act 26 of 2022 (s 21), Act 16 of 2024 (s 9) and Act 5 of 2025 (s 4) amend other sections. The other hits are references or definitions. No change to s 17 found.",
   "wow": 3,
   "confidence": 3,
@@ -677,10 +698,10 @@
   "current": "changed since 2021, but not on this point: Act 26 of 2022 s 21, Act 16 of 2024 s 9 and Act 5 of 2025 s 4 amend other sections of the Act. Sections 2 and 17 are untouched.",
   "lean": "B26_15",
   "theorems": [
-   "ordered_at_most_twice: a person sent there by order can be extended at most twice",
-   "volunteer_no_ceiling: if extensions override s 17(3), a volunteer's stay can pass any length without meeting a cap",
-   "volunteer_no_extension: if s 17(3) prevails, no extension of a volunteer's stay is ever lawful",
-   "example_15_months: a third extension makes 15 months, barred for the ordered inmate but not capped for the volunteer"
+   "ordered_at_most_twice: after an initial 6 months, at most two full 3-month extensions fit within the 12-month limit",
+   "volunteer_no_ceiling: if the 6-month limit is set aside, the ordered-admission limit alone puts no ceiling on a volunteer's stay",
+   "volunteer_no_extension: if s 17(3) prevails, no extension beyond an initial 6 months fits",
+   "example_15_months: three full extensions after 6 months make 15 months. Section 17(6) bars that for an ordered admission but does not itself limit volunteers."
   ],
   "rechecked": "Confirmed ss 2, 17, 20 and 21 and that s 17 is unedited; the title now says the volunteers' limit is unclear, and the summary gives the reading a court may prefer."
  }

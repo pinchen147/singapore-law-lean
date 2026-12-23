@@ -19,11 +19,15 @@
    }
   ],
   "assumptions": [
-   "The two activities are genuinely separate trades",
-   "Each trade has at least some deductible expense, as s 14ZL(1) requires",
-   "No other percentage or amount has been prescribed by rules",
-   "No election out under s 14ZL(5), no partnership income, and not driving, delivery or commission income under ss 14ZA, 14ZB or 14ZH",
-   "For the tax figures: Resident individual taxed on the scale in the Second Schedule; Table 3 as inserted by Act 33 of 2022 has the same rates below $80,000: nil on the first $20,000, 2% on the next $10,000, 3.5% on the next $10,000, 7% on the next $40,000; no other income or reliefs; actual expenses of $1"
+   "The two activities are genuinely separate trades.",
+   "Each trade has at least some deductible expense, as s 14ZL(1) requires.",
+   "No other percentage or amount has been prescribed by rules.",
+   "The individual has not opted out under s 14ZL(5).",
+   "There is no partnership income or income covered by ss 14ZA, 14ZB or 14ZH.",
+   "The proof uses whole-dollar gross income and expenses.",
+   "The tax figures use the resident rates in the Second Schedule, Table 3, as inserted by Act 33 of 2022.",
+   "Those rates are nil on the first $20,000, 2% on the next $10,000, 3.5% on the next $10,000 and 7% on the next $40,000.",
+   "The tax comparison assumes $1 of actual expenses, no other income and no reliefs unless stated."
   ],
   "example": "Person A: trade 1 grosses $50,000 and trade 2 grosses $50,000. Neither exceeds $50,000, so the deduction is 20% x $100,000 = $20,000. Person B: one trade grosses $50,001. It exceeds $50,000, so the flat deduction is $0 and only real expenses count. The one-dollar edge for a single trade with $1 of real expenses: at $50,000 the taxable amount is $40,000 and tax is $200 + $350 = $550; at $50,001 the taxable amount is $50,000 and tax is $200 + $350 + 7% x $10,000 = $1,250. One more dollar earned costs $700 in tax. A real resident earner would normally also get at least the $1,000 earned income relief in s 39, which makes the dollar figure smaller: $665 instead of $700.",
   "innocent": "It is a simplification for small businesses, and anyone above the line can still deduct real expenses. Whether two activities are one trade or two is a question of fact, so splitting one business on paper would not work.",
@@ -38,7 +42,7 @@
    "split_gets_full_rate: any total income split into trades of at most $50,000 each gets the full 20% deduction",
    "single_over_gets_none: one trade above $50,000 gets no flat deduction, however large it is",
    "example_deductions: two trades of $50,000 give $20,000; one of $50,001 gives nothing",
-   "worse_iff_low_expenses: going from $50,000 to $50,001 raises taxable income exactly when real expenses are $10,000 or less",
+   "worse_iff_low_expenses: with whole-dollar expenses, going from $50,000 to $50,001 raises taxable income exactly when real expenses are $10,000 or less",
    "example_tax: with $1 of expenses, tax rises from $550 to $1,250"
   ],
   "rechecked": "Confirmed s 14ZL(3) to (5), the start date and the $550 and $1,250 tax figures; the title now says 'no flat deduction', since real expenses still count."
@@ -47,7 +51,7 @@
   "id": "B02-02",
   "title": "Commission agents: one dollar over $50,000 can cost about $750 in tax",
   "kind": "cliff",
-  "summary": "A qualifying commission agent deducts a flat 25% of commission in place of real expenses, but only if total commission does not exceed $50,000. At $50,000 the flat deduction is $12,500. At $50,001 it is gone, and only real expenses count. An agent with almost no expenses and only the basic $1,000 earned income relief pays $752.50 more. One with more than $12,500 of real expenses loses nothing.",
+  "summary": "A qualifying commission agent who has not opted out deducts a flat 25% of commission in place of real expenses, but only if total commission does not exceed $50,000. At $50,000 the flat deduction is $12,500. At $50,001 it is gone, and only real expenses count. An agent with almost no expenses and only the basic $1,000 earned income relief pays $752.50 more. With deductible expenses above $12,500, the agent loses no deduction by crossing the threshold.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -75,14 +79,18 @@
    }
   ],
   "assumptions": [
-   "The commission comes from one prescribed activity, and all other prescribed conditions are met. (From the year of assessment 2027, someone over the limit with several separate activities of up to $50,000 each might use the 20% rule in the new s 14ZL instead.)",
-   "No other percentage or amount has been prescribed by rules (the rules were not in the material read)",
-   "The agent has some deductible expense, but only $1 in the tax figures",
-   "Resident individual aged 55 or under with no disability, taxed on the ordinary scale; the rates below $80,000 are the same in the new table for the year of assessment 2024 onwards",
-   "No other income, and no relief except the $1,000 earned income relief in s 39(1)(a)",
-   "No one-year tax remission, such as the one of up to $200 for the year of assessment 2024"
+   "The commission comes from one prescribed activity and all other prescribed conditions are met.",
+   "From the year of assessment 2027, someone over the limit with several separate activities of up to $50,000 each might use the 20% rule in the new s 14ZL instead.",
+   "No other percentage or amount has been prescribed by rules.",
+   "The agent has not opted out under s 14ZB(4).",
+   "The proof uses whole-dollar commission and expenses.",
+   "The agent has some deductible expense, but only $1 in the tax figures.",
+   "The agent is a resident aged 55 or under with no disability, taxed on the ordinary scale.",
+   "The rates below $80,000 are the same in the new table for the year of assessment 2024 onwards.",
+   "There is no other income and no relief except the $1,000 earned income relief in s 39(1)(a).",
+   "No one-year tax remission applies, such as the one of up to $200 for the year of assessment 2024."
   ],
-  "example": "With $1 of real expenses and $1,000 of earned income relief. At $50,000: deduction 25% = $12,500, chargeable income $36,500, tax = $200 + 3.5% x $6,500 = $427.50. At $50,001: less $1 of expenses and $1,000 of relief, chargeable income $49,000, tax = $200 + $350 + 7% x $9,000 = $1,180. The extra dollar costs $752.50 in tax. An agent with real expenses of more than $12,500 loses nothing.",
+  "example": "With $1 of real expenses and $1,000 of earned income relief, the deduction at $50,000 is 25% = $12,500. Chargeable income is $36,500 and tax is $200 + 3.5% × $6,500 = $427.50. At $50,001, deducting $1 of expenses and $1,000 of relief leaves chargeable income of $49,000. Tax is $200 + $350 + 7% × $9,000 = $1,180. The extra dollar costs $752.50 in tax. With deductible expenses above $12,500, the agent loses no deduction by crossing the threshold.",
   "innocent": "The flat rate is a convenience for small earners, and higher earners can still claim what they really spent. Other reliefs, such as for CPF contributions, make the dollar figure smaller.",
   "amended": "Searched every 2022 to 2026 Act that mentions the Income Tax Act 1947, including the amending Acts 33/2022, 30/2023, 35/2024, 25/2025 and 23/2026. Section 14ZB unchanged. Act 23 of 2026 only refers to it, to keep it apart from the new s 14ZL. Second Schedule replaced from the year of assessment 2024 by Act 33 of 2022, s 42, with the same rates in these bands.",
   "wow": 4,
@@ -92,7 +100,7 @@
   "current": "changed since 2021, but not on this point: Act 33 of 2022 s 42 renumbers the tax table and adds a new Table 3 from the year of assessment 2024, with the same rates below $80,000; s 14ZB is the same.",
   "lean": "B02_02",
   "theorems": [
-   "worse_iff_low_expenses: the extra dollar raises net income exactly when real expenses are $12,500 or less",
+   "worse_iff_low_expenses: with whole-dollar expenses, the extra dollar raises net income exactly when real expenses are $12,500 or less",
    "jump_for_all: with $1 of expenses, any commission from $50,001 to $80,000 bears at least $752.50 more tax than $50,000",
    "example_tax: tax is $427.50 at $50,000 and $1,180 at $50,001"
   ],
@@ -100,9 +108,9 @@
  },
  {
   "id": "B02-03",
-  "title": "Drivers who spend $0 deduct nothing; spend $1 and deduct 60% of takings",
+  "title": "With $1 of deductible expenses, taxi and private-hire drivers can deduct 60% of takings",
   "kind": "oddity",
-  "summary": "A private-hire or taxi driver deducts 60% of gross driving income, and a landlord 15% of rent on a home, in place of actual expenses. But the flat amount is given only 'if there are any' deductible expenses. As written, with $0 of expenses the deduction is $0, and with $1 it is the full 60% or 15%. In practice nearly every driver and landlord has some expense.",
+  "summary": "A qualifying private-hire or taxi driver deducts 60% of gross driving income, and a qualifying landlord 15% of rent on a home, in place of actual expenses. But the flat deduction applies only if there is at least one qualifying deductible expense. As written, with $0 of such expenses the flat deduction is $0, and with $1 it is the full 60% or 15%.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -130,12 +138,16 @@
    }
   ],
   "assumptions": [
-   "The driver holds the required licence or permission and is not a partner in a partnership",
-   "The rental is of residential property let by an individual, and the $1 is not interest covered by s 14(1)(a)",
-   "No election out, and no other percentages prescribed"
+   "The driver holds the required licence or permission and earns the income outside a partnership.",
+   "The driver earns taxable business income under s 10(1)(a) from carrying passengers or making authorised deliveries.",
+   "The individual receives passive rental income taxable under s 10(1)(f) from a qualifying home in Singapore.",
+   "The property is not permitted to be used for any non-residential purpose while it is rented out.",
+   "The individual receives the rent directly, outside any partnership or role as a trustee.",
+   "The expenses in the examples are deductible against the relevant income.",
+   "Neither individual has opted out and no other percentages have been prescribed."
   ],
   "example": "Driver grossing $40,000: with $0 of deductible expenses the condition fails and the deduction is $0. With $1 of petrol it is 60% x $40,000 = $24,000. Landlord with $30,000 rent: $0 of expenses gives $0; a $1 repair gives 15% x $30,000 = $4,500.",
-  "innocent": "In real life every driver buys fuel and nearly every landlord pays property tax, so the condition is almost always met. It is probably there so that the flat amount replaces expenses rather than creating them.",
+  "innocent": "The difference matters when there are no qualifying deductible expenses. For a landlord, interest or other borrowing costs covered by s 14(1)(a) alone do not trigger the 15% deduction.",
   "amended": "Searched every 2022 to 2026 Act that mentions the Income Tax Act 1947, including the amending Acts 33/2022, 30/2023, 35/2024, 25/2025 and 23/2026. Sections 14W and 14ZA unchanged. Act 23 of 2026 built the same condition into the new s 14ZL for other self-employed people from the year of assessment 2027.",
   "wow": 4,
   "confidence": 4,
@@ -154,7 +166,7 @@
   "id": "B02-04",
   "title": "Selling one share first can cost an exactly-20% shareholder its guaranteed tax exemption",
   "kind": "order",
-  "summary": "A company that has held at least 20% of another company for 24 months is, with some exclusions, exempt from tax on gains from selling its shares. The 20% must be held at all times up to the day before each sale. A company at exactly 20% that sells everything at once is covered for all of it. If it sells one share first, sales on later days fall outside the exemption. The later gain is not automatically taxed; the seller only loses the certainty.",
+  "summary": "Subject to the statutory conditions and exclusions, a company that continuously holds at least 20% of another company's ordinary shares for 24 months can qualify for exemption on gains from selling them. The 20% test looks back to the day before each sale. In this example, a company at exactly 20% that sells everything at once is covered for all of it. If it sells one share first, it falls below both ownership tests and sales on later days fall outside the exemption. The later gain is not automatically taxed. The seller only loses the certainty.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -170,11 +182,16 @@
    }
   ],
   "assumptions": [
-   "The holding is exactly 20%, has been held for 24 months, and is all ordinary shares",
-   "The second sale is on a later day than the first, and the company does not buy back up to 20%",
-   "None of the exclusions in s 13W(8) applies",
-   "No other company in the same group holds shares in the investee company",
-   "For sales from 1 January 2026: the investee company has only ordinary shares, so the alternative test based on the value of ordinary and preference shares gives the same answer"
+   "The seller has legally and beneficially owned exactly 20% of the ordinary shares continuously for the required 24 months.",
+   "The company whose shares are sold has a fixed number of ordinary shares of equal paid-up value and no preference shares.",
+   "After the first partial sale the seller stays below 20% by both share count and paid-up capital.",
+   "The second sale takes place on a later day.",
+   "Legal and beneficial ownership both transfer on the stated sale dates.",
+   "No other company in the seller's group holds shares in the company whose shares are sold.",
+   "No securities lending or repurchase arrangement affects ownership.",
+   "None of the exclusions in s 13W(8) applies.",
+   "The seller supplies the information and supporting documents required by s 13W(2) on time.",
+   "The foreign-asset gains rule in s 10L does not apply."
   ],
   "example": "Company holds 200,000 of 1,000,000 shares (20%) for 24 months. Path 1: sells all 200,000 on Monday. It held 20% at all times up to Sunday, so every share is covered. Path 2: sells 1 share on Monday and 199,999 on Wednesday. On Tuesday it held 19.9999%, so the 24-month condition fails on Wednesday and only the single share was covered.",
   "innocent": "Losing this exemption does not mean the gain is taxed. It only removes certainty, and the seller must then argue under the ordinary rules that the gain is capital and not income.",
@@ -197,7 +214,7 @@
   "id": "B02-05",
   "title": "For some old industrial leases, the final-year tax formula divides by zero",
   "kind": "gap",
-  "summary": "Someone who takes over certain older HDB or JTC industrial leases may deduct the lease cost, spread over the years left. The Act says to ignore any part of a year. With 11 months left, the number of years is zero, so as written the formula is cost divided by zero and gives no answer. The tax office or a court would probably allow the cost anyway.",
+  "summary": "Someone who takes over certain older HDB or JTC industrial leases may deduct the lower of two amounts. One is the expenditure still available for deduction just after the transfer. The other is the upfront premium that HDB or JTC determines for the remaining term. The Act spreads the lower amount over the years left and says to ignore any part of a year. With 11 months left, the number of whole years is zero, so the formula divides by zero and gives no answer. The Act does not say how to resolve that case.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -213,13 +230,15 @@
    }
   ],
   "assumptions": [
-   "The lease is a designated lease from the Housing and Development Board or Jurong Town Corporation, with an upfront land premium",
-   "The buyer carries on a qualifying activity in the building at the end of the basis period",
-   "Less than 12 months of the term remain at the assignment",
-   "There is still some cost left to spread, so C is above zero"
+   "The lease is a designated lease from the Housing and Development Board or Jurong Town Corporation, with an upfront land premium.",
+   "The buyer incurs qualifying expenditure to acquire the remaining term.",
+   "The buyer uses the whole building for a qualifying activity at the end of the basis period.",
+   "Less than 12 months of the term remain at the transfer in the division-by-zero case.",
+   "The lower of the two statutory amounts, C, is above zero.",
+   "No other statutory exclusion applies."
   ],
   "example": "Let C, the amount to be spread, be $60,000. With 2 years left, D = 2 and the deduction is $30,000 a year. With 1 year and 11 months left, D = 1 and the whole $60,000 is deducted in one year. With 11 months left, D = 0 and $60,000 / 0 has no value. A 30-year lease granted in June 1998 enters its last year in June 2027.",
-  "innocent": "Few people buy a lease with months to run, and the Comptroller or a court would probably allow the whole cost at once, since s 14J(4) caps the total at C anyway.",
+  "innocent": "Section 14J(4) caps total deductions at C, the amount to be spread. It does not say what annual deduction to allow when D, the number of whole years left, is zero.",
   "amended": "Searched every 2022 to 2026 Act that mentions the Income Tax Act 1947, including the amending Acts 33/2022, 30/2023, 35/2024, 25/2025 and 23/2026. Section 14J unchanged.",
   "wow": 4,
   "confidence": 4,
@@ -238,7 +257,7 @@
   "id": "B02-06",
   "title": "One share can decide whether a company's past losses survive or vanish forever",
   "kind": "cliff",
-  "summary": "A company may carry old losses forward only if the same people hold at least 50% of its shares on two dates. At exactly 50% the losses can all survive. One share less and all of them are disregarded, for that year and every later year, unless the Minister exempts the company because the change was not made for a tax benefit.",
+  "summary": "A company may carry old losses forward only if the same people hold at least 50% of its shares on two dates. At exactly 50% the losses can all survive. One share less and all of them are disregarded for that year and every later year, unless the Minister or an appointed person exempts the company because the change was not made for a tax benefit or advantage.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -260,13 +279,18 @@
    }
   ],
   "assumptions": [
-   "Shares are fully paid and all of one kind",
-   "The Minister gives no exemption under s 37(16)",
-   "The company later has enough profit taxed at 17% to use the losses",
-   "The Comptroller accepts holders of exactly 50% as substantially the same shareholders; the Act only says that less than 50% can never be enough"
+   "Shares are fully paid and all of one kind.",
+   "The founders owned all issued shares on the last day of the year in which the loss arose.",
+   "They sell to entirely new, unrelated individual shareholders before the first day of the year of assessment in which the loss would otherwise be deductible.",
+   "The number of issued shares stays the same.",
+   "Only the founders count as continuing shareholders under s 37(14).",
+   "Neither the Minister nor an appointed person grants an exemption under s 37(16).",
+   "The company has enough profit taxed at 17% to use the losses.",
+   "The Comptroller accepts holders of exactly 50% as substantially the same shareholders.",
+   "The Act says that less than 50% can never be enough."
   ],
   "example": "A company has 1,000,000 shares and $1,000,000 of old losses. The founders sell some shares before the first day of the year of assessment. If they keep 500,000, continuity is 50% and the $1,000,000 loss can be used, worth 17% x $1,000,000 = $170,000 of tax. If they keep 499,999, continuity is 49.9999%, the whole loss is disregarded, and s 37(13) blocks it in every later year.",
-  "innocent": "This is a deliberate rule against buying companies for their losses, and every such rule needs a line. The Minister may exempt a change that was not made for a tax benefit.",
+  "innocent": "The rule guards against buying companies for their losses. The Minister or an appointed person may grant an exemption if satisfied that the change was not made for a tax benefit or advantage. The company may then deduct those losses only against profits from the same trade or business that incurred them.",
   "amended": "Searched every 2022 to 2026 Act that mentions the Income Tax Act 1947, including the amending Acts 33/2022, 30/2023, 35/2024, 25/2025 and 23/2026. Section 37 was amended by Act 30 of 2023, Act 35 of 2024 and Act 23 of 2026, but on donations and apportionment. Subsection (12) only loses a reference to one kind of donation; the rule for losses and subsections (13) and (14) are unchanged.",
   "wow": 3,
   "confidence": 5,
@@ -285,7 +309,7 @@
   "id": "B02-07",
   "title": "Mispricing between related parties can draw a bigger surcharge than tax avoidance",
   "kind": "penalty",
-  "summary": "If tax avoidance is undone, the surcharge is 50% of the extra tax. If prices between related parties are corrected, the surcharge is 5% of the whole adjustment, even if no extra tax results. So for income taxed at less than 10%, or for a company that is only making losses, avoidance draws the smaller surcharge. At the normal 17% company rate avoidance costs more. The taxman may waive either surcharge for good cause.",
+  "summary": "If tax avoidance is undone, the surcharge is 50% of the extra tax. If prices between related parties are corrected, the surcharge is 5% of the whole adjustment, even if no extra tax results. So if the extra tax is less than 10% of the adjustment, avoidance draws the smaller surcharge. If the whole adjustment is taxed at 17%, avoidance costs more. The taxman may waive either surcharge for good cause.",
   "provisions": [
    {
     "act": "income-tax-act",
@@ -307,10 +331,12 @@
    }
   ],
   "assumptions": [
-   "Each case falls under only one of the two rules",
-   "The same $1,000,000 adjustment is made in each case, from the year of assessment 2023 onwards",
-   "The Comptroller does not remit any surcharge",
-   "In the loss case, the avoidance adjustment leads to no tax in any year"
+   "Each case falls under only one of the two rules.",
+   "The adjustment is positive and is the same in both cases.",
+   "The examples use a $1,000,000 adjustment from the year of assessment 2023 onwards.",
+   "The stated rate is the additional tax divided by the adjustment after any applicable exemptions or other reductions.",
+   "The Comptroller does not remit any surcharge.",
+   "In the loss case, the avoidance adjustment leads to no tax in any year."
   ],
   "example": "Adjustment of $1,000,000. Income taxed at 5%: avoidance gives extra tax of $50,000 and a surcharge of $25,000; mispricing gives a surcharge of $50,000. A company with only losses: avoidance gives no extra tax and a surcharge of $0; mispricing still gives $50,000. The two are equal at a 10% tax rate. At the normal 17% rate avoidance costs more: $85,000 against $50,000.",
   "innocent": "At the ordinary 17% rate the order is the expected one. A flat 5% is easy to compute and encourages proper pricing records. If a loss is later used, the avoidance surcharge can still arise.",
@@ -319,10 +345,10 @@
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The two sections use different bases: s 33A(2) takes 50% of extra tax and s 34E(1) takes 5% of the adjustment. The order therefore flips below a 10% tax rate, and rates of 5% do exist, for example under ss 43I, 43J and 43P. At the ordinary 17% rate avoidance costs more, so the title must say 'can'. The word 'deliberate' was removed because s 33 looks at 'purpose or effect'.",
-  "current": "unchanged since 2021: ss 33A and 34E are the same. Act 25 of 2025 s 25 extends the pricing rule in s 34D to partnerships and trusts. Section 25 of that Act starts by notice, and no notice was found.",
+  "current": "unchanged since 2021: ss 33A and 34E are the same. Act 25 of 2025 s 25 extends the pricing rule in s 34D to partnerships and trusts. Section 25 of that Act has not started.",
   "lean": "B02_07",
   "theorems": [
-   "mispricing_worse_iff: for any adjustment, mispricing draws the larger surcharge exactly when the tax rate is below 10%",
+   "mispricing_worse_iff: for any positive adjustment, mispricing draws the larger surcharge exactly when the effective tax rate on the adjustment is below 10%",
    "no_tax_still_pays: where no extra tax results, avoidance draws nothing and mispricing still draws 5%",
    "example_million: on $1,000,000 it is $25,000 against $50,000 at a 5% rate, and $85,000 against $50,000 at 17%"
   ],
@@ -644,10 +670,12 @@
    }
   ],
   "assumptions": [
-   "The firm carries on business in Singapore and has at least 3 local employees with provident fund contributions",
-   "No bonus was received for another year",
-   "The equipment is not sold or leased out within one year",
-   "The other tax benefits of the scheme, which also applied to smaller spending, are left out"
+   "The firm carries on business in Singapore.",
+   "It made Central Provident Fund contributions for at least three qualifying local employees on the payroll for the last month of the relevant accounting period, or another month chosen by the Comptroller.",
+   "No bonus was received for another year.",
+   "The qualifying equipment is not sold, transferred, assigned or leased out within one year of being provided.",
+   "The firm owes no tax, duty, interest or penalty that would reduce the cash payment under s 37H(12).",
+   "The other tax benefits of the scheme, which also applied to smaller spending, are left out."
   ],
   "example": "Spending $4,999: below the minimum, bonus $0, net cost $4,999. Spending $5,000: bonus is the lower of $5,000 and $15,000, so $5,000, net cost $0. Spending one more dollar saves $4,999.",
   "innocent": "A minimum keeps out tiny claims that cost more to process than they are worth. The scheme ended years ago.",
@@ -660,8 +688,8 @@
   "lean": "B02_15",
   "theorems": [
    "free_in_band: from $5,000 to $15,000 of spending the bonus repays everything",
-   "less_costs_more: any spending below $5,000 costs the firm more than spending anywhere from $5,000 to $15,000",
-   "example_dollar: $4,999 spent costs $4,999; $5,000 spent costs nothing"
+   "less_costs_more: any positive spending below $5,000 costs the firm more than spending anywhere from $5,000 to $15,000",
+   "example_dollar: $4,999 spent costs $4,999 and $5,000 spent costs nothing"
   ],
   "rechecked": "Confirmed s 37H, unchanged and limited to the years of assessment 2013 to 2015; retitled so it is clear that a cash bonus on productivity spending is meant."
  }

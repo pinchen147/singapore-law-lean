@@ -25,9 +25,12 @@
    }
   ],
   "assumptions": [
-   "Individual sole trader, not a partner, and not in a trade covered by s 14ZA, 14ZB or 14ZH",
-   "No rules have changed the 20% or $50,000 figures",
-   "No election out under s 14ZL(5)"
+   "An individual sole trader has one trade producing income chargeable under s 10(1)(a).",
+   "The individual is not a partner and the trade falls outside ss 14ZA, 14ZB and 14ZH.",
+   "Gross income and otherwise deductible expenses are modelled in whole dollars.",
+   "No rules have changed the 20% or $50,000 figures.",
+   "The flat-deduction examples assume no election out under s 14ZL(5).",
+   "The bestDeduction comparisons allow the individual to elect to deduct actual expenses instead."
   ],
   "example": "Gross $50,000 in both cases. Expenses $0: s 14ZL does not apply, deduction $0, net $50,000. Expenses $1: deduction is 20% x $50,000 = $10,000 in place of the $1, net $40,000. One dollar of cost removes $10,000 of taxable income.",
   "innocent": "It is a simplification rule and almost every real business has some expense, so the zero-expense case is rare. The older s 14ZB (commission agents, 25%) is written the same way.",
@@ -122,8 +125,11 @@
    }
   ],
   "assumptions": [
-   "The Schedule's opening words are taken at face value for s 28",
-   "The family member has a more than trivial interest in a loan from the bank"
+   "The Schedule's opening words are taken at face value for s 28.",
+   "The family member has a more than trivial interest in a loan from the bank.",
+   "The time to declare the interest as soon as practicable has passed.",
+   "No sufficient declaration or general notice under s 28(3) has been given.",
+   "The recursive reading applies the extended definition to each successive use of the word 'director'."
   ],
   "example": "Mei sits on a bank's board. Her son takes a business loan from that bank. Son is a child of a director, so under para 1 he is a 'director' for s 28. s 28(1): every director with an interest in a credit facility must declare it. He does not. s 28(7): up to $125,000, 3 years, or both. Without para 1 the son has no duty under s 28.",
   "innocent": "s 28(8) imports only the word 'exposure' from the Fifth Schedule, while ss 27(6) and 29A(7) expressly import 'director'. That suggests the wide meaning was not wanted in s 28. s 28(5) also speaks of a person who 'becomes a director', which fits a real board member only. The family extension is sensible for measuring related-party lending in s 27.",
@@ -189,7 +195,7 @@
   "id": "B04-05",
   "title": "MAS can use up a bank's required reserve, then penalise the bank's shortfall",
   "kind": "oddity",
-  "summary": "Under section 38 of the Banking Act 1970, the Monetary Authority of Singapore (MAS) may use a bank's required liquid assets to settle the bank's own payments, even if that puts the bank below its legal minimum. The Act then says the bank is treated as having failed the requirement even though MAS caused it. MAS can call for a daily financial penalty, and the bank may not make new loans without approval. The Act says this openly, so it looks deliberate.",
+  "summary": "Under section 38 of the Banking Act 1970, the Monetary Authority of Singapore (MAS) may use a bank's required liquid assets to settle the bank's obligations under a real-time gross settlement system established and operated under section 29A of the Monetary Authority of Singapore Act 1970. It may do so even if that puts the bank below its legal minimum. The Act then says the bank is treated as having failed the requirement even though MAS caused it. MAS can call for a daily financial penalty, and the bank may not make new loans without approval. The Act says this openly, so it looks deliberate.",
   "provisions": [
    {
     "act": "banking-act",
@@ -217,8 +223,13 @@
    }
   ],
   "assumptions": [
-   "The bank held exactly the minimum before MAS acted",
-   "The penalty formula, set by order, gives a positive amount"
+   "The bank held exactly the minimum before MAS acted in the example.",
+   "The penalty formula, set by order, gives a positive amount.",
+   "The notice sets a single positive minimum.",
+   "The grace period of at least 3 business days has expired.",
+   "The bank has enough eligible settlement obligations for the amount MAS uses.",
+   "MAS uses no more than the bank holds.",
+   "The model uses whole dollars."
   ],
   "example": "Minimum is $100m and the bank holds $100m. MAS uses $5m under s 38(6A) to settle the bank's payments, leaving $95m. s 38(8) treats the bank as in breach for ss 38(4) and 38(7). MAS may call for a penalty for each day, and new lending without approval is an offence under s 38(8A): a fine of up to $250,000, then up to $25,000 for each day it continues after conviction.",
   "innocent": "This is stated openly ('To avoid doubt'). The money settles the bank's own debts, so the bank is responsible for keeping enough, and MAS does not have to call for the penalty.",
@@ -230,7 +241,7 @@
   "current": "unchanged since 2021",
   "lean": "B04_05",
   "theorems": [
-   "no_cushion_is_safe: however much the bank holds, some use of its assets by the Authority puts it in breach",
+   "no_cushion_is_safe: for any positive minimum and amount held, using all the assets would leave a shortfall if eligible settlement obligations permit that use",
    "breach_iff: a compliant bank falls into breach exactly when the Authority uses more than its cushion",
    "consequences: that bank owed nothing before, can be charged a penalty after, and may not lend without approval",
    "example_100m: $100m held against a $100m minimum, $5m used, leaves $95m and a breach"
@@ -239,9 +250,9 @@
  },
  {
   "id": "B04-06",
-  "title": "Knowingly receiving a leaked bank inspection report: a crime without stated punishment",
+  "title": "Banking Act sets no penalty for individuals who knowingly receive a leaked inspection report",
   "kind": "gap",
-  "summary": "A person who receives a confidential central bank inspection report on a bank, knowing it was leaked, is guilty of an offence under section 46(6). The subsection gives no fine and no jail term. The Act's general penalty section covers only banks and merchant banks, so an individual recipient has no stated maximum. It looks like a drafting slip, and a prosecutor might charge the person with helping the leak instead.",
+  "summary": "Section 46(6) of the Banking Act makes it an offence to receive a bank inspection report knowing or having reasonable grounds to believe it was unlawfully disclosed. A recipient has a defence if they prove the disclosure was unwanted and meet the applicable requirements to surrender the report and delete electronic copies. The Banking Act specifies no penalty for an individual recipient. Penal Code s 225C may supply a default fine of up to $2,000.",
   "provisions": [
    {
     "act": "banking-act",
@@ -262,6 +273,12 @@
     "quote": "Any bank or merchant bank which contravenes any of the provisions of this Act for which no penalty is expressly provided"
    },
    {
+    "act": "penal-code",
+    "file": "section-225c",
+    "label": "Penal Code 1871, s 225C",
+    "quote": "when no special punishment is provided by the law for such commission or omission, be punished with fine not exceeding $2,000."
+   },
+   {
     "act": "2022/018-financial-services-and-markets-act",
     "file": "section-028",
     "label": "Compare Financial Services and Markets Act 2022, s 28(6)",
@@ -269,21 +286,23 @@
    }
   ],
   "assumptions": [
-   "The recipient is not a bank or merchant bank",
-   "No other statute supplies a default punishment; a word search of the Interpretation Act, Penal Code and Criminal Procedure Code for a 'no penalty is' clause found none"
+   "The recipient is not a bank or merchant bank.",
+   "The recipient has no defence under s 46(6).",
+   "The model covers only penalties expressly stated in the Banking Act.",
+   "Penal Code s 225C is outside the model."
   ],
-  "example": "A bank officer leaks a report to a journalist who knows it is a leak. Officer: s 46(5)(a), up to $125,000, 3 years, or both. Journalist: guilty under s 46(6), but s 46(6) states no penalty, s 46(5) covers only subsections (1) and (3), and s 71 covers only banks. Stated maximum for the journalist: none.",
-  "innocent": "Probably a drafting slip. A prosecutor could charge the recipient with abetting the leak where the facts allow. A default sentencing rule may exist elsewhere that the word search missed.",
+  "example": "A bank officer leaks an inspection report to a journalist who knowingly accepts it. Under s 46(5)(a), the officer faces up to $125,000, 3 years in jail, or both. The journalist commits an offence under s 46(6). Section 46(5) covers only subsections (1) and (3), and s 71 covers only banks and merchant banks. The Banking Act states no maximum for the journalist, but Penal Code s 225C may supply a fine of up to $2,000.",
+  "innocent": "A prosecutor could charge the recipient with helping the leak where the facts allow. Penal Code s 225C covers doing something the law prohibits or failing to do something it requires. Its application depends on whether the particular receipt amounts to such an act or omission.",
   "amended": "I checked every 2022 to 2026 Act that mentions the Banking Act 1970. The ones that amend it touch other sections and the Third Schedule only, not the provisions cited here: unchanged.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 46(6) creates the offence and stops. Section 46(5) covers only subsections (1) and (3), and s 71 covers only banks and merchant banks. No default penalty was found in the Interpretation Act, Penal Code or Criminal Procedure Code. The gap looks like a slip: s 28(6) of the Financial Services and Markets Act 2022 has nearly the same words and does state a penalty ($125,000 or 3 years for an individual). Caveat: a court might still have an unwritten power to sentence, and abetment is another route.",
-  "current": "unchanged since 2021 (Banking Act ss 46 and 71). The 2022 Act used for comparison has been in force since 28 April 2023; Act 24 of 2026, s 11, which has no start notice that we found, would only swap 'AML/CFT' for 'AML/CFT/CPF' in its s 28(1).",
+  "current": "unchanged since 2021 (Banking Act ss 46 and 71). The 2022 Act used for comparison has been in force since 28 April 2023; Act 24 of 2026, s 11, which has not started, will only swap 'AML/CFT' for 'AML/CFT/CPF' in its s 28(1).",
   "lean": "B04_06",
   "theorems": [
-   "no_maximum_iff: within s 46, the only case with no stated maximum is receiving the report when the recipient is not a bank",
-   "example_journalist: the person who leaks faces $125,000 and 3 years, the individual who receives has no stated maximum"
+   "no_maximum_iff: within the Banking Act alone, the only s 46 offence with no stated maximum is receiving the report when the recipient is neither a bank nor a merchant bank",
+   "example_journalist: within the Banking Act alone, the officer who leaks faces up to $125,000 and 3 years, while the individual recipient has no stated maximum"
   ],
   "rechecked": "Confirmed that s 46(6) states no penalty, s 46(5) and s 71 do not reach an individual recipient, and no default penalty was found in the general Acts; the summary now carries the caveat."
  },
@@ -428,7 +447,7 @@
   "id": "B04-10",
   "title": "Your sister's bank shares can put you in breach of banking law, even if you own none",
   "kind": "oddity",
-  "summary": "Under the Banking Act 1970, nobody may become a 12% controller of a Singapore bank without the Minister's prior approval. Holdings are counted 'together with' associates, who include parents, children, brothers and sisters. So, as written, a sibling's purchase alone can make you a controller, with a fine of up to $125,000. There are defences: you must notify the Minister within 14 days, counted from when you learn of the breach if you did not know, and follow any directions.",
+  "summary": "Under the Banking Act 1970, nobody may become a 12% controller of a Singapore-incorporated bank without the Minister's prior approval unless exempt. Holdings are counted 'together with' associates, who include parents, children, brothers and sisters. So, as written, a sibling's purchase alone can make you a controller, with a fine of up to $125,000. If you knew of the breach, the family defence requires no agreement with that relative about acquiring, holding or selling the interests or voting together. You must notify the Minister within 14 days and follow any directions on time. If you were unaware of the breach, a separate defence gives you 14 days from finding out to notify the Minister and also requires timely compliance with directions.",
   "provisions": [
    {
     "act": "banking-act",
@@ -456,11 +475,16 @@
    }
   ],
   "assumptions": [
-   "'Together with associates' covers a person whose own holding is zero",
-   "The bank is incorporated in Singapore, so it is a designated financial institution"
+   "'Together with associates' covers a person whose own holding is zero.",
+   "The bank is incorporated in Singapore, so it is a designated financial institution.",
+   "You have no prior approval or exemption.",
+   "The holdings do not overlap.",
+   "The model measures holdings in hundredths of a percentage point.",
+   "Voting power does not independently change the controller classification.",
+   "In the example, 15 June is neither a Sunday nor a public holiday."
   ],
-  "example": "Sister buys 12% of a bank on 1 June. You own 0%. You together with your associate hold 0% + 12% = 12%, so you became a 12% controller without approval. Notify the Minister by 15 June, with no voting pact and following any directions: defence under s 17(4). You know and do nothing: no defence, fine up to $125,000 plus $12,500 a day after conviction. At 20%, jail up to 3 years is added.",
-  "innocent": "Family aggregation is a standard rule against hidden control. s 17(3) protects a person who did not know and who notifies within 14 days of finding out, and s 17(4) was written for exactly this case. A court might also require at least some holding of your own.",
+  "example": "Your sister buys 12% of a bank on 1 June. You own 0%. Together you hold 0% + 12% = 12%, so you become a 12% controller without approval. You have no agreement or arrangement with her about acquiring, holding or disposing of shares or other interests in the bank or exercising voting power together. Notify the Minister by 15 June and follow all directions on time, and you have a defence under s 17(4). If you know and do nothing, the fine is up to $125,000, plus up to $12,500 for each day or part-day the offence continues after conviction. At 20%, imprisonment of up to 3 years is also possible.",
+  "innocent": "Family aggregation is a standard rule against hidden control. Section 17(3) protects someone who was unaware of the breach, notifies the Minister within 14 days of finding out and follows any directions on time. Section 17(4) provides a separate defence for increases in a relative's holdings or voting power. A court might also require at least some holding of your own.",
   "amended": "Checked every 2022 to 2026 Act that mentions the Banking Act 1970: no Act of 2022 to 2026 changes the provisions cited here.",
   "wow": 4,
   "confidence": 4,
@@ -479,7 +503,7 @@
   "id": "B04-11",
   "title": "One dollar of market value can double the cap on a new-listing tax rebate",
   "kind": "cliff",
-  "summary": "Approved companies that list in Singapore can get a yearly corporate tax rebate for 5 years under section 92K of the Income Tax Act 1947. The yearly cap is $3 million if market value on the listing date is under $1 billion, and $6 million if it is $1 billion or more. One dollar of value on a single day can be worth up to $3 million a year, but only to a company paying more than $15 million of tax a year.",
+  "summary": "Approved companies that list in Singapore can get a yearly corporate tax rebate for 5 years under section 92K of the Income Tax Act 1947. The yearly cap is $3 million if market value on the listing date is under $1 billion, and $6 million if it is $1 billion or more. For a full-year primary listing without approved subsidiary nominees, one dollar of market value can be worth up to $3 million a year. The higher cap only matters above $15 million of qualifying tax. Approved subsidiary nominees can also use the remaining cap.",
   "provisions": [
    {
     "act": "2025/025-finance-income-taxes-act",
@@ -501,12 +525,14 @@
    }
   ],
   "assumptions": [
-   "Primary listing for the whole of each basis period, so the rebate rate is 20%",
-   "Tax payable is $30m a year",
-   "No listing conversion"
+   "The company has a primary listing for each full tax period, so the rebate rate is 20%.",
+   "Qualifying tax payable is $30m a year in the example.",
+   "The listing does not change between primary and secondary.",
+   "There are no approved subsidiary nominees.",
+   "The model uses whole dollars and rounds the calculated rebate down to the dollar."
   ],
   "example": "Tax payable $30m, so 20% is $6m. Market value $1,000,000,000: cap $6m, rebate $6m. Market value $999,999,999: cap $3m, rebate $3m. Difference $3m a year. Over five full years of tax at that level: $15m for $1 of market value on the first day.",
-  "innocent": "A two-step cap is a deliberate and simple policy choice to attract large listings, and only companies with more than $15m of yearly tax feel it.",
+  "innocent": "A two-step cap is a deliberate and simple policy choice to attract large listings. The $15m threshold here assumes a full-year primary listing without approved subsidiary nominees.",
   "amended": "Section 92K was added by Act 25 of 2025, s 42. Act 23 of 2026 does not amend it.",
   "wow": 3,
   "confidence": 5,
@@ -564,7 +590,7 @@
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The figures are right, but 'faces less' was too broad. The knowing officer can be jailed for up to 12 months, while the careless director cannot be jailed at all because of s 80(4). Only the fine is upside down. The title now says so. Directors carry more responsibility, so a higher fine is defensible.",
-  "current": "changed since 2021, but not on this point: Act 30 of 2022, ss 32 and 38 change 'accounts' to 'financial statements' in s 75 and restate the defence in s 80(2). No confirmed start date: that Act started in part on 12 March 2024 (S 203/2024), but these two sections are not in that notice and no later one was found. The penalties are the same.",
+  "current": "changed since 2021, but not on this point: Act 30 of 2022, ss 32 and 38 change 'accounts' to 'financial statements' in s 75 and restate the defence in s 80(2). These two sections have not started. The rest of what has started of that Act began on 12 March 2024 (S 203/2024). The penalties are the same.",
   "lean": "B04_12",
   "theorems": [
    "director_fine_double: whatever the state of mind, a director's maximum fine is twice any fine an officer faces under s 75(8)",
@@ -574,9 +600,9 @@
  },
  {
   "id": "B04-13",
-  "title": "A vote to deregister a business trust fails at 90% yes, despite a 75% test",
+  "title": "A 90% to 10% vote to deregister a business trust fails despite a 75% test",
   "kind": "oddity",
-  "summary": "Under section 51 of the Business Trusts Act 2004, a trustee-manager may apply to take a business trust off the register only if at least three-fourths of the votes approve and the no votes stay below 10%. When everyone voting says yes or no, fewer than 10% no means more than 90% yes. So the 75% test never decides anything.",
+  "summary": "Under section 51 of the Business Trusts Act 2004, a trustee-manager may apply to take a business trust off the register only if at least three-fourths of the voting rights counted support the resolution and less than 10% oppose it. When all the voting rights counted are exercised for or against, fewer than 10% against means more than 90% in favour. So the 75% test never decides anything in that case.",
   "provisions": [
    {
     "act": "business-trusts-act",
@@ -592,17 +618,18 @@
    }
   ],
   "assumptions": [
-   "Both percentages are measured on voting rights of unitholders who vote on the poll, as each paragraph says",
-   "Every vote cast is either for or against"
+   "Both percentages use the voting rights of unitholders who vote on the poll.",
+   "Every voting right counted is exercised either for or against the resolution, with no unused rights.",
+   "Each voting unitholder casts all their votes in the same direction."
   ],
-  "example": "Votes 85% for, 15% against: passes 75%, fails the 10% test, refused. Votes 90% for, 10% against: 10% is '10% or more', refused. Votes 90.1% for, 9.9% against: approved. The real pass mark is above 90%, not 75%.",
-  "innocent": "The 10% block protects minority investors. The 75% test could matter if a person who attends and abstains counts as voting.",
+  "example": "With 85% for and 15% against, the resolution passes the 75% test but fails the 10% test. With 90% for and 10% against, it still fails because 10% is '10% or more'. With 90.1% for and 9.9% against, it passes both voting tests. When all counted rights are used, the pass mark is above 90%.",
+  "innocent": "The 10% block protects minority investors. Section 57(2) allows a unitholder to leave some votes unused or split them. The calculation assumes neither happens. Deregistration also requires the other conditions in s 51, and the Authority decides whether to grant it.",
   "amended": "Act 30 of 2022 adds separate rules from s 52A onwards but does not amend s 51; nor do Acts 36 of 2022, 17 of 2023 and 5 of 2025.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds",
   "reason": "Both tests in s 51(1) are measured on the voting rights of unitholders who vote on the poll. If fewer than 10% are against, more than 90% are in favour, so the three-fourths test never decides anything. It is not a contradiction, since the two tests can be met together. The 10% block is a deliberate minority protection.",
-  "current": "s 51 is unchanged since 2021. Act 30 of 2022 (started only in part, as far as we could confirm) adds separate rules from s 52A onwards.",
+  "current": "s 51 is unchanged since 2021. Act 30 of 2022 adds separate rules from s 52A onwards.",
   "lean": "B04_13",
   "theorems": [
    "three_fourths_redundant: passing the 10% test always means passing the three-fourths test",

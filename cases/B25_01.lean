@@ -1,10 +1,12 @@
 /-!
-# A careless throw can cost your HDB flat; throwing to kill isn't on the list
+# A careless throw can cost your HDB flat. A murder conviction alone falls outside ground (m)
 
 Provisions: Housing and Development Act 1959, s 63(1)(m); Penal Code 1871, ss 302(1), 304A, 323, 336, 337, 338.
 
 Assumptions: the thrower is convicted only of the offence named; the thing came from an HDB property; the person
 convicted is the owner, the spouse or an authorised occupier above 14; the conviction is on or after 1 March 1984.
+The flat was sold subject to Part 4 and there is no exemption. The murder example
+concerns an adult at the time of the offence, with no bar to the death penalty.
 Only ground (m) is modelled. Other grounds in s 63(1), and re-entry under s 62, may still apply.
 -/
 namespace B25_01
@@ -18,8 +20,8 @@ inductive Offence
 
 open Offence
 
-/-- Deliberate offences: murder within s 300(a) needs intent; s 323 needs hurt caused voluntarily. -/
-def deliberate : Offence → Bool
+/-- The two unlisted convictions. Actual intent cannot be read off this classification (ss 26E and 26F). -/
+def murderOrHurt323 : Offence → Bool
   | murder302 | hurt323 => true
   | _ => false
 
@@ -53,22 +55,22 @@ def heavier : Punishment → Punishment → Bool
   | .prison a, .prison b => decide (b < a)
   | _, .death => false
 
-/-- For a thing thrown from HDB property, ground (m) applies exactly when the offence is not deliberate. -/
-theorem ground_iff_not_deliberate (o : Offence) : groundM o true = !deliberate o := by
+/-- For a throw from HDB property, only ss 302 and 323 fall outside the list among these convictions. -/
+theorem ground_iff_listed (o : Offence) : groundM o true = !murderOrHurt323 o := by
   cases o <;> decide
 
-/-- Murder is punished more heavily than every offence that ground (m) lists. -/
+/-- The maximum for murder is heavier than each listed maximum. -/
 theorem murder_heavier_than_every_listed (o : Offence) (h : groundM o true = true) :
     heavier (heaviest murder302) (heaviest o) = true := by
   cases o <;> first | rfl | exact absurd h (by decide)
 
-/-- The careless throw that hurts nobody meets the ground; the deliberate hit, punished more heavily, does not. -/
-theorem careless_listed_deliberate_not :
+/-- Section 336(b) is listed. Section 323 has a higher maximum prison term and is absent. -/
+theorem section336b_listed_323_excluded :
     groundM dangerNegligent336 true = true ∧ groundM hurt323 true = false ∧
     heavier (heaviest hurt323) (heaviest dangerNegligent336) = true := by decide
 
-#print axioms ground_iff_not_deliberate
+#print axioms ground_iff_listed
 #print axioms murder_heavier_than_every_listed
-#print axioms careless_listed_deliberate_not
+#print axioms section336b_listed_323_excluded
 
 end B25_01

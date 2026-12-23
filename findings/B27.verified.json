@@ -1,41 +1,48 @@
 [
  {
   "id": "B27-01",
-  "title": "On its words, an all-foreign limited partnership counts as \"Singapore-controlled\" for political donations",
+  "title": "An all-foreign limited partnership can count as Singapore-controlled for political donations",
   "kind": "gap",
-  "summary": "The foreign interference law mainly limits donations to parties and candidates to citizens and \"Singapore entities\". A company needs a majority of citizen directors and members, and an ordinary firm needs a majority of citizen partners. A limited partnership needs only to be registered in Singapore: the definition asks nothing about who its partners are. It must still do business wholly or mainly in Singapore, and other powers in the Act could be used against a real foreign scheme.",
+  "summary": "The foreign interference law mainly limits donations to parties and candidates to citizens and Singapore entities. A qualifying company generally needs citizen majorities among directors and members, with rules for qualifying corporate members. An ordinary registered firm needs a majority of partners who are citizens or Singapore entities. A limited partnership needs only to be registered in Singapore to count as Singapore-controlled. The definition asks nothing about who its partners are. It must still do business wholly or mainly in Singapore, and other powers in the Act could be used against a real foreign scheme.",
   "provisions": [
    {
     "act": "2021/028-foreign-interference-countermeasures-act",
     "file": "section-055",
-    "label": "Foreign Interference (Countermeasures) Act 2021, s 55(1), \"Singapore-controlled partnership\"",
-    "quote": "a firm registered under the Business Names Registration Act 2014 in Singapore, the majority of whose partners are citizens of Singapore or one or more Singapore entities; or … a limited partnership registered under the Limited Partnerships Act 2008 in Singapore"
+    "label": "Foreign Interference (Countermeasures) Act 2021, s 55(1), Singapore-controlled partnership",
+    "quote": "(a) a firm registered under the Business Names Registration Act 2014 in Singapore, the majority of whose partners are citizens of Singapore or one or more Singapore entities; or\n\n(b) a limited partnership registered under the Limited Partnerships Act 2008 in Singapore;"
    },
    {
     "act": "2021/028-foreign-interference-countermeasures-act",
     "file": "section-055",
-    "label": "s 55(1), \"permissible donor\"",
+    "label": "s 55(1), permissible donor",
     "quote": "a Singapore entity which carries on business wholly or mainly in Singapore and is not prohibited by written law or its own constitution from donating"
    },
    {
     "act": "2021/028-foreign-interference-countermeasures-act",
     "file": "section-056",
-    "label": "s 56",
-    "quote": "a politically significant person must not accept any political donation if it is offered by a person … is not a permissible donor"
+    "label": "s 56, knowledge at acceptance",
+    "quote": "a politically significant person must not accept any political donation if it is offered by a person (called in this section the donor) who, at the time of its acceptance by the politically significant person, the politically significant person knows"
+   },
+   {
+    "act": "2021/028-foreign-interference-countermeasures-act",
+    "file": "section-056",
+    "label": "s 56(a), recipients outside Part 4",
+    "quote": "in the case of any politically significant person who is not a Part 4 politically significant person, is not a permissible donor"
    },
    {
     "act": "political-donations-act",
     "file": "section-002",
-    "label": "Political Donations Act 2000 (the law it replaced), s 2(1), \"permissible donor\"",
+    "label": "Political Donations Act 2000 (the law it replaced), s 2(1), permissible donor",
     "quote": "a Singapore-controlled company that carries on business wholly or mainly in Singapore"
    }
   ],
   "assumptions": [
-   "The limited partnership carries on business wholly or mainly in Singapore and nothing in its own agreement or other law bars the gift.",
-   "The recipient is a party, candidate or other person who is not a designated \"Part 4\" person (those follow a separate prohibited-donor directive).",
-   "The money is the partnership's own and not passed on for a hidden foreign donor."
+   "The same partners can validly register in each form, with at least one general partner and one limited partner in the limited partnership.",
+   "The partnership carries on business wholly or mainly in Singapore and nothing in its own agreement or other law bars the gift.",
+   "The recipient is a party, candidate or other politically significant person outside Part 4, which has separate prohibited-donor rules.",
+   "The money is the partnership's own and is not passed on for a hidden foreign donor."
   ],
-  "example": "Three partners, none a citizen, 0 of 3 Singaporean. Registered as an ordinary firm: needs a majority of citizen partners, has 0, so not a permissible donor. Same three people registered as a limited partnership in Singapore: paragraph (b) is met by registration alone, so it is a Singapore entity and a permissible donor.",
+  "example": "Three individual partners are all foreign citizens. As an ordinary registered firm, they have no citizen or Singapore entity among the partners, so they fail the majority test. Suppose the same three register a limited partnership in Singapore, with one general partner and two limited partners. Registration alone meets paragraph (b). If the other donor conditions are met, the partnership is a permissible donor.",
   "innocent": "Paragraph (b) may have been drafted on the footing that the citizenship words were meant to cover both types, or other powers in the Act (such as directives and the foreign-interference offences) may catch a real case. On the page, though, the citizenship test sits only in paragraph (a).",
   "amended": "Searched 2022-2026 for the Act name and for \"Singapore-controlled\". Act 8 of 2023 s 46, Act 30 of 2024 s 110 and Act 19 of 2025 s 29 amend other parts of the Act; none touches the s 55 donor definitions. Unchanged. Commencement of Part 5 is by Gazette and was not checked.",
   "wow": 4,
@@ -45,9 +52,9 @@
   "current": "enacted in 2021; the Act has been fully in force since 29 December 2023 and replaced the Political Donations Act. Later Acts amend other parts of it (ss 3, 25, 29, 33, 45, 51, 58, 62, 117 and others), but not ss 55 or 56.",
   "lean": "B27_01",
   "theorems": [
-   "limited_partnership_donor_iff: for a limited partnership, who the partners are never matters",
-   "foreign_firm_never: an ordinary firm with no citizen or Singapore entity as partner can never be a permissible donor",
-   "same_partners_opposite_answers: any number of foreign partners are barred as a firm and allowed as a limited partnership"
+   "limited_partnership_donor_iff: for a registered limited partnership, the partners' citizenship does not affect this donor test",
+   "foreign_firm_never: an ordinary firm with no citizen or Singapore entity as partner cannot qualify as a permissible donor under this test",
+   "same_partners_opposite_answers: for the same all-foreign partners, assuming valid registration in each form and the other donor conditions, the ordinary firm fails and the limited partnership qualifies"
   ],
   "rechecked": "Confirmed that the citizenship test sits only in paragraph (a) and that no later Act changes ss 55 or 56; the title now says 'on its words' and the summary gives the business-in-Singapore condition. Start dates checked on 22 December 2026."
  },
@@ -67,7 +74,7 @@
     "act": "newspaper-and-printing-presses-act",
     "file": "section-010",
     "label": "s 10(11)",
-    "quote": "A holder of management shares is entitled either on a poll or by a show of hands to 200 votes for each management share … on any resolution relating to the appointment or dismissal of a director or any member of the staff"
+    "quote": "A holder of management shares is entitled either on a poll or by a show of hands to 200 votes for each management share held by the holder on any resolution relating to the appointment or dismissal of a director or any member of the staff of a newspaper company but has in all other respects the same voting rights as the holder of ordinary shares."
    },
    {
     "act": "newspaper-and-printing-presses-act",
@@ -78,7 +85,8 @@
   ],
   "assumptions": [
    "Each ordinary share carries one vote and shares are of equal value.",
-   "All management shares vote the same way, on a resolution about a director or staff."
+   "All management shares retain their voting rights and vote the same way.",
+   "The 200-vote rule applies to resolutions about appointing or dismissing directors or staff."
   ],
   "example": "100 shares: 1 management, 99 ordinary. Management votes 1 x 200 = 200. Ordinary votes 99 x 1 = 99. 200 / 299 = 66.9%. Break-even: a share m of the capital wins once 200m > 1 - m, i.e. m > 1/201, about 0.498%. On any other resolution the same holder has 1 vote in 100.",
   "innocent": "Entirely deliberate: the Act wants approved holders to control who runs a newspaper. The surprise is the arithmetic, not a mistake.",
@@ -90,16 +98,16 @@
   "current": "unchanged since 2021",
   "lean": "B27_02",
   "theorems": [
-   "management_always_wins: in every compliant newspaper company, of any size, management shares win every vote on directors and staff",
-   "always_over_two_thirds: they always hold more than two-thirds of the votes",
-   "break_even: they win exactly when they hold more than 1 share in 201",
-   "hundred_shares: 1 share against 99 gives 200 votes to 99 on staff, and 1 vote to 99 on other matters"
+   "management_always_wins: under these assumptions, management shares outvote all ordinary shares on resolutions about appointing or dismissing directors or staff",
+   "always_over_two_thirds: management shares carry more than two-thirds of the votes on those resolutions",
+   "break_even: management shares outvote ordinary shares on those resolutions exactly when they account for more than 1 share in 201",
+   "hundred_shares: 1 management share against 99 ordinary shares gives 200 votes to 99 on appointment or dismissal, and 1 vote to 99 on other matters"
   ],
   "rechecked": "Confirmed ss 10(1), (4) and (11) and the arithmetic, with no amendment to s 10; the title now limits the claim to hiring and firing."
  },
  {
   "id": "B27-03",
-  "title": "Delivering four letters for a friend looks like a crime; three looks allowed",
+  "title": "Delivering four letters for a friend looks like a crime, but three may be allowed",
   "kind": "cliff",
   "summary": "Carrying letters is a postal monopoly. The Act excuses up to 3 letters delivered for free, which seems to cover a friend; there is no such exception for 4. Conveying a letter without a licence and outside the exceptions carries up to $10,000, 3 years' jail, or both. Ministerial orders or licences for a class of people could change this, and we could not check them.",
   "provisions": [
@@ -129,19 +137,21 @@
    }
   ],
   "assumptions": [
-   "Four addressed letters, each 500 g or less, from one sender on one occasion.",
-   "The carrier is a friend, not the sender or either correspondent's employee, and no other exception (direct mail, consignee's letter, mailroom, messenger service), ministerial order or licence for a class of persons under s 6 applies.",
+   "The errand takes place in Singapore, with addressed letters weighing 500 g or less each from one sender on one occasion.",
+   "The friend is neither the sender nor an employee of either correspondent.",
+   "The friend has no individual or class licence and is not acting as an employee or agent of the Postal Authority or a licensed carrier.",
+   "No other statutory exception, ministerial order or exemption under s 60 applies.",
    "The limit of 3 is read as applying to one errand.",
-   "\"For delivery by the person\" in s 5(1)(a) is read as covering an unpaid friend. If it means only the sender, the friend may not carry even one letter."
+   "One reading of s 5(1)(a) covers an unpaid friend. The other covers only the sender."
   ],
-  "example": "You ask a friend to drop off addressed wedding cards for free. 3 cards: exception (a) applies, no offence. 4 cards: more than 3, so exception (a) does not apply; s 33(a) is met; s 52 maximum is $10,000 and 3 years. If you deliver all 4 yourself, s 5(1)(d)(ii) exempts you.",
-  "innocent": "A monopoly on letters needs a small-favour exception, and any number will be a cliff. No sensible prosecutor would charge a friend, and the Minister may widen the exceptions by order.",
+  "example": "You ask a friend to drop off addressed wedding cards for free. With 3 cards, exception (a) applies on the reading that covers an unpaid friend. If it covers only the sender, the friend may commit an offence even with 1 card. With 4 cards, exception (a) fails on either reading. Under the stated assumptions, s 33(a) applies and s 52 allows up to $10,000, 3 years' jail, or both. If you deliver all 4 yourself, s 5(1)(d)(ii) exempts you.",
+  "innocent": "The three-letter exception may cover only the sender. The Act does not establish prosecution practice. The Minister may change the exceptions by order or exempt a person or class of persons.",
   "amended": "Searched 2022-2026. Only Act 15 of 2026 s 20 amends the Act, renaming a cited strata Act. ss 2(2), 5, 33 and 52 unchanged. Subsidiary orders under s 5(2) were not available to check.",
   "wow": 5,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Four letters carried by a friend are an offence on any reading: exception (a) stops at 3 and no other exception fits. The weak point is the other side. The words \"sent by a person for delivery by the person\" could mean only the sender, and then even one letter carried by a friend is not excused. Orders under s 5(2) could change the exceptions and could not be checked.",
-  "current": "changed since 2021, but not on this point: Act 15 of 2026, s 20(10) only renames a strata Act cited in s 2(1). Sections 2(2), 5, 33 and 52 are the same. That change has been in force since 1 July 2026.",
+  "current": "Act 15 of 2026, s 20(10), updates references in ss 2(1), 16(13) and 23A to the Building (Strata Management) Act 2004 (formerly Building Maintenance and Strata Management Act 2004). Section 20(10) has been in force since 1 July 2026. Sections 2(2), 5, 33 and 52 are unchanged.",
   "lean": "B27_03",
   "theorems": [
    "friend_offence_iff: on the generous reading, an unpaid friend commits an offence exactly from the fourth letter on",
@@ -173,27 +183,29 @@
     "act": "preservation-of-monuments-act",
     "file": "section-022",
     "label": "s 22(1)",
-    "quote": "wilfully defaces, damages or otherwise interferes with any national monument … to a fine not exceeding $30,000 or to imprisonment for a term not exceeding 6 months or to both"
+    "quote": "Any person who wilfully defaces, damages or otherwise interferes with any national monument or proposed national monument shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $30,000 or to imprisonment for a term not exceeding 6 months or to both."
    },
    {
     "act": "vandalism-act",
     "file": "section-003",
     "label": "Vandalism Act 1966, s 3 (2020 edition)",
-    "quote": "a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 years, and shall also … be punished with caning"
+    "quote": "a fine not exceeding $2,000 or to imprisonment for a term not exceeding 3 years, and shall also, subject to sections 325(1) and 330(1) of the Criminal Procedure Code 2010, be punished with caning with not less than 3 strokes and not more than 8 strokes"
    }
   ],
   "assumptions": [
    "Both offenders are individuals.",
-   "The vandal is charged under s 22, the section written for defacing and damaging."
+   "The vandal is charged under s 22, the section written for defacing and damaging.",
+   "The comparison covers one completed offence each and excludes daily fines and restoration orders.",
+   "No exemption or defence under s 15(8) applies."
   ],
   "example": "A touches up faded paint on a monument without permission: s 15, maximum $100,000 and 12 months. B wilfully scratches the same wall: s 22, maximum $30,000 and 6 months. Ratio of fines 100,000 / 30,000 = 3.33; ratio of jail terms 2.",
-  "innocent": "Section 15 is aimed at owners and developers who profit from unauthorised works. Serious vandalism might also be charged under s 15 as an alteration, or under s 15(1A)(e) if the monument is a site, or under the Vandalism Act, so the lower maximum need not be the last word.",
+  "innocent": "Section 15(7) requires the court to consider any financial benefit the offender gained or is likely to gain. Section 15(8) provides defences for urgent safety work done with reasonable care to limit its effects, or good-faith compliance with specified government or statutory requirements. Serious vandalism might also be charged under s 15 as an alteration, under s 15(1A)(e) if the monument is a site, or under the Vandalism Act. The lower maximum need not be the last word.",
   "amended": "No change found to the Preservation of Monuments Act. The Vandalism Act, cited for comparison, has a new s 3 under Act 21 of 2025, s 73: caning becomes up to 8 strokes with no minimum, the fine ($2,000) and jail (3 years) stay, and marking a national monument with paint is covered even if it is private property. Start date not in our files.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The figures are right, and motive makes no difference under s 15. But the comparison holds only inside this Act. If the monument is public property, a vandal can be charged under the Vandalism Act, with up to 3 years' jail and caning, though its fine is only $2,000. Serious damage might also count as altering the monument under s 15.",
-  "current": "unchanged since 2021 for the two monument offences. The Vandalism Act, cited for comparison, is changed by Act 21 of 2025, ss 72 and 73. We could not confirm a start date for ss 72 and 73; other parts of that Act started on 30 December 2025 and 17 August 2026.",
+  "current": "unchanged since 2021 for the two monument offences. The Vandalism Act, cited for comparison, is changed by Act 21 of 2025, ss 72 and 73. Sections 72 and 73 had not started by 22 December 2026.",
   "lean": "B27_04",
   "theorems": [
    "repainting_fine_over_triple: for any offender, the top fine for unauthorised repainting is more than three times the top fine for defacing",
@@ -206,7 +218,7 @@
   "id": "B27-05",
   "title": "As written, park law forbids swatting a mosquito in the Botanic Gardens",
   "kind": "oddity",
-  "summary": "In a national park or nature reserve you must not do anything you know may injure or kill any animal, and \"animal\" expressly includes insects. The section makes no exception for a biting mosquito, and its maximum is a $50,000 fine, 6 months' jail, or both. A conviction is very unlikely: a general rule in the Penal Code excuses harm too slight to complain of.",
+  "summary": "In a national park or nature reserve you must not do anything you know or ought reasonably to know may injure or kill any animal, and \"animal\" expressly includes insects. The section makes no exception for a biting mosquito, and its maximum is a $50,000 fine, 6 months' jail, or both. A general rule in the Penal Code excuses harm so slight that no reasonable person would complain.",
   "provisions": [
    {
     "act": "parks-and-trees-act",
@@ -234,12 +246,14 @@
    }
   ],
   "assumptions": [
-   "Swatting is an \"activity\".",
+   "Swatting is an activity under s 9(2).",
+   "The visitor knows the swat will kill the mosquito.",
    "The visitor is not a park officer or other person exempted by s 9(5), and no exemption order under s 58 applies.",
-   "Whether the harm is \"slight\" under Penal Code s 95 is for a court."
+   "The model considers only the general exception in Penal Code s 95.",
+   "Whether the harm is slight enough under s 95 is for a court."
   ],
   "example": "In the Botanic Gardens (listed in the Schedule as a national park) you slap a mosquito on your arm, knowing it will die. Insect = animal; activity known to cause death; s 9(2) forbids it; the stated maximum is $50,000 and 6 months. A court would then ask whether the harm is too slight to count under Penal Code s 95. The same slap on the pavement outside is not covered by s 9.",
-  "innocent": "Nobody would prosecute, and Penal Code s 95 would very likely answer a real charge. The wide definition protects butterflies and spiders from collectors.",
+  "innocent": "Penal Code s 95 may excuse the slight harm. Section 81 may also apply if the visitor acts in good faith to prevent other harm and the danger is imminent enough to justify the swat. The wide definition protects butterflies and spiders from collectors.",
   "amended": "Searched 2022-2026. Act 42 of 2022 s 41 amends ss 4, 42, 46 and 63 and adds new sections; Act 23 of 2023 s 22 adds s 59A. ss 2 (\"animal\") and 9 unchanged.",
   "wow": 3,
   "confidence": 3,
@@ -258,7 +272,7 @@
   "id": "B27-06",
   "title": "Parks Act: picking a reserve's leaf can mean jail; felling giants elsewhere, only fines",
   "kind": "penalty",
-  "summary": "Under the Parks and Trees Act, picking part of a plant in a nature reserve without approval can mean a fine of up to $50,000, up to 6 months' jail, or both. Felling a tree with a girth over one metre in a tree conservation area or on vacant land carries the same maximum fine and no jail under that Act. A tree of exactly one metre is outside that rule.",
+  "summary": "Under the Parks and Trees Act, picking part of a plant in a nature reserve without approval can mean a fine of up to $50,000, up to 6 months' jail, or both. Felling a tree with a girth over one metre without approval in a tree conservation area or on vacant land carries the same maximum fine and no jail under s 14. No approval is needed if the tree poses an immediate threat to life or property. A tree of exactly one metre is outside that rule.",
   "provisions": [
    {
     "act": "parks-and-trees-act",
@@ -288,10 +302,14 @@
   "assumptions": [
    "No approval was given in either case.",
    "The giant tree stands in a tree conservation area, which s 13(1) places outside national parks and nature reserves, or on vacant land outside them.",
+   "The tree poses no immediate threat to life or property.",
+   "The tree's girth is measured in the prescribed manner.",
+   "Neither person is exempt.",
+   "Neither offence is continuing.",
    "Only the penalties in these two sections are compared."
   ],
   "example": "Leaf from a reserve plant: \"any part thereof\", maximum $50,000 plus 6 months. Tree of girth 3.00 m in a conservation area, felled: maximum $50,000, 0 months. Tree of girth 1.00 m there: not \"exceeding one metre\", so s 14 does not apply; 1.01 m: it does.",
-  "innocent": "Reserves are meant to be stricter than built-up conservation areas, and s 14(3) tells the court to set the fine by the profit made. A developer who fells a tree may face other laws.",
+  "innocent": "Section 14(3) requires the court to consider any financial benefit the offender has gained or appears likely to gain from the offence. A developer who fells a tree may face other laws.",
   "amended": "Searched 2022-2026. Acts 42 of 2022 and 23 of 2023 amend other sections; ss 8 and 14 unchanged.",
   "wow": 3,
   "confidence": 4,
@@ -308,21 +326,27 @@
  },
  {
   "id": "B27-07",
-  "title": "Under the spying law, base photos from aircraft lose a protection that ground photos get",
+  "title": "Under the spying law, aircraft photos lose a protection for ground photos taken outside a base",
   "kind": "oddity",
-  "summary": "The Official Secrets Act makes it an offence to photograph a prohibited place, such as a military base, unless you prove the photo is harmless. For photos taken from outside, the prosecution must instead prove harmful intent, but that protection does not apply to photos taken from an aircraft. The maximum is $20,000 and 14 years' jail. A ground photo is not always safe: if the base is a declared protected area, any photo without permission is a separate offence, with up to $20,000, 2 years' jail, or both.",
+  "summary": "Under the Official Secrets Act, a photographer without a permit who photographs a prohibited place must ordinarily prove two things. The photo must not harm Singapore's safety or interests, and it must not be intended to help a foreign power or an enemy, directly or indirectly. For photos taken from outside, s 3(2) requires proof that the photographer intended such harm or help. That protection excludes photos taken from aircraft. Section 3(6) can presume a harmful purpose unless the photographer proves otherwise. The maximum is $20,000 and 14 years' jail. If the base is a declared protected area, taking a photo without permission is a separate offence carrying up to $20,000, 2 years' jail, or both.",
   "provisions": [
    {
     "act": "official-secrets-act",
     "file": "section-003",
     "label": "Official Secrets Act 1935, s 3(2)",
-    "quote": "shall, unless he proves that the thing so taken or made is not prejudicial to the safety or interests of Singapore and is not intended to be directly or indirectly useful to a foreign Power"
+    "quote": "shall, unless he proves that the thing so taken or made is not prejudicial to the safety or interests of Singapore and is not intended to be directly or indirectly useful to a foreign Power or to an enemy, be guilty of an offence"
    },
    {
     "act": "official-secrets-act",
     "file": "section-003",
     "label": "s 3(2), proviso",
-    "quote": "This proviso does not apply to any photograph taken from an aircraft."
+    "quote": "Provided that it shall not be an offence under this subsection to take or make, outside a prohibited place, a photograph or drawing in which such place or part thereof is included, unless it is proved that the photograph or drawing is intended to be prejudicial to the safety or interests of Singapore or to be directly or indirectly useful to a foreign Power or to an enemy. This proviso does not apply to any photograph taken from an aircraft."
+   },
+   {
+    "act": "official-secrets-act",
+    "file": "section-003",
+    "label": "s 3(6)",
+    "quote": "it shall be deemed to have been made, obtained, collected, recorded, published or communicated for a purpose prejudicial to the safety or interests of Singapore unless the contrary is proved"
    },
    {
     "act": "official-secrets-act",
@@ -338,24 +362,26 @@
    }
   ],
   "assumptions": [
-   "The base visible in the picture is a \"prohibited place\" (s 2 lists air force stations and camps).",
-   "The passenger has no permit under s 3(3).",
+   "The base visible in the picture is a prohibited place under s 2.",
+   "Neither photographer has a permit under s 3(3).",
    "Singapore law applies to the flight.",
-   "Only the offence in s 3(2) is compared. The purpose-based offence in s 3(1), where s 3(6) can presume a harmful purpose, and the photography ban in Infrastructure Protection Act 2017, s 29 are left out; either may catch a ground photo."
+   "The model assumes that the presumption of a harmful purpose in s 3(6) does not by itself prove the intent required for an outside photograph under s 3(2).",
+   "Only the offence in s 3(2) is compared.",
+   "The separate offences in s 3(1) and Infrastructure Protection Act 2017, s 29 may also cover a ground photo."
   ],
-  "example": "Same base, same phone, same picture, looking only at s 3(2). From a rooftop outside: no offence under s 3(2) unless the prosecution proves harmful intent. From a window seat: the proviso is gone, so it is an offence unless the passenger proves the picture is harmless and not meant for a foreign power. If the base is a protected area, both photos may also breach Infrastructure Protection Act s 29.",
-  "innocent": "Aerial photographs were a real spying method when the rule was written, and a holiday snap would be easy to explain. It is a deliberate line; the surprise is that window seats fall on the wrong side.",
+  "example": "Same base, same phone, same picture, looking only at s 3(2). From a rooftop outside, the prosecution must prove that the photographer intended to harm Singapore's safety or interests or to help a foreign power or an enemy, directly or indirectly. From a window seat, the passenger must prove that the picture does not harm Singapore's safety or interests and was not intended to help a foreign power or an enemy, directly or indirectly. If the base is a protected area, both photos may also breach Infrastructure Protection Act s 29.",
+  "innocent": "Section 3(6) can presume that an unauthorised photograph relating to a prohibited place was made for a harmful purpose. If that presumption also establishes the intent required by s 3(2), the ground photographer may have to rebut it.",
   "amended": "Searched 2022-2026. Acts 14 of 2022, 4 of 2025 and 17 of 2026 change only the Schedule of organisations; others only list the Act. ss 3 and 17 unchanged.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The proviso protects pictures taken from outside a prohibited place unless harmful intent is proved, and its last sentence removes it for \"any photograph taken from an aircraft\". But the earlier text said a ground photo is normally no offence, which is wrong: Infrastructure Protection Act s 29 bans photos of a protected area from inside, outside or above without permission, whatever the intent, and s 3(6) helps the prosecution under s 3(1). The contrast holds only within s 3(2). A prosecution needs the Public Prosecutor's consent (s 14).",
-  "current": "unchanged since 2021",
+  "current": "The relevant sections are unchanged since 2021. Later amendments to the Official Secrets Act concern its Schedule.",
   "lean": "B27_07",
   "theorems": [
-   "silence_decides: under s 3(2), with no evidence of intent either way, the ground photo is no offence and the aircraft photo is one",
-   "aircraft_iff: under s 3(2), from an aircraft, everything turns on whether the photographer proves the picture harmless",
-   "ground_needs_intent: under s 3(2), from the ground outside, there is no offence unless harmful intent is proved",
+   "silence_decides: under the stated reading of s 3(2), if neither side proves its case about the photo, the outside ground photo is no offence and the aircraft photo is one",
+   "aircraft_iff: without a permit, the aircraft photographer must prove both that the photo is not prejudicial to Singapore's safety or interests and that it was not intended to help a foreign power or an enemy, directly or indirectly",
+   "ground_needs_intent: an outside ground photo requires proof of intended harm to Singapore's safety or interests or intended direct or indirect help to a foreign power or an enemy",
    "aircraft_same_as_inside: under s 3(2), a passenger is treated exactly like someone photographing from inside the base"
   ],
   "rechecked": "Corrected: the s 3(2) contrast is real, but a ground photo of a protected area is banned by Infrastructure Protection Act s 29, so the title and summary now claim only the difference inside the spying law."
@@ -364,7 +390,7 @@
   "id": "B27-08",
   "title": "Repeatedly failing to show insurance has a higher jail maximum than having none",
   "kind": "penalty",
-  "summary": "Driving uninsured carries up to $1,000, 3 months' jail, or both, however many times it is done. Failing to give your details and show the insurance certificate when police ask carries only a fine the first time, but up to $1,000 or 6 months' jail from the second conviction. Drivers have 5 days to produce the certificate. The uninsured driver is also normally banned from driving for 12 months, so may be worse off overall.",
+  "summary": "Driving uninsured carries up to $1,000, 3 months' jail, or both, however many times it is done. Failing to give the required details or show the insurance certificate when police ask carries only a fine the first time, but up to $1,000 or 6 months' jail from the second conviction. A driver cannot be convicted for failing to show the certificate alone if they produce it in person within 5 days at the Singapore police office or station they specified when asked. The uninsured driver is also normally banned from driving for 12 months, so may be worse off overall.",
   "provisions": [
    {
     "act": "motor-vehicles-third-party-risks-and-compensation-act",
@@ -390,13 +416,13 @@
    "Only maximum jail terms are compared."
   ],
   "example": "Driver A, insured, fails to produce the certificate and is convicted twice: second time up to $1,000 or 6 months. Driver B, uninsured, is convicted twice: second time still up to $1,000 or 3 months or both. 6 > 3.",
-  "innocent": "The uninsured driver is also normally disqualified for 12 months under s 3(3) and can receive both fine and jail, so the overall sentence may be heavier. An insured driver has 5 days to turn up with the paper.",
+  "innocent": "The uninsured driver is also normally disqualified for 12 months under s 3(3) and can receive both fine and jail, so the overall sentence may be heavier. The five-day protection requires the driver to produce the certificate in person at the police office or station they specified when asked.",
   "amended": "Section 3(3) was changed by Act 2 of 2025, s 14 and Act 18 of 2026, s 25: the 12-month disqualification runs from conviction or, if jailed, from release. Act 31 of 2022, s 22(6) amends s 9(14), Act 30 of 2024, s 114 amends s 4, and Act 26 of 2026, s 87 amends s 3A. The penalties in ss 3(2) and 16(2) are unchanged.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds",
   "reason": "The figures are as quoted, and s 3 has no higher maximum for repeat offenders. Only the jail ceiling is upside down. An uninsured driver can get fine and jail together and is normally disqualified for 12 months, and a first paperwork offence carries no jail.",
-  "current": "changed since 2021, but not on this point: Act 2 of 2025, s 14 and Act 18 of 2026, s 25 change when the 12-month driving ban in s 3(3) starts. The fines and jail terms in ss 3(2) and 16(2) are the same. Section 14 has been in force since 1 January 2026; no start notice was found for s 25 of the 2026 Act.",
+  "current": "changed since 2021, but not on this point: Act 2 of 2025, s 14 and Act 18 of 2026, s 25 change when the 12-month driving ban in s 3(3) starts. The fines and jail terms in ss 3(2) and 16(2) are the same. Section 14 has been in force since 1 January 2026; s 25 of the 2026 Act since 1 December 2026.",
   "lean": "B27_08",
   "theorems": [
    "paperwork_harsher_iff: the paperwork offence has the higher jail ceiling exactly when it is a repeat, whatever the uninsured driver's record",
@@ -408,7 +434,7 @@
   "id": "B27-09",
   "title": "Refusing a ship inspector's question can mean jail; sailing off with them aboard, only fines",
   "kind": "penalty",
-  "summary": "Under the maritime labour Act, a shipowner or master who takes a labour inspector to sea without consent faces a fine of up to $10,000 and no jail under that section. Refusing to answer the same inspector's lawful question can mean up to 12 months' jail, and obstructing them up to 2 years. Taking an inspector to sea on purpose might also be charged as obstruction.",
+  "summary": "Under the maritime labour Act, a shipowner and master each face a fine of up to $10,000 and no jail under s 65 if an on-duty labour inspector is taken to sea without consent. Refusing to answer the same inspector's lawful question can mean up to 12 months' jail, and wilfully obstructing them up to 2 years. Taking an inspector to sea on purpose might also be charged as obstruction.",
   "provisions": [
    {
     "act": "merchant-shipping-maritime-labour-convention-act",
@@ -438,7 +464,7 @@
   "assumptions": [
    "Charges are brought only under the section written for each act."
   ],
-  "example": "Master refuses to answer: up to $5,000 and 12 months. Master sails with the inspector still aboard: up to $10,000, 0 months, plus the cost of the inspector's return.",
+  "example": "A master who refuses to answer an inspector's lawful question faces up to $5,000 and 12 months' jail. Taking the on-duty inspector to sea without consent carries up to $10,000 and no jail under s 65. If both the shipowner and the master are convicted, either can be made to pay all the expenses of getting the inspector back to duty.",
   "innocent": "Section 65 also catches owners who did not know, which may be why it has no jail. A deliberate abduction could be charged as obstruction under s 63 or under the general criminal law.",
   "amended": "Searched 2022-2026 for the Act name: no hits. Unchanged.",
   "wow": 3,
@@ -509,7 +535,7 @@
   "id": "B27-11",
   "title": "A 1933 law shuts Christians out of the Ngee Ann Kongsi, even Teochew MPs",
   "kind": "oddity",
-  "summary": "A 1933 Ordinance, still in force and amended in 2007, makes every applicant to join the Kongsi, a Teochew temple and charity body, sign a form saying they are \"a non-Christian\". Elected committee members must profess a Teochew religion \"other than the Christian religion\". Every Chinese Member of Parliament who is Teochew gets an automatic committee seat, but only if eligible for membership. A Christian MP could not truthfully sign the form.",
+  "summary": "A 1933 Ordinance, still in force and amended in 2007, makes every applicant to join the Kongsi, a Teochew temple and charity body, sign a form saying they are \"a non-Christian\". Elected committee members must profess a Teochew religion \"other than the Christian religion\". Every Chinese Member of Parliament who is Teochew is entitled to a committee seat if eligible for membership, even without joining. A Christian MP could not truthfully sign the form.",
   "provisions": [
    {
     "act": "ngee-ann-kongsi-incorporation-ordinance",
@@ -527,7 +553,7 @@
     "act": "ngee-ann-kongsi-incorporation-ordinance",
     "file": "section-007",
     "label": "s 7(2)",
-    "quote": "if he is eligible for membership of the Corporation, whether or not he is a member of the Corporation: … every Chinese Member of Parliament who is a Teochew"
+    "quote": "if he is eligible for membership of the Corporation, whether or not he is a member of the Corporation:\n\n(a) every Chinese Member of Parliament who is a Teochew"
    },
    {
     "act": "ngee-ann-kongsi-incorporation-ordinance",
@@ -537,11 +563,14 @@
    }
   ],
   "assumptions": [
-   "Being \"eligible for membership\" includes being able truthfully to sign the First Schedule declaration, which s 3(2)(b) requires.",
-   "Both people meet the age, residence and district rules in s 3(2)(a)."
+   "For an MP, the model treats being able to complete and sign the First Schedule declaration truthfully as satisfying the declaration requirement in s 3(2)(b).",
+   "Both MPs are Chinese and meet the age, residence and district rules in s 3(2)(a).",
+   "Both meet any additional membership rules made under s 21.",
+   "Both are willing and able to serve.",
+   "Neither has been expelled, become bankrupt or held more than one qualifying appointment."
   ],
   "example": "Two Teochew MPs aged 40, both resident for 2 years and from one of the Eight Districts. The Buddhist can sign \"being a non-Christian\", so is eligible and sits automatically under s 7(2)(a). The Christian cannot truthfully sign, so fails s 3(2)(b), is not eligible, and has no seat.",
-  "innocent": "The Kongsi exists to maintain a temple and its rites (s 6), and religious bodies commonly restrict who runs them.",
+  "innocent": "The Kongsi exists in part to maintain a temple and its rites under s 6. Meeting the membership requirements does not guarantee admission. Section 3(1) leaves that decision to the committee.",
   "amended": "Searched 2022-2026 for \"Ngee Ann Kongsi\": no hits. Unchanged since Act 37 of 2007.",
   "wow": 4,
   "confidence": 4,
@@ -552,7 +581,7 @@
   "theorems": [
    "christian_excluded: no Christian qualifies for membership, an automatic seat or election, whatever else is true of them",
    "same_mp_different_faith: of two Teochew MPs alike except in faith, one sits and the other cannot",
-   "no_religion_joins_but_not_elected: a person with no religion can join, and can sit as an MP, but can never be elected to the committee"
+   "no_religion_joins_but_not_elected: a person with no religion can meet the modelled conditions for membership and a committee seat as an MP but cannot qualify for election to the committee"
   ],
   "rechecked": "Confirmed ss 3, 6 and 7 and the First Schedule, with no Act of 2022 to 2026 naming the Kongsi; the summary now says what the body does and that the bar on MPs works through the membership form."
  },
@@ -642,9 +671,9 @@
  },
  {
   "id": "B27-14",
-  "title": "Until May 2026, selling poison to a child was punished less than mislabelling it",
+  "title": "Until May 2026, selling poison to a child had lower maximums than keeping it unlabelled",
   "kind": "penalty",
-  "summary": "Until 1 May 2026, selling poison to a person under 18 had its own penalty in the Poisons Act: up to $1,000, 6 months' jail, or both. Keeping poison in a badly labelled bottle fell under the general penalty of up to $10,000, 2 years, or both. Both can now bring up to $50,000, 5 years, or both. The old general penalty might also have been used for a child sale.",
+  "summary": "Until 1 May 2026, selling poison to a person under 18 had its own penalty in the Poisons Act of up to $1,000, 6 months' jail, or both. Knowingly keeping poison in a badly labelled replacement bottle fell under the general penalty of up to $10,000, 2 years, or both. Both can now bring up to $50,000, 5 years, or both. The old general penalty might also have been used for a child sale.",
   "provisions": [
    {
     "act": "poisons-act",
@@ -673,9 +702,13 @@
   ],
   "assumptions": [
    "The child sale is charged under s 19(2), its own section, and not under s 16(1).",
-   "The seller holds a licence to sell poisons."
+   "The seller holds a licence to sell poisons.",
+   "The substance is on the Poisons List.",
+   "The person knowingly keeps it outside the unbroken case or package received from the manufacturer.",
+   "No exemption applies.",
+   "The seller has no reasonable cause to believe the child is above 18."
   ],
-  "example": "Before: unlabelled bottle at home, up to $10,000 and 2 years; sale to a 10-year-old, up to $1,000 and 6 months. Fine ratio 10 to 1, jail ratio 4 to 1. Since 1 May 2026: both up to $50,000 and 5 years.",
+  "example": "Before 1 May 2026, knowingly keeping poison at home in an unlabelled replacement bottle carried up to $10,000 and 2 years' jail. Selling it to a 10-year-old under s 19 carried up to $1,000 and 6 months. The maximum fine was 10 times as high for the bottle and the maximum jail term was 4 times as long. Since 1 May 2026, both carry up to $50,000 and 5 years' jail.",
   "innocent": "Section 19 was a separate later rule with its own small penalty, and Parliament has now levelled the two.",
   "amended": "Changed by Act 9 of 2026: s 26 (s 16(1)) and s 27 (s 19(2)) raise both to $50,000 and 5 years, from a date the Minister appoints; that date was not found in the files.",
   "wow": 3,

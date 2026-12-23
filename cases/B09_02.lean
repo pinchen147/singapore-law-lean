@@ -3,7 +3,7 @@
 
 Provisions: Food Safety and Security Act 2025, ss 16(3), 202(1), 202(3)(a), 203(1), 203(2)(a), 204(2)(a).
 
-Assumptions: the sections quoted are treated as in force, though no start notice was found as of December 2026; the producer is an individual making feed in the course of a business;
+Assumptions: the sections quoted are treated as in force, though they had not started by 22 December 2026; the producer is an individual making feed in the course of a business;
 only these three offences are compared. Fines in dollars, jail in months.
 -/
 namespace B09_02

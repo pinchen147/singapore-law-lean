@@ -3,7 +3,7 @@
   "id": "B07-01",
   "title": "Paying off your mortgage can stop you being an accredited investor",
   "kind": "order",
-  "summary": "One way to be an accredited investor, a status for wealthier investors, is to have net personal assets above $2 million. Your home counts for at most $1 million after subtracting the loan secured on it. Using $500,000 of other wealth to pay down the mortgage can therefore cut the counted total by $500,000 while true wealth does not move. Someone who qualifies by income or financial assets is not affected.",
+  "summary": "One way to be an accredited investor, a status for wealthier investors, is to have net personal assets above $2 million. Your primary residence counts for at most $1 million after subtracting the loans secured on it. Using $500,000 of other wealth to pay down the mortgage can therefore cut the counted total by $500,000 while true wealth does not move. Repayment can also reduce your financial assets below their separate threshold. You remain accredited if you still qualify by income or net financial assets after repayment.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
@@ -21,13 +21,13 @@
     "act": "securities-and-futures-act",
     "file": "section-004a",
     "label": "Securities and Futures Act 2001, s 4A(1A)(b)",
-    "quote": "is taken to be the lower of the following: … $1 million"
+    "quote": "is taken to be the lower of the following:\n\n(i) the value calculated under paragraph (a);\n\n(ii) $1 million"
    }
   ],
   "assumptions": [
-   "The Authority has not prescribed another amount in place of $2 million.",
-   "The person does not qualify by the other two routes: financial assets above $1 million, or income of at least $300,000 in the last 12 months.",
-   "The home's net value is already above $1 million before the repayment.",
+   "The statutory amounts apply without prescribed modifications and no additional qualifying route applies.",
+   "Before repayment, net financial assets are at most $1 million and income in the preceding 12 months is below $300,000.",
+   "The property is the person's primary residence and its net value is already at least $1 million before repayment.",
    "The repayment comes from financial assets, and the only debt is the loan secured on the home."
   ],
   "example": "Home worth $3,000,000 with a $2,000,000 mortgage; bank deposits $900,000; paintings $200,000. True net wealth: 1,000,000 + 900,000 + 200,000 = $2,100,000. Counted: home min(1,000,000; 1,000,000) = 1,000,000, plus 1,100,000 = $2,100,000, above $2 million: accredited. Now use $500,000 of deposits to repay the loan. Home net = 1,500,000 but counts as 1,000,000. Other assets = 400,000 + 200,000 = 600,000. True net wealth is still $2,100,000. Counted = $1,600,000: not accredited. Deposits never exceed $1 million, so the financial assets route is closed on both sides.",
@@ -37,7 +37,7 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "s 4A(1A) says exactly this, and the arithmetic checks. Both other routes (financial assets above $1 million, income of at least $300,000) are closed before and after in the example, and nothing in s 4A corrects for repaying a loan. The cap itself is deliberate; the effect on someone who repays is not obvious. The Authority may prescribe other amounts or modifications in regulations, which we did not check.",
-  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 209 adds the Financial Services and Markets Act 2022 to the institutional investor entry in s 4A(1)(c)(xxiii); start date set by notification, not in the collection. Section 4A(1)(a) and (1A) are untouched.",
+  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 209 adds the Financial Services and Markets Act 2022 to the institutional investor entry in s 4A(1)(c)(xxiii). That edit has been in force since 28 April 2023. Section 4A(1)(a) and (1A) are untouched.",
   "lean": "B07_01",
   "theorems": [
    "repaying_keeps_true_wealth: moving any sum from savings to the home loan leaves real net wealth the same",
@@ -106,30 +106,30 @@
   "id": "B07-03",
   "title": "A gold dealer defying a stop order can be fined less than for bad records",
   "kind": "penalty",
-  "summary": "Under the Precious Stones and Precious Metals Act 2019, a dealer who ignores a written order to stop dealing with a particular customer can be fined up to $20,000, with no jail. Failing to keep the prescribed records can bring a fine of up to $100,000, and failing to file a cash report up to $20,000, 2 years' jail, or both. The dealer who defies the order can also lose its registration.",
+  "summary": "Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, a dealer who ignores a written order to stop dealing with a particular customer can be fined up to $20,000, with no jail. Failing to keep the prescribed records can bring a fine of up to $100,000. Failing to file a cash transaction report can bring a fine of up to $20,000, 2 years' jail, or both. The dealer who defies the order can also lose its registration.",
   "provisions": [
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-022",
-    "label": "Precious Stones and Precious Metals Act 2019, s 22(2)(a)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 22(2)(a)",
     "quote": "to stop or terminate its regulated dealing, or a particular transaction, with a particular customer"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-022",
-    "label": "Precious Stones and Precious Metals Act 2019, s 22(5)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 22(5)",
     "quote": "fails to comply with a written direction given to the regulated dealer under this section shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $20,000"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-018",
-    "label": "Precious Stones and Precious Metals Act 2019, s 18(5)",
-    "quote": "contravenes subsection (1), (3) or (4) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000"
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 18(5)",
+    "quote": "shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $100,000"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-017",
-    "label": "Precious Stones and Precious Metals Act 2019, s 17(4)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 17(4)",
     "quote": "a fine not exceeding $20,000 or to imprisonment for a term not exceeding 2 years or to both"
    }
   ],
@@ -144,75 +144,78 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "All seven offences in Part 3 of the Act were checked. Defying a written direction (s 22(5)) has the lowest maximum, $20,000 and no jail, tied only with not sending the Registrar a copy of a suspicion report (s 21(3)). Records, customer checks, missing programmes and sanctions measures each carry $100,000, and cash report failures carry $20,000 plus up to 2 years in jail. Nothing in s 22 adds a daily fine or a jail term. The dealer can also lose registration under s 10, and a condition of registration could bring a separate penalty of up to $100,000, so the total risk is larger than the fine.",
-  "current": "changed since 2021, but not on this point: Act 6 of 2024, ss 12, 13 and 15, in force since 1 May 2024, add proliferation financing, former dealers and incomplete reports, and all the maximums stay the same.",
+  "current": "The Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019 (formerly Precious Stones and Precious Metals (Prevention of Money Laundering and Terrorism Financing) Act 2019) was renamed on 1 May 2024. Act 6 of 2024 added proliferation financing, duties for former dealers and an offence for incomplete or inaccurate cash reports without reasonable excuse. The maximum penalties compared here are unchanged.",
   "lean": "B07_03",
   "theorems": [
-   "defiance_is_never_punished_more: any sentence allowed for defying a direction is also allowed for every other breach of Part 3",
-   "other_breaches_can_be_punished_more: every other breach of Part 3, except not sending the Registrar a copy of a report, allows some sentence that defying a direction does not",
+   "defiance_is_never_punished_more: any sentence allowed for defying a direction is also allowed for every other offence created by Part 3",
+   "other_breaches_can_be_punished_more: every other offence created by Part 3, except failing to send the Registrar a copy of a suspicious-transaction disclosure under s 21(2), allows some sentence that defying a direction does not",
    "records_fine_is_five_times: the maximum fine for bad records is five times the maximum for defiance"
   ],
   "rechecked": "Confirmed every maximum in Part 3 and read ss 11 to 15 of the 2024 Act in full; the title now says 'can' and the summary names the Act and the risk to registration."
  },
  {
   "id": "B07-04",
-  "title": "Gold dealers may skip checks to avoid alerting a suspect, but must then refuse the sale",
+  "title": "As written, gold dealers who skip checks to avoid a tip-off must then refuse the sale",
   "kind": "oddity",
-  "summary": "Under the Precious Stones and Precious Metals Act 2019, a dealer who suspects that a large cash deal is laundering, and believes a customer check would tip the customer off, may skip that check. But as written, a dealer who chooses to skip a check must then refuse every transaction with that customer and terminate any already made. Failing to do so can bring a fine of up to $100,000. A refusal may itself alert the customer.",
+  "summary": "Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, a regulated dealer may skip a required check if there is reason to suspect a designated transaction relates to money laundering and reason to believe the check will tip someone off. This option applies only if s 16(3) does not already bar the deal. As written, a dealer who skips the check must then refuse every transaction with that customer and terminate any already made. The dealer must also decide whether to report and record the reasons. Failing to comply can bring a fine of up to $100,000. A refusal may itself alert the customer.",
   "provisions": [
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-016",
-    "label": "Precious Stones and Precious Metals Act 2019, s 16(4)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 16(4)",
     "quote": "may choose not to perform or to complete any measure"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-016",
-    "label": "Precious Stones and Precious Metals Act 2019, s 16(4)(b)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 16(4)(b)",
     "quote": "the regulated dealer has reason to believe that performing the measure will tip off the customer or any other person"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-016",
-    "label": "Precious Stones and Precious Metals Act 2019, s 16(5)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 16(5)",
     "quote": "is for any reason unable or chooses not to complete performing any measure required to be performed under this section, the regulated dealer must"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-016",
-    "label": "Precious Stones and Precious Metals Act 2019, s 16(5)(a), (b)",
-    "quote": "decline to enter into any transaction with the customer; … terminate any transaction entered into with the customer"
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 16(5)(a), (b)",
+    "quote": "decline to enter into any transaction with the customer;\n\n(b) terminate any transaction entered into with the customer"
    }
   ],
   "assumptions": [
-   "A measure excused by s 16(4) still counts as one \"required to be performed\" for s 16(5).",
-   "The deal is a designated transaction, such as a cash sale above $20,000, because s 16(4)(a) speaks only of those.",
-   "A sudden refusal can itself alert the customer; that is a fact, not a rule.",
+   "A measure excused by s 16(4) still counts as one required under s 16(5).",
+   "The deal is a designated transaction under s 15.",
+   "The question about the source of the money is a required customer check in this example.",
+   "A sudden refusal can itself alert the customer.",
    "No exemption or regulation changes the result.",
-   "No circumstance prescribed under s 16(3) is present; if one is, the deal is barred anyway."
+   "No circumstance prescribed under s 16(3) already bars the deal.",
+   "The proof tests only the check and refusal requirements in s 16(1), (4) and (5)(a) and (b).",
+   "Where the dealer complies overall, the dealer also decides whether to disclose, records the reasons, makes any required disclosure and takes all other prescribed measures."
   ],
-  "example": "A customer offers $50,000 cash for gold bars, above the $20,000 threshold. The dealer suspects laundering and believes asking about the money will alert him. Option 1, ask: the customer may be tipped off. Option 2, use s 16(4) and do not ask: s 16(5)(a) then requires refusing the $50,000 sale. Option 3, do not ask but sell quietly and report: breach of s 16(5), up to $100,000. No option both skips the question and lets the sale go on.",
+  "example": "A customer offers $50,000 cash for gold bars, above the $20,000 threshold. Assume the dealer must ask where the money came from. The dealer has reason to suspect laundering and reason to believe the question will alert the customer. Asking may tip the customer off. Skipping the question under s 16(4) means refusing the sale under s 16(5)(a) on this reading. Skipping it and selling quietly breaches s 16(5) even if the dealer reports the suspicion. The maximum fine is $100,000.",
   "innocent": "A dealer can refuse with a bland excuse that reveals less than probing questions would. The law may simply prefer no deal over a deal with an unchecked suspect. On another reading, s 16(4) removes the requirement, so s 16(5) never applies.",
   "amended": "Act 6 of 2024 renames this Act (adds Proliferation Financing) and widens several sections; it has been in force since 1 May 2024. Its s 11 only adds proliferation financing to s 16(1)(b) and (4)(a). The effect described is the same after the change.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The wording fits: s 16(4) excuses a measure the dealer 'is required by this section to perform', and s 16(5) then covers a dealer who 'chooses not to complete performing any measure required to be performed'. The permission to skip therefore always ends in refusal or termination. It is not a true contradiction, because refusing is lawful and possible. That a refusal may alert the customer is a fact about people, not a rule. A court could also read s 16(4) as removing the requirement altogether. Title and kind corrected.",
-  "current": "changed since 2021, but not on this point: Act 6 of 2024, s 11, in force since 1 May 2024, only adds proliferation financing to s 16(1)(b) and (4)(a).",
+  "current": "The Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019 (formerly Precious Stones and Precious Metals (Prevention of Money Laundering and Terrorism Financing) Act 2019) was renamed on 1 May 2024. Act 6 of 2024, s 11 added proliferation financing to s 16(1)(b) and (4)(a). The refusal requirement is unchanged.",
   "lean": "B07_04",
   "theorems": [
    "permitted_skip_always_ends_the_sale: whenever skipping a check is allowed, a lawful sale can go on only if the check is done after all",
-   "reporting_does_not_save_the_sale: skipping the check and letting the sale go on is unlawful whether or not the dealer reports the suspicion",
-   "skipping_and_refusing_is_lawful: skipping the check and refusing the sale is allowed",
-   "example_gold_bars: for a $50,000 cash gold sale, asking and selling is lawful, skipping and refusing is lawful, skipping and selling is not"
+   "reporting_does_not_save_the_sale: skipping the check and letting the sale go on breaches the refusal requirement whether or not the dealer reports the suspicion",
+   "skipping_and_refusing_is_lawful: skipping and refusing satisfies the check and refusal requirements tested when s 16(4) applies",
+   "example_gold_bars: assuming the $50,000 cash gold sale is designated and s 16(4) applies, completing the checks and selling or skipping and refusing satisfies the requirements tested. Skipping and selling breaches them."
   ],
   "rechecked": "Corrected: the permission to skip covers only designated transactions such as cash deals above $20,000, so the summary, assumptions and proof now say so; wow drops to 3."
  },
  {
   "id": "B07-05",
-  "title": "As written, a private eye needs approval to trail anyone working in a government building",
+  "title": "As written, agencies need approval to take jobs trailing workers in government buildings",
   "kind": "oddity",
-  "summary": "Under the Private Security Industry Act 2007, a private investigation agency needs the licensing officer's prior written approval for surveillance of 'any person residing or working' in a building owned or occupied by the Government. On its words that covers trailing a cheating spouse who works in the canteen there. Breaking the rule can bring a fine of up to $50,000, 2 years' jail, or both. A written defence of not knowing covers politicians and diplomats, but not people who work in such buildings. A court could limit the rule to surveillance linked to the building.",
+  "summary": "Under the Private Security Industry Act 2007, a private investigation agency needs the licensing officer's prior written approval to accept a job watching anyone who lives or works in a building owned or occupied by the Government. On its words that covers trailing a cheating spouse who works in the canteen there. Breaking the rule can bring a fine of up to $50,000, 2 years' jail, or both. The agency can defend a charge concerning a listed politician or diplomat by proving it did not know and could not reasonably have known of that status. That defence does not cover someone solely because they work in the building. A court could limit the rule to surveillance linked to the building.",
   "provisions": [
    {
     "act": "private-security-industry-act",
@@ -240,10 +243,14 @@
    }
   ],
   "assumptions": [
-   "The investigator is hired for reward and no exemption order applies.",
-   "\"Any person … working therein\" is read by its plain words, whatever the reason for the surveillance.",
-   "The building is owned or occupied by or on behalf of the Government.",
-   "The written defence is about the agency; an individual investigator is judged under s 11(3), which asks whether he or she knew or ought to have known that approval was missing."
+   "The agency is asked to supply a private investigator for reward and no exemption applies.",
+   "The words about people working in the building are read literally, regardless of the reason for or location of the surveillance.",
+   "The relevant premises are in Singapore.",
+   "The government building is owned or occupied by or on behalf of the Government.",
+   "Neither cashier is a listed individual under s 11(2)(b).",
+   "No other ground for approval under s 11(2) applies to either job.",
+   "The defence under s 11(5) concerns a charge against the agency under s 11(1).",
+   "Under s 11(3), the investigator must not proceed if they know or ought reasonably to know that approval is missing."
   ],
   "example": "Two spouses hire the same agency for the same divorce case. Husband A is a cashier in a private mall: no s 11 approval needed. Husband B is a cashier in a canteen inside a government-owned building: approval needed before the agency accepts the job, even if he is watched only at a restaurant at night. If the agency did not know where B worked, the s 11(5) defence does not help, because it refers only to s 11(2)(b).",
   "innocent": "The aim is to protect government premises from spying, and a court may limit the words to surveillance linked to the premises. A court may also require a guilty mind even without a written defence. Approval may be routine.",
@@ -255,52 +262,57 @@
   "current": "unchanged since 2021",
   "lean": "B07_05",
   "theorems": [
-   "ordinary_worker_approval_and_no_defence: for an ordinary worker in a government building, approval is needed for any purpose and any place, and the written defence is never open",
-   "listed_individual_has_the_defence: an agency that could not have known does have the defence when the target is a listed politician or diplomat",
+   "ordinary_worker_approval_and_no_defence: for an unlisted worker in a government building, approval is needed for any purpose and at any place, and the s 11(5) defence is unavailable",
+   "listed_individual_has_the_defence: for a listed individual, the agency has the defence if and only if it proves it did not know and could not reasonably have been expected to know of the listed status",
    "two_cashiers: the same divorce job at the same restaurant needs approval for the cashier in a government building and not for the one in a private building"
   ],
   "rechecked": "Confirmed all of s 11, including the limited defence in s 11(5); the title now says 'as written' and the summary gives the narrower reading a court could take."
  },
  {
   "id": "B07-06",
-  "title": "As written, two $15,000 gold sales in a day are added up; two purchases are not",
+  "title": "As written, two $15,000 gold sales to one customer in a day add up, but two purchases may not",
   "kind": "gap",
-  "summary": "Under the Precious Stones and Precious Metals Act 2019, cash deals above $20,000 trigger identity checks and a report. The Act expressly adds together several sales to one customer in one day, but its rule for a secondhand dealer buying from a customer speaks only of 'a purchase'. Sales on different days are not added together either. Regulations may fill the gap; we did not check them.",
+  "summary": "Under the Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, designated cash transactions above $20,000 normally require customer checks and a cash transaction report. The Act expressly adds together several sales to one customer in one day. Its rule for a secondhand dealer buying from a customer who is not a regulated dealer speaks only of 'a purchase'. On a reading that treats each purchase separately, two smaller purchases escape that test. Sales on different days are not added together under the same-day rule either. Regulations may fill the gap. We did not check them.",
   "provisions": [
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-015",
-    "label": "Precious Stones and Precious Metals Act 2019, s 15, \"designated transaction\" (b)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 15, “designated transaction” (b)",
     "quote": "2 or more sales of any precious stone, precious metal, precious product or asset-backed token in a single day by a regulated dealer to the same customer"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-015",
-    "label": "Precious Stones and Precious Metals Act 2019, s 15, \"designated transaction\" (c)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 15, “designated transaction” (c)",
     "quote": "a purchase of any precious stone, precious metal or precious product from a customer (who is not a regulated dealer) by a regulated dealer (who is a secondhand goods dealer)"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-015",
-    "label": "Precious Stones and Precious Metals Act 2019, s 15, \"threshold amount\"",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 15, “threshold amount”",
     "quote": "$20,000 or its equivalent in value, or an amount prescribed in substitution"
    }
   ],
   "assumptions": [
    "The threshold is still $20,000 and no further transaction has been prescribed under paragraph (d).",
    "All payments are in cash.",
-   "The dealer has no suspicion; suspicion triggers checks at any amount under s 16(1)(b).",
-   "The dealer is a secondhand goods dealer and the two purchases are genuinely separate.",
-   "'A purchase' in paragraph (c) means one purchase. The Interpretation Act s 2(1) lets the singular include the plural unless the context points the other way; here paragraph (b) spells out '2 or more sales' and paragraph (c) does not."
+   "The transactions take place wholly or partly in Singapore.",
+   "The same customer is involved throughout and is not a regulated dealer.",
+   "No independent reason for customer checks under s 16(1)(b) to (d) applies.",
+   "The shop is both a regulated dealer and a secondhand goods dealer.",
+   "The purchases are genuinely separate.",
+   "Paragraph (c) is read as testing each purchase separately.",
+   "The Interpretation Act s 2(1) allows the singular to include the plural unless the context points the other way.",
+   "This reading relies on paragraph (b) expressly combining two or more sales while paragraph (c) does not expressly combine purchases."
   ],
-  "example": "Same shop, same customer, same day. Shop sells gold twice for $15,000 cash: total $30,000 is above $20,000, so paragraph (b) applies. Shop buys gold from the customer twice for $15,000 cash: each purchase is tested alone, $15,000 is not above $20,000, so nothing applies. By days: sales of $15,000 on Monday and $15,000 on Tuesday, nothing; both on Monday, caught.",
-  "innocent": "Paragraph (d) lets regulations fill the hole and they may have done so. Splitting to dodge the limit is itself suspicious, which triggers checks. Secondhand dealers have their own licensing rules.",
+  "example": "Same shop, same customer, same day. The shop sells gold twice for $15,000 cash. The $30,000 total exceeds $20,000, so paragraph (b) applies. The shop instead buys gold from the customer twice for $15,000 cash. On this reading each purchase is tested alone, so neither is designated under paragraph (c). If the shop sells $15,000 on Monday and $15,000 on Tuesday, neither sale is designated under paragraphs (a) or (b). Both sales on Monday are caught.",
+  "innocent": "Paragraph (d) lets regulations fill the gap and they may have done so. Splitting transactions to dodge the limit can give a dealer reason to suspect money laundering, which independently triggers checks. Secondhand goods dealers also have separate licensing and record-keeping duties.",
   "amended": "Act 6 of 2024 renames this Act (adds Proliferation Financing) and widens several sections; it has been in force since 1 May 2024. No section of it amends s 15.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Paragraph (b) adds up only sales; paragraph (c) speaks of 'a purchase', and no paragraph adds purchases together. The Interpretation Act rule that the singular includes the plural gives the other side an argument, but the contrast with '2 or more sales' in paragraph (b) answers it. The larger caveat is that paragraph (d) and s 16(1)(d) let regulations add further transactions and circumstances, and we did not check the regulations. Visible splitting may also give reason for suspicion, which triggers customer checks at any amount.",
-  "current": "s 15 is unchanged since 2021; Act 6 of 2024, in force since 1 May 2024, changes other sections and the Act's name.",
+  "current": "The Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019 (formerly Precious Stones and Precious Metals (Prevention of Money Laundering and Terrorism Financing) Act 2019) was renamed by Act 6 of 2024 on 1 May 2024. Section 15 is unchanged since 2021.",
   "lean": "B07_06",
   "theorems": [
    "sales_cannot_be_split: if one day's cash sales to a customer total more than $20,000 they are caught, however they are divided",
@@ -337,16 +349,19 @@
     "act": "payment-services-act",
     "file": "section-024",
     "label": "Payment Services Act 2019, s 24(5), \"unique customer identifier\"",
-    "quote": "(d) an email address; (e) a mobile phone number"
+    "quote": "(d) an email address;\n\n(e) a mobile phone number;"
    }
   ],
   "assumptions": [
-   "The cap is a prescribed amount not stated in the Act; the example uses $5,000 only for illustration.",
-   "The provider chooses to use the exclusion, which is optional.",
-   "Every account has its own identifier.",
+   "The provider is a major payment institution providing account issuance services.",
+   "The individual and total balance caps are assumed equal.",
+   "The Act leaves the amounts to be prescribed and the example uses $5,000 only for illustration.",
+   "The provider chooses to use the optional small-account exclusion.",
+   "No other exclusion applies.",
+   "Every account has its own identifier, with as many distinct identifiers available as needed.",
    "No licence condition or notice from the Authority limits the number of accounts."
   ],
-  "example": "Illustrative cap $5,000. One person, one provider, $15,000. In two accounts of $7,500: each is over the cap, and so is the total: breach. In one $5,000 account plus ten $1,000 accounts, each under a different email: all ten may be left out, the counted total is $5,000: no breach, though the person holds $15,000. At $1,001 an account is no longer small and must be counted.",
+  "example": "Illustrative cap $5,000. One person, one provider, $15,000. In two accounts of $7,500, each is over the cap and so is the total. In one $5,000 account plus ten $1,000 accounts, each under a different email, all ten may be left out. The counted total is $5,000, so there is no breach even though the person holds $15,000. At $1,001 an account is no longer small and must be counted unless another exclusion applies.",
   "innocent": "The provider often cannot tell that two email addresses belong to one person, so the rule spares it an impossible task. Exclusion is optional, and the Authority can add conditions.",
   "amended": "Searched every 2022-2026 Act naming the Payment Services Act 2019 (18 of 2022, 12 of 2024 and 5 of 2025 amend other sections) and also Act 1 of 2021 (amends ss 2, 23, 94, 103 and the First Schedule and adds s 21A): s 24 unchanged.",
   "wow": 3,
@@ -357,60 +372,64 @@
   "lean": "B07_07",
   "theorems": [
    "no_real_limit: for every cap of at least $1,000 and every amount, one person can hold more than that amount without the provider breaching the cap",
-   "fifteen_thousand_two_ways: with a $5,000 cap, $15,000 in two accounts is a breach, $15,000 in eleven accounts is not, and small accounts of $1,001 are a breach"
+   "fifteen_thousand_two_ways: with a $5,000 cap, two $7,500 accounts breach it, one $5,000 account plus ten $1,000 accounts do not, and raising the ten additional accounts to $1,001 each breaches it again"
   ],
   "rechecked": "Confirmed s 24(1), (2) and (5) and that no later Act changes them; the title now says 'as written' and 'up to $1,000', and the caveats are in the summary."
  },
  {
   "id": "B07-08",
-  "title": "On the Act's words, selling 2% silver solder makes a shop a precious metals dealer",
+  "title": "On the Act's words, selling 2% silver solder can make a shop a precious metals dealer",
   "kind": "oddity",
-  "summary": "Under the Precious Stones and Precious Metals Act 2019, any alloy with at least 2% silver by weight is on the list of precious metals. A person whose business includes selling it must register as a dealer, or face a fine of up to $75,000, up to 3 years' jail, or both. The Act sets no minimum quantity or value. Exemption orders and regulations can take people or products out, and we did not check them.",
+  "summary": "Under Singapore's precious metals law, any alloy with at least 2% silver by weight is on the list of precious metals. Unless excluded or exempt, a person whose business includes selling it must register as a dealer or face a fine of up to $75,000, up to 3 years' jail, or both. A continuing offence after conviction can attract a further fine of up to $7,500 per day or part of a day. The Act sets no minimum quantity or value for the alloy. Exemption orders and regulations can take people or activities out, and we did not check them.",
   "provisions": [
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "schedule",
-    "label": "Precious Stones and Precious Metals Act 2019, Schedule, Part 1, item 9",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, Schedule, Part 1, item 9",
     "quote": "An alloy with at least 2% in weight of any substance mentioned in items 1 to 8"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-002",
-    "label": "Precious Stones and Precious Metals Act 2019, s 2, \"precious metal\"",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 2, \"precious metal\"",
     "quote": "any precious metal specified in Part 1 of the Schedule in a manufactured or unmanufactured state"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-002",
-    "label": "Precious Stones and Precious Metals Act 2019, s 2, \"regulated dealing\"",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 2, \"regulated dealing\"",
     "quote": "selling or offering for sale any precious stone, precious metal or precious product"
    },
    {
     "act": "precious-stones-and-precious-metals-prevention-of-money-laundering-and-terrorism-financing-act",
     "file": "section-006",
-    "label": "Precious Stones and Precious Metals Act 2019, s 6(2)",
+    "label": "Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019, s 6(2)",
     "quote": "a fine not exceeding $75,000 or to imprisonment for a term not exceeding 3 years or to both"
    }
   ],
   "assumptions": [
-   "The solder is an alloy with at least 2% silver by weight. Such solder exists; that is a trade fact, not in the Act.",
-   "No exemption order under s 38 and no exclusion of the shop by regulation applies.",
-   "Selling the solder is part of the shop's business."
+   "The solder is sold as an alloy for use as material, rather than as a finished product.",
+   "Silver is the only listed metal in the reels.",
+   "The shop is not a pawnbroker.",
+   "No exemption order under s 38 or exclusion of the shop by regulation applies.",
+   "Selling the solder is part of the shop's business.",
+   "No other dealing independently requires registration.",
+   "The finished-product comparison uses the default 50% value test in the 2021 text."
   ],
-  "example": "100 g reel with 1.9 g silver: 1.9%, below 2%, not a precious metal, no registration. 100 g reel with 2.0 g silver: exactly 2%, \"at least 2%\" is met, so it is a precious metal and selling it is regulated dealing. A difference of 0.1 g of silver separates an ordinary shop from an offence with up to 3 years in jail. By contrast, under the 2021 text a finished product is a \"precious product\" only if at least 50% of its value comes from the metal or stone.",
-  "innocent": "The Minister can exempt people or activities under s 38, and regulations can exclude persons from \"regulated dealer\"; industrial materials may well be exempt. Solder may also be argued to be a finished product, which has a 50% value test.",
+  "example": "Silver is the only listed metal in these reels. A 100 g reel with 1.9 g of silver is 1.9% silver, below the 2% threshold. Selling it alone does not require registration. A 100 g reel with 2.0 g of silver is exactly 2% silver. It qualifies as a precious metal and selling it is regulated dealing. For an unregistered shop, 0.1 g of silver can make the difference between an ordinary sale and an offence carrying up to 3 years in jail. Under the 2021 text, a finished product had to derive at least 50% of its value from precious stones or metals unless another percentage was prescribed.",
+  "innocent": "The Minister can exempt people or activities under s 38, and regulations can exclude people from the definition of a regulated dealer. Industrial materials may be exempt. If the solder is treated as a finished product, a different test applies. The default value threshold is 50%, but another percentage can be prescribed. Since 2024 a product can also qualify by exceeding the prescribed price.",
   "amended": "Act 6 of 2024 renames this Act (adds Proliferation Financing) and widens several sections; it has been in force since 1 May 2024. The Schedule list, s 6 and the \"precious metal\" definition are unchanged; its s 4 changes the \"precious product\" test by adding a price trigger.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Item 9 of the Schedule covers any alloy with at least 2% by weight of a listed metal, silver is item 2, and the Act has no minimum quantity or value for metals. So the Act's words reach silver-bearing solder. Exemption orders under s 38 and prescribed exclusions from 'regulated dealer' were not available to us and may well remove industrial materials, so this must be presented as what the Act alone says. Solder might also be argued to be a finished product with a different test.",
-  "current": "changed since 2021, but not on this point: Act 6 of 2024, s 4, in force since 1 May 2024, adds a price test to 'precious product', and Act 18 of 2022, s 208 replaces the definition of 'financial institution'. The metal list, 'precious metal' and s 6 are unchanged.",
+  "current": "The Precious Stones and Precious Metals (Prevention of Money Laundering, Terrorism Financing and Proliferation Financing) Act 2019 (formerly the Precious Stones and Precious Metals (Prevention of Money Laundering and Terrorism Financing) Act 2019) was renamed by Act 6 of 2024, s 3, on 1 May 2024. Section 4 added an alternative price test for precious products. Act 18 of 2022, s 208, replaces the definition of financial institution. The metal list, the definition of precious metal and s 6 are unchanged.",
   "lean": "B07_08",
   "theorems": [
-   "quantity_is_irrelevant: multiplying or dividing the quantity never changes whether an alloy is a precious metal",
-   "one_milligram_line: for a reel of any size, exactly 2% silver is a precious metal and one milligram less is not",
-   "two_reels: an unregistered shop selling a 100 g reel with 2.0 g of silver commits the offence; with 1.9 g it does not",
-   "finished_item_fails_value_test: a finished item in which the metal is 2% of the value never meets the 50% value test"
+   "quantity_is_irrelevant: scaling the quantity by a positive whole number without changing the proportions leaves the alloy's status unchanged",
+   "one_milligram_line: for every positive reel weight divisible by 50 milligrams, exactly 2% silver qualifies and one milligram less does not if no other listed metal qualifies",
+   "two_reels: an unregistered shop selling a 100 g reel with 2.0 g of silver commits the offence, while selling one with 1.9 g does not",
+   "finished_item_fails_value_test: a finished item in which the metal accounts for only 2% of the value fails the default 50% value test"
   ],
   "rechecked": "Confirmed item 9 of the Schedule, ss 2, 6 and 38 and both later amending Acts; the summary now says that exemptions were not checked."
  },
@@ -463,15 +482,15 @@
  },
  {
   "id": "B07-10",
-  "title": "On paper, a crime only a company can commit carries up to 3 years' jail",
+  "title": "On paper, an offence only a corporation can commit directly carries up to 3 years' jail",
   "kind": "oddity",
-  "summary": "Under the Securities and Futures Act 2001, a corporation that becomes the holding company of an exchange without approval can face a fine of up to $250,000, up to 3 years' imprisonment, or both. Only a corporation can break this rule directly. The Act has a general rule replacing penalties for companies with a fine of up to double, but it expressly leaves this offence out. The jail term does have a use: officers who agreed to the breach or were careless can be convicted too.",
+  "summary": "Under the Securities and Futures Act 2001, a corporation that becomes the holding company of an approved exchange without approval can face a fine of up to $250,000, up to 3 years' imprisonment, or both. A continuing breach after conviction can attract up to another $25,000 per day or part of a day. Only a corporation can break this rule directly. The Act has a general rule replacing penalties for companies with a fine of up to double, but it expressly leaves this offence out. Officers who agreed to the breach, knowingly allowed it or caused it through neglect can be convicted too.",
   "provisions": [
    {
     "act": "securities-and-futures-act",
     "file": "section-081u",
     "label": "Securities and Futures Act 2001, s 81U(2)",
-    "quote": "Any corporation which contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $250,000 or to imprisonment for a term not exceeding 3 years or to both"
+    "quote": "Any corporation which contravenes subsection (1) shall be guilty of an offence and shall be liable on conviction to a fine not exceeding $250,000 or to imprisonment for a term not exceeding 3 years or to both and, in the case of a continuing offence, to a further fine not exceeding $25,000 for every day or part of a day during which the offence continues after conviction."
    },
    {
     "act": "securities-and-futures-act",
@@ -482,15 +501,18 @@
    {
     "act": "securities-and-futures-act",
     "file": "section-333",
-    "label": "Securities and Futures Act 2001, s 333(2)(a)",
-    "quote": "Subsection (1) does not apply to … 81U(2) and (9)"
+    "label": "Securities and Futures Act 2001, s 333(2)(a), excluded offences",
+    "quote": "81U(2) and (9)"
    }
   ],
   "assumptions": [
    "Imprisonment can only be served by a human being.",
-   "The corporation is convicted as the main offender under s 81U(2)."
+   "The corporation is convicted as the main offender under s 81U(2).",
+   "The exchange is approved.",
+   "No exemption under s 81U or s 337 applies.",
+   "The proof compares only the initial penalties."
   ],
-  "example": "Company X becomes the holding company of an approved exchange without approval. s 81U(2) allows a fine of up to $250,000, up to 3 years in prison, or both. For offences not on the excluded list, s 333(1) swaps this for a fine of up to double, here 2 x $250,000 = $500,000. s 333(2)(a) names s 81U(2), so the swap is off: the jail term stays on paper and the fine stays at up to $250,000.",
+  "example": "Company X becomes the holding company of an approved exchange without approval. Section 81U(2) allows an initial fine of up to $250,000, up to 3 years in prison, or both. Where s 333(1) applies, it replaces those penalties for a company with a fine of up to double, here 2 x $250,000 = $500,000. Section 333(2)(a) names s 81U(2), so the jail term stays on paper and the initial fine stays at up to $250,000.",
   "innocent": "Under s 331 an officer who consented or was careless is guilty of the same offence and can be jailed; s 333(3) says so. The jail term is there for those people, and a court would simply fine the company.",
   "amended": "Searched every 2022-2026 Act naming the Securities and Futures Act 2001. s 81U unchanged. Act 12 of 2024, s 89 edits the s 333(2)(a) list (adds 41C(14) and 81AC(14), renumbers three entries, removes 290(4)) but leaves 81U(2) in it.",
   "wow": 3,
@@ -500,9 +522,9 @@
   "current": "changed since 2021, but not on this point: Act 12 of 2024, s 89, in force from 24 January 2025, edits other entries in the s 333(2)(a) list and leaves 81U(2) in it. Section 81U is unchanged.",
   "lean": "B07_10",
   "theorems": [
-   "ordinary_offence_no_jail_for_companies: for every offence not on the list, a company faces a doubled fine and no prison",
-   "listed_offence_treats_company_as_human: for every offence on the list, the maximum for a company is exactly the maximum for a human being",
-   "holding_company_faces_three_years: under s 81U(2) a company faces up to $250,000 and 36 months; off the list it would be $500,000 and no prison"
+   "ordinary_offence_no_jail_for_companies: for every offence to which s 333(1) applies, the corporate maximum fine doubles and imprisonment is removed",
+   "listed_offence_treats_company_as_human: for every excluded offence in the model, the maximum written penalty is the same for a company and an individual",
+   "holding_company_faces_three_years: under s 81U(2) the initial maximum on paper is $250,000 and 36 months, compared with $500,000 and no prison if s 333(1) applied"
   ],
   "rechecked": "Confirmed ss 81U, 331 and 333 and the 2025 start of the list changes; the title no longer suggests a company can really be sentenced to jail, and the officers' liability is in the summary."
  },
@@ -526,8 +548,10 @@
    }
   ],
   "assumptions": [
-   "\"Debtors\" has its ordinary meaning: people who owe money to the applicant.",
-   "The composition is between the applicant and the applicant's own debtors."
+   "Debtors are people who owe money to the applicant.",
+   "Creditors are people to whom the applicant owes money.",
+   "Each composition is modelled as settling one debt for less than the amount owed.",
+   "The debtor and creditor are distinct and have no reciprocal debt."
   ],
   "example": "Applicant A owes $100,000 and settles with those he owes for $30,000: a composition with creditors, not mentioned in (d). Applicant B is owed $100,000 by customers and kindly accepts $30,000: a composition with debtors, which (d) lists as a sign of unfitness. The words catch the generous lender and miss the person who could not pay.",
   "innocent": "This looks like a slip that a court would read as creditors. It also changes little: s 21(9) says the list is not complete, so the officer can still consider a deal with creditors.",
@@ -539,9 +563,9 @@
   "current": "unchanged since 2021",
   "lean": "B07_11",
   "theorems": [
-   "no_settlement_named_by_both: no debt settlement is named by both this Act and the Cybersecurity Act for the same applicant",
-   "unpaid_own_debts_not_named: however little an applicant repays of his own debts, paragraph (d) does not name that settlement",
-   "two_applicants: paying $30,000 of a $100,000 debt is not named; accepting $30,000 of $100,000 owed to you is"
+   "no_settlement_named_by_both: for a single debt between distinct parties, the same applicant cannot occupy both roles in the model",
+   "unpaid_own_debts_not_named: however little an applicant repays of his own debt, paragraph (d) does not name that settlement",
+   "two_applicants: paying $30,000 of a $100,000 debt is not named, while accepting $30,000 of $100,000 owed to you is"
   ],
   "rechecked": "Confirmed s 21(8)(d) and (9); corrected the reason, which wrongly said every other Act uses 'creditors', since the Children and Young Persons Act once had the same wording."
  }

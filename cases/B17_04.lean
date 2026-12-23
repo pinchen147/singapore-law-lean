@@ -6,6 +6,7 @@ Tables A and B; Fourth Schedule items 8 to 10.
 
 Assumptions
 * Whole-dollar average monthly earnings (AME).
+* The only injury is loss of one arm at or above the elbow. Both arms were intact before it.
 * The minimum and maximum payouts are those in the 2021 text; an order may have changed them.
 * Medical bills, temporary incapacity pay and damages are left out.
 Units: AME in whole dollars; compensation in cents.
@@ -38,20 +39,30 @@ def arm (age ame : Nat) : Nat := 75 * min (max (factorB age * ame) 97000) 289000
 
 /-- Before the limits, the arm beats the life for every positive wage at age 62 and above
 (next birthday); below 62 it does so only at 28. -/
-theorem uncapped_ages (age ame : Nat) (h : 0 < ame) (h14 : 14 ≤ age) (h66 : age ≤ 66) :
+theorem uncapped_ages (age ame : Nat) (h : 0 < ame) :
     100 * (factorA age * ame) < 75 * (factorB age * ame) ↔ age = 28 ∨ 62 ≤ age := by
   have key : ∀ a ∈ List.range 67, 14 ≤ a →
       (100 * factorA a < 75 * factorB a ↔ a = 28 ∨ 62 ≤ a) := by decide
-  have k := key age (List.mem_range.mpr (by omega)) h14
+  let a := min (max age 14) 66
+  have ha : 14 ≤ a ∧ a ≤ 66 := by unfold a; omega
+  have hr : row a = row age := by unfold row a; omega
+  have k := key a (List.mem_range.mpr (by omega)) ha.1
+  have he : (a = 28 ∨ 62 ≤ a) ↔ (age = 28 ∨ 62 ≤ age) := by unfold a; omega
+  unfold factorA factorB at k ⊢
+  rw [hr, he] at k
   rw [← k, ← Nat.mul_assoc, ← Nat.mul_assoc]
   exact Nat.mul_lt_mul_right h
 
 /-- With the limits, at 66 and above the arm pays more exactly for wages of $1,408 to $4,515. -/
-theorem age66_exact (ame : Nat) : death 66 ame < arm 66 ame ↔ 1408 ≤ ame ∧ ame ≤ 4515 := by
+theorem age66_exact (age ame : Nat) (h : 66 ≤ age) :
+    death age ame < arm age ame ↔ 1408 ≤ ame ∧ ame ≤ 4515 := by
+  have hr : row age = row 66 := by unfold row; omega
   have ha : factorA 66 = 48 := by decide
   have hb : factorB 66 = 72 := by decide
+  have hA : factorA age = factorA 66 := by unfold factorA; rw [hr]
+  have hB : factorB age = factorB 66 := by unfold factorB; rw [hr]
   unfold death arm
-  rw [ha, hb]
+  rw [hA, hB, ha, hb]
   omega
 
 /-- With the limits, at 62 the range is $1,102 to $3,187. -/

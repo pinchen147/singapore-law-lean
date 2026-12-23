@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 A private confidentiality clause excuses a suspected data centre operator, but not a licensed one.
 Provisions: Digital Infrastructure Act 2026, s 34(3) and (4), s 47(3), s 18(3).
 Assumptions: the clause is genuine, covers the information asked for, and has no exception for

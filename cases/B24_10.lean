@@ -10,12 +10,13 @@ Assumptions
 -/
 namespace B24_10
 
+/-- Legal status only. A resident can be outside the home under ss 13 and 14. -/
 inductive State where
   | home | jail | free
 deriving DecidableEq
 
 inductive Event where
-  | walkOutAndConvicted   -- leaves without permission, s 16(b)
+  | walkOutAndConvicted   -- a fresh s 16(b) conviction for leaving a qualifying home without permission
   | sentenceEnds          -- s 19
   | discharged            -- s 11, s 12 or s 20
 deriving DecidableEq
@@ -27,8 +28,7 @@ def step : State → Event → State
   | .home, .discharged => .free
   | s, _ => s
 
-/-- Whatever the sequence of walk-outs and completed sentences, without an official discharge a
-voluntary resident is never free: only in the home or in jail. -/
+/-- Without discharge the modelled events preserve resident or prisoner status. -/
 theorem never_free_without_discharge (es : List Event) (h : Event.discharged ∉ es) (s : State)
     (hs : s ≠ .free) : es.foldl step s ≠ .free := by
   induction es generalizing s with
@@ -38,27 +38,32 @@ theorem never_free_without_discharge (es : List Event) (h : Event.discharged ∉
     apply ih h.2
     cases s <;> cases e <;> simp_all [step]
 
-/-- One full round ends where it began. -/
+/-- After imprisonment the person returns to a welfare home, possibly a different one. -/
 theorem round_trip : [Event.walkOutAndConvicted, .sentenceEnds].foldl step .home = .home := by
   decide
 
-/-- A listed sentence: fine in dollars or jail in days. -/
+/-- Elapsed days in the calendar terms from the applicable start date. -/
+structure CalendarLimits where
+  sixMonths : Nat
+  twoYears : Nat
+  positive : 0 < sixMonths
+  ordered : sixMonths < twoYears
+
 inductive Sentence where
   | fine (dollars : Nat) | jail (days : Nat)
 
-/-- s 16: jail of up to 6 months is the only listed punishment. -/
-def leavingAllows : Sentence → Prop
+/-- Section 16 lists imprisonment only. -/
+def leavingAllows (c : CalendarLimits) : Sentence → Prop
   | .fine _ => False
-  | .jail d => d ≤ 184
+  | .jail d => 0 < d ∧ d ≤ c.sixMonths
 
-/-- s 17: a fine of up to $3,000 or jail of up to 2 years. -/
-def attackAllows : Sentence → Prop
-  | .fine x => x ≤ 3000
-  | .jail d => d ≤ 731
+/-- Section 17 lists a fine or imprisonment. -/
+def attackAllows (c : CalendarLimits) : Sentence → Prop
+  | .fine x => 0 < x ∧ x ≤ 3000
+  | .jail d => 0 < d ∧ d ≤ c.twoYears
 
-/-- Any fine up to $3,000 is open for attacking an officer and never for leaving. -/
-theorem fine_only_for_attack (x : Nat) (h : x ≤ 3000) :
-    attackAllows (.fine x) ∧ ¬ leavingAllows (.fine x) := ⟨h, fun f => f⟩
+theorem fine_only_for_attack (c : CalendarLimits) (x : Nat) (h : 0 < x ∧ x ≤ 3000) :
+    attackAllows c (.fine x) ∧ ¬ leavingAllows c (.fine x) := ⟨h, fun f => f⟩
 
 #print axioms never_free_without_discharge
 #print axioms round_trip

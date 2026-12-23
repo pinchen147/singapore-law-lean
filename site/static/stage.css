@@ -1,0 +1,113 @@
+/* The stage on the home page: one picture and one panel for each finding. Colours come from theme.css. */
+:is(.world,.mini) .night{fill:var(--night)}:is(.world,.mini) .night2{fill:var(--night2)}:is(.world,.mini) .paper{fill:var(--paper)}:is(.world,.mini) .cream{fill:var(--cream)}
+:is(.world,.mini) .mango{fill:var(--mango)}:is(.world,.mini) .sea{fill:var(--sea)}:is(.world,.mini) .sky{fill:var(--sky)}:is(.world,.mini) .chilli{fill:var(--chilli)}:is(.world,.mini) .plum{fill:var(--plum)}:is(.world,.mini) .pandan{fill:var(--pandan)}
+:is(.world,.mini) .wood{fill:var(--wood)}:is(.world,.mini) .steel{fill:var(--steel)}:is(.world,.mini) .tan{fill:var(--tan)}:is(.world,.mini) .organ{fill:var(--organ)}:is(.world,.mini) .organ2{fill:var(--organ2)}:is(.world,.mini) .lid{fill:var(--lid)}:is(.world,.mini) .red{fill:var(--red)}
+:is(.world,.mini) .shade{fill:var(--night);opacity:.18}
+:is(.world,.mini) :is(.ink,.pen,.tube,.gleam,.strip){fill:none;stroke:var(--night);stroke-linecap:round;stroke-linejoin:round}
+:is(.world,.mini) .ink{fill:var(--night)}:is(.world,.mini) .gleam{stroke:var(--paper)}
+:is(.world,.mini) .on-chilli{stroke:var(--chilli)}:is(.world,.mini) .on-sky{stroke:var(--sky)}:is(.world,.mini) .on-mango{stroke:var(--mango)}:is(.world,.mini) .on-steel{stroke:var(--steel)}:is(.world,.mini) .on-wood{stroke:var(--wood)}:is(.world,.mini) .on-paper{stroke:var(--paper)}:is(.world,.mini) .on-cream{stroke:var(--cream)}
+:is(.world,.mini) .pen.light,:is(.world,.mini) .pen.smoke{stroke:var(--paper)}:is(.world,.mini) .pen.red{stroke:var(--red)}:is(.world,.mini) .pen.strap{stroke:var(--mango)}:is(.world,.mini) .dashed{stroke-dasharray:12 13}
+:is(.world,.mini) .strip{stroke-linecap:butt}:is(.world,.mini) .sheet,:is(.world,.mini) .reveal{stroke:var(--paper)}:is(.world,.mini) .steel2{fill:var(--steel2)}.world .owed{fill:var(--red);font:800 62px/1 var(--sans);text-anchor:middle}
+
+/* The frame, the picture and the panel */
+.stage{border:3px solid var(--night);border-radius:var(--r3);overflow:hidden;background:var(--cream);color:var(--night)}
+.scene{position:relative;aspect-ratio:2/1;overflow:hidden;border-bottom:3px solid var(--night);cursor:pointer;user-select:none;-webkit-user-select:none}
+.world{position:absolute;top:0;left:50%;height:100%;aspect-ratio:960/600;transform:translateX(-50%);container-type:size}
+.world svg{overflow:visible;display:block;width:100%;height:100%}
+.board{padding:.8rem 1.2rem .9rem;display:grid;grid-template-columns:fit-content(10.5rem) fit-content(10.5rem) minmax(0,1fr);gap:.7rem 1.5rem;align-items:end}
+.side svg{display:block;width:5.4rem;overflow:visible}
+.side svg *{stroke:var(--night);stroke-width:1.8;stroke-linejoin:round;fill:var(--mango)}
+.side svg .ground{stroke-width:2.6}.side svg .paper,.side .heap path{fill:var(--paper)}.side svg .shell{fill:var(--paper)}.side svg .dark{fill:var(--night2)}.side svg .line{fill:none}
+.worse svg *,.worse .extra .paper{fill:var(--red)}.side .heap rect{fill:var(--pandan)}.side svg .gone{fill:none;stroke:var(--red);stroke-dasharray:4 3}
+.side p{line-height:1.2;margin-top:.3rem}
+.side strong{display:block;font-weight:750;font-size:1.35rem;white-space:nowrap}
+.worse strong{color:var(--red)}.payday:not(.lost) .worse strong{color:var(--night)}
+.why{align-self:center}
+.why>p:first-child{font:700 1.2rem/1.28 var(--serif);text-wrap:balance}
+.why .note{color:var(--night);line-height:1.35;margin-top:.35rem;font-size:1rem}
+.turns{display:grid;grid-template-columns:2.75rem minmax(0,1fr) 2.75rem;gap:.7rem;align-items:center;position:absolute;left:1.2rem;right:1.2rem;bottom:.6rem;cursor:default}
+.turns button{height:2.75rem;padding:0;background:var(--paper);color:var(--night);border:var(--line) solid var(--night);border-radius:var(--r2);font-size:1.4rem;font-weight:650;line-height:1;touch-action:manipulation}
+.turns button:hover{background:var(--mango)}.turns [aria-disabled=true]{background:none;border-style:dashed;cursor:default}
+.turns input{width:100%;height:2.75rem;margin:0;accent-color:var(--night);cursor:ew-resize}
+@media(max-width:47.99rem){
+.stage{margin-inline:-1.25rem;border-inline:0;border-radius:0}
+.scene{aspect-ratio:1/1}
+.board{padding-inline:1.25rem;grid-template-columns:1fr 1fr;gap:.7rem 1rem}
+.why{grid-column:1/-1}
+}
+/* On a wide page the two results stand in one row, and the sentence has the full width under them. */
+@media(min-width:48rem){
+.board{min-height:11.6rem;align-content:center;grid-template-columns:1fr 1fr;gap:.6rem 1rem;padding-block:.7rem .8rem}
+.side{display:flex;gap:.9rem;align-items:end}.side svg{width:4.8rem;flex:none}.side p{margin:0}
+.why{grid-column:1/-1;align-self:start}
+:is(:lang(ta),:lang(ms)) .side strong{font-size:1.15rem}
+}
+.why>p:first-child{font-size:1.1rem;text-wrap:pretty}:lang(ta) .why>p:first-child{font-size:1.02rem}
+@media(min-width:62rem){:lang(ms) .slide .headline{font-size:2.2rem}}
+@media(min-width:62rem){:lang(ta) .slide .headline{font-size:1.95rem;line-height:1.35}}
+@media(max-width:47.99rem){:is(:lang(ta),:lang(ms)) .side strong{white-space:normal}:lang(ta) .side strong{font-size:1.15rem}}
+:lang(zh) .why>p:first-child{text-wrap:wrap}
+
+/* The words on the two tags */
+.scene .label{position:absolute;width:35cqh;translate:-50% -50%;top:75%;left:36.67%;text-align:center;font:700 6cqh/1.05 var(--serif);pointer-events:none}
+.scene .label.l1{left:63.33%;color:var(--paper)}
+:lang(ta) .scene .label{font-size:4.6cqh}
+
+/* Day 61: a wall calendar, one banknote for each day worked. The bite out of a note is the tax on that day's pay. */
+.payday .scene{background:var(--sky)}
+.cal{position:absolute;inset:1.1rem 1.2rem 3.9rem;display:flex;flex-direction:column;background:var(--paper);border:3px solid var(--night);border-radius:var(--r2);box-shadow:4px 5px 0 var(--night)}
+.rings{position:absolute;inset:-.7rem 8% auto;display:flex;justify-content:space-between}.rings b{width:.5rem;height:1.05rem;border:2px solid var(--night);border-radius:.3rem;background:var(--mango)}
+.cal-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.42rem .5rem .3rem .75rem;background:var(--night);color:var(--paper);font-weight:700;font-size:1.05rem;line-height:1.2;white-space:nowrap}
+.cal-tax{padding:.1rem .6rem;border-radius:1rem;background:var(--pandan);color:var(--night)}.taxed .cal-tax{background:var(--red);color:var(--paper)}
+.cal-grid{flex:1;min-height:0;display:grid;grid-template:repeat(6,minmax(0,1fr))/repeat(12,minmax(0,1fr));gap:3px;padding:5px}
+.bill{position:relative;overflow:hidden;display:grid;place-items:center;border-radius:var(--r1);font-size:.72rem;font-weight:700;line-height:1;color:var(--night);background:var(--cream)}
+.bill.in{background:var(--pandan);box-shadow:inset 0 0 0 1.5px var(--night)}
+.bill::after{content:"";position:absolute;right:-.42rem;top:-.42rem;width:1.05rem;height:1.05rem;border-radius:50%;background:var(--paper);border:1.5px solid var(--night);transform:scale(0)}
+.taxed .bill.in{background:var(--chilli)}.taxed .bill.in::after{transform:none}
+
+/* The symbols under the picture stand on the page itself */
+.mini{display:block;height:3.25rem;width:auto;align-self:flex-start;overflow:visible;margin-bottom:.4rem}
+
+/* Each picture is drawn as it ends up. */
+.world .faller{opacity:0}
+.world .reveal{stroke-dasharray:1.01}
+
+/* How it got there: once, when the picture comes into view, and again on a click. */
+@keyframes slam{0%{transform:translateY(-520px)}62%{transform:none}76%{transform:translateY(-26px)}100%{transform:none}}
+@keyframes jolt{0%,100%{transform:none}30%{transform:translateY(-16px)}}
+@keyframes puff{0%{opacity:0;transform:translateY(24px)}100%{opacity:1;transform:none}}
+@keyframes open{0%{transform:scaleY(0)}70%{transform:scaleY(1.05)}100%{transform:none}}
+@keyframes settle{0%{opacity:0;transform:translateY(-420px)}1%{opacity:1}62%{transform:translateY(14px) scale(1.05,.93)}82%{transform:translateY(-6px) scale(.98,1.03)}100%{opacity:1;transform:none}}
+@keyframes hang{0%{opacity:0;transform:rotate(-62deg)}12%{opacity:1}40%{transform:rotate(20deg)}62%{transform:rotate(-11deg)}82%{transform:rotate(5deg)}100%{transform:none}}
+@keyframes land{0%{opacity:0;transform:translate(60px,-300px) rotate(50deg)}20%{opacity:1}100%{transform:none}}
+@keyframes topple{0%,38%{transform:none}48%{transform:rotate(-3deg)}78%{transform:rotate(28deg)}90%{transform:rotate(20deg)}100%{transform:rotate(23deg)}}
+@keyframes unroll{0%{stroke-dashoffset:1.01}100%{stroke-dashoffset:0}}
+@keyframes push{0%,100%{transform:none}30%{transform:scale(1.05,.94)}65%{transform:scale(.97,1.04)}}
+@keyframes roll{0%{opacity:1;transform:translate(480px,206px)}45%{opacity:1;transform:translate(700px,212px) rotate(400deg)}100%{opacity:1;transform:translate(700px,530px) rotate(620deg)}}
+@keyframes crack{0%{opacity:0;transform:scale(.3)}45%{opacity:1;transform:scale(1.25,.7)}72%{transform:scale(.94,1.1)}100%{opacity:1;transform:none}}
+.ride{transform:rotate(23deg);transform-origin:576px 500px}
+@keyframes untaxed{from{background:var(--pandan)}}
+@keyframes bite{from{transform:scale(0)}60%{transform:scale(1.35)}}
+@keyframes arrive{from{opacity:0;transform:translateY(-1.6rem) rotate(-14deg)}}
+@media(prefers-reduced-motion:no-preference){
+.taxed .bill.in{transition:background .12s calc((var(--day) - var(--i))*9ms)}.taxed .bill.in::after{transition:transform .16s calc((var(--day) - var(--i))*9ms)}
+.play.taxed .bill.in{animation:untaxed .15s calc(.75s + (var(--day) - var(--i))*16ms) backwards}
+.play.taxed .bill.in::after{animation:bite .28s calc(.75s + (var(--day) - var(--i))*16ms) backwards}
+.play.taxed .bill:nth-child(61){animation:arrive .4s .3s cubic-bezier(.5,0,.6,1.5) backwards,untaxed .15s .75s backwards}
+.play .cage{animation:slam .8s .25s cubic-bezier(.6,0,.9,.7) both}
+.play .smoke{animation:puff .6s .1s both}
+.play .lid-in{animation:open .45s cubic-bezier(.3,0,.4,1) both;transform-origin:480px 262px}
+.play .organ-in{animation:settle .75s .35s cubic-bezier(.5,0,.7,1) both;transform-origin:480px 316px}
+.play :is(.tag-a,.tag-b){animation:hang 1.1s .8s ease-out both;transform-origin:352px 356px}
+.play .tag-b{animation-delay:.92s;transform-origin:608px 356px}
+.play .scene .label{animation:hang 1.1s .8s ease-out both;transform-origin:50% calc(50% - 15.7cqh)}
+.play .scene .label.l1{animation-delay:.92s}
+.play .fourth{animation:land .5s .15s cubic-bezier(.5,0,.9,.6) both;transform-box:fill-box;transform-origin:center}
+.play .ride{animation:topple 1.4s cubic-bezier(.5,0,.6,1) both}
+.play .reveal{animation:unroll 1.3s .3s cubic-bezier(.4,0,.3,1) both}
+.play .stack{animation:push .4s both;transform-origin:330px 560px}
+.play .faller{animation:roll .85s cubic-bezier(.4,0,.8,.7)}
+.play .splat{animation:crack .4s .8s both;transform-origin:700px 556px}
+}
+/* Tamil and Malay need more lines, so the picture gives up some height and all of it still fits one screen. */
+@media(min-width:62rem){:lang(ms) .stage .scene{aspect-ratio:2.25}:lang(ta) .stage .scene{aspect-ratio:2.4}}

@@ -1,9 +1,12 @@
 /-!
-# Under a 1947 Act, hiding a deadly fumigation accident costs at most $200
+# Under a 1947 Act, failing to report a fatal fumigation accident can mean a fine of up to $200
 
 Provisions: Hydrogen Cyanide (Fumigation) Act 1947, ss 2(4), 3(1), 3(2), 4(e); Coroners Act 2010, s 5(2).
 
-Assumptions: apart from the police duty, only the 1947 Act is applied; one accident, one conviction; the document was required by the court holding
+Assumptions: apart from the police duty, only the 1947 Act is applied; one accident and one conviction per comparison.
+The operator knows of the accidental death in Singapore, is not exempt and fails without reasonable excuse to
+report it to police as soon as reasonably practicable. The regulation example concerns indoor fumigation.
+For the daily fine, the document was required by the court holding
 a formal investigation, any witness expenses were tendered, and there was no reasonable excuse. Whole dollars.
 -/
 namespace B25_03
@@ -40,7 +43,7 @@ theorem police_duty_heavier (deaths injuries : Nat) (h : 0 < deaths) :
 /-- Three deaths hidden: $200. Three days of withheld paper: $300. Thirty days: $3,000. A broken regulation: $500. -/
 theorem example_figures :
     maxFineUnreported 3 0 = 200 ∧ maxFineDocument 3 = 300 ∧ maxFineDocument 30 = 3000 ∧
-    maxFineUnreported 3 0 < maxFineRegulation := by decide
+    maxFineRegulation = 500 := by decide
 
 #print axioms deaths_do_not_matter
 #print axioms document_worse_from_day_three

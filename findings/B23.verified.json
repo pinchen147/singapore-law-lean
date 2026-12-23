@@ -43,7 +43,7 @@
   "id": "B23-02",
   "title": "An airport can sell your unclaimed car and keep everything left over",
   "kind": "oddity",
-  "summary": "A vehicle moved to an airport holding area can be sold if nobody claims it within a set period and a month's notice is given in the Gazette. After sale costs, storage and parking fees, the whole balance goes to the airport operator, not the owner. By contrast, when the building regulator sells property it has seized, the owner can demand the proceeds, less expenses, for 2 years.",
+  "summary": "A vehicle moved to an airport holding area can be sold if nobody claims it within a set period and at least a month’s notice is given in the Gazette. After sale costs, storage, parking fees and other applicable charges, the whole balance goes to the airport operator. The owner gets nothing. For property sold under s 41 of the Building Control Act after seizure or removal under s 19(6) or 25(6)(c), the owner can demand the proceeds less recoverable expenses for 2 years after the sale.",
   "provisions": [
    {
     "act": "civil-aviation-authority-of-singapore-act",
@@ -66,11 +66,14 @@
   ],
   "assumptions": [
    "The car was moved under the airport by-laws made under s 68.",
+   "The car belongs to neither the Government nor the Civil Aviation Authority of Singapore.",
    "The prescribed period passed with no claim and the Gazette notice was given.",
+   "The charges include all applicable expenses, parking fees and similar charges.",
+   "In the Building Control Act comparison, all $3,000 would be recoverable from the owner.",
    "No claim outside this Act changes the result."
   ],
   "example": "Car sold for $50,000. Sale costs $1,000, storage $1,500, parking $500: total $3,000. Balance = $50,000 - $3,000 = $47,000, and s 69A(6)(d) pays it to the airport. The owner gets $0. Under the Building Control Act pattern the owner could demand $47,000. The order for aircraft in s 69A(5) ends the same way.",
-  "innocent": "The owner had the prescribed period to claim plus at least one month of Gazette notice. Giving the surplus to the airport may be a deliberate price for dumping. The airport also bears the loss when the vehicle is worth less than the costs.",
+  "innocent": "The owner had the prescribed period to claim plus at least one month of Gazette notice. Giving the surplus to the airport may be a deliberate price for dumping. If a vehicle was parked in breach of a by-law or appeared abandoned at the airport, s 68(5) lets the operator recover reasonable removal and detention expenses from the owner as a debt.",
   "amended": "Read the section list of the CAAS (Amendment) Act 2025 (Act 16 of 2025, mainly fuel levy; amends ss 2, 7, 86, 87, 87A, 102), Transport Sector (Critical Firms) Act 2024 (Act 20 of 2024; deletes s 46 and replaces the control Part) and Act 31 of 2022 (ss 63, 73). None amends s 69A: unchanged. Act 12 of 2020, s 40, narrows s 41(1) of the Building Control Act (the contrast) to seizures under ss 19(6) and 25(6)(c); s 41(2) is untouched",
   "wow": 4,
   "confidence": 5,
@@ -89,7 +92,7 @@
   "id": "B23-03",
   "title": "Read word for word, hiring a licensed builder can make you an unlicensed one",
   "kind": "contradiction",
-  "summary": "The Building Control Act says causing works to be carried out counts as carrying them out. It then says anyone carrying out works on a building for himself is deemed to carry on a builder’s business. That business needs a builder’s licence, with up to $20,000, 12 months’ jail, or both for having none. Yet s 8 orders every developer, meaning the person the works are for, to appoint a licensed builder. A court would have room to avoid this result, because the licence rule is “subject to the provisions of this Act”.",
+  "summary": "The Building Control Act says causing general building works to be carried out counts as carrying them out. It then treats anyone carrying out those works on a building for himself as running a general builder’s business. That business needs a licence. The basic penalty for having none is up to $20,000, 12 months’ jail, or both. Further fines can reach $500 for each day or part-day of non-compliance without reasonable excuse and $1,000 for each day or part-day the offence continues after conviction. Yet s 8(1)(c) requires the developer, meaning the person the works are for, to appoint a licensed builder. A court could avoid this result because the licence rule is “Subject to the provisions of this Act”.",
   "provisions": [
    {
     "act": "building-control-act",
@@ -106,7 +109,7 @@
    {
     "act": "building-control-act",
     "file": "section-029b",
-    "label": "Building Control Act 1989, s 29B(2)(a)",
+    "label": "Building Control Act 1989, s 29B(2)(a), before 15 June 2024",
     "quote": "carry on the business of a general builder in Singapore unless the person is in possession of a general builder’s licence"
    },
    {
@@ -123,32 +126,36 @@
    }
   ],
   "assumptions": [
-   "The works are building works to which Part 5A applies: not temporary, insignificant or exempt.",
-   "The owner holds no builder’s licence and no exemption under s 30.",
-   "The deeming words are applied one after the other, as written.",
-   "“Subject to the provisions of this Act” in s 29B(2) is not read as making room for s 8."
+   "The general building works are on the developer’s own building in Singapore and fall under Parts 2 and 5A.",
+   "The proof tests only the appointment requirement in s 8(1)(c).",
+   "An appointment means hiring an appropriately licensed builder who actually carries out the works for the developer.",
+   "That appointment counts as causing the works to be carried out.",
+   "Mr Tan holds no general builder’s licence.",
+   "No exemption under s 30 or 30A applies.",
+   "The deeming rules in s 29A(2)(c) and (d) are applied one after the other, as written.",
+   "The opening words of s 29B(2) are read as giving no priority to s 8."
   ],
-  "example": "Mr Tan hires a licensed builder to add a storey to his own house. Step 1, s 8(1)(c): he must appoint a licensed builder. Step 2, s 29A(2)(c): he causes the works, so he carries them out. Step 3, s 29A(2)(d): they are on a building for himself, so he is deemed in the business. Step 4, s 29B(2)(a): he has no licence, so the offence is made out. If the builder extends a client’s house, the builder’s licence covers the builder; nothing in this Part covers Mr Tan.",
-  "innocent": "The deeming rule is aimed at developers who build with their own workers, and a court would read it so that hiring a licensed builder is fine, because s 8 requires it. Section 29B is “subject to the provisions of this Act”, which lets s 8 prevail. The Minister can also exempt people under s 30.",
+  "example": "Mr Tan hires a licensed general builder who adds a storey to his own house. Under s 8(1)(c), Mr Tan must appoint a licensed builder. Under s 29A(2)(c), he causes the works, so he counts as carrying them out. Under s 29A(2)(d), the works are on a building for himself, so he counts as running a general builder’s business. On this reading of s 29B(2)(a), he commits an offence because he has no licence. The builder’s licence covers the builder alone.",
+  "innocent": "A court could read the rule as covering developers who build with their own workers while allowing an owner to hire a licensed builder as s 8 requires. Section 29B(2) is “Subject to the provisions of this Act”, which leaves room for that reading. The Minister can exempt classes under s 30, and the Commissioner can exempt particular people under s 30A.",
   "amended": "changed, but not cured. Act 12 of 2020 was passed before the 2020 Revised Edition but is not in its text; Act 15 of 2026, s 20, treats its wording as in force. It adds “who is licensed under Part VA” to s 8(1)(c), changes “in possession of” a licence to “granted” one in s 29B, replaces definitions in s 29A(1) and adds s 29A(2A) for sub-contractors. Section 29A(2)(c) and (d) are untouched. Act 23 of 2023 and later Acts do not touch them either",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "Each step follows from the words, and the 2020 amendment makes it sharper: s 8 now tells the developer to appoint a licensed builder. But s 29B(2) opens “Subject to the provisions of this Act”, which a court would use to let s 8 win. This is a drafting trap, not a real risk to homeowners.",
-  "current": "changed since 2021, but not on this point: Act 12 of 2020, in force on these sections since 15 June 2024, adds “who is licensed” to s 8(1)(c), rewrites definitions in s 29A(1) and adds s 29A(2A) for sub-contractors, but leaves s 29A(2)(c) and (d) alone. Act 15 of 2026, s 20, in force since 1 July 2026, updates the cross-reference in s 8(1)(c).",
+  "current": "Act 12 of 2020, ss 7, 27 and 28 took effect on 15 June 2024. They added “who is licensed under Part VA” to s 8(1)(c), revised definitions in s 29A(1), added s 29A(2A) for subcontractors and replaced “in possession of” with “granted” in s 29B(2). Section 29A(2)(c) and (d) stayed the same. Act 12 of 2020, s 37 introduced s 30A on 1 January 2022. Act 15 of 2026, s 20(1)(f) replaces “Part VA” with “Part 5A” in s 8(1)(c). That change took effect on 1 July 2026.",
   "lean": "B23_03",
   "theorems": [
-   "unlicensed_owner_cannot_obey_both: no unlicensed owner can appoint a builder as s 8 orders without breaking s 29B on its words",
-   "only_a_licensed_owner_can_obey_both: an owner who appoints a builder is clear only if he holds a builder's licence himself",
-   "mr_tan: a man who does no work himself and hires a builder obeys s 8 and breaks s 29B"
+   "unlicensed_owner_cannot_obey_both: on this reading, an unlicensed owner cannot satisfy the appointment requirement in s 8(1)(c) without breaking s 29B(2)(a)",
+   "only_a_licensed_owner_can_obey_both: an owner who satisfies the appointment requirement in s 8(1)(c) avoids breaking s 29B(2)(a) exactly when the owner has the required licence",
+   "mr_tan: Mr Tan does no work himself and satisfies the appointment requirement in s 8(1)(c) but breaks s 29B(2)(a) on this reading"
   ],
   "rechecked": "Read ss 7, 27 and 28 of Act 12 of 2020 and s 20 of Act 15 of 2026: the chain of deeming words survives; moved the court's likely way out into the summary, softened the title to 'can' and lowered the score. Start dates checked on 22 December 2026."
  },
  {
   "id": "B23-04",
-  "title": "One extra tonne of carbon can turn a $0 tax bill into $1,125,000",
+  "title": "One extra tonne of CO₂ equivalent can turn a $0 tax bill into $1,125,000",
   "kind": "cliff",
-  "summary": "Carbon tax is charged on all of a registered taxable facility's countable emissions, but only if they reach 25,000 tonnes in the year. There is no tax-free slice. At the $45 a tonne set for 2026, 24,999 tonnes costs nothing and 25,000 tonnes costs $1,125,000. The government can award allowances that cut the bill, and a facility crossing the line for the first time is registered only from the next year.",
+  "summary": "Carbon tax is charged on all of a registered taxable facility’s countable emissions, but only if they reach 25,000 tonnes of CO₂ equivalent in the year. There is no tax-free slice. At the $45 a tonne set for 2026, 24,999 tonnes costs nothing and 25,000 tonnes costs $1,125,000 before allowances or other relief. Ordinary first registration takes effect on 1 January of the following year. Different rules apply when operational control changes hands.",
   "provisions": [
    {
     "act": "carbon-pricing-act",
@@ -182,13 +189,19 @@
    }
   ],
   "assumptions": [
-   "The facility is already registered as a taxable facility. Under s 8(4) as amended by Act 37 of 2022, s 4, a first registration starts on 1 January of the year after the line is first reached.",
-   "All emissions counted are reckonable.",
-   "The Minister has awarded the facility no allowance under s 20E.",
+   "The facility is already registered as a taxable facility.",
+   "For ordinary registration triggered in 2023 or later, registration starts on 1 January of the following year.",
+   "For transfers from 2024 onwards, registration under s 7(5) starts on the date operational control changes hands.",
+   "All emissions counted are reckonable, meaning the Act includes them in the calculation.",
+   "Emissions are measured in whole metric tonnes of CO₂ equivalent.",
+   "For years before 2024, the example assumes one full-year reporting period.",
+   "No allowance under s 20E applies for the year.",
+   "The calculation gives the initial charge before any relief or remission under s 18.",
+   "No exemption under s 74 applies.",
    "No later order has changed the 25,000-tonne threshold in the Second Schedule."
   ],
   "example": "2026 emissions of 24,999 tonnes: below 25,000, so s 16(2) switches the tax off: $0. Emissions of 25,000 tonnes: tax = 25,000 x $45 = $1,125,000. The last tonne costs $1,125,000 instead of $45. The same step was 25,000 x $5 = $125,000 up to 2023 and 25,000 x $25 = $625,000 in 2024 and 2025.",
-  "innocent": "The threshold keeps small emitters out of a costly system and is a deliberate policy choice. Since 2024 the Minister may award allowances to eligible facilities (new ss 20C to 20E), which can soften the bill.",
+  "innocent": "The threshold keeps small emitters out of a costly system and is a deliberate policy choice. Since 2024, the Minister must award allowances once the eligibility conditions in s 20D are met. These include the Minister’s assessment of the business’s economic or strategic importance. Allowances can reduce the bill.",
   "amended": "changed by Act 37 of 2022: s 9 rewords s 16(1) and (2) from “reporting period” to “emissions year”, and s 41 raises the rate to $25 (2024–2025) and $45 (2026 on). Section 40 amends only Part 2 of the Second Schedule, so the 25,000 threshold stands and the cliff grew ninefold. Section 13 adds allowances for eligible facilities, awarded by the Minister. No later Act in the folder amends these provisions",
   "wow": 4,
   "confidence": 5,
@@ -208,7 +221,7 @@
   "id": "B23-05",
   "title": "On its words, the Architects Act bans the job title “software architect”",
   "kind": "oddity",
-  "summary": "Nobody may use the word “architect” in connection with a business designation unless registered as an architect with a practising certificate. The Act lets off naval and landscape architects by name, but not software, network or solutions architects. A first offence carries a fine of up to $5,000. A court could well read the rule as covering only people who pass themselves off as building architects.",
+  "summary": "Subject to the Act’s exceptions, nobody may use the word “architect” in connection with a business designation unless registered as an architect with a practising certificate. The Act lets off naval and landscape architects by name, but not software, network or solutions architects. A first offence carries a fine of up to $5,000. A court could well read the rule as covering only people who pass themselves off as building architects.",
   "provisions": [
    {
     "act": "architects-act",
@@ -231,10 +244,12 @@
   ],
   "assumptions": [
    "A job title on a business card is a “business designation”.",
+   "The use is neither by the Government nor by a public officer acting under Government authority.",
+   "The worker is not carrying on professional engineering activity protected by s 14.",
    "No exemption order under s 36 covers the person.",
    "The closing words “that will lead to the belief that the person is an architect” qualify only “any other words, name or designation”."
   ],
-  "example": "Card says “Naval architect”: s 3(2) takes the person out of the Act, $0. Card says “Software architect”: s 3(2) does not mention it, the word is used in a business designation and the person is not registered, so s 10(3)(a) applies: up to $5,000, and up to $10,000 or 6 months’ jail for a repeat.",
+  "example": "A naval architect’s card says “Naval architect”. Section 3(2) takes the person out of the Act, so the fine is $0. An unregistered software worker’s card says “Software architect”. Section 3(2) does not mention that occupation. On the literal reading, s 10(3)(a) applies because the word is used in a business designation. The maximum fine is $5,000 for a first offence. A repeat offender faces up to $10,000, 6 months’ jail, or both.",
   "innocent": "The rest of the paragraph, “or any other words … that will lead to the belief that the person is an architect”, suggests only misleading uses are caught. No one is likely to be prosecuted, and an exemption order under s 36 may exist outside these texts.",
   "amended": "Searched Acts 25 and 38 of 2024 and Act 15 of 2026, which name the Architects Act. They change two definitions in s 2 and the experience rules in s 15. Sections 3 and 10 are unchanged. Act 25 of 2021, s 223, changes only court-order wording",
   "wow": 4,
@@ -253,7 +268,7 @@
   "id": "B23-06",
   "title": "On its words, hiring a licensed architecture company looks like an offence",
   "kind": "contradiction",
-  "summary": "The Architects Act licenses companies to supply architectural services and even speaks of their clients. But for building works, a client may engage only “a registered architect”, a person on the register, and a company is licensed, not registered. On those words the company may lawfully sell and the client may not lawfully buy. The rule is “subject to the provisions of this Act”, so a court would very likely let the licence prevail.",
+  "summary": "The Architects Act licenses companies to supply architectural services through registered architects and even speaks of their clients. But for building works, s 12(1A) says the person a client engages must be a registered architect. The company itself holds a licence but is not registered as an architect. If only the contracting party counts, the company may lawfully sell and the client may not lawfully buy. The rule is “Subject to the provisions of this Act”, so a court could read it as allowing clients to engage architects through licensed companies.",
   "provisions": [
    {
     "act": "architects-act",
@@ -287,22 +302,29 @@
    }
   ],
   "assumptions": [
-   "The client signs with the company, not with an individual architect.",
-   "“Person” includes a company, as in the Interpretation Act 1965, s 2.",
-   "No exemption order under s 36 applies."
+   "The proof compares an individual architect, a licensed corporation, a licensed limited liability partnership and an unlicensed company.",
+   "The client contracts directly with the supplier for architectural services relating to building works in Singapore.",
+   "In the company example, the client signs with the company alone.",
+   "“Person” includes a company under the Interpretation Act 1965, s 2.",
+   "The comparison excludes builder arrangements under s 10(5A) and other statutory exceptions.",
+   "An architect with a practising certificate supplies services on their own account or through an architectural practice as s 10(5)(a)(i) requires.",
+   "An architect who needs no practising certificate follows the conditions of registration.",
+   "Licensed suppliers meet all applicable licence conditions, including s 21.",
+   "No exemption order under s 36 applies.",
+   "The proof reads s 12(1A) as testing only the contracting party, without giving priority to ss 10, 21 or 25."
   ],
-  "example": "Client engages Ms Lim, a registered architect with a certificate: allowed. Client engages Lim Architects Pte Ltd, licensed under s 20: supply is lawful under s 10(5)(a)(iii), but the “other person” engaged is the company, which is not registered under s 15. The client faces up to $2,000, then up to $5,000 for a repeat.",
-  "innocent": "Section 12(1A) is “subject to the provisions of this Act”, so the licensing sections may override it. A court would say the client is engaging the registered architects through the company. It looks like a drafting gap from the 2017 amendment. Section 25 speaks of “each client of the corporation”, so the Act plainly expects such clients.",
+  "example": "A client engages Ms Lim, a registered architect with a practising certificate. That is allowed. The client instead engages Lim Architects Pte Ltd, licensed under s 20, which supplies the services through Ms Lim as its employee and meets its licence conditions. Supply is lawful under s 10(5)(a)(iii). But if only the contracting party counts, the “other person” engaged is the company, which is not registered under s 15. On that reading, the client faces a fine of up to $2,000, then up to $5,000 for a second or subsequent conviction.",
+  "innocent": "Section 12(1A) is “Subject to the provisions of this Act”. Section 21(1) requires a licensed company to supply services through a registered architect with a practising certificate who is its director or employee. For a licensed limited liability partnership, the architect must be a partner or employee. A court could therefore treat the client as engaging the architect through the practice. Section 25 expressly recognises the company’s clients. Section 10(5A) separately lets builders supply architectural services for works they undertake if a qualifying architect or licensed practice provides the services.",
   "amended": "Searched Acts 25 and 38 of 2024 and Act 15 of 2026, which name the Architects Act. None amends ss 10, 12 or 20: unchanged",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 12(1A) has two exceptions and neither fits a company, since registration under s 15 needs a degree or examinations. Caveats: it is “subject to the provisions of this Act”, and s 25 assumes licensed companies have clients, so a court would not convict.",
-  "current": "changed since 2021, but not on this point: Act 25 of 2024 rewords the land surveyor parts of two definitions in s 2. The meaning of 'registered architect' and ss 10, 12 and 25 are untouched. Act 25 of 2024 has been in force since 1 October 2025.",
+  "current": "Act 25 of 2024, s 17(1) rewords the land surveyor parts of two definitions in s 2. The meaning of “registered architect” and ss 10, 12 and 25 are untouched. Section 17 has been in force since 1 October 2025.",
   "lean": "B23_06",
   "theorems": [
-   "lawful_to_sell_unlawful_to_buy: the suppliers who may sell but may not be engaged are exactly the licensed companies and licensed LLPs",
-   "licence_makes_no_difference_to_client: the client breaks s 12(1A) equally with a licensed or an unlicensed company"
+   "lawful_to_sell_unlawful_to_buy: among the four supplier categories compared, only licensed corporations and licensed limited liability partnerships may supply services but fail the literal engagement test",
+   "licence_makes_no_difference_to_client: if only the contracting party counts, the client fails the s 12(1A) test with either a licensed or an unlicensed company"
   ],
   "rechecked": "Confirmed ss 2, 10(5), 12(1A) and 25 and read the 2024 edit to s 2; the title now says 'looks like' and the summary states the 'subject to' answer. Start dates checked on 22 December 2026."
  },
@@ -310,7 +332,7 @@
   "id": "B23-07",
   "title": "Defy a survey order for years: as written, no fine until after conviction",
   "kind": "gap",
-  "summary": "Disobeying an order under the Boundaries and Survey Maps Act carries one penalty in that Act: up to $100 a day for days the refusal continues after conviction. As written, no day before conviction is fined, so someone who defies an order for three years and complies on conviction day faces a fine of $0. The officer may still do the work and charge the person for it, and the Penal Code separately punishes some disobedience that obstructs or annoys officials.",
+  "summary": "Wilfully refusing, or neglecting without reasonable excuse, to comply with a binding order under the Boundaries and Survey Maps Act carries a fine of up to $100 for each day or part-day the refusal or neglect continues after conviction. As written, no day before conviction is fined. Someone who defies an order for three years and complies immediately upon conviction faces a maximum fine of $0 under s 20. The cost of doing the work may still be charged to the person, and the Penal Code separately punishes some disobedience that obstructs or annoys officials.",
   "provisions": [
    {
     "act": "boundaries-and-survey-maps-act",
@@ -320,11 +342,13 @@
    }
   ],
   "assumptions": [
-   "No other offence is charged. Section 188 of the Penal Code can apply where disobeying an official order causes or tends to cause obstruction, annoyance or injury.",
-   "The person complies before any day after conviction begins."
+   "The person wilfully refuses to comply with a legally binding order under the Act.",
+   "No other offence is charged.",
+   "Section 188 of the Penal Code can apply where disobeying an official order causes or tends to cause obstruction, annoyance or injury.",
+   "In the $0 example, the refusal stops immediately upon conviction, with no part-day of continuing refusal."
   ],
-  "example": "Order made 1 January 2023, refused until conviction on 1 January 2026. Days before conviction: about 1,096, fine for them $0. Complies at once: 0 days x $100 = $0. If the refusal goes on 10 more days: 10 x $100 = $1,000. Most Acts set a base fine first and add the daily fine on top.",
-  "innocent": "Section 19 lets the officer do the work and charge the person, so defiance is not truly free. A court might read the section as allowing one day’s fine for the day of conviction. The design may be meant to push for compliance rather than to punish.",
+  "example": "An order is made on 1 January 2023. The person refuses to comply until conviction on 1 January 2026. The 1,096 days before conviction carry no fine under s 20. Immediate compliance leaves a maximum fine of $0. If the refusal continues for 10 chargeable days, the maximum is 10 × $100 = $1,000.",
+  "innocent": "If the person fails to comply within a reasonable time, the person who gave the order may give notice of an intention to have the work done and then have it done at the defaulter’s expense under s 19. Even part of the conviction day can count towards the fine if the refusal continues after conviction.",
   "amended": "Act 25 of 2024 (Land Surveyors (Amendment) Act), s 17(2), changes only two definitions in s 2(1). No other 2022–2026 Act names this Act: s 20 unchanged",
   "wow": 3,
   "confidence": 4,
@@ -334,8 +358,8 @@
   "lean": "B23_07",
   "theorems": [
    "years_before_conviction_never_count: the maximum fine is the same however long the refusal lasted before conviction",
-   "free_exactly_when_you_stop_at_conviction: the fine is $0 exactly when no refusal continues after conviction",
-   "three_years_against_one_day: 1,096 days before conviction cost $0; one day after costs $100"
+   "free_exactly_when_you_stop_at_conviction: the maximum fine is $0 exactly when no refusal continues after conviction",
+   "three_years_against_one_day: 1,096 days before conviction carry no fine, one chargeable day after conviction carries up to $100 and 10 carry up to $1,000"
   ],
   "rechecked": "Confirmed s 20 has no base fine; added that s 188 of the Penal Code can also cover the refusal, put 'as written' in the title and lowered the score. Start dates checked on 22 December 2026."
  },
@@ -366,11 +390,16 @@
   ],
   "assumptions": [
    "The mark was put up by or under the direction of the Chief Surveyor.",
-   "The Chief Surveyor uses the power.",
-   "The mark serves as a boundary of the owners’ lands, and no fresh survey is needed."
+   "The Chief Surveyor uses the power to recover the repair cost.",
+   "The mark serves as a boundary of the owners’ lands, and no fresh survey is needed.",
+   "The vandal acts wilfully without reasonable excuse.",
+   "In the proof, a vandal who is found is convicted and receives the maximum fine.",
+   "A Magistrate’s Court also orders the convicted vandal to pay three times the repair cost.",
+   "The owners’ repair charge is collected once and remains recoverable alongside the court order.",
+   "Amounts are in whole dollars."
   ],
-  "example": "Replacing the mark costs $2,000. Vandal not found: the owners can be billed $2,000 under s 10(2) or s 11(3). Vandal convicted: he faces a fine of up to $1,000 plus 3 x $2,000 = $7,000, and on its words s 10(2) still lets the Chief Surveyor bill the owners $2,000. Most that could be collected: $9,000 for a $2,000 repair.",
-  "innocent": "Boundary marks serve the owners, who must preserve them and already share repair costs under s 10. The power is discretionary, and someone has to pay.",
+  "example": "Replacing the mark costs $2,000. If the vandal cannot be found, the owners can be billed $2,000 under s 10(2) or s 11(3). If convicted, the vandal faces a fine of up to $1,000. A Magistrate’s Court can also order payment of 3 × $2,000, bringing the vandal’s maximum to $7,000. On its words, s 10(2) still lets the Chief Surveyor bill the owners $2,000. If both amounts are recoverable, the combined maximum is $9,000 for a $2,000 repair.",
+  "innocent": "Boundary marks serve the owners, who must preserve them under s 10(1). For marks serving two or more parcels, s 10(3) requires the owners to bear the costs in proportions the Chief Surveyor considers proper.",
   "amended": "Act 25 of 2024, s 17(2), changes only two definitions in s 2(1). No other 2022–2026 Act names this Act: s 11 unchanged",
   "wow": 3,
   "confidence": 5,
@@ -380,8 +409,8 @@
   "lean": "B23_08",
   "theorems": [
    "owners_billed_in_full_whatever_happened: the owners can be billed the full repair cost whether or not the vandal is found and whether or not they are at fault",
-   "catching_the_vandal_collects_over_four_times: if the vandal is caught, up to $1,000 plus 4 times the repair cost can be collected in all",
-   "two_thousand_dollar_mark: owners can be billed $2,000 either way; the vandal pays up to $7,000"
+   "catching_the_vandal_collects_over_four_times: after conviction and a threefold payment order, combined recovery could reach $1,000 plus four times the repair cost if the owners’ charge remains recoverable",
+   "two_thousand_dollar_mark: owners can be billed $2,000 either way, and a convicted vandal can face up to $7,000 including the court order"
   ],
   "rechecked": "Reread ss 10 and 11 and confirmed both routes to the owners; said that a court might refuse double recovery and lowered the score. Start dates checked on 22 December 2026."
  },
@@ -389,7 +418,7 @@
   "id": "B23-09",
   "title": "Filing a flawed carbon plan: up to $50,000. Filing no plan: up to $1,000",
   "kind": "penalty",
-  "summary": "Under the Carbon Pricing Act, a taxable facility must give the regulator a plan for measuring its emissions. Not filing one carries a fine of up to $1,000. Filing one that turns out inaccurate carries up to $50,000, fifty times more, and the regulator’s own approval of the plan is no defence. A company that reports the error itself commits no offence under this rule, and one with no plan will meet other reporting offences.",
+  "summary": "Under the Carbon Pricing Act, the registered operator of a taxable facility must give the regulator a plan for measuring its emissions. Not filing one carries a fine of up to $1,000. Filing one that turns out inaccurate carries up to $50,000, fifty times as much, and the regulator’s own approval of the plan is no defence. Reporting the error as required by s 15(1) excludes the inaccuracy offence. Failing to submit a required emissions report can be a separate offence.",
   "provisions": [
    {
     "act": "carbon-pricing-act",
@@ -411,12 +440,13 @@
    }
   ],
   "assumptions": [
-   "The company did not notify the error itself under s 15(1).",
+   "The company must submit a monitoring plan under s 13.",
+   "The company did not notify the error under s 15(1).",
    "Maximum fines are compared.",
-   "Only s 57 is compared, not the knock-on failure to file a valid emissions report."
+   "Only the offences under s 57 are compared."
   ],
   "example": "Company A files nothing: maximum $1,000. Company B files on time, the Agency approves the plan, and an error is found later: maximum $50,000. B tried to comply and faces 50 times A’s maximum.",
-  "innocent": "A wrong plan can hide emissions and tax, while a missing plan is obvious at once. Self-reporting under s 15(1) wipes out the offence. Without a plan the company also cannot file a proper verified report, which leads to a separate offence and a tax estimate by the Agency.",
+  "innocent": "A wrong plan can hide emissions and tax, while a missing plan is obvious at once. The registered person must notify the Agency of the error with the required details, normally within 7 working days of discovery. Verification is not required for periods before plan approval. If a required verified report is missing and the Agency considers tax payable, it may estimate the tax.",
   "amended": "Read the section list of the Carbon Pricing (Amendment) Act 2022 (Act 37 of 2022). It amends s 56 but not s 57. No later Act in the folder amends the Act: unchanged",
   "wow": 4,
   "confidence": 5,
@@ -433,9 +463,9 @@
  },
  {
   "id": "B23-10",
-  "title": "Carbon Pricing Act: ignoring an inspector's notice carries twice the maximum for lying",
+  "title": "Ignoring a carbon notice carries twice the base maximum for a lie on a key point",
   "kind": "penalty",
-  "summary": "If an officer sends a written notice asking for information under the Carbon Pricing Act, ignoring it without reasonable excuse carries up to $10,000, 12 months’ jail, or both. Answering with a known lie carries up to $5,000, 6 months, or both. On these two sections, a liar faces half the maximum of someone who stays silent. Other laws can close the gap: the Penal Code allows up to 2 years for some lies to officials, and lies that cut the tax are punished far more.",
+  "summary": "If an authorised officer sends a written notice requiring information under the Carbon Pricing Act, ignoring it without reasonable excuse carries up to $10,000, 12 months’ jail, or both. A knowingly false or misleading answer on a material point carries up to $5,000, 6 months’ jail, or both under s 53(b) alone. Silence carries twice those base maxima, plus up to $100 for each day or part of a day the default continues after conviction. The Penal Code allows up to 2 years for some lies to officials, and lies that cut the tax can carry much heavier penalties.",
   "provisions": [
    {
     "act": "carbon-pricing-act",
@@ -457,11 +487,14 @@
    }
   ],
   "assumptions": [
+   "The notice lawfully requires information within the recipient’s knowledge.",
    "The silent person has no reasonable excuse.",
-   "The lie does not cause tax to be undercharged, so s 56 is not used.",
+   "The material lie is charged under s 53(b) alone.",
+   "The lie does not cause tax to be undercharged.",
+   "No court order under s 70 applies.",
    "General offences in other Acts are left out."
   ],
-  "example": "The notice asks how much fuel was burned. Manager A does not reply: maximum $10,000 and 12 months. Manager B replies with a figure he knows is false: maximum $5,000 and 6 months. Ratio 2 to 1 against silence.",
+  "example": "The notice asks how much fuel was burned. Manager A does not reply and faces a base maximum of $10,000 and 12 months. Manager B gives a materially false figure he knows is wrong and faces up to $5,000 and 6 months under s 53(b) alone. The base maxima are twice as high for silence.",
   "innocent": "A lie may also count as failing to comply with the notice, which brings back the higher maximum. Section 182 of the Penal Code allows up to 2 years for false information meant to mislead a public servant into acting, and s 56 hits lies that reduce tax much harder.",
   "amended": "Act 37 of 2022 amends ss 42, 44 and 56 but not ss 49 or 53. No later Act in the folder amends them: unchanged",
   "wow": 3,
@@ -471,8 +504,8 @@
   "current": "changed since 2021, but not on this point: Act 37 of 2022 edits other sections of the Act, not ss 49 or 53. Act 37 of 2022 has been in force since 1 January 2024.",
   "lean": "B23_10",
   "theorems": [
-   "silence_is_the_worst_reply: no reply has a higher maximum than silence",
-   "exactly_double: silence carries twice the jail and twice the fine for lying, plus $100 a day after conviction"
+   "silence_is_the_worst_reply: none of the three replies carries higher maximum penalties than silence",
+   "exactly_double: silence carries twice the maximum jail term and twice the base maximum fine for lying, plus up to $100 for each day or part-day of continuing default after conviction"
   ],
   "rechecked": "Confirmed both maximums; found that s 182 of the Penal Code (up to 2 years) can also cover the lie, so the title now names the Act and the summary gives the other laws. Start dates checked on 22 December 2026."
  },
@@ -528,7 +561,7 @@
   "id": "B23-12",
   "title": "Late charity paperwork can mean up to three years’ jail, the same maximum as lying",
   "kind": "penalty",
-  "summary": "Under the Charities Act, sending a charity’s annual report late without reasonable excuse carries up to $10,000, 3 years’ jail, or both. Knowingly giving the Commissioner false information carries exactly the same maximum. A late filer can also be fined up to $100 for each day the default goes on after conviction, so the maximum fine for lateness can end up higher than for lying. The Commissioner can extend the deadline.",
+  "summary": "Where the Charities Act requires a charity’s governing board members to submit an annual report, missing the deadline without reasonable excuse carries up to $10,000, 3 years’ jail, or both. Knowingly giving the Commissioner materially false figures in that report carries the same maximum. Continuing default after conviction adds up to $100 for each day or part of a day, so the maximum fine for lateness can end up higher than for lying. The Commissioner can extend the deadline for a special reason.",
   "provisions": [
    {
     "act": "charities-act",
@@ -550,23 +583,25 @@
    }
   ],
   "assumptions": [
+   "The charity is registered or exempt and must prepare and submit the report.",
    "The Commissioner gave no extension.",
    "The board member has no reasonable excuse.",
+   "Each day or part of a day of continuing default after conviction counts once.",
    "Maximum penalties are compared."
   ],
-  "example": "Year ends 31 December, so the report is due by 30 June. Board member A sends it on 1 July without an excuse: maximum $10,000 and 3 years. Board member B sends it on time with figures she knows are false: maximum $10,000 and 3 years. If A still has not filed 50 days after conviction: add up to 50 x $100 = $5,000.",
+  "example": "The financial year ends on 31 December. Assume 30 June is neither a Sunday nor a public holiday, so the report is due that day. Board member A sends it on 1 July without reasonable excuse and faces up to $10,000 and 3 years. Board member B sends it on time with material figures she knows are false and faces the same maximum. If A instead leaves the report unfiled for 50 days after conviction, the maximum fine rises by 50 × $100 to $15,000.",
   "innocent": "Maximums are for the worst cases, such as hiding missing donations by never filing. The defence of reasonable excuse and the power to extend time protect ordinary volunteers.",
   "amended": "Acts 36 of 2022, 26 of 2024 and 35 of 2024 name the Charities Act. Only Act 36 of 2022 amends it (s 12(1), a committee’s name). Sections 14, 16 and 45 are unchanged. Act 25 of 2021, s 95, only swaps “leave” for “permission”",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The three maximums match the text. Caveats: “without reasonable excuse” protects many late filers, the Commissioner can extend time, and equal maximums do not mean equal sentences.",
-  "current": "changed since 2021, but not on this point: Act 36 of 2022, s 29 edits s 12. Sections 14, 16 and 45 are untouched. We did not find the date of that edit.",
+  "current": "changed since 2021, but not on this point: Act 36 of 2022, s 29 edits s 12. Sections 14, 16 and 45 are untouched. Section 29 took effect on 1 April 2023.",
   "lean": "B23_12",
   "theorems": [
-   "lateness_never_below_lying: the late filer's maximum is never below the liar's, with the same 3 years",
-   "lateness_costs_more_once_it_outlasts_conviction: it is higher as soon as one day of default follows conviction",
-   "fifty_days: 50 more days: $15,000 against $10,000"
+   "lateness_never_below_lying: the late filer’s maximum fine is never below the liar’s, with the same 3 years",
+   "lateness_costs_more_once_it_outlasts_conviction: the maximum fine is higher as soon as any part of a day of default follows conviction",
+   "fifty_days: 50 more days give maximum fines of $15,000 against $10,000"
   ],
   "rechecked": "Confirmed ss 14, 16 and 45 word for word; the title now says 'up to' and 'the same maximum', and the summary gives the extension power. Start dates checked on 22 December 2026."
  },
@@ -619,7 +654,7 @@
   "id": "B23-14",
   "title": "Pay a penalty and unapproved building can count as never breaking the approval law",
   "kind": "oddity",
-  "summary": "Building without approved plans can bring a fine of up to $200,000, up to 2 years' jail, or both. The regulator may instead ask for a sum of up to 10 times the plan fees, even after charges are filed. Once it accepts the money, the works are deemed not to have broken that section. Other building and planning rules still apply, and the regulator decides whether to ask.",
+  "summary": "Building without required approved plans can bring a base fine of up to $200,000, up to 2 years’ jail, or both, with additional fines for continuing breaches. The regulator may instead ask for a sum of up to 10 times the plan fees, even after charges are filed. Once it accepts the money, the works are deemed not to have broken that section. Other building and planning rules still apply, and the regulator decides whether to ask.",
   "provisions": [
    {
     "act": "building-control-act",
@@ -641,10 +676,13 @@
    }
   ],
   "assumptions": [
+   "Only the missing-plan offence under s 20(1)(a) and its base penalty are compared.",
+   "The plans have neither approval nor deemed approval.",
+   "No applicable defence, separate permit breach, other offence or continuing fine is included.",
    "The Commissioner chooses to require the penalty and accepts it.",
    "No conviction has been entered yet."
   ],
-  "example": "Plan fees would have been $1,000. The Commissioner requires 10 x $1,000 = $10,000. Before payment: exposure under s 20 is up to $200,000 and 2 years. After acceptance: the works are deemed not to contravene s 20, so nothing is left to prosecute under it, for anyone who took part in those works.",
+  "example": "Plan fees would have been $1,000. The Commissioner requires 10 × $1,000 = $10,000. Before payment, the base maximum under s 20(1)(c) is $200,000 and 2 years. After acceptance, the works are deemed not to contravene s 20, so nothing is left to prosecute under it for anyone who took part in those works.",
   "innocent": "This works like an ordinary settlement of an offence. The regulator controls whether to offer it. Planning law, dangerous-building orders and other building offences still apply.",
   "amended": "Searched every 2022–2026 Act naming the Building Control Act: Acts 23, 27 and 31 of 2023, 28 of 2024, 5 of 2025, 15 and 19 of 2026. Act 23 of 2023, s 8, extends s 20 to plans “deemed approved” but leaves the penalties. None amends s 21. Act 12 of 2020, s 11, adds s 21(4A), sending the money to the Consolidated Fund; s 21(1) and (5) are unchanged",
   "wow": 3,
@@ -654,9 +692,9 @@
   "current": "changed since 2021, but not on this point: Act 23 of 2023, s 8 extends s 20 to plans 'deemed approved' and adds s 20(1A) on lodged plans. The maximum penalties in s 20(1) and all of s 21 are untouched by the 2022 to 2026 Acts. Act 23 of 2023 has been in force since 18 December 2023. Act 12 of 2020 changed other parts of ss 20 and 21 from 1 January 2022.",
   "lean": "B23_14",
   "theorems": [
-   "payment_works_as_well_as_approval: under s 20, accepted payment has the same effect as approved plans",
-   "no_fine_left_after_acceptance: once the money is accepted, no s 20 fine is possible",
-   "cheaper_than_court_when_fees_under_20000: the penalty is below the $200,000 court maximum exactly when plan fees are under $20,000",
+   "payment_works_as_well_as_approval: accepted payment eliminates the missing-plan breach being compared",
+   "no_fine_left_after_acceptance: once the money is accepted, no fine remains for that breach",
+   "cheaper_than_court_when_fees_under_20000: before acceptance, the highest penalty the Commissioner can require is below the $200,000 base maximum exactly when plan fees are under $20,000",
    "thousand_dollar_fees: $10,000 at most instead of up to $200,000"
   ],
   "rechecked": "Confirmed ss 20 and 21 and read the 2023 edits to s 20; the title was too wide because only the s 20 offence is wiped out, so it now says so. Start dates checked on 22 December 2026."

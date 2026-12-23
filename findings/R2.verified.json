@@ -77,7 +77,7 @@
   "id": "R2-02",
   "title": "The Constitution sets the President a deadline under Articles it does not contain",
   "kind": "reference",
-  "summary": "Article 21A gives the President 30 days to decide on a Bill \"to which Article 5A or 5B applies\", and Article 37IF exempts powers under Articles 5A, 5B and 5C. None of those Articles is in the text of the Constitution. Parliament passed them in 2016 to guard the elected presidency from amendment, but the section adding them was left out when the rest started on 1 April 2017. This looks like deliberate staging, not a mistake.",
+  "summary": "Article 21A gives the President 30 days by default to decide whether to agree to the introduction of a Bill covered by Article 5A or 5B. The period starts when agreement is sought and can be shortened or extended under clause (3). Article 37IF also excludes powers under Articles 5A, 5B and 5C from its rules. None of those Articles is in the text of the Constitution. Parliament passed them in 2016 to protect provisions on the elected presidency, but the section adding them was left out when most of the amendments started on 1 April 2017.",
   "provisions": [
    {
     "act": "constitution-of-the-republic-of-singapore",
@@ -95,7 +95,7 @@
     "act": "constitution-of-the-republic-of-singapore",
     "file": "legislative-history",
     "label": "Constitution, legislative history, Act 28 of 2016",
-    "quote": "Commencement : 1 April 2017 (except sections 2(a), (c), … (d) and (e), 3 and 30(b))"
+    "quote": "Commencement : 1 April 2017 (except sections 2(a), (c),\n\n(d) and (e), 3 and 30(b))"
    },
    {
     "act": "2016/028-constitution-of-the-republic-of-singapore-amendment-act",
@@ -105,11 +105,14 @@
    }
   ],
   "assumptions": [
-   "The legislative history is right that section 3 of Act 28 of 2016 did not start on 1 April 2017.",
-   "No later notice has started it; none could be checked in the collection."
+   "Section 3 of Act 28 of 2016 did not start on 1 April 2017.",
+   "No later notice has started it, as far as the material checked shows.",
+   "The model covers only Article 21A(2)(a)(i), which concerns introducing a Bill.",
+   "The President's agreement to introduction is sought.",
+   "The 30-day period is neither shortened nor extended."
   ],
-  "example": "A Bill to change the core rules on the elected President. Under the 2016 plan: Article 5A would block its introduction unless the President agrees, voters approve it in a referendum, or the Council of Presidential Advisers recommends that he agree; Article 21A gives him 30 days to decide. In the text in force: there is no Article 5A, so his agreement is not needed to introduce it, and this 30-day clock has nothing to time. Article 5(2) still requires a two-thirds vote.",
-  "innocent": "This is deliberate staging. The machinery was put in place first so the Articles can be switched on later; until then the references do nothing and harm nobody.",
+  "example": "Take a Bill to amend Article 17(1), which establishes the office of President. Under proposed Article 5A, it could be introduced with the President's agreement or with more than half the votes cast at a national referendum. If the President refused despite a favourable recommendation from the Council of Presidential Advisers, the Government could still introduce it after publishing the President's grounds and sending the recommendation to the Speaker for presentation to Parliament. A referendum after refusal would also require publication of the grounds and recommendation. If the President's agreement were sought, the default deadline would be 30 days. In the text checked, Article 5A is absent, so this deadline has nothing to apply to. Article 5(2) still requires a two-thirds vote at both the second and third readings, excluding nominated MPs.",
+  "innocent": "The commencement history suggests deliberate staging. The rule about agreeing to the introduction of a Bill has no operative target in the text checked. Article 21A still sets deadlines for other presidential decisions.",
   "amended": "unchanged. Act 35 of 2023, s 4, replaced Article 21A(6) and Act 9 of 2025, s 3, replaced Article 21A(2)(a)(iv); neither touched the reference to Articles 5A and 5B in (2)(a)(i). No 2022 to 2026 Constitution amendment Act adds or drops Articles 5A, 5B or 5C. Later commencement notices are not in the collection.",
   "wow": 3,
   "confidence": 4,
@@ -119,8 +122,8 @@
   "lean": "R2_02",
   "theorems": [
    "cited_articles_absent: Articles 5A, 5B and 5C are not among the Articles printed",
-   "clock_never_starts: as the text stands, no Bill of any kind can start this 30-day clock",
-   "clock_as_planned: with the missing Articles added, exactly the Bills they protect would start it"
+   "clock_never_starts: as the text stands, no Bill can start the 30-day period under Article 21A(2)(a)(i)",
+   "clock_as_planned: with the missing Articles added, if agreement is sought and the period is unchanged, the 30-day rule would cover exactly the Bills falling under Article 5A or 5B"
   ],
   "rechecked": "Articles 5, 21A and 37IF, the 2016 Act and later amendments confirmed; the text checked already carries the 2025 wording and still lacks Articles 5A to 5C; staging caveat added to the summary, wow lowered. Start dates checked on 22 December 2026."
  },
@@ -297,7 +300,7 @@
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "All quotes check out, and banks, insurers and finance companies were all updated while merchant banks were not. The caveat: Interpretation Act s 15(2)(a) almost certainly redirects the reference to IRDA s 203(1), so wages still come first and nobody is paid differently. Present it as a missed update.",
-  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 193(10) updated references in s 62B(3)(b), and s 204(9) did the same in Insurance Act s 123(3). Section 62B(2) still cites section 328(1). Act 18 of 2022 started in stages from 28 April 2023.",
+  "current": "changed since 2021, but not on this point: Act 18 of 2022, s 193(10) updated references in s 62B(3)(b), and s 204(9) did the same in Insurance Act s 123(3). Section 62B(2) still cites section 328(1). Both edits have been in force since 10 May 2024.",
   "lean": "R2_05",
   "theorems": [
    "literal_nothing_outranks_depositors: read word for word, merchant bank depositors beat every unsecured debt, wages included",

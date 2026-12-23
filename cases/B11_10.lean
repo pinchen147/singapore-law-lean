@@ -1,10 +1,12 @@
 /-!
 # In bankruptcy, one $98 dividend is paid; two $49 dividends can pay nothing
 
-Provisions: Insolvency, Restructuring and Dissolution Act 2018, ss 385(6) and 434(3)(a).
+Provisions: Insolvency, Restructuring and Dissolution Act 2018, ss 385(6), 386(2) and (3), and 434(3)(a).
 
-Assumptions: each declared dividend is tested on its own, and an unpaid small dividend is not carried
-forward to the next. The Act has no carry-forward rule; subsidiary rules were not available. Cents.
+Amounts are in cents. Each declared dividend is tested separately.
+Assume s 386 does not carry forward dividends withheld under s 385(6).
+Section 386 gives missed dividends priority but does not expressly address the $50 cutoff.
+The fund test below checks only the size of a dividend in the Bankruptcy Estates Account.
 -/
 namespace B11_10
 
@@ -29,7 +31,7 @@ theorem example_980 :
     received [98000 * 10 / 100] = 9800 ∧
     received [98000 * 5 / 100, 98000 * 5 / 100] = 0 := by decide
 
-/-- s 434(3)(a): dividends "which do not exceed $50" may be swept into the Insolvency Assistance Fund. -/
+/-- s 434(3)(a): size test for transfers from the Bankruptcy Estates Account to the Insolvency Assistance Fund. -/
 def swept (dividend : Nat) : Prop := dividend ≤ 5000
 
 /-- Exactly $50 is the only amount both payable and small enough to be swept. -/

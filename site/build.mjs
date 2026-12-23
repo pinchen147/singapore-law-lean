@@ -36,6 +36,9 @@ for (const f of files) {
   theorems += (text.replace(/\/-[\s\S]*?-\//g, '').replace(/--.*/g, '').match(/^\s*(?:@\[.*?\]\s*)?(?:private\s+|protected\s+)?(?:theorem|lemma)\s/gm) ?? []).length;
   if (f.startsWith('Hero_')) lean[f.slice(0, -5)] = text;
 }
+// The proof in the "What is Lean?" popup, cut from the file that Lean checks.
+const explainer = path.join(ROOT, 'cases/Explainer.lean');
+if (fs.existsSync(explainer)) lean.Explainer = fs.readFileSync(explainer, 'utf8').match(/^theorem no_biggest_number[\s\S]*?(?=\n\n)/m)[0];
 const ui = {}, translated = {};
 for (const { code } of LANGS) {
   ui[code] = readJson(path.join(I18N, `ui.${code}.json`), {});
@@ -62,13 +65,14 @@ const hashed = (name, body) => {
 };
 const src = (name) => fs.readFileSync(path.join(HERE, 'static', name));
 hashed('anek-latin.woff2', src('fonts/anek-latin.woff2'));
-hashed('anek-tamil.woff2', src('fonts/anek-tamil.woff2'));
-// The icon stands alone, so it takes its colours from the light theme here.
+for (const f of ['anek-tamil.woff2', 'serif-regular.woff2', 'serif-bold.woff2']) hashed(f, src(`fonts/${f}`));
+// The icon stands alone, so it takes its colours from the theme here.
 const theme = src('theme.css').toString();
+for (const f of ['favicon.svg', 'touch-icon.png']) hashed(f, src(f));
 hashed('mark.svg', src('mark.svg').toString().replace(/var\((--[\w-]+)\)/g, (_, k) => new RegExp(`${k}:([^;}]+)`).exec(theme)[1]));
-hashed('app.js', src('app.js'));
+for (const f of ['app.js', 'stage.js', 'stage.css']) hashed(f, src(f));
 hashed('style.css', (theme + src('style.css')).replace(/url\("([^"]+)"\)/g, (_, n) => `url("${assets[n]}")`));
-write('static/OFL.txt', src('fonts/OFL.txt'));
+for (const f of ['OFL.txt', 'OFL-serif.txt']) write(`static/${f}`, src(`fonts/${f}`));
 if (fs.existsSync(path.join(HERE, 'static/share.png'))) hashed('share.png', src('share.png'));
 
 const downloads = {};

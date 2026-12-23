@@ -1,59 +1,68 @@
 /-!
-# As written, reading the officer's report on your own maintenance case can be criminal
+# Using a maintenance enforcement officer's report in one's own case
 
-Provisions: Women's Charter 1961, s 91S(1)(b), (2), (3) and (4), inserted by the Family Justice
-Reform Act 2023, s 24.
+Women's Charter 1961, ss 89 and 91S(1)(b) and (2) to (5), inserted by
+Family Justice Reform Act 2023, s 24.
 
-Assumptions
-* The words are applied exactly; no permission is implied from s 89(2).
-* Regulations and the Family Justice Rules add no exception (not checked).
+The model tests only s 91S(1)(b). Consent means written consent.
+No permission is implied from s 89(2). Rules and regulations add no exception.
+Each act is classified by its statutory context. Arguing one's own case alone
+does not also serve any listed purpose.
 -/
 namespace B17_03
 
-/-- Reasons for accessing, using or disclosing a report. All but the last are the ones the
-section excuses. -/
 inductive Purpose
+  | complyWithDirection       -- s 91S(3)(a) or (b), specified directions and orders only
+  | shareOnPlatform           -- s 91S(3)(c), prescribed platform for s 86(4)(b)
   | assessFinancialAid        -- s 91S(3)(d)(i)
-  | conductConciliation       -- s 91S(3)(d)(ii)
-  | prepareReport             -- s 91S(3)(d)(iii)
-  | administerOrder           -- s 91S(3)(d)(iv)
-  | submitInLaterProceedings  -- s 91S(3)(e)
-  | obeyCourtOrDirection      -- s 91S(3)(a), (b) and (4)
+  | conductConciliation       -- s 91S(3)(d)(ii), including facilitation under s 88
+  | prepareReport             -- s 91S(3)(d)(iii), officer using the report for s 89
+  | assistPreparation (authorised requested : Bool)
+  | administerOrder           -- s 91S(3)(d)(iv), s 91B(1)(e) only
+  | submitInLaterProceedings  -- s 91S(3)(e), s 91(2) or (3)
+  | helpPrincipal             -- qualifying officer, employee or agent acting under s 91S(4)
   | partyArguingOwnCase
+  | other
   deriving DecidableEq
 
-/-- s 91S(3) and (4): the purposes that take a person out of the offence. -/
-def excused : List Purpose :=
-  [.assessFinancialAid, .conductConciliation, .prepareReport, .administerOrder,
-   .submitInLaterProceedings, .obeyCourtOrDirection]
+/-- For assistance, the Minister or a delegate must authorise the support
+and a maintenance enforcement officer must request it (s 91S(5)). -/
+def qualifies : Purpose → Bool
+  | .assistPreparation authorised requested => authorised && requested
+  | .partyArguingOwnCase | .other => false
+  | .complyWithDirection | .shareOnPlatform | .assessFinancialAid | .conductConciliation
+  | .prepareReport | .administerOrder | .submitInLaterProceedings | .helpPrincipal => true
+
+def excused (p : Purpose) (goodFaith reasonableCare : Bool) : Prop :=
+  goodFaith = true ∧ reasonableCare = true ∧ qualifies p = true
 
 structure Act where
   purpose : Purpose
   applicantConsents : Bool
   respondentConsents : Bool
   publiclyAvailable : Bool
+  goodFaith : Bool
+  reasonableCare : Bool
 
-/-- s 91S(1)(b) subject to (2), (3) and (4). -/
 def offence (a : Act) : Prop :=
   ¬ (a.applicantConsents = true ∧ a.respondentConsents = true) ∧
-  a.publiclyAvailable = false ∧ a.purpose ∉ excused
+  a.publiclyAvailable = false ∧ ¬ excused a.purpose a.goodFaith a.reasonableCare
 
-/-- The parties' own use of the report is not on the list. -/
-theorem party_not_excused : Purpose.partyArguingOwnCase ∉ excused := by decide
+theorem party_not_excused (g r : Bool) : ¬ excused .partyArguingOwnCase g r := by
+  simp [excused, qualifies]
 
-/-- A party who uses an unpublished report on her own case escapes only if both sides consent. -/
-theorem party_offence_iff (c1 c2 : Bool) :
-    offence ⟨.partyArguingOwnCase, c1, c2, false⟩ ↔ ¬ (c1 = true ∧ c2 = true) := by
+theorem party_offence_iff (c1 c2 g r : Bool) :
+    offence ⟨.partyArguingOwnCase, c1, c2, false, g, r⟩ ↔ ¬ (c1 = true ∧ c2 = true) := by
   simp [offence, party_not_excused]
 
-/-- The other side can block it alone: the applicant's own consent never suffices. -/
-theorem own_consent_not_enough (c : Bool) :
-    offence ⟨.partyArguingOwnCase, c, false, false⟩ := by
+theorem own_consent_not_enough (c g r : Bool) :
+    offence ⟨.partyArguingOwnCase, c, false, false, g, r⟩ := by
   simp [offence, party_not_excused]
 
-/-- The officer who writes the report commits no offence, whoever consents. -/
-theorem officer_never (c1 c2 pub : Bool) : ¬ offence ⟨.prepareReport, c1, c2, pub⟩ := by
-  simp [offence, excused]
+/-- The officer uses the report under s 89 in good faith and with reasonable care. -/
+theorem officer_never (c1 c2 pub : Bool) :
+    ¬ offence ⟨.prepareReport, c1, c2, pub, true, true⟩ := by
+  simp [offence, excused, qualifies]
 
 #print axioms party_not_excused
 #print axioms party_offence_iff

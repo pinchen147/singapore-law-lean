@@ -1,11 +1,13 @@
 /-!
-# Buying cigarettes to give a child: up to $2,500. Giving them: up to $500
+# Buying cigarettes to give a child can carry five times the fine for giving them
 
-Provision: Tobacco (Control of Advertisements and Sale) Act 1993, s 10(1)(b), (c), (e) and (f).
+Provision: Tobacco and Vaporisers Control Act 1993, s 10(1)(b), (c), (e) and (f).
 
 Assumptions
 * Maximum fines only. Each person is charged with the conduct described and nothing else.
-* The giver did not buy or acquire the tobacco for the purpose of giving it.
+* In the giving-only example the giver did not acquire the tobacco for the child.
+* The acts occur in Singapore. No s 10(2) defence or s 22 exemption applies.
+* The sum of maxima is arithmetic only. No rule on cumulative punishment is assumed.
 -/
 namespace B12_04
 
@@ -31,15 +33,15 @@ theorem first_buyer_worse_than_repeat_giver (r s : Bool) :
     maxFine .gives s < maxFine .buysToGive r := by
   cases r <;> cases s <;> decide
 
-/-- Total exposure for a set of offences by a first offender. -/
-def exposure (cs : List Conduct) : Nat := (cs.map fun c => maxFine c false).sum
+/-- Sum of the individual first-conviction fine limits. -/
+def sumOfMaxima (cs : List Conduct) : Nat := (cs.map fun c => maxFine c false).sum
 
 /-- A buyer stopped at the shop door: $2,500. Someone who hands over cigarettes they had: $500. -/
-theorem example_door_and_pocket : exposure [.buysToGive] = 2500 ∧ exposure [.gives] = 500 := by
+theorem example_door_and_pocket : sumOfMaxima [.buysToGive] = 2500 ∧ sumOfMaxima [.gives] = 500 := by
   decide
 
-/-- For someone who buys and then gives, the giving is one sixth of the total. -/
-theorem deed_is_a_sixth : exposure [.buysToGive, .gives] = 6 * exposure [.gives] := by decide
+/-- The giving maximum is one sixth of the sum of the two first-conviction maxima. -/
+theorem deed_is_a_sixth : sumOfMaxima [.buysToGive, .gives] = 6 * sumOfMaxima [.gives] := by decide
 
 #print axioms five_times
 #print axioms first_buyer_worse_than_repeat_giver

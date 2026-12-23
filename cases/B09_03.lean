@@ -3,7 +3,7 @@
 
 Provisions: Food Safety and Security Act 2025, ss 8(3)(a), 8(5)(b), 160(1), 161(1), 161(2), 164(3), 171(3).
 
-Assumptions: the sections quoted are treated as in force, though no start notice was found as of December 2026; the food came in under the private consumption allowance and is neither
+Assumptions: the sections quoted are treated as in force, though they had not started by 22 December 2026; the food came in under the private consumption allowance and is neither
 prohibited food nor food of higher regulatory concern; no exemption under s 320 or 321.
 -/
 namespace B09_03

@@ -4,21 +4,26 @@
 Provisions: Income Tax Act 1947, Fifth Schedule paras 1, 3B (inserted by Act 35 of 2024 s 34), 5(1A)(c)
 and 6(2); Second Schedule Part A Table 3.
 
-Assumptions: year of assessment 2025 or later; the child is otherwise eligible, is a citizen, is the mother's
+Assumptions: year of assessment 2025 or later; the resident mother is married, divorced or widowed and
+maintained the child in the preceding year. The child is otherwise eligible, is a citizen, is the mother's
 first eligible child, is not incapacitated, and is dated on or before 31 December 2023 (so the 15% rate
-applies); one paid day is being "engaged in any employment"; the mother claims all the relief; the $80,000
+applies); one paid day in a shop counts as employment; the mother claims all the relief; the $80,000
 cap in s 39A is not reached. Whole dollars, fractions of a dollar dropped.
 -/
 namespace B03_01
 
 structure Child where
-  income : Nat           -- all income in the preceding year, dollars, pay included
-  worked : Bool          -- engaged in any employment in that year
+  -- Preceding year's income in dollars, excluding scholarships, bursaries and similar educational
+  -- endowments under paragraph 3B(b)(i).
+  countableIncome : Nat
+  -- Employment other than under articles or indentures, or carrying on or exercising a trade,
+  -- business, profession or vocation in that year under paragraph 3B(b)(ii).
+  coveredWork : Bool
   incapacitated : Bool
 
-/-- Para 3B: not incapacitated, and income above $8,000 or engaged in any employment (or both). -/
+/-- Para 3B: not incapacitated, and countable income above $8,000 or covered work (or both). -/
 def Barred (c : Child) : Prop :=
-  c.incapacitated = false ∧ (c.income > 8000 ∨ c.worked = true)
+  c.incapacitated = false ∧ (c.countableIncome > 8000 ∨ c.coveredWork = true)
 
 instance (c : Child) : Decidable (Barred c) := by unfold Barred; infer_instance
 
@@ -26,16 +31,16 @@ instance (c : Child) : Decidable (Barred c) := by unfold Barred; infer_instance
 def relief (earned : Nat) (c : Child) : Nat :=
   if Barred c then 0 else min 50000 (4000 + earned * 15 / 100)
 
-/-- However small the pay, a working child brings no relief. -/
+/-- However small the pay, a child doing covered work brings no relief. -/
 theorem any_job_removes_all_relief (earned pay : Nat) : relief earned ⟨pay, true, false⟩ = 0 := by
   simp [relief, Barred]
 
-/-- A child with up to $8,000 of income and no job keeps the full relief. -/
+/-- A child with up to $8,000 of countable income and no covered work keeps the full relief. -/
 theorem idle_income_keeps_relief (earned inc : Nat) (h : inc ≤ 8000) :
     relief earned ⟨inc, false, false⟩ = min 50000 (4000 + earned * 15 / 100) := by
   simp [relief, Barred, Nat.not_lt.mpr h]
 
-/-- For every mother: the child paid any sum always does worse than the child with $8,000 and no job. -/
+/-- For every mother: covered work costs at least $4,000 in relief compared with $8,000 of passive income. -/
 theorem poorer_working_child_is_worse (earned pay : Nat) :
     relief earned ⟨pay, true, false⟩ + 4000 ≤ relief earned ⟨8000, false, false⟩ := by
   rw [any_job_removes_all_relief, idle_income_keeps_relief _ _ (Nat.le_refl _)]

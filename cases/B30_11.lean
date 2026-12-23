@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 As written, the new vet law has no exception for an owner who diagnoses a pet, not even under supervision.
 Provisions: Veterinary Practice Act 2026, s 2 "animal" and "practice of veterinary medicine";
 s 29(1) to (7).

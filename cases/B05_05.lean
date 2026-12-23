@@ -1,48 +1,52 @@
 /-!
-CPF mortgage insurance can refuse after an execution, but only for year-one crimes.
-Provisions: Central Provident Fund Act 1953, s 36(1), (8), (9)(b), (c), (d).
-Assumptions: cover is in force at death; no false statement or non-disclosure under s 36(10); regulations
-under s 36(12) do not change the result; "within one year" is counted as at most 365 days.
+CPF mortgage insurance and the date of the crime leading to execution.
+Central Provident Fund Act 1953, s 36(1), (8), (9)(b) to (d), (10) and (12).
+Interpretation Act 1965, s 2(1), "year".
+The crime occurs during cover and death is proved. Apart from the crime and the
+war or riot condition below, no ground in s 36(9) or (10) applies. We model the
+duty to pay the prescribed amount, without a premium deduction. A discretionary
+payment under s 36(12) is outside this duty. No mortgage payoff is inferred.
 -/
 namespace B05_05
 
-/-- A death by capital punishment, with the days from the start of cover to the crime. -/
+/-- Both offsets count days from the start of cover. Supply the last included
+day of the statutory year for that start date using the Gregorian calendar. -/
 structure Execution where
   insuredAtDeath : Bool
   daysFromCoverToCrime : Nat
+  lastDayOfFirstYear : Nat
   warOrRiot : Bool
 
-/-- "committed within one year from the date that he or she is insured". -/
-def withinOneYear (days : Nat) : Prop := days ≤ 365
+def withinOneYear (e : Execution) : Prop :=
+  e.daysFromCoverToCrime ≤ e.lastDayOfFirstYear
 
-/-- Section 36(9)(b): capital punishment for a criminal act within the year. Paragraph (c),
-death arising from the member's own intentional criminal act, has the same one-year limit.
-Paragraph (d): war or riot. Paragraph (a) is about suicide and does not arise. -/
+/-- The same crime has the same time limit under s 36(9)(b) and (c).
+The final flag covers war, warlike operations and participation in a riot. -/
 def excluded (e : Execution) : Prop :=
-  withinOneYear e.daysFromCoverToCrime ∨ e.warOrRiot = true
+  withinOneYear e ∨ e.warOrRiot = true
 
-/-- Section 36(1): the Board "must, upon proof of death, pay", unless s 36(9) releases it. -/
 def boardMustPay (e : Execution) : Prop := e.insuredAtDeath = true ∧ ¬ excluded e
 
-/-- For every insured member executed for a crime unconnected with war or riot, the Board must
-pay exactly when the crime came after the first year. -/
 theorem must_pay_iff_crime_after_year_one (e : Execution)
     (hi : e.insuredAtDeath = true) (hw : e.warOrRiot = false) :
-    boardMustPay e ↔ 365 < e.daysFromCoverToCrime := by
+    boardMustPay e ↔ e.lastDayOfFirstYear < e.daysFromCoverToCrime := by
   simp [boardMustPay, excluded, withinOneYear, hi, hw]
 
-/-- Waiting can only help: if the Board must pay, it must also pay for any later crime. -/
+/-- Only the crime date changes. The end of the statutory year stays fixed. -/
 theorem later_crime_never_worse (e : Execution) (d : Nat) (h : boardMustPay e)
     (hd : e.daysFromCoverToCrime ≤ d) :
     boardMustPay { e with daysFromCoverToCrime := d } := by
   simp only [boardMustPay, excluded, withinOneYear, not_or] at *
   exact ⟨h.1, by omega, h.2.2⟩
 
-/-- Cover from 1 January 2020. Crime on 1 June 2020 (day 152): no duty to pay.
-Crime on 1 June 2021 (day 517): the Board must pay. -/
-theorem two_members :
-    ¬ boardMustPay ⟨true, 152, false⟩ ∧ boardMustPay ⟨true, 517, false⟩ := by
+/-- Cover began on 1 January 2020. The anniversary is 366 days later.
+The June dates are 152 and 517 days later. The result holds for any
+supplied end from 31 December 2020 through 31 January 2021. -/
+theorem two_members (lastDay : Nat) (lo : 365 ≤ lastDay) (hi : lastDay ≤ 396) :
+    ¬ boardMustPay ⟨true, 152, lastDay, false⟩ ∧
+      boardMustPay ⟨true, 517, lastDay, false⟩ := by
   simp [boardMustPay, excluded, withinOneYear]
+  omega
 
 #print axioms must_pay_iff_crime_after_year_one
 #print axioms later_crime_never_worse

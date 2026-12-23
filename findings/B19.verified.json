@@ -3,7 +3,7 @@
   "id": "B19-01",
   "title": "A baby born abroad can miss citizenship by descent because both parents are Singaporean",
   "kind": "contradiction",
-  "summary": "On its words, the Constitution says a baby born abroad is not a citizen by descent if either parent is a citizen by registration and the birth country gives citizenship at birth. So a married mother who is a citizen by birth passes on citizenship if her husband is a foreigner, but not if he became Singaporean by registration. The Government can still register the child as a citizen later.",
+  "summary": "On its words, the Constitution says a baby born abroad is not a citizen by descent if either parent is a citizen by registration and the baby acquires the other country's citizenship because it was born there. So a married mother who is a citizen by birth passes on citizenship to her legitimate child if her husband is a foreigner, but not if he became Singaporean by registration. The Government can still register the child as a citizen later.",
   "provisions": [
    {
     "act": "constitution-of-the-republic-of-singapore",
@@ -31,12 +31,15 @@
    }
   ],
   "assumptions": [
-   "Birth is on or after the 2004 amendment took effect and is registered in time.",
-   "The birth country gives citizenship to everyone born there.",
-   "The parents are married to each other, and the mother is a citizen by birth.",
+   "The child is born abroad on or after the 2004 amendment took effect and the birth is registered in time.",
+   "In Cases A to C, the child acquires the other country's citizenship because it was born there.",
+   "The mother is a Singapore citizen by birth.",
+   "Cases A and B concern a legitimate child of married parents.",
+   "Case C concerns a legally illegitimate child.",
+   "None of the children is adopted.",
    "Discretionary registration of the child under Art 124 is a separate, later step and is not counted."
   ],
-  "example": "Mother is a Singapore citizen by birth; the baby is born in a country that gives citizenship by birth. Case A, father is a foreigner: Art 122(1)(b) is met by the mother; neither parent is a citizen by registration, so (2)(b)(ii) does not bite; the baby is a citizen by descent. Case B, same mother, father is a citizen by registration: Art 122(1)(b) is met twice, but one parent is a citizen by registration and the baby gets the birth country's citizenship, so (2)(b) fails and the baby is not a citizen by descent. Case C, same couple as B but unmarried: the Third Schedule reads 'father' as the mother, so the bar does not bite and the baby is a citizen by descent.",
+  "example": "The mother is a Singapore citizen by birth. The baby acquires the other country's citizenship because it was born there. In Case A, the father is a foreigner. The mother meets Art 122(1)(b) and neither parent is a citizen by registration, so the baby is a citizen by descent. In Case B, the father is a citizen by registration. Both parents meet Art 122(1)(b), but Art 122(2)(b) bars citizenship by descent. In Case C, the parents have the same citizenship as in B, but the child is legally illegitimate and has not been adopted. The Third Schedule treats references to the father as references to the mother, so the baby is a citizen by descent.",
   "innocent": "The clause was written when only fathers counted and was meant to limit what a registered citizen passes on. A court or the Registry might read it as applying only when the claim depends on the registered parent. Art 124 also lets the Government register the child once it lives in Singapore.",
   "amended": "Searched all Constitution amendment Acts 2022 to 2025 (Acts 19, 25, 40 of 2022; 13, 26, 35 of 2023; 31 of 2024; 9 of 2025); no 2026 Act in the set names it. Act 26 of 2023 only allows the Art 122(4) oath by video link. Art 122(1) to (3) unchanged.",
   "wow": 4,
@@ -46,10 +49,10 @@
   "current": "unchanged since 2021",
   "lean": "B19_01",
   "theorems": [
-   "foreign_husband_no_bar: a born-citizen mother with a foreign husband passes on citizenship wherever the baby is born, if the birth is registered in time",
-   "registered_husband_bars: if the married father is a citizen by registration and the birth country gives citizenship, the baby is never a citizen by descent, whoever the mother is",
-   "unmarried_no_bar: if the parents are unmarried, the born-citizen mother passes on citizenship whatever the father's status",
-   "fathers_registration_never_helps: the father becoming a citizen by registration can never help the child of a born-citizen mother",
+   "foreign_husband_no_bar: a mother who is a citizen by birth and has a foreign husband passes on citizenship to a child born abroad if the birth is registered in time",
+   "registered_husband_bars: a legitimate child whose father is a citizen by registration cannot acquire citizenship by descent if the child gets the other country's citizenship because it was born there, whoever the mother is",
+   "unmarried_no_bar: an illegitimate child who has not been adopted and whose birth is registered in time qualifies through a mother who is a citizen by birth, regardless of the father's status",
+   "fathers_registration_never_helps: changing the father's status from foreigner to citizen by registration can never help the child of a mother who is a citizen by birth",
    "example_families: the four families compared side by side"
   ],
   "rechecked": "Confirmed Arts 122 to 124 and the Third Schedule, all unchanged; retitled because only citizenship by descent is lost, and put the later registration route in the summary."
@@ -81,20 +84,21 @@
   ],
   "assumptions": [
    "The offence has no default-jail rule of its own.",
-   "Only the maximum default terms are compared, not the terms courts usually give."
+   "Only the maximum default terms are compared, not the terms courts usually give.",
+   "The Lean model measures terms in whole months."
   ],
-  "example": "Offence A is fine-only: default jail up to 6 months. Offence B carries up to 6 months' jail: 6 / 3 = 2 months. Offence C carries up to 12 months: 12 / 3 = 4 months. An offence must carry more than 18 months before its default ceiling passes that of a fine-only offence (18 / 3 = 6). There is also a jump: a 23-month offence gives 7.67 months, a 24-month offence gives 12 months.",
-  "innocent": "These are ceilings. A court fixes the default term in proportion to the fine and can also collect by instalments or seizure. The person convicted of B or C can also be sent to jail for the offence itself.",
+  "example": "Offence A is fine-only and carries up to 6 months in default. Offence B carries up to 6 months' jail, so its default ceiling is 6 / 3 = 2 months. Offence C carries up to 12 months, giving 12 / 3 = 4 months. An offence must carry more than 18 months before its default ceiling passes that of a fine-only offence (18 / 3 = 6). There is also a jump. A 23-month offence gives 7⅔ months and a 24-month offence gives 12 months.",
+  "innocent": "These are ceilings. A court may impose a default term within the applicable ceiling and can also collect by instalments or seizure. The person convicted of B or C can also be sent to jail for the offence itself.",
   "amended": "Searched every 2022 to 2026 Act that names the Criminal Procedure Code 2010. Act 32 of 2024 s 4 amends s 319(1)(f), (g), (h) and adds (i) on release and payment methods. The limits in s 319(1)(d) are unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 319(1)(d) says exactly this and the division is right. The three limbs cover every offence, and no neighbouring section evens them out. It applies only where the law has no special rule for the fine, and these are ceilings on the default term only. The 2024 changes to section 319 leave paragraph (d) alone.",
-  "current": "changed since 2021, but not on this point: Act 32 of 2024 s 4 adds rules on release from prison and how to pay in s 319(1)(f) to (i). Those edits have been in force since 25 November 2024 and 30 December 2025.",
+  "current": "Act 32 of 2024, s 4(c) to (f), amended s 319(1)(f) to (i) from 25 November 2024. The default imprisonment ceilings were unchanged.",
   "lean": "B19_02",
   "theorems": [
-   "six_months_needs_eighteen: 6 months of default jail is allowed only if the offence itself carries at least 18 months",
-   "jailable_offence_is_never_worse_below_18: for every offence carrying under 18 months, the default jail stays below 6 months, always less than for a fine-only offence",
+   "six_months_needs_eighteen: for an offence punishable by imprisonment, six months of default jail is allowed exactly when the maximum imprisonment is at least 18 months",
+   "jailable_offence_is_never_worse_below_18: for every imprisonable offence carrying under 18 months, the default ceiling stays below the 6 months allowed for a fine-only offence",
    "one_month_more_adds_five: in whole months the ceiling is 7 for a 23-month offence and 12 for a 24-month offence",
    "example_ceilings: 6 months for a fine-only offence, 2 for a 6-month offence, 4 for a 12-month offence"
   ],
@@ -104,7 +108,7 @@
   "id": "B19-03",
   "title": "Proving your money came from robbery is not enough to rebut a drug-money presumption",
   "kind": "oddity",
-  "summary": "After a drug dealing conviction, wealth you cannot explain is presumed to come from drug dealing. The Act says that proof it came from other crime is not enough by itself to rebut that. The mirror rule for other serious crimes says that proof it came from drugs is not enough either. This is deliberate: it stops people escaping one rule by pointing to the other.",
+  "summary": "After a drug dealing conviction, wealth out of proportion to your known income that you cannot explain to the court's satisfaction is presumed to come from drug dealing. The Act says that proof it came from another crime is not enough by itself to rebut that presumption. The mirror rule for other serious crimes says that proof it came from drug dealing is not enough either.",
   "provisions": [
    {
     "act": "corruption-drug-trafficking-and-other-serious-crimes-confiscation-of-benefits-act",
@@ -128,21 +132,26 @@
   "assumptions": [
    "The defendant has been convicted of an offence of the matching kind and the Public Prosecutor applies for an order.",
    "The property is out of proportion to known income.",
-   "'Merely' means something beyond proof of the other crime is needed."
+   "The defendant cannot explain holding it to the court's satisfaction.",
+   "The applicable presumption has already arisen.",
+   "The court accepts the evidence of the other crime as true.",
+   "The model considers only drug dealing, other criminal conduct and lawful sources.",
+   "The model assumes that accepted proof of a lawful source fully explains the amount.",
+   "No earlier order has counted the amount."
   ],
   "example": "A drug dealer holds $100,000 and proves that every dollar came from a robbery. Under s 6(8) that proof alone does not rebut the presumption, so the $100,000 can still be assessed as drug benefits. A robber who proves that the $100,000 came only from drug dealing meets s 7(8): still presumed to be benefits of criminal conduct.",
-  "innocent": "It is deliberate. Without it, a defendant could escape each regime by pointing to the other. The word merely leaves room for more evidence, and ss 10(2) and 11(2) leave out sums already covered by an earlier order.",
+  "innocent": "Proof of the other crime alone is insufficient. The Act does not say that proving a lawful source is the only way to rebut the presumption. Sections 10(2) and 11(2) exclude benefits shown to have been counted in an earlier qualifying order.",
   "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 24 of 2024 s 6 only changes the heading of s 6, and s 9 adds a cross-reference in s 31(4). Sections 6(8) and 7(8) unchanged.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Both mirror provisions are real, and s 31(7) repeats them for people who have died. It is plainly deliberate: it stops a defendant escaping one regime by pointing to the other. It still surprises. Caveats: 'merely' leaves room for more evidence; and the presumption only arises if the holding is not explained to the court's satisfaction, so a court that accepts the robbery story might say it never arose, though that would leave subsection (8) with little to do.",
-  "current": "changed since 2021, but not on this point: Act 24 of 2024 s 6 only changes the heading of s 6; s 7 is unchanged. Act 24 of 2024 has been in force since 14 November 2024.",
+  "current": "changed since 2021, but not on this point: Act 24 of 2024 s 6 only changes the heading of s 6; s 7 is unchanged. Section 6 of Section 6 of Section 6 of Act 24 of 2024 has been in force since 14 November 2024.",
   "lean": "B19_03",
   "theorems": [
-   "crime_proof_never_enough: under either regime, however much evidence is given, if none of it shows a lawful source the whole amount stays exposed",
-   "subsection_8_makes_the_difference: without subsection (8), proof of robbery would answer the drug presumption, and the other way round",
-   "example_robbery_money: $100,000 proved to be from robbery stays fully exposed; proved lawful, nothing does"
+   "crime_proof_never_enough: within the model's three source categories, evidence confined to drug dealing or other criminal conduct leaves the whole amount open to assessment",
+   "subsection_8_makes_the_difference: the model's hypothetical rule without subsection (8) accepts proof of the other criminal source",
+   "example_robbery_money: in the model, $100,000 proved to come from robbery remains open to assessment as drug benefits, while proof of a lawful source explains the full amount"
   ],
   "rechecked": "Confirmed ss 6 and 7; the 2024 edit touches only a heading; the summary now says the rule is deliberate. Start dates checked on 22 December 2026."
  },
@@ -150,7 +159,7 @@
   "id": "B19-04",
   "title": "Drain cleaner in the wrong bottle can be presumed meant for hurting someone",
   "kind": "oddity",
-  "summary": "In a prosecution for having a corrosive substance to hurt someone, the substance is presumed to be meant for causing hurt if it was in a container of an unusual kind. The accused must then prove the opposite. The offence carries up to 10 years in jail plus caning. The presumption works only once someone is prosecuted, and the offence itself needs circumstances that point to such an intention, so an ordinary household has little to fear.",
+  "summary": "In a prosecution for having a corrosive substance to hurt someone, the substance is presumed to be meant for causing hurt if it was in a container of an unusual kind. The accused must then prove the opposite. Section 3 carries up to 10 years in jail, and the court may also order caning. The offence requires circumstances that reasonably suggest an intention to use the substance, or let someone else use it, to cause hurt.",
   "provisions": [
    {
     "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
@@ -179,11 +188,13 @@
   ],
   "assumptions": [
    "The cleaner is corrosive, for example sodium hydroxide, which is in the First Schedule.",
-   "A drink bottle is not a kind of container in which it is ordinarily kept at home.",
+   "The cleaner is kept at home for domestic use and not for a business.",
+   "A drink bottle is not a kind of container in which the cleaner is ordinarily kept at home.",
+   "The examples use ordinary household quantities kept unconcealed in an ordinary storage place.",
    "The person is prosecuted under s 3."
   ],
-  "example": "Two neighbours own the same drain cleaner. One leaves it in the shop bottle: s 11(2)(c) presumes nothing. The other pours half into an empty water bottle: s 11(2)(c) presumes it was intended to be used for causing hurt, and s 3 then carries up to 10 years, unless the contrary is proved.",
-  "innocent": "The presumption only works inside a prosecution, and prosecutors would not charge an ordinary household. An innocent explanation can rebut it. The rule was aimed at people carrying acid in disguised containers.",
+  "example": "Two neighbours own the same drain cleaner. One leaves it in the shop bottle, so s 11(2)(c) raises no presumption. The other pours half into an empty water bottle. In a prosecution under s 3, s 11(2)(c) presumes the cleaner was intended to cause hurt unless the contrary is proved.",
+  "innocent": "The presumption applies in prosecutions under s 3 or s 5 and can be rebutted by proving the contrary. The Act does not say when prosecutors would charge someone who keeps drain cleaner at home.",
   "amended": "Searched all 2022 to 2026 Acts naming this Act. Section 11 unchanged. Act 21 of 2025 s 15 changes s 3 from mandatory caning of at least 6 strokes to liable to caning, from a date to be notified; the 10-year maximum stays.",
   "wow": 4,
   "confidence": 4,
@@ -193,16 +204,16 @@
   "lean": "B19_04",
   "theorems": [
    "bottle_alone_is_enough: any amount in an unusual container is presumed to be meant for causing hurt unless the contrary is proved",
-   "only_the_bottle_decides: for a normal amount kept in a normal place, the presumption arises exactly when the container is unusual",
-   "example_neighbours: a full shop bottle raises nothing; half as much in a water bottle does"
+   "only_the_bottle_decides: for an ordinary quantity kept unconcealed in an ordinary place, the presumption arises exactly when the container is unusual",
+   "example_neighbours: a full shop bottle raises no presumption of intent to cause hurt, but half as much in a water bottle does"
   ],
   "rechecked": "Confirmed ss 2, 3 and 11(2)(c) and read the 2021 and 2025 amending sections, which leave the presumption alone; the limits of the presumption are now in the summary. Start dates checked on 22 December 2026."
  },
  {
   "id": "B19-05",
-  "title": "Missing with an umbrella can mean life in jail; a bruising punch, three years",
+  "title": "Up to life for missing with an umbrella, up to 3 years for an ordinary bruising punch",
   "kind": "penalty",
-  "summary": "On its words, a 1958 Act punishes maliciously using, or trying to use, anything likely to cause hurt as a weapon with up to life in prison and at least 6 strokes of the cane, even if nobody is hurt. Causing simple hurt with bare hands carries up to 3 years. Prosecutors choose the charge, a court could read the Act narrowly, and women and men over 50 cannot be caned.",
+  "summary": "On its words, a 1958 Act punishes maliciously using, or trying to use, anything likely to cause hurt as a weapon with up to life in prison and at least 6 strokes of the cane, even if nobody is hurt. Ordinary voluntarily caused hurt under Penal Code s 323 carries up to 3 years. Prosecutors choose the charge, a court could read the Act narrowly, and women and men over 50 cannot be caned.",
   "provisions": [
    {
     "act": "corrosive-and-explosive-substances-and-offensive-weapons-act",
@@ -226,21 +237,22 @@
   "assumptions": [
    "The umbrella, swung as a weapon, is likely to cause hurt.",
    "The act is unlawful and malicious and is done to cause hurt.",
-   "The attacker is a man aged 50 or under, since women and older men cannot be caned (a court may add up to 12 months' jail instead).",
-   "The punch causes simple hurt only. If it causes grievous hurt, other sections allow more, such as 5 years under s 323A."
+   "The attacker is a man aged 50 or under and is otherwise eligible for caning.",
+   "The punch causes simple hurt only.",
+   "The punch falls under s 323 alone, without provocation under s 334, a more specific offence or an enhanced penalty."
   ],
   "example": "Person A punches someone and bruises him: Penal Code s 323, at most 3 years or $5,000 or both. Person B swings an umbrella at someone to hurt him and misses: s 4 is met by the attempt, no hurt is needed, and the punishment is up to life imprisonment plus at least 6 strokes.",
-  "innocent": "Prosecutors choose the charge and would normally use the Penal Code. The section was written for acid and gang attacks, and a court may read offensive weapon and maliciously narrowly. Life may be read as a maximum.",
+  "innocent": "Prosecutors choose the charge and would normally use the Penal Code. The section was written for acid and gang attacks, and a court may read offensive weapon and maliciously narrowly. Life imprisonment is the maximum under Interpretation Act s 41.",
   "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 21 of 2025 ss 15 to 17 soften the caning in ss 3, 6 and 7 but do not mention s 4, so s 4 keeps its mandatory 6 strokes. No 2025 change to Penal Code s 323 was found in that Act.",
   "wow": 5,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 4 covers attempts and says 'whether any hurt has actually been caused or not'. The definition of offensive weapon takes in any instrument likely to cause hurt when used as a weapon. Wording corrected: life is the maximum ('liable'), while the 6 strokes are fixed. Caveats: 'maliciously' may be read narrowly; women and men over 50 cannot be caned; prosecutors choose the charge, and the Penal Code overlaps. The 2025 Act makes caning optional in sections 3, 6 and 7 but not in section 4.",
-  "current": "changed since 2021, but not on this point: Act 21 of 2025, in force since 17 August 2026, makes caning optional in ss 3, 6 and 7 of the 1958 Act but not in s 4. Act 3 of 2021, in force since 1 July 2025, changed other definitions in s 2, not “offensive weapon”.",
+  "current": "Act 21 of 2025, in force for these changes since 17 August 2026, makes caning optional in ss 3, 6(1) and 7(1) of the 1958 Act. Mandatory caning remains in ss 4 and 6(1A). Act 3 of 2021, in force since 1 July 2025, inserted s 6(1A) and changed other definitions in s 2, leaving the definition of offensive weapon unchanged.",
   "lean": "B19_05",
   "theorems": [
    "missing_makes_no_difference: under section 4 the punishment is the same whether or not anyone is hurt",
-   "miss_and_punch: any weapon attack that misses faces up to life and at least 6 strokes; any bare-hand attack that causes simple hurt faces at most 36 months",
+   "miss_and_punch: a weapon attack covered by s 4 that misses faces up to life and at least 6 strokes, while an ordinary bare-hand attack under s 323 without an enhanced penalty faces at most 36 months",
    "section_4_not_softened: section 4 is not among the sections whose caning the 2025 Act makes optional"
   ],
   "rechecked": "Confirmed ss 2 and 4 and Penal Code s 323, and that the 2025 Act skips s 4; retitled so the punch is a simple-hurt punch, since grievous hurt carries more, and put the caveats in the summary. Start dates checked on 22 December 2026."
@@ -249,7 +261,7 @@
   "id": "B19-06",
   "title": "An old conviction can bar you from advising the President, not from being President",
   "kind": "contradiction",
-  "summary": "A person sentenced to a year or more in jail is disqualified from Parliament and the presidency, but that ends 5 years after release. The same conviction bars a person from the Council of Presidential Advisers with no end date, unless pardoned. A past finding of unsound mind differs too: on the words, past and present for the President, past alone for the adviser. A presidential candidate must still satisfy a committee of his integrity and meet strict experience rules.",
+  "summary": "A qualifying conviction carrying a year or more in jail disqualifies a person from Parliament and the presidency. The President may remove that disqualification early. Otherwise it ends 5 calendar years after release. The same conviction bars a person from the Council of Presidential Advisers with no end date, unless freely pardoned. A past finding of unsound mind differs too. On the words, the presidency requires both past and present unsoundness of mind for this bar to apply. A past finding alone bars an adviser. A presidential candidate must still satisfy a committee of his integrity and meet strict experience rules.",
   "provisions": [
    {
     "act": "constitution-of-the-republic-of-singapore",
@@ -277,7 +289,9 @@
    }
   ],
   "assumptions": [
-   "The conviction is one that Art 37E(c) and Art 45(1)(e) both cover, and there is no free pardon.",
+   "The conviction comparison concerns an offence covered by both Art 37E(c) and Art 45(1)(e), with no free pardon.",
+   "The example assumes the President has not removed the disqualification early.",
+   "The recovered-illness comparison assumes no independently disqualifying conviction.",
    "The person meets every other test for each office."
   ],
   "example": "A person is jailed for 1 year and released on 1 January 2020. For the presidency, Art 45(2) ends the disqualification 5 years later, at the start of 2025. For the Council of Presidential Advisers, Art 37E(c) has no such ending, so in 2035 he is still barred. This bar no longer stops him being President, but he may not sit on the council that advises the President.",
@@ -291,8 +305,8 @@
   "lean": "B19_06",
   "theorems": [
    "president_bar_implies_adviser_bar: anyone barred from the presidency on these two grounds is also barred from the council",
-   "after_five_years: for every qualifying conviction without a pardon, once 5 years have passed the presidency bar is gone and the adviser bar remains",
-   "recovered_illness: a person once declared of unsound mind and now recovered is barred as adviser but not as President"
+   "after_five_years: for a qualifying conviction without a pardon, once 5 calendar years have passed the conviction no longer bars the presidency but still bars an adviser",
+   "recovered_illness: a person once declared of unsound mind, now recovered and without a qualifying conviction is barred as adviser but not as President on these grounds"
   ],
   "rechecked": "Confirmed Arts 19, 37D, 37E and 45 in the text as amended in 2022 and that later amendment Acts leave them alone; the integrity and experience tests are now in the summary."
  },
@@ -300,13 +314,13 @@
   "id": "B19-07",
   "title": "As written, reporting a chemical weapon first is a defence even to using it",
   "kind": "gap",
-  "summary": "Under the Chemical Weapons (Prohibition) Act, using a chemical weapon carries up to life imprisonment and a fine of up to $1 million. It is a defence that, as soon as reasonably practicable after first knowing or suspecting what it was, the accused took all reasonable steps to tell an authorised officer. Nothing in that defence says the person must then not use it. A court would almost certainly refuse it to a deliberate attacker, and murder and other charges remain.",
+  "summary": "Under the Chemical Weapons (Prohibition) Act, using a chemical weapon carries up to life imprisonment and a fine of up to $1 million. It is a defence to prove that, as soon as reasonably practicable after first knowing or suspecting what it was, the accused took all reasonable steps to tell an authorised officer. Nothing in that defence says the person must then refrain from using it. A court could reject the defence for a deliberate attacker, and other charges remain possible.",
   "provisions": [
    {
     "act": "chemical-weapons-prohibition-act",
     "file": "section-008",
     "label": "Chemical Weapons (Prohibition) Act 2000, s 8(3)",
-    "quote": "In proceedings for an offence under subsection (1)(a), (c), (d), (e) or (g) relating to an object, it is a defence for the accused to prove that"
+    "quote": "In proceedings for an offence under subsection (1)(a), (c), (d),\n\n(e) or (g) relating to an object, it is a defence for the accused to prove that"
    },
    {
     "act": "chemical-weapons-prohibition-act",
@@ -322,11 +336,13 @@
    }
   ],
   "assumptions": [
-   "The person finds the weapon and did not develop or produce it, because s 8(1)(b) is outside the defence.",
-   "Only this Act is considered; murder and terrorism laws still apply."
+   "The example concerns unauthorised use of the same object the person found and reported.",
+   "The accused proves that all reasonable steps to inform an authorised officer were taken as soon as reasonably practicable after first knowledge or suspicion.",
+   "The charge is for use under s 8(1)(a), not development or production under s 8(1)(b).",
+   "Only this Act is considered."
   ],
-  "example": "On Monday a person finds a canister, realises it is a chemical weapon, and at once reports it to the police. On Tuesday, before officers arrive, he releases it on purpose. He uses a chemical weapon under s 8(1)(a), but he did inform an officer as soon as reasonably practicable after first knowing, so s 8(3)(b) as written is met.",
-  "innocent": "The defence is plainly for people who find, hold or set off such an object without meaning harm. A court would very likely refuse it to a deliberate attacker, who would also face murder and other charges.",
+  "example": "On Monday a person finds a canister, realises it is a chemical weapon, and at once reports it to the police. On Tuesday, before officers arrive, he releases it on purpose. He uses a chemical weapon under s 8(1)(a). If he proves he took all reasonable steps to inform the police as soon as reasonably practicable after first knowing, s 8(3)(b) as written is met.",
+  "innocent": "A court could read the defence as protecting people who encounter such an object without intending harm and refuse it to a deliberate attacker. Other charges are possible, including murder if a death and the necessary elements are proved.",
   "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 19 of 2026 s 33 repeals the 2019 amending Act; Act 5 of 2024 mentions this Act only in lists of offences in the Criminal Procedure Code. No change to s 8 by 2022 to 2026 Acts was found.",
   "wow": 4,
   "confidence": 4,
@@ -335,16 +351,16 @@
   "current": "unchanged since 2021",
   "lean": "B19_07",
   "theorems": [
-   "later_deliberate_use_covered: once a finder has reported promptly, the written defence is met for a deliberate use on any later day",
-   "defence_ignores_use: when and why the weapon was used never enters the defence",
-   "maker_has_no_defence: someone who developed or produced the weapon can never rely on it",
+   "later_deliberate_use_covered: once the accused proves timely reasonable steps to inform an authorised officer, the written defence covers deliberate use of the same object at any later time",
+   "defence_ignores_use: the timing and purpose of the use do not enter the reporting test",
+   "maker_has_no_defence: the s 8(3) defence is unavailable against a charge of developing or producing a chemical weapon under s 8(1)(b)",
    "example_monday_tuesday: reported on Monday, released on purpose on Tuesday, still within the words"
   ],
   "rechecked": "Confirmed s 8(1) to (4) with no amendment to s 8; the title now says 'as written' and the summary says a court would almost certainly refuse this reading."
  },
  {
   "id": "B19-08",
-  "title": "Habitual company with prostitutes or the penniless can mean a court bond, then jail",
+  "title": "Habitually associating with prostitutes can lead to a court bond, then jail",
   "kind": "oddity",
   "summary": "A court may order a good-behaviour bond of up to 2 years because a person habitually associates with thieves, prostitutes or people with no apparent means of subsistence. No offence by that person is required, but the court must first hold an inquiry and find a bond necessary. Someone who then fails to give the bond can be jailed for up to as long as the bond would have run.",
   "provisions": [
@@ -371,8 +387,8 @@
    "The court decides after the inquiry that a bond is necessary.",
    "The person fails to give the security by the start date."
   ],
-  "example": "A volunteer spends every evening with homeless people who have no visible income. Section 45(b) is met by that company alone. If the court finds a bond necessary and orders one for 2 years, and the volunteer does not give it, s 54(1) allows up to 2 years in prison. Someone who visits once is not covered, because the word is habitually.",
-  "innocent": "The court may, not must, act. It holds an inquiry, must be satisfied a bond is necessary, and must set an amount the person has a fair chance of meeting (s 50). No court would treat a volunteer this way.",
+  "example": "A volunteer spends every evening with people who have no apparent means of subsistence. Section 45(b) is met by that company alone. If the court finds a bond necessary and orders one for 2 years, and the volunteer does not give it, s 54(1) allows up to 2 years in prison. Someone who visits once is not covered by this ground, because the word is habitually.",
+  "innocent": "The court may start proceedings. It must hold an inquiry, find a bond necessary and set an amount the person has a fair chance of meeting (s 50). The example assumes the court finds a bond necessary even in the volunteer’s circumstances.",
   "amended": "Searched every 2022 to 2026 Act that names the Criminal Procedure Code 2010. Section 44(1)(c)(i) loses a reference to Penal Code s 298A (Act 10 of 2025 s 48). Sections 45, 50 and 54 unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -393,7 +409,7 @@
   "id": "B19-09",
   "title": "A tent peg near a buried power cable looks like earthworks needing a licensed check",
   "kind": "oddity",
-  "summary": "The Electricity Act counts driving or sinking any rod, pole or picket into the ground as earthworks, with no minimum depth or size. Doing earthworks near a low voltage cable without first having a licensed cable detection worker check is an offence, with up to a $10,000 fine, 12 months in jail, or both. The Act does not define how near counts, and a court could read these words as aimed at building work.",
+  "summary": "The Electricity Act counts driving or sinking any rod, pole or picket into the ground as earthworks, with no minimum depth or size. Outside the statutory exceptions, doing earthworks near a licensee’s low voltage cable without first having a licensed cable detection worker check is an offence. It carries up to a $10,000 fine, 12 months in jail, or both. The Act does not define how near counts, and a court could read these words as aimed at building work.",
   "provisions": [
    {
     "act": "electricity-act",
@@ -416,22 +432,24 @@
   ],
   "assumptions": [
    "A metal tent peg is a rod, picket or bar.",
-   "A cable owned or managed by an electricity licensee runs nearby.",
-   "No safety emergency applies under s 79(2)."
+   "A low voltage cable owned, managed or controlled by an electricity licensee runs nearby.",
+   "The camper is not the licensee owning, managing or controlling that cable.",
+   "The camper has no reasonable cause to believe the work necessary for public or private safety.",
+   "No exemption under s 97 applies."
   ],
-  "example": "A camper pushes one 20 cm peg into the grass in the vicinity of a buried low voltage cable. Paragraph (d) makes that earthworks. No licensed worker has checked, so s 79(1) is broken, up to $10,000 or 12 months or both. If the same peg goes in where no such cable is nearby, there is no offence.",
+  "example": "A camper pushes one 20 cm peg into the ground near a buried low voltage cable. Paragraph (d) makes that earthworks. No licensed worker has checked, so s 79(1) is broken, carrying up to $10,000 or 12 months or both. If the same peg goes in where no such cable is nearby, there is no offence under s 79(1).",
   "innocent": "The rule targets building sites and protects against electrocution and blackouts. A court could read driving or sinking as construction work, and nobody is likely to be charged for a tent.",
   "amended": "Searched all 2022 to 2026 Acts naming the Electricity Act. Act 27 of 2024 s 21 changes only s 80(10) on high voltage cables, and s 7 changes another definition. The earthworks definition and s 79 were not changed.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Paragraph (d) of the definition stands alone, with no depth, size or machine requirement, while paragraph (c) next to it does require mechanical means. The section 79(2) and (3) exceptions do not help a camper. Caveats: calling a tent peg a 'rod' or 'picket' and pushing it in 'driving' is a literal reading; 'vicinity' is undefined, so a court could read it narrowly. The 2024 Act changed section 80(10) and another definition only.",
-  "current": "changed since 2021, but not on this point: Acts 43 of 2022 and 27 of 2024 change other definitions in s 2; the earthworks definition and s 79 are the same. Act 43 of 2022 has been in force since 8 December 2023; Act 27 of 2024 started in stages from 8 November 2024.",
+  "current": "changed since 2021, but not on this point: Acts 43 of 2022 and 27 of 2024 change other definitions in s 2; the earthworks definition and s 79 are the same. The change in Act 43 of 2022 has been in force since 8 December 2023, and s 7 of Act 27 of 2024 since 1 July 2025.",
   "lean": "B19_09",
   "theorems": [
-   "any_depth_by_hand: near a licensee's cable, unchecked, with no safety reason, driving in a rod breaks the section at any depth, by hand or machine",
-   "no_cable_no_offence: with no such cable nearby there is no offence",
-   "boring_needs_a_machine_but_a_rod_does_not: boring by hand falls outside paragraph (c), but pushing in a rod by hand falls inside paragraph (d)"
+   "any_depth_by_hand: outside the exceptions, driving a rod into the ground near a licensee’s low voltage cable without a licensed check breaks s 79(1) at any positive depth, by hand or machine",
+   "no_cable_no_offence: with no such cable nearby there is no offence under s 79(1)",
+   "boring_needs_a_machine_but_a_rod_does_not: boring by hand falls outside paragraph (c), but pushing a rod into the ground by hand falls inside paragraph (d)"
   ],
   "rechecked": "Confirmed the earthworks definition and s 79; later edits to s 2 concern other definitions; softened the title to 'looks like'. Start dates checked on 22 December 2026."
  },
@@ -472,7 +490,7 @@
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "The words 'at the same sitting' are in section 328(1), and section 330(2) limits only what is inflicted at any one time. No other section of the Code caps the total. Caveats: much of this is intended, since a later offence should not be free; the second court may give less for overall fairness; and in the one-sitting case up to 12 months' jail can replace the lost strokes. Sentences of 15 strokes normally need the High Court, because section 303 limits a District Court to 12.",
-  "current": "changed since 2021, but not on this point: Act 5 of 2024, s 39 edits s 329 on how caning is carried out. Sections 328 and 330 are untouched. The last phase of Act 5 of 2024 started on 31 July 2026.",
+  "current": "changed since 2021, but not on this point: Act 5 of 2024, s 39 edits s 329 on how caning is carried out. Sections 328 and 330 are untouched. Section 39 has been in force since 31 July 2026.",
   "lean": "B19_10",
   "theorems": [
    "two_offences: one sitting gives the sum capped at 24; two sittings give the full sum",
@@ -509,7 +527,8 @@
   ],
   "assumptions": [
    "The whole amount is unpaid.",
-   "Maximum terms are compared."
+   "Maximum terms are compared.",
+   "The comparison uses whole-dollar orders under s 17(1), before any subsequent variation."
   ],
   "example": "Order for $20,000, unpaid: up to 2 years. Order for $20,001, unpaid: up to 5 years. The extra $1 raises the ceiling by 3 years. The next steps are 7 years above $50,000 and 10 years above $100,000, and after that $100,001 and $100 million share the same 10-year ceiling.",
   "innocent": "These are maximums and a judge can smooth them out. Bands are a common and simple way to write such scales. Paying ends the default term.",
@@ -518,7 +537,7 @@
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 17(1)(b) sets fixed bands with no smoothing, and the arithmetic is right. Bands are a deliberate choice and these are maximums. Paying part of the order can shorten the term under section 319. None of the 2022 to 2026 Acts naming this Act touches section 17.",
-  "current": "unchanged since 2021 for s 17 and its bands. Act 32 of 2024, s 4 edits s 319 of the Criminal Procedure Code, which s 17 borrows, on release and how to pay, not on this point. Those edits have been in force since 25 November 2024 and 30 December 2025. Act 25 of 2021 changed only procedural wording in s 17, from 1 April 2022.",
+  "current": "The s 17 bands are unchanged since 2021. Act 32 of 2024, s 4 amended the Criminal Procedure Code s 319 rules on release and payment that s 17 uses. Those amendments took effect on 25 November 2024. The changes starting on 30 December 2025 concerned the definition of juvenile. Act 25 of 2021 changed only procedural wording from 1 April 2022.",
   "lean": "B19_11",
   "theorems": [
    "never_falls: a bigger order never has a lower ceiling",
@@ -532,7 +551,7 @@
   "id": "B19-12",
   "title": "An unmarried father is left off the list for bereavement damages when his child is killed",
   "kind": "gap",
-  "summary": "When someone is wrongly killed, the Civil Law Act fixes bereavement damages at $15,000. If the person killed was a child of unmarried parents, only the mother is listed as a parent. The same Act treats that father as a parent for claims for lost support. He could get bereavement money only by a narrow side route, if the mother is dead and he had raised the child as part of another marriage.",
+  "summary": "When someone is wrongly killed, the Civil Law Act fixes bereavement damages at $15,000. If the person killed was a child of unmarried parents, only the mother is listed as a parent. The same Act treats that father as a parent for claims for lost support. He could get bereavement money through another route if no higher-priority claimant qualifies, the child was a minor at death and he had treated the child as a child of the family in another marriage.",
   "provisions": [
    {
     "act": "civil-law-act",
@@ -555,12 +574,14 @@
   ],
   "assumptions": [
    "The child left no spouse or children.",
-   "The parents never married each other and the child was not adopted or later made legitimate.",
-   "The father did not treat the child as a child of the family in a marriage to someone else (s 21(2)(d)).",
-   "The Minister has not changed the $15,000 by order; such orders were not in the text searched."
+   "Both parents survive unless otherwise stated.",
+   "In the unmarried comparison, the parents never married each other and the child was not adopted or later made legitimate.",
+   "Except in the separate example under s 21(2)(d), the father did not treat the child as a child of the family in another marriage.",
+   "The figures assume no deduction for unrecovered costs or reduction for contributory negligence.",
+   "The Minister has not changed the $15,000 by order."
   ],
-  "example": "A child is killed by a careless driver. Married parents: they share $15,000, or $7,500 each. Unmarried parents who raised the child together: the mother gets $15,000 and the father $0. Yet under s 20(9)(b) the father counts as a parent for a claim for lost support. If the mother had already died, the child's brother or sister would take the $15,000, and the father still $0 unless he had raised the child in a marriage to someone else.",
-  "innocent": "Fatherhood was once hard to prove, so the law named the mother. Section 20(9) is limited to deducing relationships for s 20(8). The father may still claim funeral costs or lost support.",
+  "example": "A child is killed by a careless driver. Married parents share $15,000, or $7,500 each. For unmarried parents who raised the child together, the mother gets $15,000 and the father $0. Yet under s 20(9)(b) the father counts as a parent for a claim for lost support. If the mother had already died, a sole surviving sibling would take the $15,000 only if nobody qualified under s 21(2)(d).",
+  "innocent": "Section 20(9) is limited to working out family relationships for s 20(8). The father may still claim funeral costs or lost support.",
   "amended": "Searched all 2022 to 2026 Acts naming the Civil Law Act. Act 20 of 2022 changes s 20(10) and adds rules for adopted children; Act 5 of 2024 s 40 refers to s 21 but does not amend it. Section 21(2)(c) unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -569,11 +590,11 @@
   "current": "changed since 2021, but not on this point: Act 20 of 2022 s 79 updates the adoption reference in s 20(10); s 21 is unchanged. Act 20 of 2022 has been in force since 15 October 2024.",
   "lean": "B19_12",
   "theorems": [
-   "unmarried_father_gets_nothing: the father of an illegitimate child gets $0 whenever the mother is alive, or whenever he did not raise the child in a marriage to someone else",
-   "side_route: with the mother dead, a father who raised a minor child in another marriage can take the $15,000 (shared if his spouse also has a claim)",
+   "unmarried_father_gets_nothing: the father of an illegitimate child gets $0 if the mother survives, the child was an adult at death or the father did not treat the child as a child of the family in another marriage",
+   "side_route: a father who qualifies under s 21(2)(d) as the sole eligible claimant can take $15,000",
    "married_parents_split: married parents of a child with no spouse or children get $7,500 each",
-   "sibling_comes_before_father: if the mother is dead and the side route is closed, a lone brother or sister takes the whole $15,000 and the father $0",
-   "example_two_couples: $7,500 each for the married couple; $15,000 and $0 for the unmarried one"
+   "sibling_comes_before_father: if nobody qualifies under s 21(2)(a) to (d), a lone brother or sister takes the whole $15,000 and the father $0",
+   "example_two_couples: $7,500 each for the married couple, $15,000 and $0 for the unmarried one"
   ],
   "rechecked": "Corrected: s 21(2)(d) is a narrow route by which such a father can be paid, so the title, summary and proof no longer say he never is; ss 20 and 21 otherwise confirmed. Start dates checked on 22 December 2026."
  },
@@ -581,7 +602,7 @@
   "id": "B19-13",
   "title": "Six essential-service workers with no union cannot give a valid strike notice",
   "kind": "gap",
-  "summary": "Workers in most essential services may strike only after 14 days' notice. The notice must be signed by at least 7 of the employer's workers who are concerned in the strike, or by 7 representatives of their union. A workplace with 6 non-union workers cannot produce a valid notice, and striking without one carries up to $2,000, 12 months' jail, or both. They can join a union, and a strike in answer to an illegal lock-out needs no notice.",
+  "summary": "Workers in most essential services may strike only after at least 14 days’ notice. The notice must be signed by at least 7 of the employer’s workers concerned in the strike, or by 7 representatives of their union. An employer’s entire workforce of 6 non-union workers cannot produce a valid notice. Taking part in an illegal strike carries up to $2,000, 12 months’ jail, or both. Workers can join a union. Section 8 says a strike declared in consequence of an illegal lock-out is not deemed illegal under this Part.",
   "provisions": [
    {
     "act": "criminal-law-temporary-provisions-act",
@@ -609,23 +630,28 @@
    }
   ],
   "assumptions": [
-   "The employer has exactly 6 workers and none belongs to a union.",
-   "The work is an essential service in the First Schedule, such as private health services, and not water, gas or electricity, where strikes are banned outright.",
-   "The strike is not a reply to an illegal lock-out by the employer (s 8)."
+   "In the six-worker example the employer has exactly 6 workers and none belongs to a union.",
+   "The work is an essential service in the First Schedule, such as private health services, outside the outright bans on strikes in water, gas and electricity services.",
+   "The strike is not declared in consequence of an illegal lock-out under s 8.",
+   "Where enough signatures are available, Form 1 is delivered to the employer or manager.",
+   "A copy reaches the Commissioner within 3 days after notice is given.",
+   "The strike starts at least 14 days after notice and on or after the stated strike date.",
+   "The notice has not expired at the end of 30 days from its date.",
+   "No proceedings listed in s 6(10) are pending and no other prohibition applies."
   ],
-  "example": "A private clinic has 7 staff: all 7 sign, wait 14 days, and the notice is valid. A clinic with 6 staff: at most 6 signatures, 6 is less than 7, and there is no union to supply 7 representatives. No valid notice can exist, so any strike breaks s 6(2)(a), unless it answers an illegal lock-out.",
+  "example": "At a private clinic, 7 eligible workers concerned in the strike can sign Form 1, deliver it to the employer or manager and comply with the remaining notice requirements. If the employer has only 6 workers and none belongs to a union, there are at most 6 worker signatures and no union representatives to sign. They cannot meet s 6(5)(b), so striking without the required notice breaks s 6(2)(a).",
   "innocent": "Workers can join a union, whose representatives can sign for them. The number may simply show that a strike has real support.",
   "amended": "Searched all 2022 to 2026 Acts naming this Act. Act 18 of 2024 only extends the Act for 5 years; Act 26 of 2022 changes body sample rules. Section 6 unchanged.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 6(5)(b) allows only two kinds of signatures, and Form 1 has 7 numbered lines. Corrected: 'never lawfully' was too strong, because section 8 says a strike in answer to an illegal lock-out is not illegal and so needs no notice. Workers can also join a union and have 7 of its representatives sign. The rule therefore blocks an ordinary strike by a small non-union workplace, not every strike.",
-  "current": "unchanged since 2021",
+  "current": "Sections 6, 8 and 9 are unchanged since 2021. Act 18 of 2024 extended the Act for five years starting on 21 October 2024.",
   "lean": "B19_13",
   "theorems": [
-   "strike_possible_iff: without an illegal lock-out, a lawful strike is possible exactly when there are at least 7 workers or 7 union representatives",
-   "small_workplace_never: with 6 workers or fewer and no union, no valid notice can exist",
-   "example_six_seven: 6 workers cannot; 7 workers can; 6 workers with 7 union representatives can; 6 workers facing an illegal lock-out can"
+   "strike_possible_iff: assuming all other requirements are met and s 8 does not apply, the signature threshold can be met exactly when at least 7 eligible workers or 7 representatives of their union are available",
+   "small_workplace_never: with 6 workers or fewer and no union, the signature requirement cannot be met",
+   "example_six_seven: 6 workers alone cannot meet the signature requirement, but 7 eligible workers can, as can 7 union representatives for 6 workers"
   ],
   "rechecked": "Confirmed ss 6 to 9 and Form 1 with no amendment; the summary now gives the fine, the ways out and the condition that the 7 signers must be concerned in the strike."
  },
@@ -667,7 +693,7 @@
   "id": "B19-15",
   "title": "Accused of an offence? Giving your true address abroad can be enough for arrest",
   "kind": "oddity",
-  "summary": "For offences where police normally need a warrant, they may arrest a suspect who refuses to give a name and address. They may also arrest one who gives a residential address outside Singapore. Under this section a tourist who answers honestly can be arrested where a local who answers honestly cannot. The power is 'may', not 'must', and a 2024 change lets police release the person once the details are verified.",
+  "summary": "For offences where police normally need a warrant, they may arrest a suspect who refuses on demand to give a name, residential address or unique identification number. They may also arrest someone who gives a residential address outside Singapore or a detail they have reason to believe is false. Even when both give complete, truthful answers the officer has no reason to doubt, a tourist with an address abroad can be arrested where a local with a Singapore address cannot. Arrest is discretionary, and a 2024 change lets police release the person once the details are verified.",
   "provisions": [
    {
     "act": "criminal-procedure-code",
@@ -690,9 +716,11 @@
   ],
   "assumptions": [
    "The person is accused of, or is seen committing, a non-arrestable offence.",
-   "The tourist's only home is abroad, and no other power of arrest applies."
+   "The tourist's only home is abroad, and no other power of arrest applies.",
+   "An incomplete answer means refusal on demand to give a required detail.",
+   "In the address comparison, both people give complete answers the officer has no reason to believe are false."
   ],
-  "example": "Two people commit the same non-arrestable offence in front of an officer, and both give true names and addresses. The first lives in Singapore: s 65 gives no power to arrest. The second gives a true address abroad: s 65(2) lets the officer arrest at once.",
+  "example": "Two people commit the same non-arrestable offence in front of an officer. Both give their true names, residential addresses and unique identification numbers. The officer has no reason to believe any answer is false. The first gives a Singapore residential address, so s 65 gives no power to arrest. The second gives an address abroad, so s 65(2) permits immediate arrest.",
   "innocent": "A summons is hard to serve abroad and a visitor can leave. The power is may, not must, and the person can be released on a bond.",
   "amended": "Act 5 of 2024 s 8 amends s 65, adding identification numbers and allowing release without going to a station once details are verified. It leaves the words on an address outside Singapore in place. Its start date was not checked.",
   "wow": 4,

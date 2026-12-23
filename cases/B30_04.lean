@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 Fine caps for a company: ignoring the data centre regulator's notice $100,000, lying in reply $10,000.
 Provisions: Digital Infrastructure Act 2026, s 34(3) and s 51(1) and (3).
 Assumptions: the offender is a company; the silent one keeps operating the building; the lie is

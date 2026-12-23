@@ -53,3 +53,13 @@ Based on finding B01-01. It shows style; use the verified finding for the final 
 **ms** Pekerja bukan pemastautin cukai yang bekerja di Singapura tidak lebih daripada 60 hari dalam setahun tidak perlu membayar cukai atas gaji itu. Jika dia bekerja sehari lagi, seluruh gaji itu dikenakan cukai 15%. Dengan gaji $1,000 sehari, hari ke-61 membawa cukai $9,150. Lean membuktikan bahawa hasil ini mengikut kata-kata Akta Cukai Pendapatan 1947 (Income Tax Act 1947), termasuk seksyen 13(6), berdasarkan andaian yang disenaraikan.
 
 **ta** வரி நோக்கத்திற்கான சிங்கப்பூர்வாசி அல்லாத ஊழியர், ஓர் ஆண்டில் 60 நாள்கள் வரை சிங்கப்பூரில் வேலை செய்தால், அந்தச் சம்பளத்திற்கு வரி இல்லை. இன்னும் ஒரு நாள் வேலை செய்தால், முழுச் சம்பளத்திற்கும் 15% வரி விதிக்கப்படும். ஒரு நாள் சம்பளம் $1,000 என்றால், 61ஆம் நாளில் வரி $9,150 ஆகிறது. பட்டியலிடப்பட்ட அனுமானங்களின்கீழ், பிரிவு 13(6) உட்பட வருமான வரிச் சட்டம் 1947 (Income Tax Act 1947) சொற்களிலிருந்தே இந்த முடிவு கிடைக்கிறது என்று Lean நிரூபித்துள்ளது.
+
+## Every line must make sense to a stranger
+
+The owner on "One more tonne, and tax applies from the first.": "this sentence absolutely means nothing."
+
+- Say who does what, and what then happens: "A factory that emits under 25,000 tonnes of carbon a year pays no carbon tax. At 25,000, it pays for every tonne."
+- Name the thing: tonnes of carbon, income tax, a postal licence. Never "the first", "the excuse", "the line" or "either way" without saying what it refers to.
+- Write whole sentences with a verb. A clever short line that needs the picture to explain it fails.
+- Test: read it aloud, alone, to someone who has not seen the page. If they ask "what?", rewrite it.
+- Name the place and the person. Write "in Singapore", not "here", and say who the rule is about.

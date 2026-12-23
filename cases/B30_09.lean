@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 Leaking a scam order is punished harder than ignoring it, for individuals only.
 Provisions: Protection from Scams Act 2025, new s 6F(2) and s 6M(6), inserted by Act 21 of 2026.
 Assumptions: no reasonable excuse; one breach each; daily fines run only after conviction.

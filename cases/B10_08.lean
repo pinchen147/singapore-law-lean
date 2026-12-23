@@ -4,8 +4,11 @@
 Provisions: Companies Act 1967, s 76F(3) (approving a buyback knowing the company is not solvent) and
 s 403(1), (2)(a) (wilfully paying a dividend otherwise than out of profits).
 
-Assumptions: the director knows the facts and acts wilfully; solvency is reduced to assets covering
-liabilities (s 76F(4)(c)); only the criminal maximum in these two sections is compared.
+The company has no profits. Before payment its assets already fall short of liabilities,
+including contingent liabilities. The director knows this and approves the buyback or
+wilfully pays or permits the dividend. Only positive payments are compared.
+This is one sufficient ground for insolvency under s 76F(4)(c). The model does not decide
+solvency in other cases or address civil liability.
 -/
 namespace B10_08
 
@@ -28,8 +31,9 @@ def buyback (c : Company) (payment : Nat) : Cap :=
 def dividend (c : Company) (payment : Nat) : Cap :=
   if c.profits < payment then ⟨5000, 12⟩ else ⟨0, 0⟩
 
-/-- For every insolvent company without profits and every payment, the buyback route carries 20 times
-the fine and 3 times the jail of the dividend route. -/
+/-- For a company with no profits whose assets already fall short of liabilities,
+every positive payment in the model carries 20 times the maximum fine and 3 times
+the maximum jail term as a buyback compared with a dividend. -/
 theorem same_cash_different_cap (c : Company) (payment : Nat) (hp : 0 < payment)
     (insolvent : c.assets < c.liabilities) (noProfit : c.profits = 0) :
     (buyback c payment).fine = 20 * (dividend c payment).fine ∧

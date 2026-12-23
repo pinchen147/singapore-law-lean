@@ -1,9 +1,9 @@
 [
  {
   "id": "B14-01",
-  "title": "Refusing army leave can bring three years' jail; sacking the soldier, six months",
+  "title": "Refusing army leave can mean up to 3 years in jail. Firing over a call-up, up to 6 months",
   "kind": "penalty",
-  "summary": "An employer who does not give a worker leave for national service faces up to $5,000 and 3 years' jail. An employer who dismisses him because of national service faces up to $2,000 and 6 months, and can be ordered to pay him up to 3 months' salary. The boss who ends the job has the lighter maximum sentence.",
+  "summary": "An employer who fails to give a worker required leave for national service faces a fine of up to $5,000, up to 3 years' jail, or both. Outside the exceptions in s 22(1)(d) and (e), dismissal solely or mainly because of the service duty carries a fine of up to $2,000, up to 6 months' jail, or both. The court can also award the worker compensation of up to 3 months' remuneration at the last rate of pay. The boss who ends the job has the lighter maximum sentence.",
   "provisions": [
    {
     "act": "enlistment-act",
@@ -19,12 +19,15 @@
    }
   ],
   "assumptions": [
+   "The employee is subject to the Act and must report for national service.",
    "The dismissal is solely or mainly because of the service duty.",
-   "The two offences are compared by maximum fine and maximum jail.",
-   "The dismissal is a clean one, so that no separate refusal of leave is also charged."
+   "The employee has no additional operationally ready national service duty imposed by a court as punishment under s 22(1)(d).",
+   "The employee is not both called up for full-time service and hired only for an agreed fixed period.",
+   "The two offences are compared by maximum fine and maximum jail, excluding compensation.",
+   "The dismissal involves no separate refusal of leave."
   ],
   "example": "Boss A tells a reservist he cannot have leave for his two weeks of training: maximum $5,000 and 3 years. Boss B dismisses him over the same call-up: maximum $2,000 and 6 months, plus up to 3 months' pay to the worker.",
-  "innocent": "Refusing leave stops the soldier reporting, which harms defence directly, while dismissal mainly harms the worker, who can also get up to 3 months' pay. A dismissing boss might be charged under both sections if leave was also refused.",
+  "innocent": "Refusing leave can impede the soldier's reporting. A dismissed worker can also receive compensation of up to 3 months' remuneration. A dismissing boss might be charged under both sections if leave was also refused.",
   "amended": "Enlistment and Other Matters (Amendment) Act 2024 (No. 10 of 2024), s 13, changes the wording of ss 22(1)(c) and 23(1)(c) on volunteer forces only. The penalties in ss 22(4) and 23(2) are unchanged.",
   "wow": 4,
   "confidence": 5,
@@ -33,8 +36,8 @@
   "current": "changed since 2021, but not on this point: Act 10 of 2024, s 13(b), replaced the reference to the People's Defence Force and the Special Constabulary in ss 22(1)(c) and 23(1)(c) with “Singapore Armed Forces”. Act 10 of 2024 has been in force since 1 May 2024.",
   "lean": "B14_01",
   "theorems": [
-   "leave_covers_dismissal: every sentence a court may give for dismissing, it may also give for refusing leave",
-   "harsher_only_for_leave: any jail term above 6 and up to 36 months is open for refusing leave and closed for dismissal",
+   "leave_covers_dismissal: every nonzero combination of fine and jail within the dismissal ceilings, measured in whole dollars and months and excluding compensation, is within the refusal-of-leave ceilings",
+   "harsher_only_for_leave: any whole-month jail term above 6 and up to 36 months is within the refusal-of-leave ceiling and exceeds the dismissal ceiling",
    "six_times_the_jail: the maximum jail for refusing leave is six times that for dismissal"
   ],
   "rechecked": "Confirmed both penalties in ss 22(4) and 23(2); corrected the 'unchanged' label for Act 10 of 2024, added the compensation order to the summary and said 'can' in the title. Start dates checked on 22 December 2026."
@@ -96,7 +99,7 @@
   "id": "B14-03",
   "title": "As written, selling a foreign worker lunch is presumed an illegal job kickback",
   "kind": "oddity",
-  "summary": "Anyone who receives any sum from a foreign employee, outside five listed exceptions, is presumed to have taken it as payment for the person's job. Ordinary sales and rent are not among the exceptions. The offence carries up to $30,000 and 2 years' jail. Showing that the money was for lunch ends the presumption, and a court could read the words more narrowly.",
+  "summary": "Anyone who receives any sum from a foreign employee, outside five listed exceptions, is presumed to have taken it as payment for the person's job. Ordinary sales and rent are not among the exceptions. The offence carries a fine of up to $30,000, up to 2 years' jail or both. On conviction, the court must also order payment of an amount equal to the money illegally received. Showing that the money was for lunch ends the presumption, and a court could read the words more narrowly.",
   "provisions": [
    {
     "act": "employment-of-foreign-manpower-act",
@@ -123,7 +126,7 @@
    "The payment is outside paragraphs (a) to (e)."
   ],
   "example": "A hawker takes $5 for chicken rice from a Singaporean: no presumption. He takes $5 from a work permit holder: he is presumed to have taken it for the worker's job, until he proves it was for the rice.",
-  "innocent": "The presumption is easy to rebut, as a sale is obviously a sale, and prosecutors would not charge it. It is aimed at hidden kickbacks. A court could also read it down.",
+  "innocent": "Evidence of a genuine sale can rebut the presumption. The Act does not say whether prosecutors would charge such a case. A court could also read the words more narrowly.",
   "amended": "2022 to 2026 Acts mentioning this Act were searched. Act 26 of 2022, Act 31 of 2023 and Act 8 of 2025 amend other sections. Section 22A is unchanged.",
   "wow": 4,
   "confidence": 4,
@@ -170,13 +173,13 @@
    "The prosecution must still prove the other parts of the offence."
   ],
   "example": "A Singaporean friend stays in your spare room: nothing is presumed. A friend visiting from abroad stays there: you are presumed to have employed that friend until you prove otherwise.",
-  "innocent": "This is a deliberate tool for raids on worksites. A host can rebut it easily, and “employ” means using someone's service for work or training, so an ordinary visit is no offence.",
+  "innocent": "Section 6A separately provides for presumptions at work places. A host can rebut the presumption under s 6 by showing that the guest was simply visiting. To employ someone means to engage or use that person's services for work or training.",
   "amended": "Act 31 of 2023, s 66, only tidies the definition of “foreigner” (“citizen of Singapore”). Section 6 is unchanged in the 2022 to 2026 Acts searched.",
   "wow": 4,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "Section 6 covers “any premises”, and s 2 defines premises to include any building, land or vehicle. The similar presumption in the Immigration Act 1959, s 57(8), leaves out premises used solely as homes; s 6 has no such words. The presumption is rebuttable, covers employment only, and an ordinary visit is not “employment”. Exemption notices under s 4 were not checked.",
-  "current": "changed since 2021, but not on this point: Act 31 of 2023, s 66, added “of Singapore” after “citizen” in the definition of “foreigner” and defined “permanent resident of Singapore”. Section 6 itself is not amended. Act 31 of 2023 has been in force since 31 December 2024.",
+  "current": "Act 31 of 2023, s 66, added “of Singapore” after “citizen” in the definition of “foreigner” and defined “permanent resident of Singapore”. Section 6 itself is unchanged. Section 66(a) took effect on 31 December 2024 and s 66(b) on 1 December 2025.",
   "lean": "B14_04",
   "theorems": [
    "only_status_matters: whatever the place and whatever the reason for being there, the presumption depends only on the person being a foreigner",
@@ -189,7 +192,7 @@
   "id": "B14-05",
   "title": "Read literally, one unpaid day off can cost nearly three days' pay",
   "kind": "contradiction",
-  "summary": "For a month with unpaid leave, the Employment Act sets pay at monthly salary times days worked divided by days required. It counts a day of 5 hours or less as half a day when counting days worked, but does not say so for days required. Read literally, someone on $2,600 who works weekdays and Saturday mornings loses $300 for one day off, while the Act's own rate for one day's pay is about $109. It looks like a drafting slip, and a tribunal would probably count both sides alike.",
+  "summary": "For a month with unpaid leave, the Employment Act sets pay at monthly salary times days worked divided by days required. It counts a day of 5 hours or less as half a day when counting days worked, but does not say so for days required. Read literally, someone on $2,600 who works weekdays and Saturday mornings loses $300 for one day off, while the Act's own rate for one day's pay is about $109.",
   "provisions": [
    {
     "act": "employment-act",
@@ -213,10 +216,13 @@
   "assumptions": [
    "The half-day rule is applied only where s 20A(2) puts it, to days worked.",
    "The leave is unpaid leave under s 20A(1)(c).",
-   "The month has 22 full weekdays and 4 Saturdays of 5 hours or less, with 5½ days' work a week."
+   "The month has 22 full weekdays and 4 Saturdays of 5 hours or less, with 5½ days' work a week.",
+   "The example rounds to the nearest cent.",
+   "Lean rounds down to whole cents.",
+   "The general comparison uses unrounded fractions of monthly pay."
   ],
   "example": "Pay is $2,600 for 22 full weekdays and 4 Saturday mornings: 26 days required. Take one weekday off unpaid: worked 21 + (4 x ½) = 23. Pay = 23 / 26 x $2,600 = $2,300, a loss of $300. Counting Saturdays as half on both sides: 23 / 24 x $2,600 = $2,491.67, a loss of $108.33. One day's gross pay under the Third Schedule is 12 x $2,600 / (52 x 5.5) = $109.09.",
-  "innocent": "This is almost surely a drafting slip. In practice short days would be counted as half on both sides, and s 28(2) limits deductions for absence to one day's pay.",
+  "innocent": "The difference may be a drafting slip. Counting short days as half on both sides avoids it. Section 28(2) separately limits deductions for absence under s 27(1)(a).",
   "amended": "2022 to 2026 Acts naming the Employment Act were searched. Act 19 of 2025, s 7, amends s 26 only. Section 20A is unchanged.",
   "wow": 4,
   "confidence": 3,
@@ -226,8 +232,8 @@
   "lean": "B14_05",
   "theorems": [
    "lost_share: miss one full day and you lose that day plus half a day for every short day in the month, even though you worked the short days",
-   "always_loses_more: for every schedule with at least one full and one short day, the literal formula takes more than counting both sides alike",
-   "example_numbers: on $2,600 with 22 full days and 4 Saturday mornings, pay is $2,300.00 literally and $2,491.66 counted evenly",
+   "always_loses_more: before rounding, the literal formula takes a larger share of pay for every schedule with at least one full and one short day",
+   "example_numbers: rounding down to cents, pay is $2,300.00 literally and $2,491.66 counted evenly",
    "no_short_days_no_problem: with no short days the two methods always agree"
   ],
   "rechecked": "Confirmed s 20A(2), s 28(2), Third Schedule para 7 and the $300 and $109 figures; the title now says 'read literally' and the summary says it looks like a drafting slip."
@@ -261,14 +267,14 @@
    "Only the words of the Act are read.",
    "No exemption notice or regulation applies; those were not in the text read."
   ],
-  "example": "A 14-year-old girl flies to Bali with her parents without an exit permit. Read by its words, s 32 makes her liable to a $2,000 fine and each parent to another $2,000.",
-  "innocent": "Exemptions do this work. The proper authority can exempt people under s 29, and regulations deal with exit permits, so girls and short trips can be let off outside the Act. No one is likely to be charged.",
+  "example": "A 14-year-old girl who is a Singapore citizen flies to Bali with her two parents without a valid exit permit. Assuming no exemption applies, the words of s 32 expose her and each parent to a fine of up to $2,000, or up to $6,000 together.",
+  "innocent": "The proper authority can exempt people by notice under s 29. Regulations under s 37 can exempt groups of people or particular circumstances from the exit-permit rules. The Act alone does not establish whether this girl needs a permit for this trip.",
   "amended": "Act 10 of 2024, ss 11 and 12, amends s 32(1) and expressly allows regulations to exempt classes of people from s 32. The definition of “relevant child” is unchanged and still does not mention sex.",
   "wow": 4,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "The Act never mentions sex: not in “relevant child”, and not in “person subject to this Act”. So the words cover girls. Exemption notices, and since the 2024 amendment regulations, can excuse whole classes of people, and we have not read any. Present this as what the Act says, not as advice that girls need permits.",
-  "current": "changed since 2021, but not on this point: Act 10 of 2024 ss 11 and 12 make s 32(1) subject to regulations, which may exempt classes of people; Act 31 of 2023 s 67 restates “permanent resident”. The definition of “relevant child” is untouched. Act 10 of 2024 has been in force since 1 May 2024, and Act 31 of 2023 since 31 December 2024.",
+  "current": "Act 10 of 2024, ss 11 and 12, makes s 32(1) subject to regulations, which may exempt classes of people. Act 31 of 2023, s 67, restates the definition of “permanent resident”. The definition of “relevant child” is untouched. Act 10 of 2024 commenced on 1 May 2024. Section 67 of Act 31 of 2023 has been in force since 1 December 2025.",
   "lean": "B14_06",
   "theorems": [
    "sex_is_irrelevant: changing only the child's sex never changes the result under s 32",
@@ -281,7 +287,7 @@
   "id": "B14-07",
   "title": "As written, litter dumped from a car risks 25 times the maximum fine",
   "kind": "cliff",
-  "summary": "A first ordinary littering offence is capped at $2,000. Dumping or disposing of any refuse “from a vehicle” in a public place is capped at $50,000 and 12 months' jail, with no minimum amount of rubbish. A vehicle seized and proved to have been used can also be forfeited. The $2,000 littering offences cover litter from cars too, so a single cup would more likely be charged that way.",
+  "summary": "A first ordinary littering offence is capped at $2,000. On a first conviction, dumping or disposing of any refuse “from a vehicle” in a public place carries a fine of up to $50,000, up to 12 months' jail or both. The section sets no minimum amount of rubbish. A vehicle seized and proved to have been used can also be forfeited. The $2,000 littering offences cover litter from cars too.",
   "provisions": [
    {
     "act": "environmental-public-health-act",
@@ -312,16 +318,17 @@
    "“Disposes of any refuse” has no minimum size.",
    "The vehicle was seized under s 20(5).",
    "First conviction in both cases.",
-   "The item is not a deregistered vehicle, furniture or a bulky article, which have their own penalty."
+   "The item is not a deregistered vehicle, furniture or a bulky article, which have their own penalty.",
+   "The on-foot comparison involves no use of a vehicle for dumping under s 20(1)(b)."
   ],
-  "example": "Drop a drink cup while walking: maximum $2,000. Throw the same cup from a car window: the words of s 20 allow $50,000, 12 months' jail and loss of the car.",
-  "innocent": "The section is aimed at lorries dumping loads. Sections 17 and 19 also deal with litter from vehicles, so a cup from a car would normally be charged as littering, and courts may read “dump or dispose” as bulk dumping.",
+  "example": "Drop a drink cup on the street while walking, without using a vehicle, and the first conviction carries a fine of up to $2,000. Throw it from a car window and, on the literal reading of s 20, the first conviction carries a fine of up to $50,000, up to 12 months' jail or both. On the Public Prosecutor's application, the court must order forfeiture if the seized car is proved to have been used in the offence.",
+  "innocent": "Sections 17 and 19 also cover litter thrown from vehicles. A cup thrown from a car could therefore be charged as ordinary littering. A court could also read s 20 as covering only bulk dumping.",
   "amended": "Act 5 of 2023, s 6, widened s 20 to people who cause or permit dumping and to those who permit use of the vehicle. The fines in s 21(1) and the forfeiture rule in s 20(6) were not changed.",
   "wow": 3,
   "confidence": 3,
   "verdict": "holds with caveat",
   "reason": "“Dumps or disposes of any refuse … from a vehicle” has no minimum size, so the words reach a cup. But s 17 and s 19 also cover litter from vehicles, and s 19 names it directly, so the ordinary $2,000 charge is equally open and far more likely. A court may well read s 20 as aimed at bulk dumping. Forfeiture needs a seizure and an application by the Public Prosecutor.",
-  "current": "changed since 2021, but not on this point: Act 5 of 2023, s 6, now makes s 20(1)(a) read “dumps or disposes, or causes or permits the dumping or disposal, of any refuse …”, extends s 20(1)(b) to permitting use of a vehicle, and updates the licence wording in s 20(5). Act 31 of 2022, s 20(6), replaced s 21(7) on arrest warrants. Act 26 of 2026, s 86, updates a cross-reference in s 17(1)(h). The penalties in s 21(1) and forfeiture in s 20(6) are the same. Act 5 of 2023 has been in force since 1 July 2023 and Act 31 of 2022, s 20(6), since 1 November 2022; no start notice was found for Act 26 of 2026.",
+  "current": "Act 5 of 2023, s 6, extended s 20(1)(a) to causing or permitting dumping or disposal and s 20(1)(b) to permitting use of a vehicle. It also updated the licence wording in s 20(5). These changes commenced on 1 July 2023. Act 31 of 2022, s 20(6), replaced s 21(7) on arrest warrants on 1 November 2022. Act 26 of 2026, s 86, updates a cross-reference in s 17(1)(h). That change had not started by 22 December 2026. The penalties in s 21(1) and forfeiture in s 20(6) are unchanged.",
   "lean": "B14_07",
   "theorems": [
    "twenty_five_times: for the same item on a first conviction, the maximum fine from a vehicle is 25 times the ordinary one, whatever it weighs",
@@ -334,7 +341,7 @@
   "id": "B14-08",
   "title": "Under the work pass law, the illegal worker risks twice the boss's jail",
   "kind": "penalty",
-  "summary": "Under the Employment of Foreign Manpower Act, a person who employs a foreigner without a work pass faces up to 12 months' jail, even as a repeat offender. The foreigner who takes the job faces up to 2 years. The boss's fine is higher: $5,000 to $30,000, against up to $20,000. If the worker is also an immigration offender, such as an overstayer, the Immigration Act exposes the boss to up to 2 years as well.",
+  "summary": "Under the Employment of Foreign Manpower Act, an individual who employs a foreigner without a valid work pass faces up to 12 months' jail, even as a repeat offender. The foreigner who takes the job faces up to 2 years. If fined on a first conviction, the employer faces $5,000 to $30,000, against up to $20,000 for the worker. A repeat individual employer must pay $10,000 to $30,000 and serve one to 12 months. If the worker is also an immigration offender, such as an overstayer, the Immigration Act exposes the employer to up to 2 years as well.",
   "provisions": [
    {
     "act": "employment-of-foreign-manpower-act",
@@ -356,24 +363,26 @@
    }
   ],
   "assumptions": [
-   "Maximum jail terms under s 5 of this Act are compared.",
-   "Both are first offences over the same job, and the boss is an individual.",
-   "The worker is not an immigration offender. If he is, s 57(1)(e) of the Immigration Act 1959 also applies to the boss, with 6 months to 2 years.",
-   "The boss is not charged with abetting the worker's own offence under s 23(1)."
+   "Maximum jail terms under s 5 of the Employment of Foreign Manpower Act are compared.",
+   "The main comparison covers first offences over the same job, and the boss is an individual.",
+   "For the main comparison the worker is not an immigration offender.",
+   "Otherwise Immigration Act s 57(1)(e) can expose the employer to up to 2 years, with a presumptive minimum of 6 months.",
+   "The boss is not charged with abetting the worker's own offence under s 23(1).",
+   "No applicable exemption or due-diligence defence applies."
   ],
   "example": "A cafe owner hires a foreigner who has no valid work pass for the job. Under s 5, the owner's maximum jail is 12 months and the worker's is 24 months. If the worker was also overstaying, the owner could instead be charged under the Immigration Act, where the maximum is 24 months too.",
-  "innocent": "The boss's fine is higher and has a $5,000 minimum, and a repeat individual boss must be jailed for at least a month. Parliament may have wanted strong deterrence for workers too.",
+  "innocent": "A first-time individual employer who is fined faces at least $5,000. A repeat individual employer must be jailed for at least a month. The worker's 2-year maximum covers the work-pass offence alone. Separate immigration offences can carry longer terms.",
   "amended": "2022 to 2026 Acts mentioning this Act were searched. None amends s 5: unchanged.",
   "wow": 3,
   "confidence": 5,
   "verdict": "holds with caveat",
   "reason": "Section 5(6) and (7) say exactly this, and the employer's jail cap stays at 12 months for a repeat offender. But the first version compared bosses and workers in general and used a tourist as its example. Section 57(1)(e) and (1AA)(c) of the Immigration Act 1959 punish employing an immigration offender with 6 months to 2 years, and s 57(10)(c) shows that visit pass holders can be caught. So the gap is confined to charges under this Act. A boss who abets the worker's offence (s 23(1)) would also face the 2-year maximum.",
-  "current": "unchanged since 2021",
+  "current": "Employment of Foreign Manpower Act s 5 and the jail maximum in Immigration Act s 57(1AA)(c) are unchanged. Act 31 of 2023, s 57, amended Immigration Act s 57, including the references to s 36 in ss 57(1)(e) and 57(13). Section 57 has been in force since 31 December 2024.",
   "lean": "B14_08",
   "theorems": [
    "worker_double_always: under s 5, however many earlier convictions the boss has, the worker's maximum jail is double",
    "fines_run_the_other_way: the boss's maximum fine is $10,000 higher than the worker's",
-   "gap_closes_for_immigration_offenders: if the worker is also an immigration offender, the boss's maximum jail across the two Acts equals the worker's"
+   "gap_closes_for_immigration_offenders: if the worker is also an immigration offender, the employer's higher maximum under the two provisions equals the worker's 24-month maximum for the work-pass offence alone"
   ],
   "rechecked": "Corrected: the gap exists only within the work pass Act, because the Immigration Act gives bosses of immigration offenders up to 2 years; title, summary, example and proof now say so."
  },
@@ -404,10 +413,13 @@
   ],
   "assumptions": [
    "Only offences in this Part are compared.",
-   "A minimum salary order under s 71 exists for the underpayment comparison."
+   "A minimum salary order under s 71 exists for the underpayment comparison.",
+   "The model compares numerical penalty limits.",
+   "It does not decide whether a fine is compulsory or whether a court may impose neither a fine nor jail.",
+   "The alternative reading assumes that the fine is both optional and capped at $5,000."
   ],
-  "example": "A child is employed illegally and unharmed: up to $5,000 and 2 years. The child dies because of the breach: $5,000 and up to 2 years. The maximum rises by nothing.",
-  "innocent": "The words “shall be punished with a fine of $5,000” look meant to make the fine compulsory, so the floor may rise. Death would normally be prosecuted under workplace safety law or the Penal Code, which carry their own penalties.",
+  "example": "If a child is illegally employed and unharmed, the maximum is $5,000 and 2 years' jail. If the child dies because of the breach, the same maxima apply, but the $5,000 fine may be compulsory.",
+  "innocent": "The words “shall be punished with a fine of $5,000” may make the fine compulsory. Section 41 of the Interpretation Act generally treats a stated penalty as a maximum unless the law expressly says otherwise. Other laws, including the Penal Code, can also apply to a death.",
   "amended": "2022 to 2026 Acts naming the Employment Act were searched. None amends s 74 or s 71: unchanged.",
   "wow": 5,
   "confidence": 5,
@@ -416,9 +428,9 @@
   "current": "unchanged since 2021",
   "lean": "B14_09",
   "theorems": [
-   "death_adds_no_new_sentence: every sentence allowed when the child dies was already allowed when nobody was hurt",
-   "floor_rises: if the $5,000 fine is compulsory, that is the only difference",
-   "no_change_if_only_a_maximum: if the $5,000 is read as a maximum, the death case and the ordinary case allow exactly the same sentences",
+   "death_adds_no_new_sentence: every fine and jail term within the modelled limits for a death also falls within the ordinary limits",
+   "floor_rises: if a fixed $5,000 fine is compulsory, that is the only difference in the modelled limits",
+   "no_change_if_only_a_maximum: if the fine is both optional and capped at $5,000, the two modelled penalty ceilings coincide",
    "underpaying_can_cost_more: a second underpayment offence can be fined more than any sentence s 74 allows for a death"
   ],
   "rechecked": "Confirmed the equal ceilings and no amendment; added the Interpretation Act s 41 reading, on which even the fine is not compulsory, to the record and the proof."
@@ -427,7 +439,7 @@
   "id": "B14-10",
   "title": "A guardian needs court leave to spend over $100 a month of a child's income",
   "kind": "oddity",
-  "summary": "Under a 1934 Act, a guardian managing a child's property may use its income for the child's upkeep and schooling. Above $100 a month, the guardian needs the court's permission. The limit is a fixed dollar amount, however rich the child is. A will, a trust or a court order can give wider powers.",
+  "summary": "A guardian of a child's property may use its income to make reasonable provision for the child's upkeep and schooling, taking account of the child's circumstances and standard of living. Spending more than $100 a month for those purposes requires court permission. The limit is a fixed dollar amount, however rich the child is. A will, a trust or a court order can give wider powers.",
   "provisions": [
    {
     "act": "guardianship-of-infants-act",
@@ -438,21 +450,23 @@
   ],
   "assumptions": [
    "The guardian acts under this Act alone.",
-   "No will, trust or court order gives wider power."
+   "No will, trust or court order gives wider power.",
+   "Each proposed expenditure is otherwise reasonable given the child's circumstances and standard of living.",
+   "Lean models whole dollars per month."
   ],
-  "example": "A child's flat earns $3,000 a month in rent. The guardian may spend $100 of it on food and school. Spending $101 needs a court's leave.",
+  "example": "A child's flat earns $3,000 a month in rent. If $100 is reasonable for the child's food and schooling, the guardian may spend it without court permission. Spending $101 needs the court's permission.",
   "innocent": "The cap protects children from guardians who raid their money, and a court can approve a larger regular sum. Wills and trusts often give wider powers.",
   "amended": "Act 18 of 2023 amends this Act (for example s 14 replaces s 11), and Act 3 of 2022, s 43, adds s 5A on child access. Neither changes s 18: unchanged.",
   "wow": 4,
   "confidence": 5,
   "verdict": "holds",
   "reason": "Section 18(1) sets a flat $100 a month whatever the child's wealth, in the same sentence that tells the guardian to have regard to the child's “station in life”. A court can allow more, s 19 lets it hand over a small estate with full discretion, and wills or trusts may give wider powers: trustees can spend reasonable income under s 33 of the Trustees Act 1967 with no dollar limit.",
-  "current": "changed since 2021, but not on this point: Act 3 of 2022 s 43 and Act 18 of 2023 amend other sections of the Act. Section 18 is untouched.",
+  "current": "Act 25 of 2021, s 132, replaced “leave” with “permission” in s 18(1) on 15 October 2024. The $100 ceiling is unchanged. Act 3 of 2022, s 43, and Act 18 of 2023 amend other sections.",
   "lean": "B14_10",
   "theorems": [
-   "most_is_100: at any income of $100 a month or more, the most a guardian may spend without a court is exactly $100",
-   "rest_is_locked: all income above $100 a month has to wait for a court",
-   "example_flat: from $3,000 a month in rent, $100 is allowed, $101 is not, and $101 with leave is"
+   "most_is_100: assuming the expenditure is otherwise reasonable, the ceiling without court permission is $100 when monthly property income is at least $100",
+   "rest_is_locked: income above $100 a month cannot be spent on the child's upkeep and schooling without court permission",
+   "example_flat: from $3,000 a month in rent, reasonable spending of $100 is allowed without court permission and $101 requires permission"
   ],
   "rechecked": "Confirmed s 18(1) is unedited; the title now says it is the child's income, not the guardian's own money, and drops 'orphan', which the Act does not require; the wider power of trustees is noted."
  },
@@ -460,7 +474,7 @@
   "id": "B14-11",
   "title": "A court's own inquiry can fine an extorting officer only $100 per offence",
   "kind": "penalty",
-  "summary": "A District Judge may hold a summary inquiry into a Family Justice Courts officer charged with extortion under colour of court process. The fine in that inquiry is capped at $100 for each offence, and the State Courts and Supreme Court have the same cap. A first littering offence can cost $2,000. The officer can also be ordered to repay the money and pay damages, and can still be prosecuted for extortion under the Penal Code.",
+  "summary": "A District Judge may hold a summary inquiry into a Family Justice Courts officer charged with extortion while claiming to act under the court's authority. The judge must be designated as a Family Court or Youth Court judge and nominated by the Presiding Judge of the Family Justice Courts. The fine in that inquiry is capped at $100 for each offence, and the State Courts and Supreme Court have the same cap. A first littering offence can cost $2,000. The officer can also be ordered to repay the money and pay damages, and can still be prosecuted for extortion under the Penal Code.",
   "provisions": [
    {
     "act": "family-justice-act",
@@ -498,7 +512,7 @@
    "Repayment and damages are treated as separate from the fine."
   ],
   "example": "An officer extorts $1,000 from a litigant. In this inquiry the officer can be ordered to repay the money and fined at most $100. Someone who drops a tissue can be fined up to $2,000.",
-  "innocent": "This is a quick disciplinary route. The officer must also repay, pay damages and can be barred from office, and ordinary criminal law on extortion and corruption can still be used.",
+  "innocent": "The judge may order repayment, damages and costs. An officer is disqualified from serving in the Family Justice Courts if the judge finds that the officer wilfully and corruptly demanded or accepted an unauthorised fee or reward while carrying out the duties or exercising the powers listed in s 44(4). Ordinary criminal law can also apply.",
   "amended": "Act 18 of 2023 amends many sections of the Family Justice Act but not s 44. No 2022 to 2026 Act was found that amends s 67 of the State Courts Act or s 78 of the Supreme Court of Judicature Act. Unchanged.",
   "wow": 3,
   "confidence": 5,
@@ -627,9 +641,9 @@
  },
  {
   "id": "B14-15",
-  "title": "Public health law still lists matches with vitriol, aquafortis and gunpowder",
+  "title": "Public health law still lists lucifer matches with vitriol, aquafortis and gunpowder",
   "kind": "oddity",
-  "summary": "The Act's definition of “dangerous substance” names aquafortis, vitriol and lucifer matches, old names for nitric acid, sulfuric acid and friction matches. Taking a dangerous substance to a disposal facility for disposal without written permission can bring a fine of up to $10,000 and 12 months' jail.",
+  "summary": "The Act's definition of “dangerous substance” expressly names aquafortis, vitriol and lucifer matches. Taking a dangerous substance to a disposal facility for disposal without written permission can bring a fine of up to $10,000 and 12 months' jail.",
   "provisions": [
    {
     "act": "environmental-public-health-act",
@@ -646,16 +660,17 @@
   ],
   "assumptions": [
    "An ordinary match counts as a “lucifer match”.",
-   "The definition has no minimum quantity."
+   "The definition sets no minimum quantity for lucifer matches.",
+   "No exemption under s 110 applies."
   ],
-  "example": "Take a bag of old newspapers to a disposal facility: s 29 does not apply. Put a box of matches in the bag: written permission is needed, on pain of up to 12 months' jail.",
-  "innocent": "The old words still have a clear meaning, namely nitric acid, sulfuric acid and friction matches. Nobody would prosecute over one matchbox.",
+  "example": "Take a bag of old newspapers to a disposal facility for disposal and s 29 does not apply. Put a box of lucifer matches in the bag and you need written permission, on pain of up to 12 months' jail.",
+  "innocent": "The Act does not define these old names further. Applying the rule to ordinary matches assumes they count as lucifer matches.",
   "amended": "Acts 5 and 12 of 2023, 7 of 2025 (s 341) and 15 of 2026 (s 20(6)) amend other definitions in s 2. The definition of “dangerous substance” and s 29 are not amended.",
   "wow": 3,
   "confidence": 4,
   "verdict": "holds with caveat",
   "reason": "The definition lists lucifer matches by name with no minimum quantity, and s 29(1) applies to any dangerous substance taken to a disposal facility. Putting matches in a household bin is not what s 29(1) describes unless they are brought to the facility, and nobody would prosecute one box. There is nothing to calculate, so there is no Lean file.",
-  "current": "changed since 2021, but not on this point: Acts 5 and 12 of 2023, 7 of 2025 and 15 of 2026 change other definitions in s 2 (cleaning and waste work, food, common property, owner). “Dangerous substance”, “disposal facility” and s 29 are the same. The 2023 changes are in force; we did not trace the dates of the 2025 and 2026 edits.",
+  "current": "Changed since 2021. Act 3 of 2021, s 97(6), changed the explosives reference in paragraph (b) of “dangerous substance” from 1 July 2025. Acts 5 and 12 of 2023, 7 of 2025 and 15 of 2026 change other definitions in s 2. The list in paragraph (a), the definition of “disposal facility” and s 29 are unchanged.",
   "lean": "",
   "theorems": [],
   "rechecked": "Confirmed the definition and s 29 word for word and read every later amendment to s 2, none of which touches them; corrected the 'unchanged' label. Start dates checked on 22 December 2026."

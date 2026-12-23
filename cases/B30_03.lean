@@ -1,5 +1,5 @@
 /-!
-These sections had not started, as far as we could find, in December 2026; the model shows what they will do.
+These sections had not started by 22 December 2026; the model shows what they will do.
 Fine caps for a cloud company: defying an emergency order $50,000, no licence $100,000 or more.
 Provisions: Digital Infrastructure Act 2026, s 18(4) and s 7(2); Schedule, para 3 (revenue line).
 Assumptions: the offender is a company, so jail cannot be imposed on it; one offence each.

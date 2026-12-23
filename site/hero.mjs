@@ -61,8 +61,8 @@ if (slide('B12-01')) {
     [((10 * i + j : Nat) : Int), if 0 < p.jail then 1 else 0, p.jail, p.fine, if p.jail = q.jail ∧ p.fine = q.fine then 1 else 0]`), (r) => `${items[Math.floor(r[0] / 10)]},${buyers[r[0] % 10]}`);
 }
 if (slide('B09-01')) states('B09-01', lean(['B09_01', 'Hero_B09_01'], '', `(List.range 41).map fun (n : Nat) =>
-  let p := Hero_B09_01.penalty 2000 n
-  [(n : Int), if Hero_B09_01.unlicensedEggs 2000 n = 0 then 0 else 1, p.jail, p.fine, if (B09_01.StrictOffence (B09_01.tray n)) ↔ 0 < p.jail then 1 else 0]`));
+  let p := Hero_B09_01.penalty n
+  [(n : Int), if 0 < p.jail then 1 else 0, p.jail, p.fine, if B09_01.maxJailToday n false = p.jail then 1 else 0]`));
 
 const same = JSON.stringify(hero) === before;
 if (process.argv.includes('--check')) {

@@ -4,8 +4,8 @@
 Provisions: Maritime and Port Authority of Singapore Act 1996, ss 2, 97A(6), 102(2), 111(2)(b); Act 40 of 2017, s 9
 (not started); Act 20 of 2024, s 40; Act 17 of 2025, s 6(a), (g), (h).
 
-Assumptions: the 2024 Act started on 1 April 2025, before the 2025 Act was passed. No start notice was found for the
-parts of the 2025 Act modelled here, so the last stage may not have come yet.
+Assumptions: the 2024 Act started on 1 April 2025, before the 2025 Act was passed. The parts of the
+2025 Act modelled here had not started by 22 December 2026, so the last stage has not come yet.
 -/
 namespace R1_05
 
