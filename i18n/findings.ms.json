@@ -4551,5 +4551,26 @@
    "Persetujuan Presiden diminta untuk membentangkan Rang Undang-undang itu.",
    "Tempoh 30 hari itu tidak dipendekkan atau dilanjutkan."
   ]
+ },
+ "B31-01": {
+  "title": "Seperti yang tertulis, “export” (eksport) dan “re-export” (eksport semula) bercanggah dalam undang-undang perdagangan hidupan liar",
+  "summary": "Akta spesies terancam menyatakan bahawa “export” (eksport) tidak termasuk “re-export” (eksport semula). Kemudian Akta itu mentakrifkan “re-export” sebagai “export” sesuatu yang pernah diimport. Katakan satu barang dilindungi pernah diimport dan kini dihantar ke luar negara. Jika penghantaran itu eksport, ia juga eksport semula, dan eksport semula bukan eksport. Jika ia bukan eksport, ia tidak boleh menjadi eksport semula, jadi mengikut takrif ia eksport juga. Tiada jawapan yang memenuhi kedua-dua takrif. Mahkamah berkemungkinan besar akan membaca “export” dalam takrif kedua dengan maksud biasanya.",
+  "example": "Sebuah kotak gading berukir diimport ke Singapura bertahun-tahun dahulu. Pemiliknya kini menghantarnya kepada pembeli di luar negara. Jika dipanggil eksport, ia menjadi eksport semula, sedangkan eksport tidak termasuk eksport semula. Jika dikatakan bukan eksport, ia bukan juga eksport semula, jadi mengikut takrif pertama ia eksport juga.",
+  "caveat": "Ini kesilapan penggubalan yang maksudnya jelas: eksport semula ialah menghantar ke luar negara sesuatu yang pernah diimport. Kedua-duanya memerlukan permit di bawah seksyen 4, jadi kesilapan ini jarang membawa kesan. Takrif itu juga tidak terpakai jika “the context otherwise requires” (konteksnya menghendaki makna lain).",
+  "assumptions": [
+   "Takrif dalam seksyen 2 digunakan perkataan demi perkataan, walaupun takrif itu tidak terpakai jika “the context otherwise requires” (konteksnya menghendaki makna lain).",
+   "“The export of” dalam takrif “re-export” menggunakan perkataan “export” yang ditakrifkan.",
+   "Barang itu ialah spesies berjadual, pernah diimport dan bukan dalam transit."
+  ]
+ },
+ "B31-02": {
+  "title": "Akta Pekerjaan mentakrifkan “employee” (pekerja) dan “contract of service” (kontrak perkhidmatan) dengan merujuk satu sama lain",
+  "summary": "Di bawah Akta Pekerjaan, pekerja ialah orang yang bekerja di bawah “contract of service” (kontrak perkhidmatan). Kontrak perkhidmatan pula ialah perjanjian untuk mengambil seseorang bekerja “as an employee” (sebagai pekerja). Setiap takrif merujuk kepada yang satu lagi, jadi kedua-duanya sahaja tidak dapat menentukan sama ada seseorang itu pekerja. Mengatakan semua orang pekerja memenuhi kedua-dua takrif, dan mengatakan tiada sesiapa pekerja pun memenuhinya. Mahkamah mengisi kekosongan ini dengan ujian daripada kes-kes lalu.",
+  "example": "Seorang penghantar menghantar makanan untuk sebuah syarikat. Adakah dia pekerja? Hanya jika ada kontrak perkhidmatan. Adakah kontrak perkhidmatan? Hanya jika dia bersetuju bekerja sebagai pekerja. Takrif itu berpusing semula.",
+  "caveat": "Undang-undang pekerjaan lazimnya ditulis begini. Soalan itu diserahkan kepada mahkamah, yang melihat perkara seperti kawalan, peralatan dan siapa yang menanggung risiko. Sesetengah pekerja mempunyai undang-undang sendiri, seperti Akta Pekerja Platform 2024.",
+  "assumptions": [
+   "Hanya bahagian teras setiap takrif digunakan. Perantis, pekerja manual, pegawai Kerajaan dan kumpulan yang dikecualikan diketepikan.",
+   "Kedua-dua perkataan itu tidak diberi makna dari luar Akta, walaupun mahkamah berbuat demikian."
+  ]
  }
 }

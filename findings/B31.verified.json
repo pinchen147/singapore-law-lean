@@ -1,0 +1,89 @@
+[
+ {
+  "id": "B31-01",
+  "title": "As written, “export” and “re-export” contradict each other in the wildlife trade law",
+  "kind": "contradiction",
+  "summary": "The Endangered Species Act says “export” does not include “re-export”. It then defines “re-export” as the “export” of something that was imported before. Take a protected item that was imported earlier and is now sent abroad. If sending it out is an export, it is also a re-export, and a re-export is not an export. If it is not an export, it cannot be a re-export, so nothing stops it being an export. No answer fits both definitions. A court would very probably read “export” in the second definition in its ordinary sense.",
+  "provisions": [
+   {
+    "act": "endangered-species-import-and-export-act",
+    "file": "section-002",
+    "label": "Endangered Species (Import and Export) Act 2006, s 2(1), “export”",
+    "quote": "means to take or cause to be taken out of Singapore by land, sea or air any scheduled species other than any scheduled species in transit in Singapore, but does not include re-export"
+   },
+   {
+    "act": "endangered-species-import-and-export-act",
+    "file": "section-002",
+    "label": "Endangered Species (Import and Export) Act 2006, s 2(1), “re-export”",
+    "quote": "means the export of any scheduled species that has previously been imported"
+   },
+   {
+    "act": "endangered-species-import-and-export-act",
+    "file": "section-004",
+    "label": "Endangered Species (Import and Export) Act 2006, s 4(1)",
+    "quote": "Any person who imports, exports, re-exports or introduces from the sea any scheduled species without a permit shall be guilty of an offence"
+   }
+  ],
+  "assumptions": [
+   "The section 2 definitions are applied word for word, although they give way if “the context otherwise requires”.",
+   "“The export of” in the definition of “re-export” uses the defined word “export”.",
+   "The item is a scheduled species, was imported before and is not in transit."
+  ],
+  "example": "A carved ivory box was imported into Singapore years ago. The owner now sends it to a buyer abroad. Call it an export, and it becomes a re-export, which an export cannot be. Say it is not an export, and it is not a re-export either, so by the first definition it is an export after all.",
+  "innocent": "This is a drafting slip with an obvious meaning: a re-export is sending abroad something that was imported before. Both need a permit under section 4, so the slip would rarely matter. The definitions also give way where “the context otherwise requires”.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Both definitions read in full, in the 2020 Revised Edition and in the text as amended to December 2026.",
+  "current": "changed since 2021, but not on this point: Act 21 of 2022 amended s 2 and replaced s 4 from 1 November 2022, and Act 15 of 2026 amended s 2 from 1 July 2026. Both definitions are unchanged, and exporting or re-exporting without a valid permit is still an offence.",
+  "lean": "B31_01",
+  "theorems": [
+   "nothing_is_a_reexport: under the two definitions, nothing is ever a re-export",
+   "no_answer_fits: for something imported before and now sent abroad, no answer to “is it an export?” and “is it a re-export?” satisfies both definitions",
+   "repair_works: if “re-export” is defined by “taking out” instead of “the export of”, both words have an answer every time"
+  ]
+ },
+ {
+  "id": "B31-02",
+  "title": "The Employment Act defines “employee” and “contract of service” by pointing each at the other",
+  "kind": "oddity",
+  "summary": "Under the Employment Act, an employee is a person who works under a “contract of service”. A contract of service is an agreement to employ someone “as an employee”. Each definition sends you to the other, so the two alone cannot tell you whether a particular worker is an employee. Calling every worker an employee fits both definitions, and so does calling nobody one. Courts fill the gap with tests from past cases.",
+  "provisions": [
+   {
+    "act": "employment-act",
+    "file": "section-002",
+    "label": "Employment Act 1968, s 2(1), “employee”",
+    "quote": "means a person who has entered into or works under a contract of service with an employer"
+   },
+   {
+    "act": "employment-act",
+    "file": "section-002",
+    "label": "Employment Act 1968, s 2(1), “contract of service”",
+    "quote": "means any agreement, whether written or oral, express or implied, whereby one person agrees to employ another as an employee and that other agrees to serve his or her employer as an employee"
+   },
+   {
+    "act": "employment-act",
+    "file": "section-002",
+    "label": "Employment Act 1968, s 2(1), “employer”",
+    "quote": "means any person who employs another person under a contract of service"
+   }
+  ],
+  "assumptions": [
+   "Only the core of each definition is used. Apprentices, workmen, Government officers and the excluded groups are set aside.",
+   "Neither word is given a meaning from outside the Act, although courts do give them one."
+  ],
+  "example": "A rider delivers food for a company. Is the rider an employee? Only if there is a contract of service. Is there a contract of service? Only if the rider agreed to work as an employee. The definitions go round again.",
+  "innocent": "This is a common way to write employment laws. It leaves the question to the courts, which look at things like control, tools and who bears the risk. Some workers have their own law, such as the Platform Workers Act 2024.",
+  "wow": 4,
+  "confidence": 5,
+  "verdict": "holds with caveat",
+  "reason": "Both definitions read in full, in the 2020 Revised Edition and in the text as amended to December 2026.",
+  "current": "changed since 2021, but not on this point: Act 19 of 2021 amended s 2 from 29 May 2022. Both definitions are unchanged.",
+  "lean": "B31_02",
+  "theorems": [
+   "everyone_fits: calling everyone who has such a deal an employee satisfies both definitions",
+   "nobody_fits: saying that nobody is an employee satisfies both definitions too",
+   "words_do_not_settle_it: for any deal, the two definitions alone do not settle whether the worker is an employee"
+  ]
+ }
+]
