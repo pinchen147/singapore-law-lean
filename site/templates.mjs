@@ -3,7 +3,7 @@ import { TOPICS, topicsOf } from './topics.mjs';
 import { chartCard, compareCard, format } from './chart.mjs';
 import { diagramCard } from './diagram.mjs';
 import { stageCard, sceneOf, tile } from './stage.mjs';
-import { startOf } from './start.mjs';
+import { startOf, startsOf } from './start.mjs';
 
 const SITE = 'https://singapore-law-lean.pinchen.me';
 const REPO = 'https://github.com/pinchen147/singapore-law-lean';
@@ -45,6 +45,7 @@ const sgd = (s) => (typeof s === 'string' ? s.replace(/(?<![A-Za-z])\$(?=\d)/g, 
 // Reads the free text of `current`: which of six things does it say about the words this finding rests on?
 export function stateOf(current) {
   if (/^unknown\b/i.test(current)) return 'unknown';
+  if (/^not started\b/i.test(current)) return 'waiting';
   if (/^(changed( since 2021)?: )?(new|created|enacted)\b/i.test(current)) return /No start date is given|; start date not in|start date of Part|date to be notified/i.test(current) ? 'waiting' : 'new';
   if (/^unchanged\b/i.test(current) || /^changed since 2021, but not on\b/i.test(current)) return 'same';
   return !/, in force \d/i.test(current) && /start date[^.]*\bnot in\b|date set by Gazette notice, which is not in/i.test(current) ? 'later' : 'changed';
@@ -91,15 +92,18 @@ export function makeSite(data) {
     const list = Object.entries(starts).filter(([, x]) => x.findings?.includes(f.id)).map(([id, x]) => {
       const own = quoted.filter((p) => p.act === id);
       const name = laterNames.get(id) || own.map((p) => cite(p.label).act).find(Boolean) || id.replace(/^\d+\/\d+-/, '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase()) + ` ${id.slice(0, 4)}`;
-      return { ...x, name, quoted: own.length > 0, start: startOf(x, f.id, own.map((p) => +(/^section-0*(\d+)/.exec(p.file)?.[1] ?? 0)).filter(Boolean)) };
+      const parts = startsOf(x, f.id);
+      return { ...x, name, quoted: own.length > 0, parts, named: !!parts[0].sections, start: startOf(x, parts) };
     });
-    let state = f.current ? stateOf(f.current) : '';
+    let state = f.state ?? (f.current ? stateOf(f.current) : ''); // data/states.json has the final word.
     const main = list.some((x) => x.quoted) ? list.filter((x) => x.quoted) : list;
-    if (main.length && state !== 'same' && state !== 'unknown') {
-      const fresh = state === 'new' || state === 'waiting';
-      if (main.every((x) => ['on', 'in'].includes(x.start))) state = fresh ? 'new' : 'changed';
-      else if (main.some((x) => ['out', 'not', 'none'].includes(x.start))) state = fresh ? 'waiting' : main.some((x) => ['on', 'in'].includes(x.start)) ? 'changed' : 'later';
-      else if (state === 'later' && main.some((x) => ['on', 'in'].includes(x.start))) state = 'changed';
+    if (!f.state && main.length && state !== 'same' && state !== 'unknown') {
+      const fresh = state === 'new' || state === 'waiting', all = main.flatMap((x) => x.parts.map((p) => p.start));
+      if (all.every((x) => x === 'on')) state = fresh ? 'new' : 'changed';
+      else if (all.some((x) => ['from', 'not', 'none'].includes(x))) state = fresh ? 'waiting' : all.includes('on') ? 'changed' : 'later';
+      else if (state === 'later' && all.includes('on')) state = 'changed';
+      // Every notice was seen and the change has not started: the words are new, or the older words still stand.
+      if (state === 'later' && !all.includes('none')) state = quoted.every((p) => starts[p.act]) ? 'waiting' : 'pending';
     }
     return [f, { state, list, top: state === 'same' ? list.filter((x) => x.quoted) : main }];
   }));
@@ -161,17 +165,14 @@ export function makeSite(data) {
     // One menu for the whole site: a summary, and a list of links or buttons. app.js adds the arrow keys.
     const pickerHtml = (cls, label, now, items) => `<details class="menu ${cls}"><summary><span class="label${cls === 'lang' ? ' vh' : ''}">${t(label)}: </span><span class="now">${now}</span></summary><ul>${items}</ul></details>`;
 
-    // "What is Lean?": odd + odd = even, one still picture and the proof in words, as in cases/Explainer.lean.
-    const proof = `<a href="${REPO}/blob/main/cases/Explainer.lean">${t('lean.file')}</a>`;
-    // 3 + 5 = 8 in dots. Each odd number is pairs and one left over, in red; in the sum the two left over stand together.
-    const dot = (x, y, one) => `<circle${one ? ' class="one"' : ''} cx="${x}" cy="${y}" r="15"/>`, pairs = (...xs) => xs.map((x) => dot(x, 24) + dot(x, 64)).join('');
-    const sum = `<svg viewBox="0 0 540 136" role="img" aria-label="3 + 5 = 8">${pairs(50)}${dot(90, 64, 1)}${pairs(190, 230)}${dot(270, 64, 1)}${pairs(370, 410, 450)}${dot(490, 24, 1)}${dot(490, 64, 1)}${[[70, 3], [140, '+'], [230, 5], [320, '='], [430, 8]].map(([x, c]) => `<text x="${x}" y="126">${c}</text>`).join('')}</svg>`;
+    // "What is Lean?": one false claim and the short proof against it, as in cases/Explainer.lean.
+    const example = `<div class="example"><div><p class="claim">${t('lean.claim')}</p><p class="verdict">${t('lean.verdict')}</p><p>${t('lean.why')}</p></div>${lean.Explainer ? `<div><p class="as">${t('lean.same')}</p><pre class="lean" lang="en" tabindex="0"><code>${leanHtml(lean.Explainer)}</code></pre></div>` : ''}</div>
+<p>${t('lean.check')}</p>`;
     const leanDialog = `<dialog id="lean" aria-labelledby="lean-title"><div class="inside">
 <header><h2 id="lean-title">${t('nav.lean')}</h2><button type="button" class="x"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span class="vh">${t('lean.close')}</span></button></header>
-<div class="body"><p>${t('lean.tag')}</p><p class="claim">${t('lean.claim')}</p>
-<div class="sum">${sum}</div>
-<p>${t('lean.why')}</p><p><strong>${t('lean.verdict')}</strong></p>
-<p>${t('lean.law')} ${proof}</p></div>
+<div class="body"><p>${t('lean.tag')}</p>
+${example}
+<p>${t('lean.law')}</p></div>
 </div></dialog>`;
 
     // The box that a finding or a reference opens in. app.js fills it from the row and from the finding's own page.
@@ -251,16 +252,23 @@ ${leanDialog}${body.includes('data-open') && !body.includes('class="sheet readin
 
     const day = (iso, key) => new Intl.DateTimeFormat(missing(key) || code === 'en' ? 'en-SG' : tag, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
     // Only pages we opened are linked. The rest are named as what they are.
-    const source = (x) => (!x.source ? '' : x.source_kind === 'official' ? ` <a href="${esc(x.source)}">${t('start.source', { host: new URL(x.source).hostname.replace(/^www\./, '') })}</a>` : ` ${t('start.unopened')}`);
-    const started = (x) => `${en(x.name)}: <strong>${t(`start.${x.start}`, { date: x.date ? day(x.date, `start.${x.start}`) : '' })}</strong>`;
+    const sourceOf = (x) => (!x.source ? '' : x.source_kind === 'official' ? ` <a href="${esc(x.source)}">${t('start.source', { host: new URL(x.source).hostname.replace(/^www\./, '') })}</a>` : ` ${t('start.unopened')}`);
+    const source = (x) => [...new Map([...x.parts.filter((p) => p.source).map((p) => ({ source: p.source, source_kind: 'official' })), x].map((y) => [y.source, y])).values()].map(sourceOf).join('');
+    // The Act, then each section the finding uses with its own date. An Act that started in one go needs no more than its date.
+    const when = (x) => `<strong>${t(`start.${x.start}`, { date: x.date ? day(x.date, `start.${x.start}`) : '' })}</strong>`;
+    const started = (x) => {
+      if (!x.named) return `${en(x.name)}: ${when(x)}.${x.sections ? ` ${en(note(x.sections))}` : ''}`;
+      const parts = x.parts.map((p) => `${en(sentence(p.sections))}: ${when(p)}.`).join(' ');
+      return `${en(x.name)}: ${x.status === 'partly in force' ? `${when({ start: x.start })}. ` : ''}${parts}`;
+    };
     // Yes, changed, or we could not tell; then why; then the technical note.
     const stillLaw = (f) => {
-      const { state, list } = law.get(f), stale = list.length && /start(s| date)|came into force|not in (our|the) (files|text)/i.test(f.current);
-      const sure = list.some((x) => ['on', 'in'].includes(x.start)) || /in force (since|from|\d)/i.test(f.current);
-      const answer = ['same', 'changed'].includes(state) ? state : state === 'new' && sure ? 'new' : 'unsure';
-      const own = /^(unchanged( since 2021)?|changed|unknown)$/i.test(f.current) ? '' : `<p>${stale ? `${t('finding.now.before')} ` : ''}${en(note(f.current))}</p>`;
-      const dates = list.length ? `<p>${t('start.title', { date: day(list[0].checked, 'start.title') })}</p><ul>${list.map((x) => `<li>${started(x)}.${x.sections ? ` ${en(note(x.sections))}` : ''}${source(x)}</li>`).join('')}</ul>` : '';
-      return `<p><strong class="answer" data-state="${state}">${t(`finding.answer.${answer}`)}</strong> ${t(`finding.now.${state}`)}</p>${dates || own ? `<div class="aside">${own}${dates}</div>` : ''}`;
+      const { state, list, top } = law.get(f), idle = state === 'waiting' && top.some((x) => x.parts.some((p) => ['not', 'from'].includes(p.start)));
+      const sure = list.some((x) => x.parts.some((p) => p.start === 'on')) || /in force (since|from|\d)/i.test(f.current);
+      const answer = state === 'pending' ? 'same' : ['same', 'changed'].includes(state) ? state : state === 'new' && sure ? 'new' : 'unsure';
+      const own = /^(unchanged( since 2021)?|changed|unknown)$/i.test(f.current) ? '' : `<p>${en(note(f.current))}</p>`;
+      const dates = list.length ? `<p>${t('start.title', { date: day(list.map((x) => x.checked).sort()[0], 'start.title') })}</p><ul>${list.map((x) => `<li>${started(x)}${source(x)}</li>`).join('')}</ul>` : '';
+      return `<p><strong class="answer" data-state="${state}">${idle ? `${t('start.not')}.` : t(`finding.answer.${answer}`)}</strong> ${t(`finding.now.${idle ? 'new' : state}`)}</p>${dates || own ? `<div class="aside">${own}${dates}</div>` : ''}`;
     };
 
     // One column, the same on the finding's own page and in the box that opens over the list.
@@ -330,11 +338,6 @@ ${totals}`;
 
     const total = (key, n, href, ready) => `<li><a href="#${href}"><strong>${ready ? num(n) : '–'}</strong> <span>${t(`totals.${key}`)}</span>${ready ? '' : ` <span class="vh">${t('totals.pending')}</span>`}</a></li>`;
 
-    const featured = (hero.featured ?? []).map((id) => findings.find((f) => f.id === id)).filter(Boolean);
-    for (const f of findings) {
-      if (featured.length >= 3) break;
-      if (!slides.some((x) => x.f === f) && !featured.includes(f) && !featured.some((g) => g.kind === f.kind)) featured.push(f);
-    }
     const kinds = [...new Set([...KINDS, ...findings.map((f) => f.kind)])].filter((k) => findings.some((f) => f.kind === k));
     const chip = (group, value, label, count, on = value === '') => `<button type="button" data-${group}="${esc(value)}" aria-pressed="${on}">${label}${count == null ? '' : ` <span>${num(count)}</span>`}</button>`;
     const search = (id, key) => `<p class="search js"><label class="vh" for="${id}">${t(key)}</label><input id="${id}" type="search" autocomplete="off" placeholder="${esc(raw(key))}"></p>`;
@@ -345,12 +348,11 @@ ${totals}`;
     const listEnd = (n, none) => `${n > FIRST ? `<p class="js more"><button type="button" class="btn" data-more>${t('findings.more', { n: `<span>${num(n)}</span>` }).replace('&lt;span&gt;', '<span>').replace('&lt;/span&gt;', '</span>')}</button></p>` : ''}
 <p class="none" data-none role="status" hidden>${t(none)}</p>`;
 
-    const findingsHtml = `<section id="findings" class="block wrap">
-<h2>${findings.length ? t('findings.full', { n: num(findings.length) }) : t('nav.findings')}</h2><p class="lede">${t('findings.intro')}</p>
-${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<ul class="three">${featured.map((f) => `<li><h3${field(f, 'title').attr}>${esc(field(f, 'title').text)}</h3><p class="from">${from(f)}</p>${ui.en[`featured.${slug(f.id)}.cost`] && !missing(`featured.${slug(f.id)}.cost`) ? `<p class="cost">${t(`featured.${slug(f.id)}.cost`)}</p>` : ''}${!ui.en[`featured.${slug(f.id)}`] || missing(`featured.${slug(f.id)}`) ? el('p', field(f, 'summary')) : `<p>${t(`featured.${slug(f.id)}`)}</p>`}<p><a href="${findingUrl(f)}"${opens(f)}>${t(f.lean ? 'hero.link' : 'hero.link.words')}<span class="vh">: ${esc(field(f, 'title').text)}</span></a></p></li>`).join('')}</ul>
-<div class="list" data-first="${FIRST}"><div class="titled"><h3>${t('findings.all')}</h3>${search('find', 'findings.search')}</div><div class="bar js"><div class="chips" role="group" aria-labelledby="kind-label"><span class="vh" id="kind-label">${t('findings.filter')}</span>${chip('kind', '', t('filter.all'), findings.length)}${kinds.map((k) => chip('kind', k, kindName(k), findings.filter((f) => f.kind === k).length)).join('')}</div></div>
+    const findingsHtml = `<section id="findings" class="block wrap${findings.length ? ` list" data-first="${FIRST}` : ''}">
+<div class="titled"><h2>${findings.length ? t('findings.full', { n: num(findings.length) }) : t('nav.findings')}</h2>${findings.length ? search('find', 'findings.search') : ''}</div><p class="lede">${t('findings.intro')}</p>
+${!findings.length ? `<p class="none">${t('findings.empty')}</p>` : `<div class="bar js"><div class="chips" role="group" aria-labelledby="kind-label"><span class="vh" id="kind-label">${t('findings.filter')}</span>${chip('kind', '', t('filter.all'), findings.length)}${kinds.map((k) => chip('kind', k, kindName(k), findings.filter((f) => f.kind === k).length)).join('')}</div></div>
 <ul class="rows" id="rows">${findings.map(row).join('\n')}</ul>
-${listEnd(findings.length, 'findings.none')}</div>`}
+${listEnd(findings.length, 'findings.none')}`}
 </section>`;
 
     const reasons = Object.entries(acts.flatMap((a) => a.explained ?? []).reduce((n, b) => ({ ...n, [b.reason]: (n[b.reason] ?? 0) + 1 }), {})).sort((a, b) => b[1] - a[1]);
@@ -402,7 +404,7 @@ ${pickerHtml('sort', 'acts.sort', t('acts.name'), ['name', ...COLS].map((c, i) =
     const para = (key, vars) => `<p>${t(key, vars)}</p>`;
     const methodHtml = `<section id="method" class="block wrap">
 <h2>${t('nav.method')}</h2><p class="lede">${t('method.lede')}</p>
-<ul class="rows">${answer('method.title', `${para('method.intro')}<p><strong>${t('lean.claim')}</strong> ${t('lean.why')} ${t('lean.verdict')}</p><p>${t('lean.law')}</p><p>${proof}</p>`, true)}
+<ul class="rows">${answer('method.title', `${para('method.intro')}${example}<p>${t('lean.law')}</p>`, true)}
 ${answer('method.which', para('method.which.text'))}
 ${answer('method.refs', `${para('method.refs.text')}${totals.theorems ? para('method.refs.separate', { n: num(totals.theorems) }) : ''}`)}
 ${answer('method.rules', `${para('method.rules.text')}${findings.length && acts.length ? `<p>${t('method.rules.scope', { acts: num(acts.length), proved: num(findings.filter((f) => f.lean).length) })}</p>` : ''}<p>${t('method.score')} <a href="${REPO}/tree/main/findings">${t('method.score.link')}</a></p>`)}

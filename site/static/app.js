@@ -22,8 +22,19 @@ for (const menu of $$('.menu')) {
     }
   });
 }
-// Changing the language keeps the place on the page.
-for (const a of $$('.lang a')) a.addEventListener('click', () => { a.hash = location.hash; });
+// Changing the language keeps the place on the page: the section in view, how far into it, and the example on show.
+// The address is no guide, since it still names the last section clicked after the reader has scrolled away.
+const saved = JSON.parse(sessionStorage.getItem('place') ?? 'null'), place = saved?.path === location.pathname ? saved : null;
+sessionStorage.removeItem('place');
+for (const a of $$('.lang a')) a.addEventListener('click', (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const at = $$('main section[id]').filter((x) => x.id !== 'hero' && x.getBoundingClientRect().top <= innerHeight / 2).at(-1);
+  sessionStorage.setItem('place', JSON.stringify({ path: a.pathname, id: at?.id, y: at ? at.getBoundingClientRect().top : scrollY, slide: $$('.slide').findIndex((x) => x.classList.contains('on')) }));
+});
+if (place) {
+  const back = () => { const el = place.id && document.getElementById(place.id); scrollTo({ top: el ? scrollY + el.getBoundingClientRect().top - place.y : place.y, behavior: 'instant' }); };
+  back(); document.fonts.ready.then(back);
+}
 
 // A dialog closes with its button, with Escape and with a click outside. The box fills the dialog, so a press on the dialog itself landed outside it.
 // The focus goes back to where it was. Its ring shows only if the keyboard opened or closed the dialog.
@@ -194,6 +205,7 @@ if (hero) {
   hero.addEventListener('focusout', () => { focus = false; plan(); });
   document.addEventListener('visibilitychange', plan);
   still.addEventListener('change', plan);
+  if (slides[place?.slide]) { show(place.slide); held = true; }
   // Swipe sideways, except where a sideways drag already means something.
   let from = null;
   box.addEventListener('touchstart', (e) => { from = e.touches.length > 1 || e.target.closest('input, .plot, .scroll, .moves, .grab') ? null : e.touches[0]; }, { passive: true });

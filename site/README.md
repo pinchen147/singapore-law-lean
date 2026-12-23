@@ -51,8 +51,7 @@ The findings that take turns at the top of the home page. Every text is a map of
     "after": {"en": "in tax."},
     "explanation": {"en": "..."},            // kept with the data, not shown: the dialog has the finding's own text
     "chart": {}                              // or "diagram": {} with a "compare": {}, or neither
-  }],
-  "featured": ["B05-02", "B10-01", "B08-04"] // the three below; default: highest "wow", one per kind
+  }]
 }
 ```
 
@@ -126,7 +125,7 @@ The slides change every 7 seconds (`data-every` in `templates.mjs`). The row of 
 
 ## data/commencement.json
 
-When each newer Act started, by Act id. "Is it still the law?" answers first (yes, changed, or we could not tell), then lists each newer Act the finding quotes with its date and source. `start.mjs` reads the `sections` text to tell whether a partly started Act covers the part a finding uses, from the clause that names the finding. Only sources marked `official` are linked. The others say "We saw this in a search result but did not open the official page."
+When each newer Act started, by Act id. "Is it still the law?" answers first (yes, changed, not started, or we could not tell), then lists each newer Act the finding quotes with its date and source. Many Acts start in stages, so `parts` gives each finding the sections it uses, each with its own date and Gazette notice. A date of `null` means not started, and a date after `checked` is shown as "Starts on". `start.mjs` reads this. Run `python3 scripts/dates_test.py` after any change: it fails if a finding and this file disagree. Only sources marked `official` are linked. The others say "We saw this in a search result but did not open the official page."
 
 ## The look
 

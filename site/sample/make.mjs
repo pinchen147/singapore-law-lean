@@ -110,7 +110,6 @@ put('hero.json', {
     { finding: 'S01-03' },
     { finding: 'S01-07', sentence: { en: 'Whistle at a songbird and face up to' }, number: { en: '18 months' }, after: { en: 'in jail.' }, diagram: songbirds },
   ],
-  featured: ['S01-04', 'S01-05', 'S01-06'],
 });
 // Start dates of newer Acts, one of each kind.
 const start = (status, findings, more = {}) => ({ status, date: '2025-03-01', sections: null, source: 'https://www.egazette.gov.sg/', source_kind: 'official', checked: '2026-12-22', findings, ...more });

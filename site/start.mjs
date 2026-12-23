@@ -1,17 +1,15 @@
-// When did a newer Act start? Reads one entry of data/commencement.json for one finding.
-//   on: in force, with a date   in: partly in force, including the part the finding uses
-//   out: partly in force, no start notice found for that part   part: partly in force, that part not known
-//   not: not in force           none: no start notice found for any of it
-export function startOf(entry, id, sections = []) {
-  if (entry.status === 'in force') return 'on';
-  if (entry.status === 'not in force') return 'not';
-  if (entry.status === 'unknown') return 'none';
-  const text = entry.sections ?? '';
-  // "Whole Act, including ss 4 and 7, except s 34(c)"
-  const whole = /^Whole Act\b(.*)$/.exec(text);
-  if (whole && sections.length) return sections.some((n) => new RegExp(`except[^.]*\\b${n}\\b`).test(whole[1])) ? 'part' : 'in';
-  // The clause that names the finding, such as "ss 32 and 38 (B04-12) are not among them; no later notice found".
-  const clause = text.split(/\.\s+(?=[A-Zs])/).find((x) => x.includes(id));
-  if (!clause) return 'part';
-  return /\bnot\b|\bno\b|unconfirmed/i.test(clause) ? 'out' : 'in';
+// When did the part of a newer Act that a finding uses start? Reads one entry of data/commencement.json.
+//   on: in force since a date   from: starts on a later date   not: not started   none: no start notice found
+// "parts" names the sections a finding uses, each with its own date: null means not started, and "start": "none" means we
+// found no notice but have not seen every one. Without "parts", the Act's own date and status apply.
+export function startsOf(entry, id) {
+  const say = (date) => (!date ? (entry.status === 'unknown' ? 'none' : 'not') : date > entry.checked ? 'from' : 'on');
+  const parts = entry.parts?.[id];
+  if (parts) return parts.map((p) => ({ ...p, start: p.start ?? say(p.date) }));
+  return [{ date: entry.date, start: entry.status === 'partly in force' ? 'part' : say(entry.date) }];
+}
+// One word for the whole Act, seen from one finding.
+export function startOf(entry, starts) {
+  if (entry.status !== 'partly in force' || starts[0].start === 'part') return starts[0].start;
+  return starts.every((x) => x.start === 'on') ? 'in' : starts.some((x) => x.start !== 'not') ? 'part' : 'out';
 }

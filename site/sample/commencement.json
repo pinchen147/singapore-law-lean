@@ -14,7 +14,7 @@
  "2024/002-sample-lantern-act": {
   "status": "partly in force",
   "date": "2025-03-01",
-  "sections": "ss 1 and 2 (S01-03): 2025-03-01. s 9 (S01-04) is in no list we saw",
+  "sections": "ss 1 and 2: 2025-03-01",
   "source": "https://www.egazette.gov.sg/",
   "source_kind": "search snippet",
   "checked": "2026-12-22",
@@ -22,7 +22,31 @@
    "S01-03",
    "S01-04",
    "S01-05"
-  ]
+  ],
+  "parts": {
+   "S01-03": [
+    {
+     "sections": "ss 1 and 2",
+     "date": "2025-03-01"
+    }
+   ],
+   "S01-04": [
+    {
+     "sections": "s 9",
+     "date": null
+    }
+   ],
+   "S01-05": [
+    {
+     "sections": "s 2",
+     "date": "2025-03-01"
+    },
+    {
+     "sections": "s 5",
+     "date": "2027-01-01"
+    }
+   ]
+  }
  },
  "2025/003-sample-songbird-act": {
   "status": "not in force",

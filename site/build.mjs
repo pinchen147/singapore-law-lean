@@ -36,6 +36,9 @@ for (const f of files) {
   theorems += (text.replace(/\/-[\s\S]*?-\//g, '').replace(/--.*/g, '').match(/^\s*(?:@\[.*?\]\s*)?(?:private\s+|protected\s+)?(?:theorem|lemma)\s/gm) ?? []).length;
   if (f.startsWith('Hero_')) lean[f.slice(0, -5)] = text;
 }
+// The proof in the "What is Lean?" popup, cut from the file that Lean checks.
+const explainer = path.join(ROOT, 'cases/Explainer.lean');
+if (fs.existsSync(explainer)) lean.Explainer = fs.readFileSync(explainer, 'utf8').match(/^theorem no_biggest_number[\s\S]*?(?=\n\n)/m)[0];
 const ui = {}, translated = {};
 for (const { code } of LANGS) {
   ui[code] = readJson(path.join(I18N, `ui.${code}.json`), {});
