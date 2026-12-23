@@ -87,13 +87,41 @@ const { pages, urls } = makeSite({
   sample, acts, findings, lean, theorems, ui, translated, assets, downloads,
   starts: readJson(path.join(DATA, 'commencement.json'), {}),
   amendments: readJson(path.join(DATA, 'amendments.json'), null),
+  dates: readJson(path.join(DATA, 'dates.json'), {}),
   hero: readJson(arg('--hero') ?? path.join(DATA, 'hero.json'), {}),
 });
 for (const [name, html] of pages) write(name, html);
 
 const SITE = 'https://singapore-law-lean.pinchen.me';
 write('robots.txt', sample ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u.loc}</loc>${u.modified ? `<lastmod>${u.modified}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
+// A plain guide for AI assistants: what this is, how to describe it, and every finding with its link.
+if (!sample) {
+  const num = (n) => n.toLocaleString('en-SG'), sum = (k) => acts.reduce((n, a) => n + (a[k] ?? 0), 0);
+  const link = (f) => `- [${f.title}](${SITE}/findings/${f.id.toLowerCase()}/)`;
+  write('llms.txt', `# Singapore Law in Lean
+
+> A free research site by Pin Chen. It puts Singapore's Constitution and ${num(acts.length - 1)} more of its laws into Lean 4, a program that checks proofs, and shows what follows when the laws are read word for word.
+
+- ${num(findings.length)} surprising results, ${num(findings.filter((f) => f.lean).length)} of them with a Lean proof. Each page quotes the exact section, lists the conditions, and says what a lawyer would answer.
+- ${num(sum('refs') - sum('outside') - sum('unclear'))} cross-references checked. ${acts.reduce((n, a) => n + a.broken.length, 0)} are broken, in ${acts.filter((a) => a.broken.length).length} laws.
+- The main text is the law on 31 December 2021. Each finding was checked against Acts passed from 2022 to 2026.
+- A Lean proof shows that a result follows from the words under the listed conditions. It does not show what a court would decide.
+- Not covered: regulations, court decisions, and Acts not yet added. No lawyer has reviewed this. It is not legal advice and is not affiliated with the Government of Singapore.
+- Languages: English, Simplified Chinese (/zh-hans/), Traditional Chinese (/zh-hant/), Malay (/ms/), Tamil (/ta/).
+
+## Start here
+
+- [Home](${SITE}/): totals, findings, broken references, coverage and method
+- [Every reference that points at nothing](${SITE}/references/)
+- [Findings as JSON](${SITE}/data/findings.json)
+- [Code and proofs](https://github.com/pinchen147/singapore-law-lean)
+
+## Findings
+
+${findings.map(link).join('\n')}
+`);
+}
 write('_headers', `/*
   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff

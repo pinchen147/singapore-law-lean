@@ -73,7 +73,7 @@ const target = (cites) => cites
   .replace(/\bArt(?=\d)/, 'Article ').replace(/\bPart(?=[\dX])/, 'Part ').replace(/(,? ?)Div(?=\d)/, (m, gap) => (gap ? `${gap}Division ` : ', Division '));
 
 export function makeSite(data) {
-  const { sample, ui, translated, assets, downloads, amendments, lean, theorems, hero, starts = {} } = data;
+  const { sample, ui, translated, assets, downloads, amendments, lean, theorems, hero, starts = {}, dates = {} } = data;
   const acts = [...data.acts].sort(byName);
   const findings = data.findings.map(localise).sort((a, b) => (b.wow ?? 0) - (a.wow ?? 0));
   const actById = new Map(acts.map((a) => [a.id, a]));
@@ -187,8 +187,22 @@ ${example}
 <div class="body" tabindex="0" autofocus role="region" aria-labelledby="reader-title"></div>
 </div><template id="loading"><p>${t('findings.loading')}</p></template><template id="failed"><p>${t('findings.failed')}</p><p><a>${t('findings.open')}</a></p></template></dialog>`;
 
-    const page = (rel, { title, titleAttr = '', desc, descAttr = '', body, cls = '', index = true, stage = false }) => {
-      const full = rel === '' ? title : `${title} | ${raw('site.name')}`;
+    const sentences = new Intl.Segmenter(tag, { granularity: 'sentence' });
+    // Search results and link cards show about 200 characters, so a long description stops at the end of a sentence.
+    const brief = (text) => {
+      let out = '';
+      for (const { segment } of sentences.segment(text)) { if (out && (out + segment).trim().length > 200) break; out += segment; }
+      return out.trim();
+    };
+    const url = (rel) => `${SITE}${base}${rel}`;
+    const site = { '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'Singapore Law in Lean', url: `${SITE}/`, inLanguage: LANGS.map((l) => l.tag), author: { '@id': `${SITE}/#author` } };
+    const author = { '@type': 'Person', '@id': `${SITE}/#author`, name: 'Pin Chen', url: 'https://pinchen.me' };
+    const crumbs = (...steps) => ({ '@type': 'BreadcrumbList', itemListElement: [[raw('site.name'), ''], ...steps].map(([name, rel], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url(rel) })) });
+    // Facts for search engines, in schema.org terms. "<" is escaped so that no text can close the script.
+    const schema = (items) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [site, author, ...items] }).replace(/</g, '\\u003c')}</script>`;
+
+    const page = (rel, { title, titleAttr = '', head = '', desc: long, descAttr = '', body, cls = '', index = true, stage = false, type = 'website', facts = [], modified = '' }) => {
+      const desc = brief(long), full = head || `${title} | ${raw('site.name')}`;
       const href = (l) => (l.code === 'en' ? '/' : `/${l.code}/`) + (index ? rel : '');
       const here = LANGS.find((l) => l.code === code);
       const alternates = index ? `<link rel="canonical" href="${SITE}${base}${rel}">
@@ -204,18 +218,18 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${SITE}${hre
 <title${titleAttr}>${esc(full)}</title>
 <meta name="description"${descAttr} content="${esc(desc)}">
 ${sample || !index ? '<meta name="robots" content="noindex">\n' : ''}${alternates}
-<meta property="og:type" content="website">
+<meta property="og:type" content="${type}">
 <meta property="og:site_name" content="${esc(raw('site.name'))}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-${assets['share.png'] ? `<meta property="og:image" content="${SITE}${assets['share.png']}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
+${assets['share.png'] ? `<meta property="og:image" content="${SITE}${assets['share.png']}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Singapore Law in Lean">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="${esc(title)}">\n<meta name="twitter:description" content="${esc(desc)}">\n<meta name="twitter:image" content="${SITE}${assets['share.png']}">\n<meta name="twitter:image:alt" content="Singapore Law in Lean">` : '<meta name="twitter:card" content="summary">'}
 <link rel="icon" href="${assets['favicon.svg']}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${assets['touch-icon.png']}">
 <link rel="preload" href="${assets['anek-latin.woff2']}" as="font" type="font/woff2" crossorigin>
 ${['serif-bold.woff2', 'serif-regular.woff2'].map((f) => `<link rel="preload" href="${assets[f]}" as="font" type="font/woff2" crossorigin>`).join('\n')}
 ${code === 'ta' ? `<link rel="preload" href="${assets['anek-tamil.woff2']}" as="font" type="font/woff2" crossorigin>\n` : ''}<link rel="stylesheet" href="${assets['style.css']}">
 ${stage ? `<link rel="stylesheet" href="${assets['stage.css']}">\n` : ''}<script src="${assets['app.js']}" type="module"></script>${stage ? `\n<script src="${assets['stage.js']}" type="module"></script>` : ''}
-</head>
+${index && !sample ? `${schema(facts)}\n` : ''}</head>
 <body${cls && ` class="${cls}"`}>
 <a class="skip" href="#main">${t('skip')}</a>
 ${sample ? `<aside class="sample"><strong>SAMPLE</strong> ${t('sample.banner')}</aside>` : ''}
@@ -244,7 +258,7 @@ ${leanDialog}${body.includes('data-open') && !body.includes('class="sheet readin
 </html>
 `;
       pages.push([`${base.slice(1)}${rel === '404' ? '404.html' : `${rel}index.html`}`, html]);
-      if (index) urls.push(base + rel);
+      if (index) urls.push({ loc: base + rel, modified });
     };
 
     // ---- shared pieces -------------------------------------------------------------------------
@@ -278,7 +292,6 @@ ${leanDialog}${body.includes('data-open') && !body.includes('class="sheet readin
     };
 
     // One column, the same on the finding's own page and in the box that opens over the list.
-    const sentences = new Intl.Segmenter(tag, { granularity: 'sentence' });
     const detail = (f, chart = '') => {
       const own = (k) => { const x = field(f, k); return x.attr || code === 'en' ? { ...x, text: sentence(x.text) } : x; };
       const summary = own('summary'), example = own('example'), caveat = own('caveat'), conditions = translated[code]?.[f.id]?.assumptions;
@@ -384,7 +397,7 @@ ${listEnd(FIRST + 1, 'refs.none')}</div>
 ${explained.length ? `<p class="nojs"><a href="${base}references/">${t('refs.all')}</a></p>` : ''}`}
 </section>`;
     if (acts.length) page('references/', {
-      title: raw('refs.all'), titleAttr: la('refs.all'), desc: raw('site.description'), descAttr: la('site.description'),
+      title: raw('refs.all'), titleAttr: la('refs.all'), desc: raw('refs.count', { broken: num(totals.broken), total: num(totals.refs), acts: num(faulty) }), descAttr: la('refs.count'), facts: [crumbs([raw('refs.all'), 'references/'])],
       body: `<article class="sheet wrap"><p><a href="${base}#references">${t('nav.references')}</a></p><header><h1>${t('refs.all')}</h1>${refsText}</header>
 <h2 class="vh">${t('refs.faults')}</h2><ul class="rows">${faults.join('\n')}</ul>
 <h2 class="mid">${t('refs.rest')}</h2><ul class="rows" id="rest">${explained.join('\n')}</ul></article>`,
@@ -422,7 +435,9 @@ ${answer('method.data', `${para('method.data.text')}${downloadLinks ? `<ul>${dow
 </section>`;
 
     page('', {
-      title: raw('site.name'), titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home', stage: slides.some((x) => sceneOf(x.finding)),
+      title: raw('site.name'), head: `${raw('site.name')}: ${raw('home.title')}`, titleAttr: la('site.name'), desc: raw('site.description'), descAttr: la('site.description'), cls: 'home',
+      modified: Object.values(dates).map((d) => d.modified).sort().at(-1),
+      facts: downloads.findings ? [{ '@type': 'Dataset', name: raw('site.name'), description: raw('site.description'), url: url(''), inLanguage: tag, isAccessibleForFree: true, license: `${REPO}/blob/main/LICENSE`, sameAs: REPO, creator: { '@id': `${SITE}/#author` }, spatialCoverage: 'Singapore', distribution: Object.values(downloads).map((d) => ({ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}${d}` })) }] : [], stage: slides.some((x) => sceneOf(x.finding)),
       body: `${heroHtml(`<ul class="totals wrap" aria-label="${esc(raw('totals.label'))}"${la('totals.label')}>${total('acts', acts.length, 'coverage', acts.length)}${total('sections', totals.sections, 'coverage', acts.length)}${total('refs', totals.refs - totals.outside - totals.unclear, 'references', acts.length)}${total('findings', findings.length, 'findings', findings.length)}${total('theorems', totals.theorems, 'method', findings.length)}</ul>`)}
 ${findingsHtml}
 ${refsHtml}
@@ -439,7 +454,8 @@ ${methodHtml}`,
       const prev = findings[i - 1], next = findings[i + 1];
       const step = (g, key) => (g ? `<a href="${findingUrl(g)}"><span>${t(key)}</span> ${el('strong', field(g, 'title'))}</a>` : '<span></span>');
       page(`findings/${slug(f.id)}/`, {
-        title: title.text, titleAttr: title.attr, desc: summary.text, descAttr: summary.attr,
+        title: title.text, titleAttr: title.attr, desc: summary.text, descAttr: summary.attr, type: 'article', modified: dates[f.id]?.modified,
+        facts: [crumbs([raw('nav.findings'), '#findings'], [title.text, `findings/${slug(f.id)}/`]), { '@type': 'Article', headline: title.text, description: brief(summary.text), url: url(`findings/${slug(f.id)}/`), inLanguage: title.attr ? 'en' : tag, isPartOf: { '@id': `${SITE}/#site` }, author: { '@id': `${SITE}/#author` }, ...(assets['share.png'] ? { image: `${SITE}${assets['share.png']}` } : {}), ...(dates[f.id] ? { datePublished: dates[f.id].published, dateModified: dates[f.id].modified } : {}), about: [...new Set((f.provisions ?? []).map((p) => cite(p.label).act).filter(Boolean))].map((name) => ({ '@type': 'Legislation', name })) }],
         body: `<article class="sheet reading wrap">
 <p><a href="${base}#findings">${t('finding.back')}</a></p>
 <header><p>${badge(kindName(f.kind))}</p>${fromLink(f)}${el('h1', title)}
@@ -455,7 +471,8 @@ ${detail(f, card(slides.find((x) => x.f === f), 'chart'))}
       const list = findingsOf.get(a.id) ?? [], changed = changes(a.id);
       const facts = [['sections', a.sections ?? 0], ['refs', a.refs ?? 0], ['broken', broken(a)], ['findings', list.length]];
       page(`acts/${a.id}/`, {
-        title: a.name, titleAttr: enAttr, desc: raw('site.description'), descAttr: la('site.description'),
+        title: a.name, titleAttr: enAttr, facts: [crumbs([raw('nav.coverage'), '#coverage'], [a.name, `acts/${a.id}/`])],
+        desc: [`${a.name}. ${facts.map(([k, n]) => `${raw(`acts.${k}`)}: ${num(n)}`).join(', ')}.`, ...list.slice(0, 2).map((f) => `${field(f, 'title').text}.`)].join(' '),
         body: `<article class="sheet wrap">
 <p><a href="${base}#coverage">${t('act.back')}</a></p>
 <header><h1${enAttr}>${esc(a.name)}</h1>${a.edition ? `<p class="lede">${t('act.edition', { edition: a.edition })}</p>` : ''}
