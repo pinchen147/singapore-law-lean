@@ -1,5 +1,7 @@
 # singapore-law-lean
 
+[![Lean build](https://github.com/pinchen147/singapore-law-lean/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/pinchen147/singapore-law-lean/actions/workflows/lean.yml)
+
 What happens if you follow Singapore law word for word?
 
 I formalized Singapore's Constitution and 551 more of its laws in [Lean 4](https://lean-lang.org), a program that checks proofs. For every law, Lean holds its sections and the sections they point to. For 314 surprising results, it also holds the logic of the rule.
@@ -47,6 +49,8 @@ Install [elan](https://github.com/leanprover/elan), then:
 ./check.sh cases/*.lean    # no errors, no shortcuts, standard axioms only
 scripts/check_acts.sh      # the structure and cross-references of every law
 ```
+
+GitHub runs both on every change, and replays every proof through Lean's kernel: [latest builds](https://github.com/pinchen147/singapore-law-lean/actions/workflows/lean.yml).
 
 ## Found a mistake?
 
